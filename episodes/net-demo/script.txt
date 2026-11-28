@@ -1,0 +1,27 @@
+// THỬ NHÉP: nhân vật nét vẽ mẫu — một câu hài, biểu cảm lố, hành động cơ thể.
+@title Thử nhép
+@style tranh
+@format 16:9
+@fps 30
+@captions tun
+@gap 0.4
+@cam manual
+@set street
+
+@char nv animal=pig height=1.3 name="Chàng ngủ gật" captionColor=#ffd34d
+
+> all hide
+> nv show ; nv at 0 0 ; nv sleepy
+> cam medium nv
+> sfx nhac_pizzi 0.3
+nv (sleepy, tong-3, toc0.9): Tôi không ngủ gật. Tôi đang nhắm mắt để nghe cho rõ.
+
+> @"Đứa nào" nv furious
+> @"Đứa nào" fx snap 0.6
+> @"Đứa nào" cam medium nv
+> @"kẻ nói dối" nv pose point
+> @"kẻ nói dối" text "KẺ NÓI DỐI!" boom 1.2
+> @"kẻ nói dối" sfx nhac_hit 0.9
+> @"nhịp điệu" nv pose fist
+> @"nhịp điệu" fx shake 0.8
+nv (furious, shout, tong+4, toc1.05): Đứa nào bảo tôi ngáy, đứa đó là kẻ nói dối! Tôi ngáy có nhịp điệu hẳn hoi!
