@@ -1,0 +1,16 @@
+node_modules/
+output/
+dist/
+*.log
+.gemini/
+.venv-tts/
+__pycache__/
+*.pyc
+.cache/
+tham-khao/
+*.mp4
+*.wav
+episodes/*/voice/
+episodes/*/tranh/
+.env
+*.key

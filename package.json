@@ -1,0 +1,21 @@
+{
+  "name": "toon-studio",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Khung code làm video hoạt hình toon nhiều nhân vật từ kịch bản văn bản",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "vite",
+    "start": "vite --open"
+  },
+  "dependencies": {
+    "mediabunny": "^1.66.4",
+    "three": "^0.160.0"
+  },
+  "devDependencies": {
+    "vite": "^8.3.8"
+  }
+}

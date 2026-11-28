@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Toon Studio</title>
+<link rel="stylesheet" href="/src/studio.css">
+</head>
+<body>
+<header>
+  <div class="logo">Toon<span>Studio</span></div>
+  <select id="epSel" title="Chọn tập"></select>
+  <button id="reload" title="Tải lại kịch bản">↻</button>
+  <div id="epInfo"></div>
+</header>
+<main>
+  <section id="viewer">
+    <div id="screen"></div>
+    <div id="transport">
+      <button id="playBtn" class="big">▶</button>
+      <span id="tc">0:00.0 / 0:00</span>
+      <div id="timeline"><canvas id="marks"></canvas><input id="scrub" type="range" min="0" max="1000" step="1" value="0"></div>
+      <select id="speed" title="Tốc độ phát"><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option></select>
+      <button id="freeCam" title="Tự xoay camera bằng chuột">🎥 Tự do</button>
+    </div>
+  </section>
+  <aside>
+    <nav class="tabs">
+      <button data-tab="lines" class="on">Thoại</button>
+      <button data-tab="errors">Lỗi <b id="errCount">0</b></button>
+      <button data-tab="export">Xuất video</button>
+      <button data-tab="ref">Tra cứu</button>
+    </nav>
+    <div class="tab" id="tab-lines"><div id="chapters"></div><ol id="lines"></ol></div>
+    <div class="tab" id="tab-errors" hidden><ul id="errors"></ul></div>
+    <div class="tab" id="tab-export" hidden>
+      <label>Độ phân giải
+        <select id="exRes"><option value="720">720p</option><option value="1080" selected>1080p</option><option value="1440">1440p</option><option value="2160">4K</option></select></label>
+      <label>Khung hình/giây <select id="exFps"><option>24</option><option selected>30</option><option>60</option></select></label>
+      <label>Chất lượng <select id="exQ"><option value="high" selected>Cao</option><option value="veryhigh">Rất cao</option></select></label>
+      <label>Phạm vi <select id="exRange"><option value="all">Toàn bộ</option><option value="test">Thử 15 giây từ vị trí hiện tại</option></select></label>
+      <button id="exBtn" class="primary">⬇ Xuất MP4</button>
+      <button id="exCancel" hidden>Huỷ</button>
+      <div id="exBar"><div></div></div>
+      <div id="exStatus" class="small"></div>
+      <hr>
+      <button id="csvBtn">Tải danh sách lời thoại (CSV)</button>
+      <p class="small">Dùng file CSV để thu âm hoặc tạo giọng AI. Lưu từng câu thành <code>episodes/&lt;tập&gt;/voice/001.mp3</code>, <code>002.mp3</code>… theo số thứ tự. Thời lượng và khẩu hình sẽ tự khớp theo file âm thanh.</p>
+    </div>
+    <div class="tab" id="tab-ref" hidden><div id="ref"></div></div>
+  </aside>
+</main>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
