@@ -25,6 +25,7 @@ export class ShowTranh extends Show2D {
   }
   groundOf(setName) { return this.cfg.ground?.[setName] ?? 930; }
   charScale(spec, s) { return (spec.height || 1) * (1 + s.z * 0.05); }
+  poseAge(C, t) { let a = 99; for (const e of C.data.poses || []) { if (e.t <= t) a = t - e.t; else break; } return a; }
   poseOf(C, t) { const P = C.data.poses; if (!P?.length) return null; let nm = null; for (const e of P) { if (e.t <= t) nm = e.name; else break; } return nm && nm !== 'off' ? nm : null; }
   /** chọn ảnh: tư thế hành động > ảnh theo biểu cảm; khi nói thì luân phiên ảnh miệng đóng / gốc / miệng mở */
   spriteOf(C, E, t) {
@@ -69,6 +70,8 @@ export class ShowTranh extends Show2D {
     const a = E.exprAge;
     if (!E.exprFirst && a < 0.5) { const e = Math.exp(-a * 8), w = Math.sin(a * 30), big = /furious|angry|terrified|surprised|shocked|cheer|laugh/.test(n) ? 1.6 : 1; A.sy *= 1 + 0.2 * big * e * w; A.sx *= 1 - 0.14 * big * e * w; A.dy -= 42 * big * e * Math.abs(Math.sin(a * 14)); A.rot += 0.05 * big * e * Math.sin(a * 22); }
     if (sp.pose === 'run' || sp.pose === 'ride' || sp.pose === 'walk') { const f = sp.pose === 'walk' ? 6 : sp.pose === 'run' ? 17 : 24, amp = sp.pose === 'walk' ? 9 : sp.pose === 'run' ? 26 : 10; A.dy -= ab(f) * amp; A.rot += sin(f) * 0.03 - (sp.pose === 'walk' ? 0 : 0.03); A.dx += sin(f * 2) * (sp.pose === 'ride' ? 5 : 3); }
+    if (['punch', 'slash', 'kick'].includes(sp.pose)) { const pa = this.poseAge(C, t), e = Math.exp(-pa * 6), w = Math.sin(pa * 34); A.sx *= 1 + 0.34 * e; A.sy *= 1 + 0.34 * e; A.dx += (sp.pose === 'kick' ? -1 : 1) * 70 * e + sin(80) * 7 * (pa < 1.2 ? 1 : 0); A.dy -= 26 * e * Math.abs(w); A.rot += (sp.pose === 'slash' ? -0.14 : 0.06) * e; }
+    if (sp.pose === 'windup' || sp.pose === 'draw') { A.dx += sin(70) * 3.5; A.sx *= 1 + 0.015 * sin(40); A.rot += sin(9) * 0.012; }
     if (sp.pose === 'sleep') { A.sy *= 1 + 0.035 * sin(1.6); A.sx *= 1 - 0.02 * sin(1.6); A.rot += sin(0.8) * 0.01; }
     return A;
   }
@@ -129,6 +132,27 @@ export class ShowTranh extends Show2D {
       g.lineTo(cx + bw / 2, by); g.closePath(); g.fill();
     }
     g.restore();
+  }
+  /** Hiệu ứng chiêu thức vẽ bằng code (gọi từ show2d qua "fx <loại> <giây>"): slash = 3 nhát chém trắng viền mực + loé; fire = biển lửa dưới khung + ám cam; ring = vòng sóng xung kích */
+  drawFx(g, f, u, W, H, t) {
+    const ease = x => 1 - Math.pow(1 - x, 3);
+    if (f.type === 'slash') {
+      const L = [[0.86, 0.06, 0.12, 0.9, 0.0], [0.7, 0.02, 0.02, 0.8, 0.18], [0.94, 0.28, 0.3, 0.98, 0.36]];
+      g.save(); g.lineCap = 'round';
+      for (const [x0, y0, x1, y1, d] of L) {
+        const a = ease(Math.min(1, Math.max(0, (u - d) / 0.2))), fade = Math.min(1, Math.max(0, (1 - u) / 0.45)); if (a <= 0) continue;
+        const ex = (x0 + (x1 - x0) * a) * W, ey = (y0 + (y1 - y0) * a) * H;
+        g.globalAlpha = fade; g.strokeStyle = '#141018'; g.lineWidth = H * 0.05 * (1 - 0.3 * u); g.beginPath(); g.moveTo(x0 * W, y0 * H); g.lineTo(ex, ey); g.stroke();
+        g.strokeStyle = '#ffffff'; g.lineWidth = H * 0.026 * (1 - 0.3 * u); g.stroke();
+      }
+      g.restore(); if (u < 0.5) { g.save(); g.globalAlpha = Math.pow(1 - u * 2, 2) * 0.6; g.fillStyle = '#fff'; g.fillRect(0, 0, W, H); g.restore(); }
+    } else if (f.type === 'fire') {
+      const a = Math.min(1, u * 5) * Math.min(1, (1 - u) * 4);
+      g.save(); g.globalAlpha = a * 0.28; g.fillStyle = '#ff7a2a'; g.fillRect(0, 0, W, H); g.globalAlpha = a;
+      this.drawFire(g, { rect: [-0.05, 0.38, 1.1, 0.68], tongues: 9, fps: 12 }, W, H, t); g.restore();
+    } else if (f.type === 'ring') {
+      g.save(); g.globalAlpha = 1 - u; g.strokeStyle = '#141018'; g.lineWidth = H * 0.03 * (1 - u); g.beginPath(); g.arc(W / 2, H * 0.45, ease(u) * H * 0.9, 0, 7); g.stroke(); g.restore();
+    }
   }
   drawOverlays(g, list, W, H, t) { for (const ov of list || []) if (ov.type === 'fire') this.drawFire(g, ov, W, H, t); }
   drawCover(g, p, age, W, H) { // ảnh cảnh gag phủ toàn khung. Bìa là chuỗi: ảnh nảy vào + rung (như cũ). Bìa là object {file|frames, fps, pan:{from:[zoom,dx,dy],to:[…]}, enter:'slide'|'cut'|'pop', shake:false}: chuỗi ảnh + lia máy

@@ -92,7 +92,9 @@ if __name__ == "__main__":
             its = prompts["_flux"]["items"]; refs = {n: it.pop("ref") for n, it in its.items() if it.get("ref")}
             for n, it in its.items():
                 if n in refs: it["ref"] = n
-            if refs:
+            if refs and os.environ.get("TRANH_REUSE_REFS"):  # đẩy lại nhanh: dùng lại dataset ảnh tham chiếu đã tải ở lần trước
+                ds_sources = [f"{owner}/toon-tranh-refs" + ("" if SLUG == "toon-tranh-sdxl" else "-" + SLUG.split("-")[-1])]
+            elif refs:
                 import base64
                 dd = STAGE / "refs"; shutil.rmtree(dd, ignore_errors=True); dd.mkdir(parents=True)
                 for n, b in refs.items(): (dd / f"{n}.jpg").write_bytes(base64.b64decode(b))

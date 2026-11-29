@@ -230,7 +230,7 @@ export class Show2D {
     // biểu tượng cảm xúc
     for (const { C, x, y, h } of heads) for (const e of C.data.emotes) { const age = t - e.t; if (age < 0 || age > e.dur) continue;
       const sx = (x - cam.fx) * kz + W / 2, sy = (y - cam.fy) * kz + H / 2; drawEmote(g, e.type, sx, sy, H * 0.07 * clamp(kz * 0.9, 0.7, 1.8), age, e.dur); }
-    for (const f of ep.fx) { const u = (t - f.t) / f.dur; if (u < 0 || u > 1) continue; if (f.type === 'flash' || f.type === 'chop') drawFlash(g, W, H, u); if (f.type === 'speedlines' || f.type === 'tocdo') drawSpeedlines(g, W, H, u, Math.floor(t * 12)); }
+    for (const f of ep.fx) { const u = (t - f.t) / f.dur; if (u < 0 || u > 1) continue; if (f.type === 'flash' || f.type === 'chop') drawFlash(g, W, H, u); if (f.type === 'speedlines' || f.type === 'tocdo') drawSpeedlines(g, W, H, u, Math.floor(t * 12)); this.drawFx?.(g, f, u, W, H, t); }
     // phụ đề
     if (ep.meta.captions !== 'off' && this.curLine) { const L = this.curLine, sp = this.byId[L.char];
       drawCaption(g, W, H, { text: L.text, style: ep.meta.captions, name: ep.meta.names ? L.name : null, nameColor: sp?.data.spec.captionColor, loud: sp?.data.speech.find(s => s.lineIdx === L.idx)?.loud || 0, progress: (t - L.start) / Math.max(0.3, L.dur - 0.3), italic: !L.char || !!sp?.data.spec.offscreen, offscreen: !!sp?.data.spec.offscreen }); }
