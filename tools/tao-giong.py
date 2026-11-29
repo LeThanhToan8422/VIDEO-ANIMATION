@@ -305,9 +305,15 @@ def verify_ok(raw, text):
 
 
 def gemini_prompt(role, items):
+    if len(items) == 1 and role.get("short"):  # một câu: dạng "Say <cách đọc>: <lời>" (kiểu Google khuyến nghị) → không bị đọc cả chỉ dẫn
+        it = items[0]
+        n = (role.get("notesIdx") or {}).get(str(it["idx"])) or (role.get("notes") or {}).get(it["expr"] or "neutral") or NOTE.get(it["expr"] or "neutral", "natural")
+        if it["loud"] > 0: n = "shouting, " + n
+        elif it["loud"] < 0: n = "whispering, " + n
+        return f"{role['short']}, {n}: {it['text'].strip()}"
     notes = []
     for k, it in enumerate(items, 1):
-        n = (role.get("notes") or {}).get(it["expr"] or "neutral") or NOTE.get(it["expr"] or "neutral", "natural")
+        n = (role.get("notesIdx") or {}).get(str(it["idx"])) or (role.get("notes") or {}).get(it["expr"] or "neutral") or NOTE.get(it["expr"] or "neutral", "natural")  # notesIdx = hướng dẫn diễn riêng từng câu (theo số câu)
         if it["loud"] < 0:
             n = "whispered, very quiet, " + n
         elif it["loud"] > 0:
@@ -456,7 +462,7 @@ def main():
                     print(f"🎙️  Gemini {model} · {rname} ({role['gemini']}) câu {ids[0]}–{ids[-1]}: {len(ch)} câu, {sum(len(x['text']) for x in ch)} ký tự", flush=True)
                     try:
                         hi = 1.35 if len(ch) == 1 else 2.3  # gọi từng câu: dài quá 1.35× dự kiến ≈ đọc lặp lại / tự thêm lời → đọc lại
-                        for attempt in range(1, 5 if len(ch) == 1 else 3):
+                        for attempt in range(1, 6 if len(ch) == 1 else 3):
                             raw = squeeze_silence(gemini_synth(prompt, role["gemini"], model))
                             secs, expect = len(raw) / 2 / SR, sum(len(x["text"].replace("*", "")) for x in ch) / 12.0 + len(ch) * 0.6
                             if expect * 0.4 < secs < expect * hi and (not role.get("verify") or len(ch) > 1 or verify_ok(raw, ch[0]["text"])):

@@ -29,11 +29,14 @@ if "--seed" in sys.argv:
 new = 0
 for epd in sorted((ROOT / "episodes").glob("*")):
     mt = epd / "voice" / "model.txt"
-    if not mt.exists() or not mt.read_text().strip().startswith("gemini") or not (epd / "script.txt").exists(): continue
+    if not mt.exists() or not mt.read_text().strip().startswith("gemini-3.8") or not (epd / "script.txt").exists(): continue
+    if not (epd / "voice" / "da-kiem.txt").exists(): print("bỏ qua", epd.name, "(chưa có voice/da-kiem.txt: phải nghe lại đối chiếu lời trước khi cho LoRA học)"); continue
     lines = [l for l in epd.joinpath("script.txt").read_text(encoding="utf-8").splitlines() if re.match(r"^[a-z0-9]+ *(\(.*?\))? *:", l)]
     tong = ROOT / ".cache" / "giong" / epd.name / "tong"
     for i, l in enumerate(lines, 1):
         src = tong / f"{i:03d}.wav" if tong.exists() else epd / "voice" / f"{i:03d}.wav"
+        loai = {int(x) for x in (epd / "voice" / "loai.txt").read_text().split()} if (epd / "voice" / "loai.txt").exists() else set()  # câu nghe lại không khớp lời → bỏ
+        if i in loai: continue
         if src.exists() and add(src, l.split(":", 1)[1], f"{epd.name}-{i:03d}"): new += 1
 meta.write_text("\n".join("|".join(r) for r in rows) + "\n", encoding="utf-8")
 tot = sum(sf.info(OUT / "raw_audio" / r[0]).duration for r in rows)

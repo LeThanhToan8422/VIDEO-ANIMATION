@@ -14,3 +14,5 @@ episodes/*/voice/
 episodes/*/tranh/
 .env
 *.key
+
+.elevenlabs/
