@@ -178,3 +178,17 @@ Người dùng chê bản 2D canvas (`engine2d/puppet.js`) là xấu; muốn tra
 - (29/11 chiều, hết lượt) **Tiến độ mới nhất: 23 clip cảm xúc** — xong câu 1 của đủ 20 cảm xúc + câu 2 của binh-thuong, vui, cuoi. Kho tổng 51 clip, 3,9 phút. Còn: nhóm chui (5 câu, chưa làm, làm trước), câu 2–5 của các cảm xúc còn lại, câu nhấn nhá. Hết lượt mọi key 3.8 → chạy tiếp sau 15:00 ngày mai.
 - (29/11 tối) Chạy lại sau khi xoá cờ: 0 clip mới. Các key vừa "còn lượt" thật ra chỉ còn đúng lượt cuối (bị lượt test của tôi dùng hết) → hết lượt mọi key, cờ giờ đúng. **chui_01 hỏng 2 lần: Gemini đọc dài ~52 s (lan man/đọc lặp) trong khi dự kiến 5,5 s** → ngày mai thử `--toi-da 1 chui` và nếu vẫn lan man thì đổi prompt chửi (bỏ "fast and loud", thêm "read exactly once"). ĐỪNG test từng key bằng lượt TTS thật nữa.
 - (29/11) `output/lora-data` (clip giọng + metadata) giờ được commit lên git để đổi máy không mất; mỗi lần có clip mới nhớ `git add output/lora-data`. Key Gemini (`.gemini/keys`) KHÔNG lên git — chép tay khi đổi máy. Adapter LoRA nằm ở Kaggle.
+
+## 29/11 tối — Thử RIG BỘ PHẬN cho Tex (thay hoạt hình đổi khung)
+- Lý do: hoạt hình luân phiên khung FLUX giống ảnh tĩnh; người dùng muốn nhân vật tự di chuyển mượt. Hướng thử: tách tranh thành lớp rồi xoay quanh khớp (code không vẽ gì, mọi điểm ảnh là của FLUX).
+- `tools/rig-tex.py`: `cat` (cắt 8 lớp từ `episodes/cao-boi/hero-s1.png` → `episodes/cao-boi/rig/`: than, dau, mu, tay_trai, tay_phai, chan_trai, chan_phai, khan_duoi), `xem` (tấm xem trước `output/rig-tex-xem.png`), `clip` (`output/rig-tex.mp4`: thở, chào mũ, đi bộ tại chỗ; render ~3 phút).
+- Đa giác cắt vẽ tay theo toạ độ của hero-s1 (tư thế chào mũ, tay chống hông) → chỉ dùng được cho đúng tranh này. Muốn rig đẹp/tổng quát: tạo tranh **tư thế chuẩn dang tay (A-pose)** bằng FLUX, thêm lớp bù phần bị che (inpaint), bộ mắt/miệng thay được cho nói chuyện + chớp mắt, tay cầm súng riêng.
+- Còn thiếu: miệng nói theo giọng, chớp mắt, rút súng, hiệu ứng; vài vệt hở nhỏ ở hông/mép mũ khi xoay.
+
+## 29/11 đêm — Nhân vật lắp ghép: thân đứng + ĐỔI MẶT (hướng đang đi, thay rig tay chân)
+- Người dùng chốt bỏ Krita; chuyển động chính = thân nhún theo nhịp + đổi mặt theo lời + zoom/lắc/chữ nhấn + SFX (không cử động tay chân phức tạp). Rig bộ phận (`tools/rig-tex.py`) còn lại làm tham khảo; vẫn rách nhẹ khi xoay lớn.
+- `tools/mat-prompts.py` → job Kaggle `toon-tranh-mat` (FLUX.2-klein sửa ảnh theo `hero-s1.png`): 8 cảm xúc × (ngậm/mở miệng) + chớp mắt = 17 ảnh ở `episodes/cao-boi/mat/`. Đã chạy xong, độ lệch so với ảnh gốc = 0 px.
+- `tools/doi-mat-tex.py xep` ghép vùng mặt (mặt nạ làm mờ viền) lên tranh gốc → `episodes/cao-boi/mat/ghep/`; `clip` dựng clip thử `output/doi-mat-tex.mp4` (nhịp miệng MÔ PHỎNG, chưa gắn giọng thật). Tấm xem `output/doi-mat-xem.png`.
+- Việc tiếp: gắn miệng theo âm lượng giọng thật (`hk.envelope`), luật nhịp 2,5–4 s bằng code kiểm timeline, thêm cảm xúc/tư thế thân (1–2 dáng), áp cho nhân vật khác, thêm SFX. Kaggle xếp hàng: dùng `tools/kaggle-xep-hang.sh <slug> <thư mục kernel>`.
+- (29/11 đêm) Đã BỎ Krita khỏi quy trình: xoá episodes/cao-boi/krita và các thư mục rig-krita*. Mọi thứ chạy bằng Python.
+- (29/11 đêm) **DỌN LẠI + CHỐT HƯỚNG**: xem `HUONG-LAM-NHAN-VAT.md`. Đã xoá rig-tex, bộ dựng cũ (`dung-cao-boi*.py`), lớp rig. Giữ: dang-prompts, mat-prompts, doi-mat-tex, dung-dang-tex, hoat-hinh-khung (tiện ích).
