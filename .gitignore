@@ -1,5 +1,6 @@
 node_modules/
-output/
+output/*
+!output/lora-data/
 dist/
 *.log
 .gemini/
@@ -16,3 +17,4 @@ episodes/*/tranh/
 *.key
 
 .elevenlabs/
+!output/lora-data/**/*.wav
