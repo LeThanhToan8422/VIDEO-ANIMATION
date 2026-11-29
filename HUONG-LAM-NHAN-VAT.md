@@ -18,3 +18,21 @@
 
 ## Đã bỏ
 Rig tay chân bằng lớp bộ phận (rách khi xoay), Krita (đã gỡ cài đặt), dựng bằng đổi khung chạy/vẽ. `tools/hoat-hinh-khung.py` còn giữ vì dùng làm hàm cắt nền + envelope.
+
+---
+## Hệ thống dựng `tools/tex/` (30/11) — dựng từ cảnh JSON
+Chạy: `python tools/tex-dung.py episodes/tex-demo/scene.json --mode draft|preview|final [--jobs 4] [--qc] [--khung 1.2,3.4]` (draft 1280×720@24, final 1920×1080@30; 4 tiến trình ~30 s cho clip 23 s).
+
+| Module | Việc |
+|---|---|
+| `assets/characters/tex/character.json` | character master: dáng, cảm xúc, độ mở miệng, thư mục mặt, mặc định |
+| `sprites.py` | nạp dáng (cắt nền), ghép mặt theo (dáng, cảm xúc, ngậm/mở/mở to), **mặt nạ mặt tự tính** từ độ khác biệt ảnh |
+| `actions.py` | hành động theo pha + easing: idle, talk, laugh, tremble, cry, walk, run (lặp) · pop_in, surprise, draw_gun, recoil, jump, fall, nod, shake_head, shrug, punch_in (một lần) + sự kiện hiệu ứng kèm theo |
+| `effects.py` | dust, smoke, sparks, stars, speed_lines, muzzle_flash, sweat, exclaim, question, shock_lines, spiral, hearts, impact |
+| `camera.py` | static, slow_push_in/pull_out, pan_left/right, follow, quick_zoom, reaction_zoom, impact_shake, comedic_shake (+ đổi preset giữa cảnh qua `keys`) |
+| `text.py` | 9 kiểu (DIALOGUE, NARRATION, IMPORTANT, SHOUT, WHISPER, REACTION, SFX, TITLE, SUBTITLE) × 8 hiệu ứng (FADE_IN, POP_IN, BOUNCE, SLIDE_IN, TYPEWRITER, SHAKE, SCALE, WORD_HIGHLIGHT), tự xuống dòng, lề an toàn |
+| `lipsync.py` | từ file giọng: phát hiện tiếng nói + độ to → miệng 0/1/2 (ngậm/mở/mở to); KHÔNG phải âm vị; ghi đè tay được |
+| `scene.py` | template cảnh (dialogue, full_character, reaction, action, comedic, emotional, story, explainer), chuyển cảnh (cut, flash, slide, zoom), dựng khung song song, trộn âm (thoại + SFX + nhạc, chống vỡ) |
+| `qc.py` | nhịp thị giác ≤ 4 s, chữ trong lề, âm thanh không vỡ, thông số file, đoạn hình đứng yên |
+
+**Giới hạn đã biết:** không có chu kỳ đi/chạy bằng chân (đi kiểu cắt: nhún + nghiêng + trượt), không quay người, lip-sync theo âm lượng chứ không theo âm vị, mặt chỉ có cho dáng đã sinh ảnh mặt (hero, dung, chong-hong). QC kiểm số đo, không thay mắt người.
