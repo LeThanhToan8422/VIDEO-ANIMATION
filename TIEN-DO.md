@@ -1,5 +1,12 @@
 # Tiến độ dự án
 
+## >>> TRẠNG THÁI MỚI NHẤT (30/11/2026 cuối ngày) — ĐỌC `HUONG-3D-BLENDER.md` <<<
+- Chốt chuyển sang **3D thật bằng Blender**. Đã cài Blender 4.2.3 portable (`.tools/`), viết `tools/blender/sbl.py`, dựng bài thử hành lang tàu ngầm + thuyền trưởng (`output/rig2/sub3d/`): hình dạng nhân vật/không gian đã khớp hơn bản 2D; còn cần chỉnh ánh sáng tối tương phản, chi tiết áo, nón, nét viền.
+- Việc dở: job Kaggle `toon-tranh-cb` (thiết kế lại 9 nhân vật từ khung gốc → `episodes/sub/nv2`) có thể đã xong, `pull` về chỉ để làm THAM CHIẾU trang phục.
+- Phần 2D (tools/rig2/*, bản v2 `output/rig2/sub/film-submarine-lam-lai-v2.mp4` dùng nhân vật cũ) giữ để tham khảo, không phát triển thêm. Chưa commit sau 366470e.
+- Video cao bồi cũ `output/rig2/cbc/cao-boi-chien.mp4` (2D) bị chê: miệng không khớp, nhân vật như đứng trước bức tranh → sẽ làm lại bằng 3D sau khi film-submarine đạt.
+
+
 ## Hiện trạng (30/11/2026): reset về core, chốt hướng nhân vật mới
 - **Còn lại**: `src/` (bộ máy 3D/2D cũ, chưa dùng cho hướng mới), `tools/` (giọng LoRA, Kaggle, kiểm kịch bản, rig dây cao su `tools/rig2/`), `assets/sfx`, `sfx-nguon`, giọng (`output/lora-data`, `kaggle-lora*`, `lora-poc`), tài liệu .md, `episodes/rig-coffin*` (thân nhân vật mới).
 - **Đã xoá**: mọi tập, video, ảnh nhân vật/biểu cảm/dáng cũ, thư viện 100 nhân vật đời thường, hệ dựng Tex (code `tools/tex*` cũng đã xoá; chỉ giữ `tools/rig2/lipsync.py` để khớp miệng theo giọng).

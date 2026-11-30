@@ -57,6 +57,9 @@ if __name__ == "__main__":
         for ep in eps:
             tmp = dd / "_l.json"; subprocess.run(["node", str(ROOT / "tools" / "xuat-cau-thoai.mjs"), ep, str(tmp)], check=True, cwd=ROOT, capture_output=True)
             lines += [{"ep": ep, "idx": l["idx"], "text": re.sub(r"\*", "", l["text"]).strip()} for l in json.loads(tmp.read_text(encoding="utf-8"))]; tmp.unlink()
+            if not any(l["ep"] == ep for l in lines):   # kịch bản KHÔNG theo cú pháp engine cũ (vd. 'Cao bồi Tex'): tách thẳng các dòng `vai (thông số): lời` — cùng quy ước với tong-cau.py
+                for i, ln in enumerate([x for x in (ROOT / "episodes" / ep / "script.txt").read_text(encoding="utf-8").splitlines() if re.match(r"^[a-z0-9_]+ *(\(.*?\))? *:", x)], 1):
+                    lines.append({"ep": ep, "idx": i, "text": re.sub(r"\*", "", ln.split(":", 1)[1]).strip()})
         (dd / "lines.json").write_text(json.dumps(lines, ensure_ascii=False), encoding="utf-8"); print(len(lines), "câu của", eps)
         (dd / "dataset-metadata.json").write_text(json.dumps({"title": DSLUG, "id": f"{owner}/{DSLUG}", "licenses": [{"name": "other"}]}))
         o = kg("datasets", "create", "-p", str(dd), "-r", "zip"); print(o.strip()[-100:])

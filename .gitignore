@@ -19,3 +19,4 @@ episodes/*/tranh/
 .elevenlabs/
 !output/lora-data/**/*.wav
 episodes/cao-boi/mat/ghep/
+.tools/

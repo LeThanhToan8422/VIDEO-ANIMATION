@@ -4,7 +4,7 @@ Bản gốc (sau cat-lang) lưu ở .cache/giong/<tập>/tong/. Chạy lại bao
 import sys, re, shutil, pathlib, importlib.util, numpy as np, soundfile as sf
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 spec = importlib.util.spec_from_file_location('tt', ROOT / 'tools' / 'tang-toc.py'); tt = importlib.util.module_from_spec(spec); spec.loader.exec_module(tt)
-BASE = {'giongke': (0.0, 1.0), 'soi': (-2.0, 0.97), 'heoca': (2.0, 1.05), 'heohai': (1.0, 1.02), 'heout': (4.0, 1.05), 'mam': (2.0, 1.03)}  # (nửa cung, tốc độ) nền theo vai
+BASE = {'giongke': (0.0, 1.0), 'soi': (-2.0, 0.97), 'heoca': (2.0, 1.05), 'heohai': (1.0, 1.02), 'heout': (4.0, 1.05), 'mam': (2.0, 1.03), 'tex': (0.0, 1.0), 'ngua': (-1.0, 1.0), 'batam': (3.0, 1.03), 'lao': (-2.0, 0.97), 'bacco': (4.0, 1.0)}  # (nửa cung, tốc độ) nền theo vai
 
 def main():
     sys.stdout.reconfigure(encoding='utf-8', errors='replace')

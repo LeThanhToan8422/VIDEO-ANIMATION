@@ -144,13 +144,14 @@ EMO = {
 
 
 # giọng CHỬI hài, buột miệng kiểu đời thường (theo mẫu người dùng 29/11): oan ức, bực, hoảng, quýnh quáng; thô vừa phải, không xúc phạm thật
-CHUI = ("cursing in a comedic way, indignant and flustered, blurting out rude slang like a guy who just got wronged, fast and loud", 1, [
+CHUI = ("shouting an angry curse at full volume, bursting with bitter outrage, very high-pitched, strained and cracking voice, sharp and explosive, the swear word stretched out a little for emphasis, then finishing the sentence quickly in one short breath", 1, [
     "Ối giời ơi, mẹ thằng khùng này, tao làm gì mà mày đánh tao!",
     "Đù má, ai để cái ghế ở đây vậy, đau chết bà tao rồi!",
     "Mẹ nó chứ, vừa mới mua xong đã hỏng, đồ ăn cướp!",
     "Thằng ôn con, trả cái điện thoại đây cho tao, đứng lại!",
     "Trời đất ơi, cha mẹ nhà nó, ai ăn mất cái bánh của tao rồi?"])
 EMO = {"chui": CHUI, **EMO}
+EXTRA_ST = {"chui": 5}  # chửi: nâng thêm 5 nửa cung (tổng +7) cho gắt gỏng (người dùng 30/11)
 
 # câu có NHẤN chữ (*chữ*) — dạy LoRA cách nhấn nhá: cùng cảm xúc nhưng nhấn ở chỗ khác nhau
 EMPH = {
@@ -180,9 +181,9 @@ def listen_ok(pcm, text):
     return ok
 
 
-def lift(pcm):  # nâng tông như kênh: ×1.12 và +2 nửa cung (cùng công thức tang-toc.py)
+def lift(pcm, extra=0):  # nâng tông như kênh: ×1.12 và +2 nửa cung (cùng công thức tang-toc.py)
     x = np.frombuffer(pcm, dtype="<i2").astype(np.float64) / 32768
-    p = 2 ** (2 / 12); n = int(len(x) / p); x = np.interp(np.arange(n) * p, np.arange(len(x)), x)
+    p = 2 ** ((2 + extra) / 12); n = int(len(x) / p); x = np.interp(np.arange(n) * p, np.arange(len(x)), x)
     return ts.wsola(x, 1.12 / p, tg.SR)
 
 
@@ -210,7 +211,7 @@ def main():
             raw = tg.normalize(raw)
             if listen_ok(raw, text): pcm = raw; break
         if pcm is None: print(f"  ✗ bỏ {emo}-{i + 1}", flush=True); continue
-        tg.wav_write(RAW / name, pcm); y = lift(pcm)
+        tg.wav_write(RAW / name, pcm); y = lift(pcm, EXTRA_ST.get(emo, 0))
         if float(np.sqrt((y ** 2).mean())) < 0.02: continue
         sf.write(OUT / "raw_audio" / name, y.astype("float32"), tg.SR, subtype="PCM_16"); rows.append([name, text]); seen.add(norm(text)); made += 1
         print(f"  ✔ {name} {len(y) / tg.SR:.1f}s  {text[:50]}", flush=True)
