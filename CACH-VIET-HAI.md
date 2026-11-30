@@ -37,7 +37,7 @@ Rút ra từ việc phân tích 2 video của kênh Monsieur Tuna (27/11):
 
 - **Câu ngắn, dồn dập.** Câu chốt luôn đặt **ở cuối câu** và **ngắn hơn** các câu dẫn.
 - **Ngắt một nhịp trước câu chốt** (dấu "…" trong kịch bản). Câu chốt nói **lạnh tanh**: giọng kênh bản 3 đã được chỉnh để làm việc này.
-- **Văn nói miền Bắc tự nhiên**: "các bạn biết không", "ơ", "thôi xong", "vãi", "ối dồi ôi". Mức độ bậy: người dùng (28/11) cho phép thô tục kiểu video mẫu Tủn Tủn ("mày/tao", "ngu", "ngủm", chửi đổng, so sánh bẩn). Vẫn tránh chửi thề nặng, kỳ thị, nội dung tình dục (YouTube giới hạn kiếm tiền). Chi tiết ở mục G và `QUY-TRINH-TRANH.md`.
+- **Văn nói miền Bắc tự nhiên**: "các bạn biết không", "ơ", "thôi xong", "vãi", "ối dồi ôi". Mức độ bậy: người dùng (28/11) cho phép thô tục kiểu video mẫu Tủn Tủn ("mày/tao", "ngu", "ngủm", chửi đổng, so sánh bẩn). Vẫn tránh chửi thề nặng, kỳ thị, nội dung tình dục (YouTube giới hạn kiếm tiền). Chi tiết ở mục G và `QUY-TRINH-LAM-TAP.md`.
 - **Gọi thẳng khán giả** 2–3 lần mỗi video ("các bạn", "các bạn tưởng thế là hết à?").
 - **Mỗi 15–20 giây phải có một cú cười.** Câu dẫn quá 3 câu mà chưa có cười thì cắt bớt.
 - **Đánh dấu chữ cần nhấn** bằng `*chữ*` trong kịch bản: giọng kênh sẽ nhấn chữ đó, phụ đề tự bỏ dấu.

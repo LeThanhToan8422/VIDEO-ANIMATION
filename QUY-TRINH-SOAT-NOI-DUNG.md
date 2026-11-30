@@ -10,13 +10,13 @@ viết nháp  →  kiểm biên dịch  →  SOÁT ĐỘC LẬP (3 agent song so
 ```
 
 1. **Chuẩn bị trước khi viết** (ghi vào đầu `script.txt` dạng chú thích `//`): premise "nếu thế này thì sao", **cú lật**, **gag lặp xuyên tập** (khẩu hiệu một nhân vật; chi tiết lặp 3 lần với lần cuối đảo nghĩa), **setup–payoff** (mọi lời hứa phải gài TRƯỚC khi trả), kết cảm động có **đúng một câu đùa cài giữa**.
-2. **Viết nháp** theo `CACH-VIET-HAI.md` (mục B, G) và `QUY-TRINH-TRANH.md` (cú pháp).
+2. **Viết nháp** theo `CACH-VIET-HAI.md` (mục B, G) và `QUY-TRINH-LAM-TAP.md`.
 3. **Kiểm biên dịch**: `node tools/kiem-kich-ban.mjs <tập>` — phải `lỗi: []`; xem tỉ lệ người dẫn (giongke) và số phút ước lượng.
 4. **Soát độc lập**: mở 3 agent (loại general-purpose, KHÔNG cho sửa file) mỗi agent đọc 1 tập (hoặc 3 agent cùng một tập nếu muốn nhiều góc nhìn) bằng mẫu lời nhắc ở mục 2. Chạy song song, chờ báo cáo.
 5. **Viết lại** theo báo cáo (mục 4). Dùng script Python `re` thay từng câu theo tiền tố (xem mẫu: nhớ sao lưu `script.vN.bak.txt`; khi đổi lời nhớ đổi cue `> @"chữ"` tương ứng). Dòng ngắn khoảng 10–15 chữ, câu chốt ở cuối.
 6. **Soát lại** với lời nhắc có "lịch sử chấm" (agent mới, thước đo giống cũ) để biết có tiến bộ thật không. Dừng khi tiến bộ < 0,3 điểm/vòng hoặc điểm ≥ 8,5, rồi sang bước 7.
 7. **Bản đọc cho người dùng**: `node tools/ban-doc-kich-ban.mjs tap-1 tap-2 ...` → `BAN-DOC-KICH-BAN.md`. Hỏi: tập/màn nào cười nhất, màn nào không cười, mức thô đã đủ chưa, sửa tiếp hay chuyển sang tranh/giọng.
-8. Chỉ sau khi người dùng duyệt mới tạo tranh/giọng (`QUY-TRINH-TRANH.md`).
+8. Chỉ sau khi người dùng duyệt mới tạo tranh/giọng (`QUY-TRINH-LAM-TAP.md`).
 
 ## 2. Mẫu lời nhắc cho agent soát (copy, thay phần trong ngoặc vuông)
 
@@ -60,4 +60,4 @@ viết nháp  →  kiểm biên dịch  →  SOÁT ĐỘC LẬP (3 agent song so
 | 2 Khăn Đỏ shipper | 5,5 | 6,5 | 7,0 | sau đó thêm cuộc gọi "tới đâu rồi", vá mồi–chốt |
 | 3 Thỏ và Rùa | 5,0 | 6,5 | 7,0 | sau đó gài chữ nhỏ/tim, Thỏ–Rùa cãi nhau |
 
-Công cụ: `tools/kiem-kich-ban.mjs`, `tools/ban-doc-kich-ban.mjs`. Bản đọc hiện tại: `BAN-DOC-KICH-BAN.md`.
+Công cụ: `tools/kiem-kich-ban.mjs`, `tools/ban-doc-kich-ban.mjs`.

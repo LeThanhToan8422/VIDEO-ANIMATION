@@ -4,9 +4,9 @@ import numpy as np
 from PIL import Image
 from scipy import ndimage as ndi
 
-def key(path, min_frac=0.1):
+def key(path, min_frac=0.1, lo=30, hi=90):
     im = np.asarray(Image.open(path).convert("RGB")).astype(np.int16); r, g, b = im[..., 0], im[..., 1], im[..., 2]
-    alpha = 1 - np.clip((g - np.maximum(r, b) - 30) / 90.0, 0, 1)
+    alpha = 1 - np.clip((g - np.maximum(r, b) - lo) / float(hi), 0, 1)
     fg = ndi.binary_opening(alpha > 0.5, iterations=2); lab, n = ndi.label(ndi.binary_dilation(fg, iterations=6))
     sizes = ndi.sum(fg, lab, range(1, n + 1)); keep = np.isin(lab, [i + 1 for i, s in enumerate(sizes) if s > min_frac * max(sizes)])
     spill = np.clip(g - np.maximum(r, b), 0, None).astype(np.float32); rgb = im.astype(np.float32)
