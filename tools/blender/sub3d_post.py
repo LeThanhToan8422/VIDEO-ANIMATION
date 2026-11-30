@@ -50,7 +50,7 @@ def groups():
     g, cur = [], []
     for s, e, w in WORDS:
         cur.append((s, e, w))
-        if w[-1] in ".,?!" or len(cur) >= 3 or (len(cur) == 2 and sum(len(x[2]) for x in cur) > 11): g.append(cur); cur = []
+        if w[-1] in ".,?!" or len(cur) >= 2: g.append(cur); cur = []
     if cur: g.append(cur)
     return [(x[0][0], (g[i + 1][0][0] if i + 1 < len(g) else DUR), " ".join(y[2] for y in x).upper()) for i, x in enumerate(g)]
 CAPS = groups()

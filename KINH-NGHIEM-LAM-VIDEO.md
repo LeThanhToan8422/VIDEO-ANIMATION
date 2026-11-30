@@ -119,6 +119,7 @@ Dự án đang làm: dựng lại `tham-khao/film-submarine/video.mp4` bằng 3D
 - **1/12/2026 — Bụng phình**: người dùng thấy thân quá thẳng, gốc bụng to hơn. Thân không còn là viên thuốc đều: bóp lại các đỉnh lưới theo độ cao (`BELLY=(1.08, .96)`: đáy bụng ×1.08, vai ×.96) — dáng quả lê nhẹ. Bản đầu (1.14, .92) làm vai quá nhỏ, nhìn như quả lê thật → hạ. Bóp lưới thân (`t.data.vertices`) trước khi gắn vật liệu/viền thì viền dày tự theo; hoạ tiết dán vẫn đúng vì dùng toạ độ vật thể.
 - **1/12/2026 — Đáy bụng dẹt**: người dùng thấy đáy bụng quá tròn. Gốc: đáy gần phẳng, góc bo nhỏ (như hộp bo tròn), không phải bán cầu. Nén nửa cầu dưới của thân theo chiều dọc (`FLAT=.55`: các đỉnh lưới có z < đáy + bán kính được co về phía đáy). Cùng chỗ với `BELLY` trong `Actor._build_torso`. Bài học: dáng "viên thuốc" có hai đầu bán cầu là sai cho gốc — mỗi đầu cần hệ số riêng; đầu trên bị đầu che nên không cần.
 - **1/12/2026 — Chân theo đáy bụng**: đổi hình thân thì PHẢI dời điểm gắn tay/chân theo. Chân gắn ở `±tw·.30`, cao `tb + tw·.05` (trước `±.22`, `+.18` — nằm vào trong thân dẹt, nên hai chân gần nhau và chui lên); bàn chân mặc định ở `±tw·.31` (trước `.25`). Quy tắc: sau mỗi lần đổi dáng thân, soi lại ba điểm nối: vai–tay, hông–chân, cổ–đầu.
+- **1/12/2026 — Xuất v2 + phụ đề**: render cả phim (907 khung, 2 tiến trình, ≈ 12 phút) rồi `sub3d_post.py frames` (≈ 1 phút) + `mp4`. Khi so khung phim cuối cùng với gốc mới phát hiện **phụ đề nhóm 3 từ** ("IS THERE ANY") trong khi gốc nhóm **tối đa 2 từ** ("TAPPED IS", "THERE ANY"): sửa `groups()` còn `len(cur) >= 2`. Bài học: sau khi xuất bản đầy đủ, so ÍT NHẤT 10 khung cùng thời điểm với gốc kể cả CHỮ, không chỉ hình; cắt cảnh tại 15.0 s lệch ≈ .3–.5 s so với gốc (gốc còn cận thợ lặn "HULL," còn 3D đã sang cảnh thuyền trưởng) — chưa chỉnh mốc cắt từng cảnh theo khung gốc.
 
 ## F. VIỆC CÒN TỒN (cập nhật 1/12/2026, sau đợt bụng/chân/màu; xoá mục khi xong)
 **Phông**
@@ -134,4 +135,4 @@ Dự án đang làm: dựng lại `tham-khao/film-submarine/video.mp4` bằng 3D
 - Tư thế cầm đạo cụ: gốc cầm thấp bên hông, 3D giơ cao theo nhịp gõ (chưa xem chuyển động nên chưa đổi).
 - Màu: gi-lê thợ lặn nâu và áo nhân viên văn phòng còn cao hơn gốc ~.1 (đã hạ nhưng chưa đo lại); mảnh trắng cổ áo `off` dưới ánh ấm.
 **Chung**
-- Bản render đầy đủ sau đợt sửa này (v2) đang/đã chạy; CHƯA xem được chuyển động thật, mới xem khung tĩnh.
+- Bản v2 đã xuất (`output/rig2/sub3d/film-submarine-3d-v2.mp4`); CHƯA xem được chuyển động thật, mới xem khung tĩnh. Mốc cắt cảnh lệch tới ≈ .5 s ở vài chỗ (ví dụ 15.0 s).
