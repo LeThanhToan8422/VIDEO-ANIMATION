@@ -18,11 +18,16 @@ def key_of(f): return (f["scene"], f["set"], json.dumps(f["setargs"], sort_keys=
 def look_at(obj, target, up="Y"): obj.rotation_euler = (Vector(target) - obj.location).to_track_quat("-Z", up).to_euler()
 
 def make_prop(kind):
+    """Đạo cụ theo bản gốc. Cờ-lê ống: cán be + tay nắm đỏ dưới, đầu xám-be có hàm khía. Búa: đầu ĐEN (mặt trên có vệt sáng) trên cán gỗ nâu."""
+    T = sbl.mat_toon
     if kind == "wrench":
-        h = sbl.cyl("wr_h", .026, .30, (0, 0, .15), mat=sbl.mat_toon("wr_m", (.78, .08, .06))); sbl.outline(h, .006)
-        hd = sbl.box("wr_head", (.13, .06, .09), (0, 0, .33), mat=sbl.mat_toon("wr_hm", (.62, .62, .64))); sbl.outline(hd, .006); return [h, hd]
-    h = sbl.cyl("hm_h", .016, .26, (0, 0, .13), mat=sbl.mat_toon("hm_m", (.55, .33, .14))); sbl.outline(h, .006)
-    hd = sbl.box("hm_head", (.10, .05, .06), (0, 0, .27), mat=sbl.mat_toon("hm_hm", (.40, .40, .43))); sbl.outline(hd, .006); return [h, hd]
+        sh = sbl.cyl("wr_sh", .020, .34, (0, 0, .17), mat=T("wr_s", (.86, .80, .62), rim=None)); sbl.outline(sh, .006)
+        gr = sbl.cyl("wr_gr", .030, .12, (0, 0, .07), mat=T("wr_g", (.78, .08, .06), rim=None)); sbl.outline(gr, .006)
+        hd = sbl.box("wr_head", (.11, .05, .10), (0, 0, .37), mat=T("wr_hm", (.70, .66, .55), rim=None)); sbl.outline(hd, .006)
+        jw = sbl.box("wr_jaw", (.045, .055, .05), (.035, 0, .41), mat=T("wr_jm", (.10, .10, .11), rim=None)); sbl.outline(jw, .003); return [sh, gr, hd, jw]
+    h = sbl.cyl("hm_h", .018, .30, (0, 0, .15), mat=T("hm_m", (.50, .30, .12), rim=None)); sbl.outline(h, .006)
+    hd = sbl.box("hm_head", (.15, .07, .075), (0, 0, .31), mat=T("hm_hm", (.05, .05, .06), rim=None)); sbl.outline(hd, .006)
+    tp = sbl.box("hm_top", (.13, .072, .018), (0, 0, .345), mat=T("hm_tm", (.38, .38, .42), rim=None)); return [h, hd, tp]
 
 def build_shot(f0, group):
     sbl.reset(); sbl.setup_render(RW, RH, samples=SAMPLES, exposure=0.0)
@@ -35,7 +40,7 @@ def build_shot(f0, group):
     for uid, a in uids.items():
         actors[uid] = sub3d.Actor(a["name"], D=.30, uid=uid, face_tex=a["face"])
         if a.get("prop"): props[uid] = (a["prop"], make_prop(a["prop"]))
-    cam = sbl.camera((0, 0, 1.5), (0, 5, 1.5), lens=f0["lens"], focus=(0, 3, 1.5), fstop=(3.2 if f0["set"] in ("duoinuoc", "votau") else min(f0["fstop"], 1.3))); cam.rotation_euler = (math.pi / 2, 0, 0)
+    cam = sbl.camera((0, 0, 1.5), (0, 5, 1.5), lens=f0["lens"], focus=(0, 3, 1.5), fstop=(3.2 if f0["set"] in ("duoinuoc", "votau", "vanphong") else min(f0["fstop"], 1.3))); cam.rotation_euler = (math.pi / 2, 0, 0)
     key = sbl.light("AREA", (0, 0, 0), f0["keyE"] * .30, tuple(f0["keyc"]), 1.2); rim = sbl.light("AREA", (0, 0, 0), f0["rimE"] * .5, tuple(f0["rimc"]), 1.0)
     return info, actors, props, cam, key, rim
 
@@ -53,16 +58,16 @@ for f in frames:
         for o in objs: o.hide_render = uid not in present; o.hide_viewport = uid not in present
     for a in f["actors"]:
         ac = actors[a["uid"]]
-        ac.set_face(a["face"]); ac.pose(pos=a["pos"], yaw=a["yaw"], lean=a.get("lean", 0), bob=a.get("bob", 0), head_yaw=a.get("head_yaw", 0), head_pitch=a.get("head_pitch", 0), arm_l=a.get("arm_l"), arm_r=a.get("arm_r"), foot_l=a.get("foot_l"), foot_r=a.get("foot_r"))
+        ac.set_face(a["face"]); ac.pose(pos=a["pos"], yaw=a["yaw"], lean=a.get("lean", 0), bob=a.get("bob", 0), head_yaw=a.get("head_yaw", 0), head_pitch=a.get("head_pitch", 0), head_roll=a.get("head_roll", 0), arm_l=a.get("arm_l"), arm_r=a.get("arm_r"), foot_l=a.get("foot_l"), foot_r=a.get("foot_r"))
         if a.get("prop") and a["uid"] in props:
             side = "arm_l" if a.get("arm_l") is not None and a["prop"] == "wrench" else "arm_r"; hl = ac.hand_local[side]; yaw = a["yaw"]
             hw = Vector(a["pos"]) + Vector((hl.x * math.cos(yaw) - hl.y * math.sin(yaw), hl.x * math.sin(yaw) + hl.y * math.cos(yaw), hl.z))
             for o in props[a["uid"]][1]:
                 if not hasattr(o, "_base"): pass
-            kind, objs = props[a["uid"]]; off = {"wrench": (.0, -.01, -.02), "hammer": (0, -.01, -.02)}[kind]
+            kind, objs = props[a["uid"]]; off = {"wrench": (.0, -.01, -.15), "hammer": (0, -.01, -.07)}[kind]
             for o in objs:
                 if "_rel" not in o: o["_rel"] = tuple(o.location)
-                r = o["_rel"]; o.location = (hw.x + off[0], hw.y + off[1], hw.z + off[2] + r[2])
+                r = o["_rel"]; o.location = (hw.x + off[0] + r[0], hw.y + off[1], hw.z + off[2] + r[2])
         if main is None: main = a
     cx, cy, cz = f["cam"]; j = f["shake"]; tt = f["t"]
     cam.location = (cx + .004 * math.sin(tt * 1.7) + j * .01 * math.sin(tt * 61), cy, cz + .004 * math.sin(tt * 1.3 + 1) + j * .01 * math.sin(tt * 53 + 2)); cam.rotation_euler = (math.pi / 2 + .004 * math.sin(tt * 1.1) + j * .004 * math.sin(tt * 47), 0, .004 * math.sin(tt * .9))

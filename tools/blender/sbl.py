@@ -42,7 +42,7 @@ def mat_pbr(name, color, rough=.7, metal=0.0, emit=None, emit_k=0.0):
     return m
 
 
-def mat_toon(name, color, shadow=None, mid=None, steps=(0.30, 0.62), tex=None, uvscale=.5, stripes=None, rim=None, half=None):
+def mat_toon(name, color, shadow=None, mid=None, steps=(0.30, 0.62), tex=None, uvscale=.5, stripes=None, rim=None, half=None, tex_shade=False, shine=None, smooth=False, gloss=None, ramp_pos=(.34, .78)):
     """Bóng toon 3 bậc theo hướng đèn: tối / vừa / sáng. tex = đường dẫn ảnh RGBA (mặt) dán phẳng lên mặt trước (-Y) của vật có tâm tại gốc cục bộ."""
     m = bpy.data.materials.new(name); m.use_nodes = True; nt = m.node_tree; nt.nodes.clear(); N = nt.nodes
     out = N.new("ShaderNodeOutputMaterial"); dif = N.new("ShaderNodeBsdfDiffuse"); s2r = N.new("ShaderNodeShaderToRGB"); ramp = N.new("ShaderNodeValToRGB"); mix = N.new("ShaderNodeMix"); mix.data_type = "RGBA"; mix.blend_type = "MULTIPLY"
@@ -50,6 +50,7 @@ def mat_toon(name, color, shadow=None, mid=None, steps=(0.30, 0.62), tex=None, u
     ramp.color_ramp.interpolation = "CONSTANT"; e = ramp.color_ramp.elements
     sh = shadow or (color[0] * .40, color[1] * .42, color[2] * .52); md = mid or tuple(c * .74 for c in color)   # bóng sâu, hơi lạnh: nửa tối rõ
     e[0].position = 0.0; e[0].color = (*sh, 1); e[1].position = steps[0]; e[1].color = (*md, 1); e3 = e.new(steps[1]); e3.color = (*color, 1)
+    if smooth: ramp.color_ramp.interpolation = "LINEAR"; e[1].position = ramp_pos[0]; e3.position = ramp_pos[1]            # chuyển sáng-tối mềm như gốc (nhựa bóng), thay cho 3 bậc cứng
     base = ramp.outputs["Color"]
     if stripes:                                                                                  # sọc ngang: stripes=(màuA, màuB, số sọc/mét)
         e[0].color = (.55, .55, .55, 1); e[1].color = (.80, .80, .80, 1); e3.color = (1, 1, 1, 1)
@@ -58,11 +59,21 @@ def mat_toon(name, color, shadow=None, mid=None, steps=(0.30, 0.62), tex=None, u
         ms = N.new("ShaderNodeMath"); ms.operation = "MULTIPLY"; ms.inputs[1].default_value = stripes[2]; nt.links.new(sep0.outputs["Z"], ms.inputs[0]); nt.links.new(ms.outputs[0], pp.inputs[0])
         rp = N.new("ShaderNodeValToRGB"); rp.color_ramp.interpolation = "CONSTANT"; rp.color_ramp.elements[0].color = (*stripes[0], 1); rp.color_ramp.elements[1].position = .5; rp.color_ramp.elements[1].color = (*stripes[1], 1); nt.links.new(pp.outputs[0], rp.inputs["Fac"])
         mm = N.new("ShaderNodeMix"); mm.data_type = "RGBA"; mm.blend_type = "MULTIPLY"; mm.inputs["Factor"].default_value = 1.0; nt.links.new(ramp.outputs["Color"], mm.inputs["A"]); nt.links.new(rp.outputs["Color"], mm.inputs["B"]); base = mm.outputs["Result"]
+    shade_src = base                                                                             # màu đã tô bóng nhưng CHƯA pha bóng/viền (dùng làm hệ số tối cho hoạ tiết; nếu lấy sau pha trắng thì kênh thấp bị nhân lên → ngả hồng)
+    if gloss:                                                                                    # BÓNG: quầng sáng mềm ở phía đèn (smoothstep theo pháp tuyến), pha ấm trắng
+        Lg = Vector(gloss[0]).normalized(); gg = N.new("ShaderNodeNewGeometry"); dg = N.new("ShaderNodeVectorMath"); dg.operation = "DOT_PRODUCT"; dg.inputs[1].default_value = tuple(Lg); nt.links.new(gg.outputs["Normal"], dg.inputs[0])
+        mr = N.new("ShaderNodeMapRange"); mr.inputs["From Min"].default_value = gloss[1]; mr.inputs["From Max"].default_value = gloss[2]; mr.inputs["To Min"].default_value = 0.0; mr.inputs["To Max"].default_value = gloss[3]; mr.clamp = True; mr.interpolation_type = "SMOOTHSTEP"; nt.links.new(dg.outputs["Value"], mr.inputs["Value"])
+        gm = N.new("ShaderNodeMix"); gm.data_type = "RGBA"; gm.blend_type = "MIX"; gm.inputs["B"].default_value = (1.0, .97, .90, 1); nt.links.new(mr.outputs["Result"], gm.inputs["Factor"]); nt.links.new(base, gm.inputs["A"]); base = gm.outputs["Result"]
     if half:                                                                                     # nửa sáng/nửa tối CỨNG theo hướng sáng cố định (không phụ thuộc đèn cảnh): half=(hướng, ngưỡng, màu tối)
         L = Vector(half[0]).normalized(); geo = N.new("ShaderNodeNewGeometry"); dt = N.new("ShaderNodeVectorMath"); dt.operation = "DOT_PRODUCT"; dt.inputs[1].default_value = tuple(L); nt.links.new(geo.outputs["Normal"], dt.inputs[0])
         gt = N.new("ShaderNodeMath"); gt.operation = "GREATER_THAN"; gt.inputs[1].default_value = half[1]; nt.links.new(dt.outputs["Value"], gt.inputs[0])
         dk = N.new("ShaderNodeMix"); dk.data_type = "RGBA"; dk.blend_type = "MULTIPLY"; dk.inputs["Factor"].default_value = 1.0; nt.links.new(base, dk.inputs["A"]); dk.inputs["B"].default_value = (*half[2], 1)
         hm = N.new("ShaderNodeMix"); hm.data_type = "RGBA"; hm.blend_type = "MIX"; nt.links.new(gt.outputs[0], hm.inputs["Factor"]); nt.links.new(dk.outputs["Result"], hm.inputs["A"]); nt.links.new(base, hm.inputs["B"]); base = hm.outputs["Result"]
+    if shine:                                                                                    # vệt sáng bóng loáng (mũ, nón): nơi pháp tuyến gần hướng ánh sáng → pha trắng cứng
+        Ls = Vector(shine[0]).normalized(); g2 = N.new("ShaderNodeNewGeometry"); d2 = N.new("ShaderNodeVectorMath"); d2.operation = "DOT_PRODUCT"; d2.inputs[1].default_value = tuple(Ls); nt.links.new(g2.outputs["Normal"], d2.inputs[0])
+        t2 = N.new("ShaderNodeMath"); t2.operation = "GREATER_THAN"; t2.inputs[1].default_value = shine[1]; nt.links.new(d2.outputs["Value"], t2.inputs[0])
+        sm_ = N.new("ShaderNodeMix"); sm_.data_type = "RGBA"; sm_.blend_type = "MIX"; sm_.inputs["B"].default_value = (1, 1, 1, 1); nt.links.new(t2.outputs[0], sm_.inputs["Factor"]); nt.links.new(base, sm_.inputs["A"])
+        k2 = N.new("ShaderNodeMath"); k2.operation = "MULTIPLY"; k2.inputs[1].default_value = shine[2]; nt.links.new(t2.outputs[0], k2.inputs[0]); nt.links.new(k2.outputs[0], sm_.inputs["Factor"]); base = sm_.outputs["Result"]
     if tex:
         coord = N.new("ShaderNodeTexCoord"); sep = N.new("ShaderNodeSeparateXYZ"); nt.links.new(coord.outputs["Object"], sep.inputs["Vector"])
         mx = N.new("ShaderNodeMath"); mx.operation = "MULTIPLY_ADD"; nt.links.new(sep.outputs["X"], mx.inputs[0]); mx.inputs[1].default_value = uvscale; mx.inputs[2].default_value = .5   # u = x/(2R)+.5 (R=1: vật được co theo scale)
@@ -71,10 +82,14 @@ def mat_toon(name, color, shadow=None, mid=None, steps=(0.30, 0.62), tex=None, u
         img = N.new("ShaderNodeTexImage"); img.image = bpy.data.images.load(tex); img.extension = "CLIP"; img.interpolation = "Linear"; nt.links.new(comb.outputs["Vector"], img.inputs["Vector"])
         front = N.new("ShaderNodeMath"); front.operation = "LESS_THAN"; nt.links.new(sep.outputs["Y"], front.inputs[0]); front.inputs[1].default_value = 0.0      # chỉ nửa trước (y<0)
         fa = N.new("ShaderNodeMath"); fa.operation = "MULTIPLY"; nt.links.new(img.outputs["Alpha"], fa.inputs[0]); nt.links.new(front.outputs[0], fa.inputs[1])
-        mf = N.new("ShaderNodeMix"); mf.data_type = "RGBA"; mf.blend_type = "MIX"; nt.links.new(fa.outputs[0], mf.inputs["Factor"]); nt.links.new(base, mf.inputs["A"]); nt.links.new(img.outputs["Color"], mf.inputs["B"]); base = mf.outputs["Result"]
+        mf = N.new("ShaderNodeMix"); mf.data_type = "RGBA"; mf.blend_type = "MIX"; nt.links.new(fa.outputs[0], mf.inputs["Factor"]); nt.links.new(base, mf.inputs["A"]); tcol = img.outputs["Color"]
+        if tex_shade:                                                                            # hoạ tiết ăn bóng của thân: nhân màu hoạ tiết với (màu đã tô bóng / màu gốc)
+            dvm = N.new("ShaderNodeMix"); dvm.data_type = "RGBA"; dvm.blend_type = "DIVIDE"; dvm.inputs["Factor"].default_value = 1.0; nt.links.new(shade_src, dvm.inputs["A"]); dvm.inputs["B"].default_value = (*[max(c, .02) for c in color], 1)
+            mtm = N.new("ShaderNodeMix"); mtm.data_type = "RGBA"; mtm.blend_type = "MULTIPLY"; mtm.inputs["Factor"].default_value = 1.0; nt.links.new(img.outputs["Color"], mtm.inputs["A"]); nt.links.new(dvm.outputs["Result"], mtm.inputs["B"]); tcol = mtm.outputs["Result"]
+        nt.links.new(tcol, mf.inputs["B"]); base = mf.outputs["Result"]
     if rim:                                                                                      # ánh viền: Fresnel cắt cứng, chỉ ở phía đèn chiếu tới
         lw = N.new("ShaderNodeLayerWeight"); lw.inputs["Blend"].default_value = .62
-        rr = N.new("ShaderNodeValToRGB"); rr.color_ramp.interpolation = "CONSTANT"; rr.color_ramp.elements[0].color = (0, 0, 0, 1); rr.color_ramp.elements[1].position = .36; rr.color_ramp.elements[1].color = (1, 1, 1, 1)
+        rr = N.new("ShaderNodeValToRGB"); rr.color_ramp.interpolation = "CONSTANT"; rr.color_ramp.elements[0].color = (0, 0, 0, 1); rr.color_ramp.elements[1].position = .52; rr.color_ramp.elements[1].color = (1, 1, 1, 1)
         nt.links.new(lw.outputs["Fresnel"], rr.inputs["Fac"])
         bw = N.new("ShaderNodeRGBToBW"); nt.links.new(s2r.outputs["Color"], bw.inputs["Color"])
         lit = N.new("ShaderNodeMath"); lit.operation = "GREATER_THAN"; lit.inputs[1].default_value = .06; nt.links.new(bw.outputs["Val"], lit.inputs[0])

@@ -227,9 +227,9 @@ def build_vanphong():
     box("winv", (1.7, .08, 1.7), (2.7, 9.85, 3.2), mat=_em("winvm", (1, .62, .22), 7)); box("winvf", (2.0, .06, 2.0), (2.7, 9.88, 3.2), mat=dark)
     for i, (x, y, w, h) in enumerate(((-3.5, 17, 3.0, 5.5), (-.5, 20, 3.5, 7.0), (-7.0, 19, 3.0, 6.0), (7.5, 21, 3.0, 8.0))):         # toà nhà mờ trong sương
         box(f"bldv{i}", (w, 2.0, h), (x, y, h / 2), mat=mat_pbr(f"bv{i}", (.20, .15, .12), .9, .0)); box(f"bldw{i}", (.35, .05, .35), (x + .6, y - 1.0, h * .45), mat=_em(f"bwm{i}", (1, .7, .35), 1.5))
-    box("tabv", (.9, .5, .035), (.32, 1.15, .48), mat=wood)                                            # bàn nhỏ theo cỡ người (nhân vật cao 1.8 m)
-    for dx, dy in ((-.4, -.2), (.4, -.2), (-.4, .2), (.4, .2)): box(f"tlg{dx}{dy}", (.035, .035, .48), (.32 + dx, 1.15 + dy, .24), mat=wood)
-    box("goldv", (.2, .06, .03), (.15, 1.1, .53), mat=mat_pbr("goldb", (.85, .65, .22), .35, .8)); box("boxv", (.26, .24, .3), (.5, 1.2, .67), mat=dark)
+    box("tabv", (.46, .30, .03), (.22, 1.32, .43), mat=wood)                                           # bàn nhỏ ở góc dưới phải, đỉnh bàn thấp hơn đầu .56 m (đo từ khung gốc 31.8 s)
+    for dx, dy in ((-.20, -.12), (.20, -.12), (-.20, .12), (.20, .12)): box(f"tlg{dx}{dy}", (.03, .03, .43), (.22 + dx, 1.32 + dy, .215), mat=wood)
+    box("goldv", (.11, .04, .025), (.10, 1.30, .47), mat=mat_pbr("goldb", (.85, .65, .22), .35, .8)); box("boxv", (.13, .11, .13), (.31, 1.36, .54), mat=dark)
     cyl("ropev", .05, 6.0, (-.5, 3.2, 1.0), (0, -1.1, 0), dark, 8)
     for i in range(10): cyl(f"pv{i}", .03, 1.0, (-7 + i * 1.1, 4.8, .5), mat=dark, v=8)
     cyl("rv1", .03, 12, (-2, 4.8, 1.0), (0, PI / 2, 0), dark, 8)

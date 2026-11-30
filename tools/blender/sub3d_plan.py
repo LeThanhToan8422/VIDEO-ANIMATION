@@ -5,11 +5,11 @@ import json, math, sys
 from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent.parent
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import faces
+import faces, bodies; bodies.make_all()
 
 W, H, FPS, DUR = 540, 960, 24, 37.83
 LENS = 35.0; FPX = LENS / 36.0 * H                    # tiêu cự theo px (cảm biến 36 theo chiều cao)
-D = .30; HZ = (1.7 + 1.05 + .40) * D      # tâm đầu cao hơn sàn (khớp Actor.hz = leg+tl+.4D)
+D = .30; HZ = (1.7 + 1.3 + .30) * D      # tâm đầu cao hơn sàn (khớp Actor.hz = leg+tl+.4D)
 sin, cos, pi = math.sin, math.cos, math.pi
 def sm(a, b, t): u = min(max((t - a) / (b - a), 0), 1); return u * u * (3 - 2 * u)
 def lerp(a, b, u): return a + (b - a) * u
@@ -47,7 +47,7 @@ def finish(t, a, cam, ground=True, floor_z=0.0):
     if ground: z = floor_z - a.get("sink", 0.0)                                                  # gốc nhân vật = bàn chân trên sàn
     else: z = cam[2] + (H / 2 - a["hy"]) / FPX * d - HZ                                          # nổi trong nước: theo hy
     st = idle(t, ph, a.get("idle", 1.0)); b = dict(name=name, uid=a.get("uid", name), pos=[x, y, z], yaw=a.get("yaw", 0.0), **st)
-    b["head_yaw"] += a.get("head_yaw", 0.0); b["head_pitch"] += a.get("head_pitch", 0.0)
+    b["head_yaw"] += a.get("head_yaw", 0.0); b["head_pitch"] += a.get("head_pitch", 0.0); b["head_roll"] = a.get("head_roll", 0.0)
     if "walk" in a:
         fl, fr, bb = walk(a["walk"]); b["foot_l"], b["foot_r"] = list(fl), list(fr); b["bob"] += bb; b["arm_l"] = [-.15, -.15 * sin(a["walk"] * 2 * pi), -1.25]; b["arm_r"] = [.15, .15 * sin(a["walk"] * 2 * pi), -1.25]
     for kk in ("arm_l", "arm_r", "foot_l", "foot_r", "bob", "lean"):
@@ -62,14 +62,14 @@ def cam_for(main, base_y, dist_hint=None):
     return HZ - (H / 2 - main["hy"]) / FPX * d
 
 # ------------------------------------------------------------------ các cảnh. Mỗi hàm trả dict cảnh cho thời điểm t
-def shot(setname, base_y, acts, t, ground=True, cam_z=None, cam_x=0.0, move=(0, 0, 0), grade=None, fx=(), key=(-1.3, -1.6, 1.0), keyc=(1, .9, .78), keyE=700, rimc=(.45, .6, 1.0), rimE=300, focus=None, fstop=2.2, setargs=None, extra=None, shake=0.0, floor_z=0.0, fade=1.0, pitch=0.0):
+def shot(setname, base_y, acts, t, ground=True, cam_z=None, cam_x=0.0, move=(0, 0, 0), grade=None, fx=(), key=(-1.3, -1.6, 1.0), keyc=(1, .9, .78), keyE=700, rimc=(.45, .6, 1.0), rimE=300, focus=None, fstop=2.2, setargs=None, extra=None, shake=0.0, floor_z=0.0, fade=1.0, pitch=0.0, expo=1.0):
     main = acts[0] if acts else dict(name="capt", hx=270, hy=480, hd=160)
     cz = cam_z if cam_z is not None else (cam_for(main, base_y) + floor_z if ground else 1.5)
     cam = (cam_x, base_y, cz); st = [finish(t, a, cam, a.get("ground", ground), floor_z) for a in acts]
     mv = (move[0], move[1], move[2]); camf = [cam[0] + mv[0], cam[1] + mv[1], cam[2] + mv[2]]
     foc = st[0]["pos"] if st else [cam[0], cam[1] + 3, cam[2]]
     fy = focus if focus is not None else (foc[1] - camf[1])
-    return dict(set=setname, setargs=setargs or {}, cam=camf, lens=LENS, focus=fy, fstop=fstop, actors=st, grade=grade or "warm", fx=list(fx), key=list(key), keyc=list(keyc), keyE=keyE, rimc=list(rimc), rimE=rimE, extra=extra or {}, shake=shake, fade=fade, pitch=pitch)
+    return dict(set=setname, setargs=setargs or {}, cam=camf, lens=LENS, focus=fy, fstop=fstop, actors=st, grade=grade or "warm", fx=list(fx), key=list(key), keyc=list(keyc), keyE=keyE, rimc=list(rimc), rimE=rimE, extra=extra or {}, shake=shake, fade=fade, pitch=pitch, expo=expo)
 
 def swing(c_t, kn, rest_up=.55, hit=-.15):
     on, u = kn(c_t); s = sin(min(1, u) * pi) if on else 0
@@ -170,11 +170,11 @@ def s18(t):
         u = (t - 32.7) / 1.3
         return shot("hanhlang", -6.0, [A("mar3", hx(.54), hy(.35), 175, emo="hope" if t < 33.7 else "happy", look=(0, -.3)), A("mar2", hx(.24), hy(.42), 135, emo="worry"), A("mar1", hx(.83), hy(.44), 115, emo="hope")], t, move=(lerp(.15, -.15, u), 0, 0), grade=WARM, fx=[("mote", 23)], focus=2.0)
     u = (t - 30.8) / 3.2
-    return shot("vanphong", 0.0, [A("off", hx(.46), hy(.46), 280, emo="serious" if t < 32.0 else "hope", glasses=None)], t, move=(lerp(-.15, .15, u), 0, 0), grade=COLD, fx=[("rain", 24)], keyE=350, keyc=(1, .85, .7), focus=1.4)
+    return shot("vanphong", 0.0, [A("off", hx(.40), hy(.36), 245, emo="serious" if t < 32.0 else "hope", glasses=None, arm_l=[-.20, 0, -1.2], arm_r=[.25, -.05, -.85], head_roll=.13)], t, move=(lerp(-.15, .15, u), 0, 0), grade=DIM, fx=[("rainl", 24)], keyE=350, keyc=(1, .85, .7), focus=1.13, expo=.74)
 
 def s19(t):
     u = (t - 34.0) / 1.3; emo = "neutral" if t < 34.6 else "sad"
-    return shot("vanphong", 0.0, [A("off", hx(.45), hy(.48), 225, emo=emo, lids=.2 if emo == "sad" else 0)], t, move=(lerp(.08, -.08, u), 0, 0), grade=WARM, fx=[("mote", 25)], keyE=350, keyc=(1, .85, .7), focus=1.4)
+    return shot("vanphong", 0.0, [A("off", hx(.45), hy(.40), 210, emo=emo, lids=.2 if emo == "sad" else 0)], t, move=(lerp(.08, -.08, u), 0, 0), grade=WARM, fx=[("mote", 25)], keyE=350, keyc=(1, .85, .7), focus=1.2, expo=.80)
 
 def s20(t):
     u = (t - 35.3) / 2.5

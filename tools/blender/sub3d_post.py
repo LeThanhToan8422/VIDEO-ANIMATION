@@ -10,10 +10,12 @@ W, H, FPS, DUR = 540, 960, 24, 37.83; sin, cos, pi = math.sin, math.cos, math.pi
 GRADE = dict(warm=(255, 238, 220), cold=(215, 230, 250), teal=(200, 240, 238), dim=(225, 215, 205), night=(150, 175, 215))
 def sm(a, b, t): u = min(max((t - a) / (b - a), 0), 1); return u * u * (3 - 2 * u)
 
-def tonemap(im, grade):
+EXPO = .80                                                                                           # gốc tối hơn bản 3D ~35%: giảm sáng toàn khung
+SAT = dict(warm=1.22, dim=1.16, cold=1.10, teal=1.06, night=1.08)
+def tonemap(im, grade, expo=1.0):
     a = np.asarray(im.convert("RGB")).astype(np.float32) / 255.0; g = np.array(GRADE.get(grade, (255, 255, 255)), np.float32) / 255.0
-    a = a * g; a = np.clip((a - .5) * 1.10 + .5 + .0, 0, 1)                                         # tăng tương phản nhẹ quanh xám giữa
-    lum = a.mean(2, keepdims=True); a = np.clip(lum + (a - lum) * 1.10, 0, 1)                         # bão hoà nhẹ
+    a = a * g * EXPO * expo; a = np.clip((a - .5) * 1.16 + .5 + .0, 0, 1)                                         # tăng tương phản nhẹ quanh xám giữa
+    lum = a.mean(2, keepdims=True); a = np.clip(lum + (a - lum) * SAT.get(grade, 1.15), 0, 1)                         # bão hoà nhẹ
     return a
 def bloom(a, k=.30, thr=.80, rad=9):
     m = np.clip((a.max(2, keepdims=True) - thr) / (1 - thr), 0, 1) * a; im = Image.fromarray((m * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(rad)); return np.clip(a + np.asarray(im).astype(np.float32) / 255.0 * k, 0, 1)
@@ -33,8 +35,8 @@ def fx_layer(fxs, t):
         elif kind == "hose" and val:
             x0 = val[0] * W; y0 = val[1] * H - 200; pts = [(x0 + 36 * sin(t * 1.2 + k * .5) * (k / 20) + 8 * k, y0 - k * 36) for k in range(0, 30)]
             d.line(pts, fill=(40, 38, 36, 235), width=7); d.line(pts, fill=(95, 90, 82, 120), width=2)
-        elif kind in ("mote", "bubble", "rain"):
-            r = random.Random(val); n = {"mote": 30, "bubble": 40, "rain": 300}[kind]
+        elif kind in ("mote", "bubble", "rain", "rainl"):
+            r = random.Random(val); n = {"mote": 30, "bubble": 40, "rain": 300, "rainl": 110}[kind]
             for i in range(n):
                 x0, y0, sp, sz = r.uniform(0, W), r.uniform(0, H), r.uniform(8, 40), r.uniform(1, 3)
                 if kind == "bubble": y = (y0 - sp * t * 1.2) % H; x = x0 + 8 * sin(t * 1.3 + i); d.ellipse([x - sz, y - sz, x + sz, y + sz], outline=(200, 235, 235, 120), width=1)
@@ -64,7 +66,7 @@ def caption(t):
 
 def process(img, f):
     t = f["t"]; a = np.asarray(img.convert("RGB").resize((W, H), Image.LANCZOS)).astype(np.float32) / 255.0
-    a = tonemap(Image.fromarray((a * 255).astype(np.uint8)), f["grade"]); a = bloom(a); a = vignette(a); a = grain(a)
+    a = tonemap(Image.fromarray((a * 255).astype(np.uint8)), f["grade"], f.get("expo", 1.0)); a = bloom(a); a = vignette(a); a = grain(a)
     im = Image.fromarray((np.clip(a, 0, 1) * 255).astype(np.uint8)).convert("RGBA"); im.alpha_composite(fx_layer(f["fx"], t))
     for kind, val in f["fx"]:
         if kind == "hose": pass

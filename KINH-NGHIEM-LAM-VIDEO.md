@@ -29,6 +29,17 @@ Dự án đang làm: dựng lại `tham-khao/film-submarine/video.mp4` bằng 3D
 | Đầu/mũ phẳng, không có khối | Chỉ có đổ bóng nhẹ theo đèn cảnh | Hai lớp: (1) bóng sâu lạnh ở dải tối (`mat_toon` mặc định), (2) NỬA SÁNG/NỬA TỐI CỨNG theo hướng cố định (`half=`, dùng pháp tuyến thế giới `Geometry.Normal` · hướng, ngưỡng cắt), (3) ánh viền Fresnel chỉ ở phía có đèn (`rim=`) |
 | Mũ thợ lặn không thấy đường chia đôi | Nhìn thẳng chỉ thấy cửa kính + vành, vỏ mũ bị che | Nâng vỏ mũ (cao hơn 16%, núm lên) + nghiêng máy nhìn xuống (`pitch`) để lộ vỏ mũ, rồi chia dọc trái sáng/phải tối |
 
+### B2. Đầu & mặt (nâng cấp 30/11, lượt 2)
+- **Duyệt biểu cảm bằng bảng 2D trước** (`python tools/blender/test_faces2d.py [nhân vật…]` → `bang-bieu-cam.jpg`, hàng = nhân vật, cột = 10 cảm xúc): chạy vài giây, không cần Blender. Chỉ khi bảng đạt mới ghép lên đầu 3D (`test_faces.py`).
+- **Lông mày**: phải THON (đầu trong dày, đầu ngoài mỏng) và dày hơn nét mặt (`brow_k`), mỗi cảm xúc một góc; kiểu cong (`arch`) cho thợ lặn/văn phòng. Độ cong phải luôn hướng LÊN: pháp tuyến đổi dấu theo bên mắt, nên cần kiểm `ny_ > 0` rồi đảo, nếu không một mày cong lên một mày cong xuống.
+- **Mắt nhắm tít/cười** (`squint`, `laugh`): hai dấu `> <` hướng vào trong (mắt trái `>`, mắt phải `<`). Bản đầu bị ngược.
+- **Miệng**: thêm `grin` (cười nhe răng + lưỡi), mếu to có nếp cằm, nghiến răng `grit` to có lưới răng (nét viền răng phải mỏng, nếu không chỉ còn một thanh đen). Miệng mặc định theo cảm xúc (`AUTO_MOUTH` trong `faces.py`) khi kịch bản không chỉ định.
+- **Râu ria lởm chởm** (`stubble`): ít chấm (≈30), chỉ nửa dưới mặt; nhiều quá nhìn như tàn nhang.
+- **Bọng mắt** cho `tired/sad/worry`.
+- **`rb`**: mắt chấm đen khi bình thường, mắt vòng có lòng trắng khi kích động (gốc đổi kiểu mắt theo cảm xúc).
+- **Ánh viền Fresnel quá rộng** (ngưỡng .36) làm tóc/mép đầu ngả màu da (vành "tai" màu đào). Ngưỡng .52 và tóc không dùng viền (`rim=False`).
+- **Tóc**: tóc nâu của thuyền trưởng và `rb` chỉ lộ ra khi cầu tóc đủ lớn (R×1.12, dịch ra sau .2R).
+
 ## C. PHÔNG & ÁNH SÁNG
 
 1. **Khối tối bị sương "nuốt"** (thân tàu chìm không hiện): sương thể tích cộng sáng từ đèn lớn. Giảm mật độ sương (0.05→0.03), giảm năng lượng đèn diện tích, đưa vật tới gần máy hơn. Đừng tăng màu vật.
@@ -63,8 +74,64 @@ Dự án đang làm: dựng lại `tham-khao/film-submarine/video.mp4` bằng 3D
 - **30/11/2026 — Sáng tối + mũ**: bóng sâu, nửa cứng, ánh viền Fresnel, mũ thợ lặn nâng cao + nghiêng máy + chia đôi dọc. Bài học: cần thấy vỏ mũ mới thấy đường chia.
 - **30/11/2026 — Phông**: hành lang vòm, chân trời, thân tàu chìm, phòng bão, đáy biển thợ lặn (vệt sáng, cáp chéo, giảm nhòe), boong sương, hành lang cảnh gần, văn phòng, phòng tối. Bài học: sương nuốt khối tối; cỡ vật phụ theo mét; tính nửa bề rộng nhìn thấy.
 
-## F. VIỆC CÒN TỒN (cập nhật khi xong)
-- Quầng đèn boong sương còn cứng; cabin cảnh tàu đâm chưa kiểm.
-- Bình đồng/đồng hồ hành lang cảnh gần còn mờ; mặt thuyền trưởng cảnh cuối ngả xanh (gốc xám tối).
-- Mưa cảnh 31.8 s quá mạnh; vệt sáng/dây cáp dưới nước còn đều đặn.
-- Chưa render lại cả phim sau đợt sửa nhân vật + phông (v2). Chưa xem chuyển động thật.
+- **30/11/2026 — Đầu/mặt lượt 2**: bảng biểu cảm 2D, lông mày thon, mắt `> <`, miệng cười/mếu/nghiến, râu ria, bọng mắt, tóc rõ hơn. Bài học: duyệt bằng bảng 2D trước; chiều cong mày phải cố định hướng lên.
+
+- **30/11/2026 và 1/12/2026 — Tóc (làm lại)**: lần 1 thêm khối tóc 3D hai bên mặt → người dùng chê "chưa được" vì tóc gốc KHÔNG phải khối to: đó là (a) mảng tóc VẼ trên mặt với đường chân tóc răng cưa (`mar3`), dải tối dưới vành mũ (`capt`), lưỡi liềm mỏng một bên (`capt`, `rb`), lọn xoăn nhỏ (`off`), cộng (b) vài lọn nhọn nhô khỏi đường viền đầu. Lần 2 vẽ tóc vào ảnh mặt (`hair=` trong `faces.py` → `face.py`) và thu cầu tóc 3D thành lưỡi liềm lệch sang phải (R×1.04, dịch +.12R). Bài học: PHÓNG TO ảnh gốc từng nhân vật (crop 3×) và mô tả hình khối thật trước khi dựng; tóc 3D chỉ làm phần nhô khỏi viền, phần che trán/mặt vẽ trong ảnh mặt. Màu vẽ phải khớp màu khối 3D sau tô bóng (sáng hơn khối 3D ≈ 20%), nếu không thấy hai tông cam khác nhau.
+- **1/12/2026 — Tóc, chỉnh tiếp**: đường chân tóc `mar3` răng cưa NGẪU NHIÊN (hạt giống cố định `RandomState(11)` để khung nào cũng giống nhau — không dùng ngẫu nhiên không hạt giống vì mặt đổi mỗi khung sẽ nhấp nháy); khối tóc sau đầu lệch phải và to hơn để lộ như gốc; kiểm góc nghiêng bằng `YAW=.6 blender … test_faces.py`. Phần vẽ trên mặt xoay theo đầu đúng, lưỡi liềm tóc `rb` thành mảng nâu trên má khi quay (chấp nhận).
+- **1/12/2026 — Thân**: so sánh gốc/3D ở 6 thời điểm rồi sửa theo thứ tự: tỉ lệ → cổ áo/túi → áo thuyền trưởng áo xanh → tay → vòng cổ thợ lặn. Bài học:
+  - **Đo thân từ khung có cả thân** (thủy thủ áo xanh): rộng ≈ 0.88 D, dài ≈ 1.3 D (`PR tw=.88, tl=1.3`); đầu chồng lên thân ≈ 0.2 D (`hz = tt + .30D`). Lần trước tăng `tw` lên 1.0 là quá tay → thân tròn như quả trứng. Đổi `PR`/`hz` thì đổi cả `HZ` trong `sub3d_plan.py` (nay = (1.7+1.3+.30)·D).
+  - **Chi tiết áo là in phẳng, không phải khối 3D**: cổ áo/cà vạt/túi/cúc/thắt lưng/ve áo vẽ vào ảnh RGBA (`tools/blender/bodies.py`, toạ độ theo D, `K = 1/(tl·1.2)` khớp `uvscale`) rồi dán lên thân bằng `mat_toon(tex=…, tex_shade=True)`. Khối 3D nhô (cổ áo, túi) tạo mảnh giấy dán và ô xám nhoè. `tex_shade` nhân màu hoạ tiết với (màu đã tô bóng ÷ màu gốc) để hoạ tiết cũng tối ở nửa bóng.
+  - Ảnh hoạ tiết do `sub3d_plan.py` tạo mỗi lần chạy (`bodies.make_all()`), Blender chỉ nạp ảnh (không có PIL).
+  - **Tay**: tay buông mặc định có khuỷu cong ra ngoài và bàn tay gần hông; độ cong tăng khi tay co ngắn (`bow = (mx-ln)/mx·1.6·D`).
+  - **Vòng cổ thợ lặn**: gốc là vòng phao dày (minor .30R, major 1.34R, tối).
+- **1/12/2026 — Phụ kiện (mũ, nón, kính)**: so sánh mũ/nón/kính gốc với 3D rồi sửa. Bài học:
+  - **Mũ len bóng loáng và chia dọc**: gốc mũ len đỏ/đen chia đôi trái sáng/phải tối và có vệt bóng. Dùng `mat_toon(half=SPLIT, shine=SHINE)`: `SPLIT` chia theo pháp tuyến thế giới, `shine` pha trắng cứng nơi pháp tuyến gần hướng sáng. Ngưỡng `shine` .90 ra mảng trắng quá to; .965 là vừa (đừng hạ thấp).
+  - **Cục bông (pom-pom) nằm TRONG mũ nên không thấy**: đỉnh mũ len cao ≈ 1.45 R, phải đặt cục bông ở z ≈ 1.52 R (bán kính .21 R), màu be, cũng chia đôi.
+  - **Vành mũ nhọn ngả màu đào**: viền Fresnel bắt vào mặt dưới vành → tắt viền cho mũ nhọn (`rim=False`).
+  - **Kính**: gốc có gọng kéo từ mép kính ra cạnh đầu (vẽ trong ảnh mặt, `face.py`).
+  - Mũ thợ lặn gốc có tấm vuông bên trái và núm bên phải: chưa làm.
+- **1/12/2026 — Tấm vuông, núm, huy hiệu**: mũ thợ lặn thêm tấm kim loại vuông có khía bên TRÁI (gốc), vòng nối đồng + đĩa bên PHẢI, núm lục giác (cylinder 6 cạnh) + dây cáp lên đỉnh; mũ nhọn thêm huy hiệu (đĩa vàng + vòng viền + hai cánh nhỏ). Bài học: (a) trái/phải nhìn theo KHUNG HÌNH — đối xứng hai bên là sai, gốc mỗi bên một chi tiết khác nhau; (b) chi tiết nhỏ phải đủ lớn mới sống sót qua độ phân giải 540×960 và nhòe nền (huy hiệu bán kính ≈ .19 R); (c) hai cánh huy hiệu quá rộng trông như cánh máy bay — gốc chỉ nhỏ, giữ ≈ .18 R; (d) kiểm cả cận mặt lẫn khung phim vì ở cỡ khung phim chi tiết gần như chỉ còn là một chấm.
+- **1/12/2026 — Khăn và đạo cụ**:
+  - **Khăn là hoạ tiết PHẲNG, không phải ống 3D**: gốc là cổ chữ V rộng ngang vai + đuôi khăn rủ giữa ngực có nếp gấp (vàng, `rb`); khăn đỏ `mar3` có viền ren trắng hình vỏ sò. Vẽ trong `bodies.py` (khối 3D ống cũ đã bỏ). Phải vẽ SAU cúc áo (nếu không cúc đè lên đuôi khăn) và TỤT XUỐNG dưới cằm (`NS = NECK − .14`) vì đầu chồng lên thân .2 D — vẽ đúng mép cổ thì bị đầu che mất.
+  - **Thân có sọc + hoạ tiết**: `mat_toon(stripes=…, tex=…)` dùng được cùng lúc (sọc làm nền, hoạ tiết phủ lên).
+  - **Cờ-lê ống**: cán be + tay nắm ĐỎ phía dưới + đầu xám-be có hàm khía tối. **Búa**: đầu ĐEN (mặt trên có vệt xám) trên cán gỗ nâu (trước đó đầu xám sáng, sai).
+  - **Vị trí cầm**: tay nắm GIỮA cán, không nắm đầu dưới cùng (trước đó tay nắm gốc cán nên đầu cờ-lê vọt lên trên đầu nhân vật). Độ lệch `off = (0, −.01, −.15)` cho cờ-lê, −.07 cho búa.
+  - **Đạo cụ gồm nhiều khối phải giữ lệch x**: code cũ chỉ lấy z tương đối, làm hàm cờ-lê dính vào cán; nay lấy cả `r[0]`.
+- **1/12/2026 — Trang phục + độ BÓNG (người dùng nhận xét "nhân vật gốc nhìn cứ bóng bóng")**:
+  - **Độ bóng là đặc điểm nhận diện**: gốc nhìn như nhựa bóng — chuyển sáng-tối MỀM (không 3 bậc cứng), có quầng sáng mềm ở phía đèn trên đầu và thân. Làm bằng `mat_toon(smooth=True, gloss=GLOSS)`: `smooth` đổi ramp CONSTANT → LINEAR (e[1]=.34, e3=.78); `gloss` = smoothstep theo (pháp tuyến · hướng sáng) pha ấm trắng (`GLOSS=((−.5,−.62,.6), .55, .96, .60)`). Áp cho da đầu và thân; mũ vẫn dùng `shine` + chia đôi cứng (gốc mũ len chia đôi dọc, còn đầu/thân thì mềm). Phải bỏ `half` khỏi đầu/thân khi dùng `smooth`.
+  - **Viền ấm (`rim`) trên thân** làm các mảnh trắng (cổ áo) ngả hồng như "nanh" → tắt `rim` cho thân (`rim=False`), gloss đã đủ.
+  - **Vai/tay áo**: gốc KHÔNG có vai áo hay tay áo (tay là dây đen mọc thẳng từ cạnh thân) → không thêm; ghi lại để khỏi tốn công lần sau.
+  - **Giày**: gốc chân kết thúc bằng đầu tròn đen, không giày → khối đen nhỏ hiện tại đã khớp.
+  - **Áo blazer** của `rb` (xám) và `off` (xanh lá): thêm ve áo kẻ viền + nắp túi (`lapel`, `pockets`); phần sơ-mi trắng chỉ vẽ khi có `collar_w` (nếu không, ve áo hở ra màu da).
+  - **Không lấy màu áo từ khung gốc tối** (khung thiếu sáng làm màu thấp hơn thật nhiều); so bằng mắt cạnh nhau cùng độ sáng.
+- **1/12/2026 — Màu bị nhạt (người dùng nhận xét)**: ĐO trước khi sửa (`HSV` trên mặt nạ màu của từng áo/mũ ở cùng khung gốc và 3D). Kết quả: 3D SÁNG hơn gốc 30–60% (V trung bình .26–.37 so với .18–.21) và màu nhân vật ít bão hoà ở cảnh ấm; da gốc ấm kem còn da 3D xám lạnh. Cách sửa:
+  - Giảm sáng toàn khung ở hậu kỳ (`EXPO=.80`), tăng tương phản (1.16) và bão hoà theo từng loại màu cảnh (`SAT`: warm 1.22, dim 1.16, cold 1.10, teal 1.06). Gốc tối hơn nhiều so với cảm giác ban đầu.
+  - Màu vật liệu nhân vật sâu hơn: `_rich(c, s=1.0, v=.92)` (bản đầu `s=1.20` làm quá đà: bão hoà .98 so với gốc .89 → phải hạ). Cảnh báo: tăng bão hoà ở cả vật liệu LẪN hậu kỳ thì cộng dồn, chỉnh một nơi rồi đo lại.
+  - Da ấm: ramp da `shadow=(.84,.72,.62)·màu`, `mid=(.96,.90,.80)`, vùng sáng rộng `ramp_pos=(.14,.46)`; quầng bóng giảm (`GLOSS` .60 → .36) vì pha trắng làm nhạt.
+  - **Lỗi ngả hồng của hoạ tiết trắng** (cổ áo `off`): hệ số tối của hoạ tiết (`tex_shade`) phải tính từ màu SAU ramp nhưng TRƯỚC khi pha trắng/bóng (`shade_src`); nếu lấy sau gloss thì kênh đỏ thấp của áo xanh lá bị chia cho giá trị nhỏ → hoạ tiết trắng nhân lên và ngả hồng.
+  - **Đo cho từng khung cùng thời điểm**; không so màu áo giữa các cảnh tối khác nhau.
+- **1/12/2026 — Hạ màu từng áo + cảnh văn phòng "BACK," (người dùng so khung gốc/3D)**:
+  - Bước 2 của "màu nhạt": chỉnh bão hoà TỪNG nhân vật bằng `sat` trong `SPEC` (mar2 .80, div2 .68, off .74, div1 1.06) sau khi đo lại: bão hoà mar2 .50 (gốc .48), rb .88 (.89), độ sáng khung lệch ±.03 (trước lệch +.1). Đo xong mới chỉnh, không đoán.
+  - **Khung "BACK," lệch gốc ở NHIỀU thứ, không chỉ màu**: (1) cỡ và vị trí đầu (đo hd ≈ 245 px, tâm ≈ (.40, .36)); (2) bàn: gốc là bàn NHỎ ở góc dưới phải, đỉnh bàn thấp hơn đầu ≈ .56 m — mình đặt bàn gấp 3 cỡ nên che hết thân; (3) độ nhoè: `fstop` kẹp 1.3 làm mặt nhân vật nhoè nát trong khi gốc nét → thêm `vanphong` vào nhóm cảnh cần nét (`fstop` 3.2); (4) thân nhân viên văn phòng gốc HẸP hơn (≈ .68 D, so với .88) → `wf=.80` riêng; (5) cảnh tối hơn → thêm tham số `expo` cho từng cảnh (`shot(expo=.74)`), hậu kỳ nhân với `EXPO`; (6) tay đưa ra sau bàn thay vì cong ra ngoài (`arm_l/arm_r`).
+  - **Cách tính vị trí vật theo khung gốc**: nửa rộng khung tại độ sâu d = .579·d mét; độ lệch dọc từ tâm đầu = (Δ phần khung) × 960/933 × d. Tính xong mới đặt, không thử-sai.
+  - Người dùng gửi ảnh ghép gốc/3D là cách phản hồi nhanh nhất: ưu tiên làm theo đúng khung họ chỉ, rồi mới tổng quát.
+- **1/12/2026 — Cảnh văn phòng, phần còn lệch**: (1) da xám vì chỉnh màu `COLD` (nhân 215,230,250) bóp kênh đỏ — cảnh mưa của gốc vẫn có da ấm → dùng `DIM`; đổi màu cảnh ảnh hưởng da nhiều hơn đèn; (2) mưa quá đậm: thêm loại `rainl` (110 vệt, nhẹ) cho cảnh gần, `rain` (300 vệt) chỉ cho cảnh xa/rộng; (3) nghiêng đầu: plan chưa truyền `head_roll` → thêm vào `finish()` và `sub3d_render.py` (`head_roll=.13` ≈ 7°). Mỗi tham số cử chỉ mới phải đi đủ đường: plan → `plan.json` → render → `Actor.pose`; thiếu một khâu là tham số bị bỏ qua mà không báo lỗi.
+- **1/12/2026 — Bụng phình**: người dùng thấy thân quá thẳng, gốc bụng to hơn. Thân không còn là viên thuốc đều: bóp lại các đỉnh lưới theo độ cao (`BELLY=(1.08, .96)`: đáy bụng ×1.08, vai ×.96) — dáng quả lê nhẹ. Bản đầu (1.14, .92) làm vai quá nhỏ, nhìn như quả lê thật → hạ. Bóp lưới thân (`t.data.vertices`) trước khi gắn vật liệu/viền thì viền dày tự theo; hoạ tiết dán vẫn đúng vì dùng toạ độ vật thể.
+- **1/12/2026 — Đáy bụng dẹt**: người dùng thấy đáy bụng quá tròn. Gốc: đáy gần phẳng, góc bo nhỏ (như hộp bo tròn), không phải bán cầu. Nén nửa cầu dưới của thân theo chiều dọc (`FLAT=.55`: các đỉnh lưới có z < đáy + bán kính được co về phía đáy). Cùng chỗ với `BELLY` trong `Actor._build_torso`. Bài học: dáng "viên thuốc" có hai đầu bán cầu là sai cho gốc — mỗi đầu cần hệ số riêng; đầu trên bị đầu che nên không cần.
+- **1/12/2026 — Chân theo đáy bụng**: đổi hình thân thì PHẢI dời điểm gắn tay/chân theo. Chân gắn ở `±tw·.30`, cao `tb + tw·.05` (trước `±.22`, `+.18` — nằm vào trong thân dẹt, nên hai chân gần nhau và chui lên); bàn chân mặc định ở `±tw·.31` (trước `.25`). Quy tắc: sau mỗi lần đổi dáng thân, soi lại ba điểm nối: vai–tay, hông–chân, cổ–đầu.
+
+## F. VIỆC CÒN TỒN (cập nhật 1/12/2026, sau đợt bụng/chân/màu; xoá mục khi xong)
+**Phông**
+- Quầng đèn boong sương còn cứng; cabin cảnh tàu đâm (8.2–9.3 s) chưa kiểm.
+- Bình đồng/đồng hồ hành lang cảnh gần còn mờ; mặt thuyền trưởng cảnh cuối ngả xanh (gốc xám tối); phòng tối cuối phim còn sáng hơn gốc.
+- Mưa còn đều; vệt sáng/dây cáp dưới nước còn đều đặn; nền teal (đáy biển) chưa sâu bằng gốc.
+**Nhân vật**
+- Đầu: tóc `mar3` chưa có lọn dài nhọn như gốc; chưa có mũi; kiểu mắt `rb` (chấm/vòng theo cảm xúc) chưa kiểm trong phim; chưa kiểm tóc ở góc quay lưng/nghiêng hẳn.
+- Biểu cảm TỪNG CẢNH chưa gán lại theo gốc từng giây (mới sửa bộ mặt chung).
+- Thân: hệ số bụng (`BELLY` 1.08/.96) và đáy dẹt (`FLAT` .55) chọn bằng mắt, chưa đo từng nhân vật; hoạ tiết chỉ dán mặt trước (méo khi quay ngang); bóng thân chưa mịn hoàn toàn.
+- Chân: dài 1.7 D chưa đo lại; khoảng cách hai chân khi bước đi chưa kiểm.
+- Phụ kiện: bóng đổ của vành mũ lên trán; tấm vuông mũ thợ lặn nhỏ hơn gốc; huy hiệu ở cỡ khung phim chỉ còn là chấm; đầu cờ-lê chưa có hàm ống thật.
+- Tư thế cầm đạo cụ: gốc cầm thấp bên hông, 3D giơ cao theo nhịp gõ (chưa xem chuyển động nên chưa đổi).
+- Màu: gi-lê thợ lặn nâu và áo nhân viên văn phòng còn cao hơn gốc ~.1 (đã hạ nhưng chưa đo lại); mảnh trắng cổ áo `off` dưới ánh ấm.
+**Chung**
+- Bản render đầy đủ sau đợt sửa này (v2) đang/đã chạy; CHƯA xem được chuyển động thật, mới xem khung tĩnh.

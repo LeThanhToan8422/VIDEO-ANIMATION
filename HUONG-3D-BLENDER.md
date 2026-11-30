@@ -54,3 +54,16 @@ Pipeline (đều ở `tools/blender/`):
 7. `so_canh.py` — bảng so sánh (trên: gốc, dưới: 3D): `python so_canh.py output/rig2/sub3d/post out.jpg t1 t2 …`.
 Quy ước đã chốt: hd = đường kính ĐẦU (mũ lặn = 1,55× hd); máy quay nhìn +Y, thấp theo nhân vật chính; ánh sáng key = 0,30×keyE.
 CÒN THIẾU so với bản gốc: (a) đầu/thân phẳng, thiếu nửa sáng–nửa tối + ánh viền rõ như gốc; (b) phông còn "khối hộp", thiếu chi tiết (đường ống, thân tàu chìm, xác tàu, boong bão có cabin); (c) mặt ít biểu cảm (nghiến răng, nhăn mặt); (d) cử chỉ tay còn ít; (e) tàu đâm cảnh 7 chưa kiểm; (f) chưa xem được chuyển động, chỉ xem khung/bảng chuỗi.
+
+
+## 7. CẬP NHẬT 1/12/2026: NHÂN VẬT + PHÔNG ĐÃ NÂNG CẤP (đọc cùng `KINH-NGHIEM-LAM-VIDEO.md`)
+**Đừng đọc mục 6 như hiện trạng**: nhiều chỗ "CÒN THIẾU" ở mục 6 đã làm xong. Hiện trạng:
+- **Tỉ lệ thân** (`sub3d.py`): `PR = tw .88, tl 1.3, leg 1.7, arm 1.3` (theo D); `BELLY=(1.08,.96)` bụng phình, `FLAT=.55` đáy dẹt; đầu chồng thân .3 D (`hz = tt + .30D`); đổi `PR`/`hz` thì đổi cả `HZ` trong `sub3d_plan.py`. Chân gắn ở ±.30 tw, tay buông có khuỷu cong ra ngoài.
+- **Hoạ tiết áo vẽ PHẲNG** (`bodies.py`, chạy bằng Python thường; `sub3d_plan.py` gọi `bodies.make_all()` mỗi lần): cổ áo, cà vạt, túi, cúc, thắt lưng, ve áo, khăn (có nếp) → `output/rig2/sub3d/bodies/<nv>.png`, dán lên thân bằng `mat_toon(tex=…, tex_shade=True)`.
+- **Mặt** (`faces.py` + `tools/rig2/face.py`): 10 cảm xúc, lông mày thon (`brow_k`, `arch`), miệng `grin/grit/mếu`, râu ria, tóc VẼ trên mặt (`hair=`), kính có gọng; xem nhanh bằng `python tools/blender/test_faces2d.py` (bảng 9×10). Xoá `output/rig2/sub3d/faces/*.png` sau khi sửa `face.py`.
+- **Vật liệu** (`sbl.mat_toon`): `smooth` (chuyển sáng-tối mềm), `gloss` (quầng bóng mềm — gốc nhìn như nhựa bóng), `half` (nửa tối cứng), `rim` (viền Fresnel), `shine` (vệt bóng mũ), `tex_shade`, `ramp_pos`. Da: `ramp_pos=(.14,.46)`; thân/đầu dùng `smooth`+`gloss`; mũ len dùng `half=SPLIT`+`shine`.
+- **Mũ/phụ kiện**: mũ thợ lặn (tấm vuông trái, vòng nối phải, núm lục giác + cáp, vòng cổ phao dày), mũ nhọn có huy hiệu, mũ len + cục bông, đạo cụ cờ-lê/búa theo gốc (`sub3d_render.make_prop`).
+- **Phông** (`sub3d_sets.py`): hành lang vòm, `sky()` có đường chân trời, `_sunken_scene` (thân tàu chìm, cáp, vệt sáng, cát), phòng bão, văn phòng (bàn nhỏ theo cỡ người), phòng tối = hành lang giảm đèn (`_dim_scene`).
+- **Hậu kỳ** (`sub3d_post.py`): `EXPO=.80`, tương phản 1.16, bão hoà theo cảnh (`SAT`), `expo` riêng từng cảnh (`shot(expo=…)`), mưa `rain`/`rainl`.
+- **Máy/plan**: `pitch` nghiêng xuống (nâng máy bù), `head_roll` nghiêng đầu; `fstop` 3.2 cho cảnh dưới nước + văn phòng (cảnh khác kẹp ≤ 1.3).
+**Quy trình sửa chuẩn** (đã dùng ~30 lần): ghép bảng gốc/3D cùng thời điểm → ĐO (HSV, px) → sửa → render vài khung (`sub3d_plan.py t1 t2…` → `sub3d_render.py plan-test.json <thư mục> --force --samples 28` → `sub3d_post.py frames`) → so lại → ghi sổ. Cả phim: `sub3d_plan.py` (không đối số), hai tiến trình `sub3d_render.py --range 0 454` và `--range 454 907` chạy nền, rồi `sub3d_post.py frames` + `mp4`.
