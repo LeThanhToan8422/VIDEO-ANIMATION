@@ -1,0 +1,3 @@
+{"music": {"file": "assets/music/ep01-m2.wav", "gain_db": -20, "from": 0, "to": 10, "dips": [[7.35, 8.2, -30]]},
+ "dialogue": [{"id": "B02", "t": 0.42}],
+ "sfx": [{"file": "assets/sfx/buoc_chan_6.ogg", "t": 7.3, "gain_db": -12}, {"file": "assets/sfx/bop_1.ogg", "t": 7.55, "gain_db": -6}, {"file": "assets/sfx/buoc_chan_7.ogg", "t": 7.9, "gain_db": -14}]}

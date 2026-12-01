@@ -8,7 +8,7 @@ import json, os, shutil, subprocess, sys, time
 from pathlib import Path
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 ROOT = Path(__file__).resolve().parent.parent
-SLUG = os.environ.get("WT_SLUG", "wt-blender-render"); DSLUG = "wt-blender-src"; STAGE = ROOT / "output" / "kaggle-wt-blender"
+SLUG = os.environ.get("WT_SLUG", "wt-blender-render"); DSLUG = "wt-blender-src"; STAGE = ROOT / "output" / ("kaggle-wt-blender" if SLUG == "wt-blender-render" else "kaggle-" + SLUG)
 
 KERNEL = r'''
 import glob, json, os, shutil, subprocess, sys, time
@@ -58,6 +58,7 @@ def make_dataset(owner):
     (dd / "tools/blender").mkdir(parents=True); (dd / "episodes/weird-town").mkdir(parents=True)
     for p in (ROOT / "tools/blender").glob("*.py"): shutil.copy(p, dd / "tools/blender" / p.name)
     shutil.copytree(ROOT / "episodes/weird-town/tex", dd / "episodes/weird-town/tex")
+    if (ROOT / "episodes/weird-town/ep01/lip").exists(): shutil.copytree(ROOT / "episodes/weird-town/ep01/lip", dd / "episodes/weird-town/ep01/lip")
     (dd / "dataset-metadata.json").write_text(json.dumps({"title": DSLUG, "id": f"{owner}/{DSLUG}", "licenses": [{"name": "CC0-1.0"}]}))
     out = kg("datasets", "create", "-p", str(dd), "-r", "zip"); print(out.strip()[-240:])
     if "already" in out.lower() or "exists" in out.lower() or "error" in out.lower():

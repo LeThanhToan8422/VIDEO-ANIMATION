@@ -13,6 +13,7 @@ import wt_town as T
 from wt_town_scene import enable_gpu
 
 FPS = 24; SHOT = os.environ.get("WT_SHOT", "s01-02"); SCALE = float(os.environ.get("WT_CHAR_SCALE", "2.2"))
+LIP = ROOT / "episodes/weird-town/ep01/lip"
 PO = ((-38, 25), 58)                                   # đồn: vị trí và hướng (độ)
 NF = dict(zip(("s01-01", "s01-02", "s01-03"), (240, 360, 240)))
 
@@ -60,13 +61,13 @@ if __name__ == "__main__":
             key_loc(c.root, 1, wp(-1.0, -6.2, .3)); key_loc(c.root, 30, wp(-.6, -6.2, .3)); key_loc(c.root, 66, wp(-.2, -8.3, .3)); key_loc(c.root, 84, wp(0.0, -9.2, .3)); key_loc(c.root, n, wp(0.0, -9.2, .3)); lin(c.root)
             P.base("idle", 1, n); P.base("walk_proud", 26, 84); P.base("idle", 84, n)
             P.emotion("happy", 1); P.gesture("adjust_cap", 100, 40); P.gesture("pat_chest", 148, 40); P.gesture("chest_out", 196, 36); P.emotion("smirk", 200); P.emotion("happy", 238); P.gesture("thumbs_up_self", 250, 56)
-            P.gesture("nod", 330, 20)
+            P.gesture("nod", 330, 20); P.speak(LIP / "B01.json", 250)             # B01 ~4,7 s
             cam = sbl.camera(T.L2W(PO[0], PO[1], 3.0, -26.0, 2.0), T.L2W(PO[0], PO[1], 0.0, -8.5, 2.2), lens=36, focus=T.L2W(PO[0], PO[1], 0.0, -9.2, 2.0), fstop=4.0)
             cam.location = T.L2W(PO[0], PO[1], 3.0, -26.0, 2.0); cam.keyframe_insert("location", frame=1); cam.location = T.L2W(PO[0], PO[1], 1.0, -20.0, 1.9); cam.keyframe_insert("location", frame=n); lin(cam)     # zoom nhẹ vào đồn
         else:   # s01-03
             T.key_door("police", 1, 100)
-            key_loc(c.root, 1, wp(0.0, -9.2, .3)); key_loc(c.root, 150, wp(0.0, -9.2, .3)); key_loc(c.root, 175, wp(0.0, -10.0, .2)); key_loc(c.root, 200, wp(0.0, -10.6, .1)); key_loc(c.root, n, wp(0.0, -10.6, .1)); lin(c.root)
-            P.base("talk", 1, n); P.emotion("happy", 1); P.gesture("look_right", 4, 40); P.gesture("salute", 80, 50); P.gesture("trip_recover", 150, 48); P.emotion("surprised", 158); P.emotion("smirk", 205)
+            key_loc(c.root, 1, wp(0.0, -9.2, .3)); key_loc(c.root, 172, wp(0.0, -9.2, .3)); key_loc(c.root, 192, wp(0.0, -10.0, .2)); key_loc(c.root, 214, wp(0.0, -10.6, .1)); key_loc(c.root, n, wp(0.0, -10.6, .1)); lin(c.root)
+            P.base("talk", 1, n); P.emotion("happy", 1); P.gesture("look_right", 4, 40); P.gesture("salute", 124, 50); P.gesture("trip_recover", 172, 48); P.emotion("surprised", 180); P.emotion("smirk", 218); P.speak(LIP / "B02.json", 10)      # B02 ~4,5 s
             cam = sbl.camera(T.L2W(PO[0], PO[1], 1.0, -22.0, 1.9), T.L2W(PO[0], PO[1], 0.0, -9.8, 2.2), lens=36, focus=T.L2W(PO[0], PO[1], 0.0, -9.8, 2.0), fstop=4.0)
         P.bake(n)
     if W.CYC:

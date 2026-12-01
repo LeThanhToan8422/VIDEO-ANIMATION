@@ -284,6 +284,17 @@ class Perf:
         if cur is s.emos[0] or cur[1] > f: return [(cur[0], 1.0)]
         w = smooth((f - cur[1]) / 8.0); return [(prev[0], 1 - w), (cur[0], w)] if w < 1 else [(cur[0], 1.0)]
 
+    def speak(s, js_path, f0):
+        """Khẩu hình từ JSON {fps, frames:[[talk, mouth]…]} (tools/wt-lipsync.py), bắt đầu tại khung f0; hết câu thì khép miệng."""
+        import json
+        fr = json.load(open(js_path, encoding="utf-8"))["frames"]
+        for i, (talk, mouth) in enumerate(fr): s.ctrl["talk"] = float(talk); s.ctrl["mouth"] = float(mouth); s.ctrl.keyframe_insert('["talk"]', frame=f0 + i); s.ctrl.keyframe_insert('["mouth"]', frame=f0 + i)
+        s.ctrl["talk"] = 0.0; s.ctrl["mouth"] = 7.0; s.ctrl.keyframe_insert('["talk"]', frame=f0 + len(fr)); s.ctrl.keyframe_insert('["mouth"]', frame=f0 + len(fr))
+        for fc in s.ctrl.animation_data.action.fcurves:
+            if fc.data_path in ('["talk"]', '["mouth"]'):
+                for kp in fc.keyframe_points: kp.interpolation = "CONSTANT"
+        return s
+
     def props_visible(s, f):
         """Tên đạo cụ hiện tại khung f: theo biểu cảm đang có + theo cử chỉ đang chạy."""
         cur = [n for n, f0 in s.emos if f0 <= f]; cur = cur[-1] if cur else "normal"; vis = set(EMOTIONS[cur].get("props", ()))
