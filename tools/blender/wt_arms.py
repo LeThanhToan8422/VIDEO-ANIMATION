@@ -6,7 +6,7 @@ Chạy TRONG Blender sau wt_rig.rig. Kiểm không cần render: blender -b -P t
 import math, os, sys
 from pathlib import Path
 ROOT = Path(os.environ.get("WT_ROOT", "D:/Projects/VIDEOS-2D-ANIMATION")); sys.path.insert(0, str(ROOT / "tools/blender"))
-from mathutils import Vector, Euler
+from mathutils import Vector, Euler, Matrix
 import wt_chars as W
 
 S = math.sin
@@ -22,25 +22,36 @@ class ArmRig:
         s.up = {k: B[f"arm_up_{k}"].matrix_local.copy() for k in "RL"}; s.low = {k: B[f"arm_low_{k}"].matrix_local.copy() for k in "RL"}
         s.rel = {k: s.up[k].inverted() @ s.low[k] for k in "RL"}; s.L1 = {k: B[f"arm_up_{k}"].length for k in "RL"}; s.L2 = {k: B[f"arm_low_{k}"].length for k in "RL"}
         s.sh = {k: s.up[k].translation.copy() for k in "RL"}
-        hb = B["head"]; s.hc = (hb.head_local + hb.tail_local) / 2
+        hb = B["head"]; s.hc = (hb.head_local + hb.tail_local) / 2; s.rest_sp = B["spine"].matrix_local.copy(); s.rest_hd = hb.matrix_local.copy()
         s.cx = (s.sh["R"].x + s.sh["L"].x) / 2; s.y0 = (s.sh["R"].y + s.sh["L"].y) / 2 - .22 * s.D      # mặt trước thân
         s.reach = {k: s.L1[k] + s.L2[k] for k in "RL"}
 
     # ---- động học thuận: góc độ (x, z) cho tay trên và khuỷu → vị trí khuỷu, bàn tay
-    def fk(s, k, x1, z1, x2, z2):
-        Mu = s.up[k] @ _rot(x1, 0, z1); Ml = Mu @ s.rel[k] @ _rot(x2, 0, z2)
+    def lean_mats(s, ths, thh):
+        """Biến đổi (so với tư thế nghỉ) khi thân ngả ths° và đầu cúi thêm thh°: (Ts cho vai/tay, Th cho điểm trên đầu)."""
+        Ts = s.rest_sp @ _rot(ths, 0, 0) @ s.rest_sp.inverted(); Th = Ts @ s.rest_hd @ _rot(thh, 0, 0) @ s.rest_hd.inverted(); return Ts, Th
+
+    def fk(s, k, x1, z1, x2, z2, Ts=None):
+        Mu = (Ts if Ts is not None else Matrix.Identity(4)) @ s.up[k] @ _rot(x1, 0, z1); Ml = Mu @ s.rel[k] @ _rot(x2, 0, z2)
         return Ml.translation, Ml @ Vector((0, s.L2[k], 0))
 
-    def solve(s, k, target, seed=None):
-        """Trả (góc tay trên (x,0,z), góc khuỷu (x,0,z), thiếu_với D). Z dương = tay trái ra ngoài, âm = tay phải ra ngoài."""
-        key = (k, round(target[0], 4), round(target[1], 4), round(target[2], 4))
+    def solve(s, k, target, seed=None, face=False, lean=None):
+        """Trả (tay trên (x,0,z), khuỷu (x,0,z), thiếu_với D, tham số, lean (thân°, đầu°)). Z dương = tay trái ra ngoài, âm = tay phải ra ngoài.
+        face=True: đích trên MẶT/ĐẦU (toạ độ nghỉ) → thử các mức ngả thân/cúi đầu, chọn mức ÍT NHẤT mà bàn tay với tới được (không được thì mức làm thiếu ít nhất)."""
+        D = s.D; sg = 1.0 if k == "L" else -1.0; key = (k, round(target[0], 4), round(target[1], 4), round(target[2], 4), face, lean)
         if key in s.cache: return s.cache[key]
-        tgt = Vector(target); sh = s.sh[k]; d = tgt - sh; lim = s.reach[k] * .985; short = max(0.0, d.length - lim)
+        tgt0 = Vector(target); sh0 = s.sh[k]; lim = s.reach[k] * .985
+        if face and lean is None:
+            shorts = []
+            for thh in range(0, 41, 4):
+                Ts, Th = s.lean_mats(0, thh); shorts.append((max(0.0, ((Th @ tgt0) - (Ts @ sh0)).length - lim) / D, float(thh)))
+            bestshort = min(x[0] for x in shorts); lean = (0.0, min(x[1] for x in shorts if x[0] <= bestshort + .02))      # đầu cúi ít nhất mà gần với tới nhất
+        Ts, Th = s.lean_mats(*lean) if lean else (Matrix.Identity(4), Matrix.Identity(4))
+        tgt = Th @ tgt0 if face else tgt0.copy(); sh = Ts @ sh0; d = tgt - sh; short = max(0.0, d.length - lim)
         if short > 0: tgt = sh + d.normalized() * lim
-        sg = 1.0 if k == "L" else -1.0; D = s.D
 
         def cost(p):
-            x1, u1, x2, u2 = p; _, h = s.fk(k, x1, sg * u1, x2, sg * u2)
+            x1, u1, x2, u2 = p; _, h = s.fk(k, x1, sg * u1, x2, sg * u2, Ts)
             return (h - tgt).length / D + 2e-6 * (x1 * x1 + u1 * u1 + 1.5 * x2 * x2 + 6 * u2 * u2)
         lo = (-175.0, -35.0, -175.0, -35.0); hi = (65.0, 175.0, 0.0, 35.0)
         cands = []
@@ -59,7 +70,11 @@ class ArmRig:
                         if cq < c - 1e-9: p, c, moved = q, cq, True
                 if not moved: step *= .5
             if c < best[0]: best = (c, p)
-        x1, u1, x2, u2 = best[1]; res = ((x1, 0.0, sg * u1), (x2, 0.0, sg * u2), short / D, tuple(best[1])); s.cache[key] = res; return res
+        x1, u1, x2, u2 = best[1]; res = ((x1, 0.0, sg * u1), (x2, 0.0, sg * u2), short / D, tuple(best[1]), lean or (0.0, 0.0)); s.cache[key] = res; return res
+
+    def rel_pt(s, k, inx, fwd, up):
+        """Điểm tương đối theo vai (viết theo Bob, D) co theo độ với: inx = về phía giữa thân, fwd = ra trước, up = lên."""
+        sg = 1.0 if k == "R" else -1.0; sc = s.reach[k] / (BOB_REACH * s.D); return s.sh[k] + Vector((-sg * inx * s.D * sc, -fwd * s.D * sc, up * s.D * sc))
 
     # ---- đích bàn tay theo điểm mốc của nhân vật
     def lm(s):
@@ -67,7 +82,7 @@ class ArmRig:
         return dict(D=D, cx=cx, y0=y0, shz=shz, hcx=hc.x, hcy=hc.y, hcz=hc.z, shR=s.sh["R"], shL=s.sh["L"], reach=s.reach)
 
 
-BOB_REACH = .69      # độ với của Bob (đơn vị D): cử chỉ "tương đối" viết theo Bob rồi co/giãn theo độ với của từng nhân vật
+BOB_REACH = .69; FALLBACK_SHORT = .22      # độ với của Bob (đơn vị D): cử chỉ "tương đối" viết theo Bob rồi co/giãn theo độ với của từng nhân vật
 
 
 def targets(M):
@@ -98,16 +113,28 @@ def targets(M):
     return T
 
 
+# Khi tay quá ngắn không chạm nổi mặt/đầu (thiếu > FALLBACK_SHORT D dù đã cúi đầu): thay bằng tư thế tương đối hợp lý, giơ tay hết cỡ trước ngực/vai + cúi đầu nhẹ về phía tay
+FALLBACK = {"salute": {"R": ((-.15, .48, .22), None, 0)}, "facepalm": {"R": ((.05, .50, .08), None, 0)}, "scratch_head": {"R": ((-.10, .36, .26), (-.04, .40, .22), 7)},
+            "think": {"R": ((.04, .50, -.02), None, 0)}, "cry": {"R": ((.12, .50, .14), None, 0), "L": ((.12, .50, .14), None, 0)}}
+
+
 def arm_pose(rig, name, t):
-    """({bone: xoay}, thiếu_tối_đa) cho cử chỉ `name` tại t∈0..1 (cả hai tay nếu có mục tiêu). Rỗng nếu cử chỉ không dùng IK."""
+    """({bone: xoay}, thiếu_với, (ngả_thân°, cúi_đầu°)) cho cử chỉ `name` tại t∈0..1. Rỗng nếu cử chỉ không dùng IK. Lean (cúi đầu) chỉ khác 0 với cử chỉ chạm mặt/đầu."""
     if not hasattr(rig, "_T"): rig._T = targets(rig.lm())
     T = rig._T.get(name)
-    if not T: return {}, 0.0
-    out = {}; short = 0.0
-    for k, (A, B, fr, lean) in T.items():
-        a = rig.solve(k, A); short = max(short, a[2] if lean else 0.0); up, low = a[0], a[1]
+    if not T: return {}, 0.0, (0.0, 0.0)
+    out = {}; short = 0.0; lean = (0.0, 0.0)
+    for k, (A, B, fr, face) in T.items():
+        use_face = face
+        if face:
+            a0 = rig.solve(k, A, face=True)
+            if a0[2] > FALLBACK_SHORT and name in FALLBACK and k in FALLBACK[name]:               # không với tới → tư thế dự phòng
+                fa, fb, ffr = FALLBACK[name][k]; A = rig.rel_pt(k, *fa); B = rig.rel_pt(k, *fb) if fb else None; fr = ffr; use_face = False; lean = (0.0, max(lean[1], 18.0))
+        a = rig.solve(k, A, face=use_face); up, low = a[0], a[1]
+        if use_face: short = max(short, a[2]); lean = (0.0, max(lean[1], a[4][1]))
         if B is not None:
-            b = rig.solve(k, B, seed=a[3]); w = .5 + .5 * S(2 * math.pi * fr * t); short = max(short, b[2] if lean else 0.0)
+            b = rig.solve(k, B, seed=a[3], face=use_face, lean=a[4] if use_face else None); w = .5 + .5 * S(2 * math.pi * fr * t)
             up = tuple(x * (1 - w) + y * w for x, y in zip(a[0], b[0])); low = tuple(x * (1 - w) + y * w for x, y in zip(a[1], b[1]))
+            if use_face: short = max(short, b[2])
         out[f"arm_up_{k}"] = up; out[f"arm_low_{k}"] = low
-    return out, short
+    return out, short, lean

@@ -153,8 +153,11 @@ def make_props(nv, arm, ctrl):
         m = bpy.data.materials.get(nm)
         return m if m else W.clay(nm, W.lin(*rgb), rough=.5, bump=.0, sss=0, coat=coat)
     out = {}; mats = {"tear": mk("p_tear", (90, 190, 255), .6), "mark": mk("p_mark", (255, 214, 40), .4), "qm": mk("p_qm", (80, 140, 255), .4)}
-    root = arm.parent
-    def keep(name, o): o.parent = root; o.hide_render = True; o.hide_viewport = True; out.setdefault(name, []).append(o); return o
+    from mathutils import Matrix
+    hb = arm.data.bones["head"]; Mh = hb.matrix_local @ Matrix.Translation((0, hb.length, 0))
+    def keep(name, o):
+        mw = o.matrix_basis.copy(); o.parent = arm; o.parent_type = "BONE"; o.parent_bone = "head"; o.matrix_parent_inverse = Mh.inverted(); o.matrix_basis = mw      # đi theo xương đầu (nghiêng/cúi theo đầu)
+        o.hide_render = True; o.hide_viewport = True; out.setdefault(name, []).append(o); return o
     bm = T.bmesh.new(); T.bmesh.ops.create_uvsphere(bm, u_segments=12, v_segments=8, radius=.06 * D)
     for v in bm.verts: v.co.z *= 1.5
     keep("tear", T._obj("tear", bm, tuple(hc + Vector((.13 * D, -.205 * D, -.10 * D))), (0, 0, 0), mats["tear"], None, True))
@@ -210,12 +213,11 @@ class Perf:
             t, w = s._env(g, f)
             if not t and t != 0: continue
             if w <= 0: continue
-            pose_g = dict(GESTURES[g["name"]][0](t)); arms, short = AR.arm_pose(s.rig, g["name"], t)
-            if arms:                                                          # tay theo IK: bỏ góc tay cố định, bù đầu/thân nếu tay không với tới
+            pose_g = dict(GESTURES[g["name"]][0](t)); arms, short, lean = AR.arm_pose(s.rig, g["name"], t)
+            if arms:                                                          # tay theo IK: bỏ góc tay cố định; cử chỉ chạm mặt → ngả thân/cúi đầu đúng mức đã giải
                 pose_g = {k: v for k, v in pose_g.items() if not k.startswith("arm_")}
-                if short > .04:
-                    lean = min(short, .6); h = pose_g.get("head", (0, 0, 0)); sp = pose_g.get("spine", (0, 0, 0))
-                    pose_g["head"] = (h[0] + lean * 45, h[1], h[2]); pose_g["spine"] = (sp[0] + lean * 28, sp[1], sp[2])
+                if lean[0] or lean[1]:
+                    h = pose_g.get("head", (0, 0, 0)); sp = pose_g.get("spine", (0, 0, 0)); pose_g["head"] = (h[0] + lean[1], h[1], h[2]); pose_g["spine"] = (sp[0] + lean[0], sp[1], sp[2])
             for bn, v in pose_g.items():
                 v = tuple(x * (s.st["amp"] if not bn.startswith("arm_") else 1.0) for x in v)
                 base = rot.get(bn, (0, 0, 0)); rot[bn] = tuple(a * (1 - min(w, 1)) + x * min(w, 1) for a, x in zip(base, v))

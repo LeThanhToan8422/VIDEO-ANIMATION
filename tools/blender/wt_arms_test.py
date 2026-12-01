@@ -18,12 +18,13 @@ if __name__ == "__main__":
         # (2) đích
         T = AR.targets(rig.lm()); worst = []
         for name, sides in T.items():
-            for k, (A, B, fr, lean) in sides.items():
+            for k, (A, B, fr, face) in sides.items():
                 for tag, P in (("A", A), ("B", B)):
                     if P is None: continue
-                    up, low, short, p = rig.solve(k, P); h = rig.fk(k, p[0], (1 if k == "L" else -1) * p[1], p[2], (1 if k == "L" else -1) * p[3])[1]
-                    tgt = Vector(P); sh = rig.sh[k]; d = tgt - sh; lim = rig.reach[k] * .985
+                    up, low, short, p, lean = rig.solve(k, P, face=face)
+                    Ts, Th = rig.lean_mats(*lean); sg = 1 if k == "L" else -1; h = rig.fk(k, p[0], sg * p[1], p[2], sg * p[3], Ts)[1]
+                    tgt = (Th @ Vector(P)) if face else Vector(P); sh = Ts @ rig.sh[k]; d = tgt - sh; lim = rig.reach[k] * .985
                     if d.length > lim: tgt = sh + d.normalized() * lim
-                    worst.append(((h - tgt).length / D, short if lean else 0.0, f"{name}.{k}{tag}"))
-        err = max(w[0] for w in worst); far = [w for w in worst if w[1] > .04]
-        print(f"IK {n}: tay trên {rig.L1['R']/D:.2f} D, cẳng {rig.L2['R']/D:.2f} D | {len(worst)} đích, sai số tối đa {err:.3f} D | thiếu với (cúi bù): " + ", ".join(f"{w[2]}({w[1]:.2f})" for w in far), flush=True)
+                    worst.append(((h - tgt).length / D, short if face else 0.0, f"{name}.{k}{tag}", lean))
+        err = max(w[0] for w in worst); far = [w for w in worst if w[1] > .04]; leans = sorted({(w[2].split('.')[0], w[3]) for w in worst if w[3] != (0.0, 0.0)})
+        print(f"IK {n}: tay trên {rig.L1['R']/D:.2f} D, cẳng {rig.L2['R']/D:.2f} D | {len(worst)} đích, sai số tối đa {err:.3f} D | thiếu với (cúi bù): " + ", ".join(f"{w[2]}({w[1]:.2f})" for w in far) + " | cúi bù: " + ", ".join(f"{a} thân {b[0]:.0f}° đầu {b[1]:.0f}°" for a, b in leans), flush=True)
