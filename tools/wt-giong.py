@@ -16,7 +16,7 @@ G = load("taogiong", "tao-giong.py"); T = load("tangtoc", "tang-toc.py")
 STYLE = "You are a hyper-dynamic Vietnamese YouTuber comedy storyteller with a deep male voice: big pitch swoops, hitting key words, sudden shouts, flat deadpan punchlines, natural northern Vietnamese accent"
 LINES = {   # vai: (câu thoại, cách đọc, nửa cung thêm so với bản 3)
     "bob": ("Đứng yên! À khoan, tôi cũng đứng yên luôn.", "bold and proud, then suddenly sheepish and confused", 0),
-    "shadow": ("Hoàn hảo. Không ai nhìn thấy tôi. À, có người nhìn thấy tôi rồi.", "sly and whispering, then caught off guard", 2),
+    "shadow": ("Hoàn hảo. Không ai nhìn thấy tôi. À, có người nhìn thấy tôi rồi.", "sly and whispering, then caught off guard", -2),
     "grumpy": ("Hừ. Không bán. Đóng cửa!", "grumpy, flat deadpan, then a sudden angry shout", -4),
     "beep": ("Đang xử lý. Không hiểu. Nhưng vui!", "cheerful and naive, like a little robot", 6),
 }

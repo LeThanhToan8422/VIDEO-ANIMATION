@@ -11,8 +11,8 @@ import wt_town as T
 
 SCALE = float(os.environ.get("WT_CHAR_SCALE", "2.2")); FPS = int(os.environ.get("WT_FPS", "24")); NFR = 144
 WALK_T, IDLE_T = 24, 32                              # chu kỳ đi 24 khung (1 s), idle 32 khung
-CAST = {"bob": (-4.2, "normal"), "grumpy": (-1.4, "annoyed"), "beep": (1.4, "happy"), "shadow": (4.2, "smirk")}
-Y0, Y1 = -3.6, -8.4                                  # đi từ gần đài phun ra phía máy
+CAST = {"bob": (-3.6, "normal"), "grumpy": (-1.2, "annoyed"), "beep": (1.2, "happy"), "shadow": (3.6, "smirk")}
+Y0, Y1 = -8.6, -11.2                                  # đi từ gần đài phun ra phía máy
 END_YAW = {"bob": 16, "grumpy": 6, "beep": -6, "shadow": -16}
 
 
@@ -55,13 +55,18 @@ if __name__ == "__main__":
         c.root.location = (x, Y0, .1); c.root.keyframe_insert("location", frame=1); c.root.location = (x, Y1, .1); c.root.keyframe_insert("location", frame=72); c.root.keyframe_insert("location", frame=NFR)
         c.root.rotation_euler = (0, 0, 0); c.root.keyframe_insert("rotation_euler", frame=58); c.root.rotation_euler = (0, 0, math.radians(END_YAW[n])); c.root.keyframe_insert("rotation_euler", frame=84)
     L.perform(PERF, CUES, NFR)
-    cam = sbl.camera((0, -37.0, 3.0), (0, -6.0, 3.3), lens=32, focus=(0, -8.0, 2.0), fstop=4.0)
-    cam.location = (0, -37.0, 3.0); cam.keyframe_insert("location", frame=1); cam.location = (0, -31.5, 2.7); cam.keyframe_insert("location", frame=NFR)
+    if os.environ.get("WT_VIEW", "close") == "wide": c0, c1, tgt, lens = (0, -37.0, 3.0), (0, -31.5, 2.7), (0, -6.0, 3.3), 32          # toàn quảng trường (nhân vật nhỏ)
+    else: c0, c1, tgt, lens = (0, -26.0, 2.4), (0, -22.0, 2.2), (0, -9.5, 2.3), 36                                                        # cận hơn: thấy cử chỉ và biểu cảm
+    cam = sbl.camera(c0, tgt, lens=lens, focus=(0, -10.5, 2.0), fstop=4.0)
+    cam.location = c0; cam.keyframe_insert("location", frame=1); cam.location = c1; cam.keyframe_insert("location", frame=NFR)
     if W.CYC:
         sc.render.engine = "CYCLES"; sc.cycles.samples = int(os.environ.get("WT_SAMPLES", "48")); sc.cycles.use_denoising = True; sc.cycles.max_bounces = 5
         if os.environ.get("WT_GPU"): enable_gpu(sc)
         else: sc.cycles.device = "CPU"
     only = [int(x) for x in os.environ.get("WT_ONLY", "").split(",") if x]
+    if os.environ.get("WT_ANIM") and not only:     # render cả dải khung trong MỘT lần: dữ liệu cảnh giữ lại giữa các khung (persistent data) → nhanh hơn nhiều; khung đã có thì bỏ qua
+        sc.render.use_persistent_data = True; sc.frame_start = f0; sc.frame_end = f1; sc.render.filepath = str(out / "f"); sc.render.use_overwrite = False; sc.render.image_settings.file_format = "PNG"
+        bpy.ops.render.render(animation=True); print("ANIM DONE", f0, f1, flush=True); sys.exit(0)
     for f in (only or range(f0, f1 + 1)):
         p = out / f"f{f:04d}.png"
         if p.exists(): continue
