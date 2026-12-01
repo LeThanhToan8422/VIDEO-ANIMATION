@@ -2,6 +2,7 @@
 
 Mục đích: mỗi lần làm xong một phần, ghi lại điều đã học để video sau không lặp lại lỗi cũ. **Quy tắc: xong phần nào, ghi phần đó vào đây ngay (mục ngày, lỗi → nguyên nhân → cách làm đúng).**
 Dự án đang làm: dựng lại `tham-khao/film-submarine/video.mp4` bằng 3D Blender (xem `HUONG-3D-BLENDER.md`). Mã nguồn: `tools/blender/sub3d*.py`.
+**Dọn 1/12/2026:** mọi công cụ/dự án 2D đã xoá (chỉ còn `tools/rig2/face.py`); các mục cũ trong sổ nhắc `sub-dung.py`, `stage.py`, `viseme.py`… là lịch sử, không còn file.
 
 ---
 

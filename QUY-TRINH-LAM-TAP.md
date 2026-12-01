@@ -1,6 +1,6 @@
 # Quy trình làm một tập (cập nhật 30/11/2026)
 
-Dự án đã reset về core: còn `src/`, `tools/`, giọng (LoRA), thư viện SFX và tài liệu. Tập, hình, video cũ đã xoá. Hướng hình nhân vật hiện tại nằm ở `HUONG-LAM-NHAN-VAT.md`.
+Dự án đã dọn (1/12/2026): chỉ còn film-submarine bản 3D (`tools/blender/`, `episodes/sub3d`, `episodes/sub/ref`, `tham-khao/film-submarine`), giọng (LoRA), thư viện SFX, `src/` cũ và tài liệu. Mọi tập/video 2D khác đã xoá. Hướng hình: `HUONG-3D-BLENDER.md`.
 
 ## 1. Quyết định đã chốt (đừng hỏi lại)
 1. Lời thoại hài, được thô tục ("mày/tao"…), không chửi nặng, không kỳ thị. Đọc `CACH-VIET-HAI.md` (mục G + checklist G5) trước khi viết.
@@ -17,11 +17,11 @@ Job đang QUEUED thì HUỶ và ĐẨY LẠI ngay, lặp tới khi RUNNING — k
 ## 2. Các bước
 ```
 kịch bản ──► giọng (LoRA trên Kaggle) ──► cat-lang ──► tong-cau
-   └─► hình: thân nhân vật (FLUX, nhiều góc) + dây cao su (code) + phông (FLUX) ──► dựng ──► xuất
+   └─► hình: nhân vật + phông 3D Blender (`tools/blender/`) ──► render ──► hậu kỳ ──► xuất
 ```
-- **Hình**: theo `HUONG-LAM-NHAN-VAT.md`. Tạo ảnh trên Kaggle bằng FLUX.2-klein-4B (`tools/tranh-kaggle.py push|retry|status|pull <thư mục có prompts.json>`; item có `ref` = sửa ảnh theo tham chiếu; kẹt hàng thì `tools/kaggle-xep-hang.sh`). Tách nền xanh bằng `tools/cat_don.py`. Kaggle tối đa 2 phiên GPU cùng lúc. Gemini API không tạo được ảnh.
+- **Hình**: 3D Blender theo `HUONG-3D-BLENDER.md`; FLUX chỉ còn làm tham chiếu/texture. Tạo ảnh trên Kaggle bằng FLUX.2-klein-4B (`tools/tranh-kaggle.py push|retry|status|pull <thư mục có prompts.json>`; item có `ref` = sửa ảnh theo tham chiếu; kẹt hàng thì `tools/kaggle-xep-hang.sh`). Tách nền xanh bằng `tools/cat_don.py`. Kaggle tối đa 2 phiên GPU cùng lúc. Gemini API không tạo được ảnh.
 - **Giọng**: `python tools/lora-tts-kaggle.py push <tập…>` → `pull` → `tools/cat-lang.py <tập>` → `tools/tong-cau.py <tập>` (chỉnh tông/tốc độ từng câu; chạy lại thoải mái). `tools/tang-toc.py` là bản cũ.
-- **Dựng/xuất**: `tools/xuat.sh`, `tools/xuat-doan.sh` (xuất theo đoạn, ~6 s xử lý/giây phim; chờ dòng `AUTOTEST OK`). Chụp soát: `tools/chup-soat.sh`. Phần dựng cho nhân vật mới chưa làm.
+- **Dựng/xuất**: `tools/xuat.sh`, `tools/xuat-doan.sh` (xuất theo đoạn, ~6 s xử lý/giây phim; chờ dòng `AUTOTEST OK`). Chụp soát: `tools/chup-soat.sh`. Dựng 3D: `tools/blender/sub3d_render.py` + `sub3d_post.py` (xem `HUONG-3D-BLENDER.md` mục 6–7).
 - **SFX**: thư viện CC0 ở `assets/sfx` (xem `assets/sfx/NGUON.md`), dùng dày trong mọi video.
 
 ## 3. Giọng (chi tiết)

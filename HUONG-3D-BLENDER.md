@@ -14,8 +14,8 @@
   Quy ước: máy quay nhìn +Y; nhân vật quay mặt về -Y; X phải, Z lên; mét.
 - `tools/blender/make_face_tex.py` — tạo texture mặt RGBA 1024² bằng `tools/rig2/face.py` (đầu = tròn tâm (512,512) r=400). Có sẵn `episodes/sub3d/tex/mat-capt-serious.png`.
 - `tools/blender/sub_pilot.py` — hành lang tàu ngầm + thuyền trưởng (bài thử). Kết quả: `output/rig2/sub3d/pilot3.png`; so với khung gốc: `output/rig2/sub3d/so-sanh-0.png`.
-- Tái dùng được từ phần 2D: `tools/rig2/face.py` (mặt: mắt/mí/lông mày/miệng theo viseme/nước mắt/kính/quay mặt), `tools/rig2/viseme.py` (hình miệng từ âm), `tools/rig2/sub-dung.py` hàm `caption()`/`groups()` (phụ đề theo từng từ), `tham-khao/film-submarine/tu.json` (thời điểm từng từ), kế hoạch cảnh + vị trí đầu trong `tools/rig2/sub-canh.py` (20 cảnh: giờ, nhân vật, cảm xúc, phông, vị trí đầu hx/hy/hd), giọng/âm thanh gốc `tham-khao/film-submarine/video.mp4`.
-- Phần 2D `tools/rig2/{stage,sub-*,cbc-*,kite-*,cb2-*,day-cao-su,...}` giữ để tham khảo, KHÔNG phát triển thêm.
+- Tái dùng từ phần 2D cũ (còn lại): `tools/rig2/face.py` (mặt: mắt/mí/lông mày/miệng theo viseme/nước mắt/kính/quay mặt), `tham-khao/film-submarine/tu.json` (thời điểm từng từ), kế hoạch cảnh + vị trí đầu trong `tools/blender/sub3d_plan.py` (20 cảnh: giờ, nhân vật, cảm xúc, phông, vị trí đầu hx/hy/hd), giọng/âm thanh gốc `tham-khao/film-submarine/video.mp4`.
+- **Dọn 1/12/2026:** toàn bộ phần 2D đã XOÁ (`tools/rig2/*` trừ `face.py`, `episodes/*` trừ `sub/ref` + `sub3d`, `output/rig2/*` trừ `sub3d`, `tham-khao/film-kite`). `stage.py`, `viseme.py`, `sub-dung.py`, `sub-canh.py` không còn: phụ đề nay ở `sub3d_post.py` (`groups()`/`caption()`), kế hoạch cảnh ở `sub3d_plan.py`. Còn dùng: `tools/rig2/face.py`.
 
 ## 3. Kết quả bài thử và việc cần sửa cho nhân vật 3D (so với khung gốc f_0.2)
 Đã khớp: hình dạng (đầu cầu + thân viên thuốc cao + chân dây dài), phối cảnh/ống/đèn/sương, nhòe nét thật, mặt dán lên đầu có khối.
@@ -31,16 +31,16 @@ Tỉ lệ bản gốc (đã đo, ghi trong CLAUDE.md mục 4 điểm 8): đầu 
 
 ## 4. Kế hoạch tiếp theo (theo thứ tự)
 1. Sửa thuyền trưởng cho khớp (mục 3) rồi so lại với `f_0.2` (khung gốc trích sẵn ở `tham-khao/film-submarine/full/`, crop nhân vật ở `episodes/sub/ref/*.png`).
-2. **Thư viện nhân vật 3D** theo bảng thông số: capt (đồng phục kem, nón đen), mar1 (băng đỏ, áo xanh nhạt), mar2 (mũ len đen, áo khoác xanh đậm), mar3 (tóc cam, áo sọc, khăn đỏ), cg (nón trắng vàng, râu đen, áo xanh đậm cúc vàng), rb (mũ len đỏ có chỏm, khăn vàng), off (hói, kính tròn, áo xanh lá), div1 (mũ lặn vàng, đồ xanh xám), div2 (mũ lặn đồng, đồ đỏ). Tham chiếu hình: crop gốc `episodes/sub/ref/`; job Kaggle thiết kế lại từ crop gốc (slug `toon-tranh-cb`, thư mục `episodes/sub/nv2`, tên `sb2-<nv>-s<hạt>.png`) đang chạy — khi xong `TRANH_SLUG=toon-tranh-cb python tools/tranh-kaggle.py pull episodes/sub/nv2` rồi chỉ DÙNG LÀM THAM CHIẾU màu/chi tiết trang phục (không dùng làm sprite).
+2. **Thư viện nhân vật 3D** theo bảng thông số: capt (đồng phục kem, nón đen), mar1 (băng đỏ, áo xanh nhạt), mar2 (mũ len đen, áo khoác xanh đậm), mar3 (tóc cam, áo sọc, khăn đỏ), cg (nón trắng vàng, râu đen, áo xanh đậm cúc vàng), rb (mũ len đỏ có chỏm, khăn vàng), off (hói, kính tròn, áo xanh lá), div1 (mũ lặn vàng, đồ xanh xám), div2 (mũ lặn đồng, đồ đỏ). Tham chiếu hình: crop gốc `episodes/sub/ref/`; (thư mục thiết kế lại bằng FLUX `episodes/sub/nv2` đã xoá khi dọn dự án; chỉ còn crop gốc `episodes/sub/ref`).
 3. **Thư viện cảnh 3D** bằng khối cơ bản + texture (FLUX làm texture/họa tiết): hành lang tàu ngầm (đã có bản thử), boong đêm sương + lan can, dưới nước (tia sáng, bụi, thân tàu, đáy cát), boong bão mưa, văn phòng (bàn, đèn xanh, cửa sổ mưa), phòng tối.
-4. **Hoạt ảnh**: keyframe cho điểm điều khiển tay/chân (Bezier), chu kỳ đi, quay đầu (xoay quả cầu), chớp mắt, hình miệng theo âm (đổi texture mặt theo khung: tạo sẵn texture cho mỗi (cảm xúc, hình miệng, mở) hoặc nối viseme.py), cử chỉ phụ, máy quay chuyển động (dolly/pan/handheld), thở/đung đưa nền.
+4. **Hoạt ảnh**: keyframe cho điểm điều khiển tay/chân (Bezier), chu kỳ đi, quay đầu (xoay quả cầu), chớp mắt, hình miệng theo âm (đổi texture mặt theo khung: tạo sẵn texture cho mỗi (cảm xúc, hình miệng, mở) hoặc viết lại bộ tính viseme, vì viseme.py đã xoá), cử chỉ phụ, máy quay chuyển động (dolly/pan/handheld), thở/đung đưa nền.
 5. **Dựng phim**: một phiên Blender dựng toàn bộ chuỗi khung (540×960 hoặc 1080×1920) → PNG → ffmpeg ghép âm thanh gốc; phụ đề bằng PIL hoặc Blender. Đo thời gian/khung.
 6. So sánh từng cảnh với bản gốc (bảng ghép) + tự soát 5 quy tắc CLAUDE.md mục 4; báo % trung thực.
-7. Sau khi người dùng chấp nhận film-submarine: làm lại video cao bồi bằng 3D (kịch bản + giọng đã có ở `episodes/cao-boi-chien`: script.txt bản 2, voice/*.wav đã cắt lặng + chỉnh tông; con ngựa cần rig bốn chân; nhân vật Tex/bà Tám/lão quan/bà cố/chó/gà; cảnh thị trấn + quán rượu có cửa vào + nội thất). Rồi mới tính series.
+7. Sau khi người dùng chấp nhận film-submarine: tính video tiếp theo bằng 3D rồi series. (Kịch bản + giọng cao bồi `episodes/cao-boi-chien` đã bị xoá khi dọn dự án 1/12; làm lại từ đầu nếu cần.)
 
 ## 5. Quy tắc không đổi (CLAUDE.md)
 Kaggle: job QUEUED → huỷ và đẩy lại bằng `tools/kaggle-xep-hang.sh` chạy nền (mục 1); quy trình thiết kế nhân vật + bám ảnh gốc, đo tỉ lệ (mục 2, 4); báo cáo trung thực, chưa xem được video chuyển động chỉ xem khung hình (mục 3). Giọng kênh: LoRA qua `tools/lora-tts-kaggle.py` (mô tả ở QUY-TRINH-LAM-TAP.md); không dùng Edge TTS.
-Chưa commit/push các thay đổi sau lần push 366470e (code 3D, sub-*, cbc-*, face/viseme/stage, HUONG-3D-BLENDER.md…): hãy commit + push khi người dùng yêu cầu (loại `.tools/`, `output/`, `episodes/*` ảnh sinh ra; giữ ảnh mẫu của người dùng).
+Chưa commit/push các thay đổi gần đây (code 3D, dọn dự án 1/12, tài liệu…): hãy commit + push khi người dùng yêu cầu (loại `.tools/`, `output/`, `episodes/*` ảnh sinh ra; giữ ảnh mẫu của người dùng).
 
 ## 6. CẬP NHẬT 30/11 (tối): BẢN 3D ĐẦY ĐỦ v1 ĐÃ CHẠY ĐƯỢC
 Người dùng duyệt nhân vật 3D (so với crop gốc `episodes/sub/ref`) rồi yêu cầu làm phông + dàn 20 cảnh. Kết quả: `output/rig2/sub3d/film-submarine-3d-v1.mp4` (907 khung, 24 fps, âm thanh gốc). Render 2 tiến trình Blender song song ≈ 10 phút cho cả phim (≈0,9–3,6 s/khung ở 540×960, 28 mẫu).

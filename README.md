@@ -1,6 +1,6 @@
 # Toon Studio: làm video hoạt hình từ kịch bản văn bản
 
-> **Trạng thái 30/11/2026:** dự án đã reset về core (xem `TIEN-DO.md`). Thư mục `episodes/` hiện chỉ chứa thân nhân vật thử; phần bộ máy 3D/2D bên dưới là code cũ chưa dùng cho hướng nhân vật mới (`HUONG-LAM-NHAN-VAT.md`). Quy trình làm tập hiện tại: `QUY-TRINH-LAM-TAP.md`.
+> **Trạng thái 30/11/2026:** dự án đã reset về core (xem `TIEN-DO.md`). Đã dọn 1/12/2026: `episodes/` chỉ còn `sub/ref` (ảnh tham chiếu) và `sub3d`; hướng hiện tại là 3D Blender (`HUONG-3D-BLENDER.md`). Bộ máy web `src/` bên dưới là code cũ không dùng cho hướng này. Quy trình làm tập: `QUY-TRINH-LAM-TAP.md`.
 
 Bạn viết kịch bản dạng văn bản. Studio sẽ dựng cảnh 3D theo nét vẽ toon 2D (viền nâu đậm, đổ bóng 2 tông), tự tính thời gian, tự chọn góc máy, khớp miệng theo giọng đọc rồi xuất ra file MP4.
 
