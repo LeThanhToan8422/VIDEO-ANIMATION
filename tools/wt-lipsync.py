@@ -57,7 +57,7 @@ def analyse(x, fps=24):
         en[i] = 20 * np.log10(np.sqrt(np.mean(fr ** 2)) + 1e-6); zcr[i] = np.mean(np.abs(np.diff(np.sign(fr)))) / 2
         sp = np.abs(np.fft.rfft(fr * np.hanning(len(fr)))); fq = np.fft.rfftfreq(len(fr), 1 / SR); cen[i] = (sp * fq).sum() / max(sp.sum(), 1e-9)
         F[i] = formants(fr)
-    floor = np.percentile(en, 10); peak = np.percentile(en, 95); thr = max(floor + 10, peak - 28)
+    floor = np.percentile(en, 10); peak = np.percentile(en, 95); thr = max(floor + 8, peak - 38)
     talk = (en > thr).astype(int); talk = medfilt(talk, 3).astype(int)
     mouth = np.full(n, 7)
     for i in range(n):
