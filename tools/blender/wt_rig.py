@@ -1,9 +1,9 @@
 """WEIRD TOWN: gắn bộ xương (armature) cho 4 nhân vật dựng bởi wt_chars.py (tư thế đứng chuẩn "turn").
-Dùng: blender -b -P tools/blender/wt_rig.py -- <thư mục ra> [bob|shadow|grumpy|beep ...] [test]
+Dùng: blender -b -P tools/blender/wt_rig.py -- <thư mục ra> [bob|shadow|grumpy|beep ...] [faces]
 Thư viện: import wt_rig; arm = wt_rig.rig("bob", char)   # char = đối tượng trả về của wt_chars.build
 
 Xương (L = phía x âm, R = x dương):  root > hips > spine > head ; spine > arm_up_S > arm_low_S > hand_S ; hips > leg_up_S > leg_low_S > foot_S
-Điều khiển IK: ik_hand_S, ik_foot_S (con của root). Thuộc tính tuỳ chỉnh trên đối tượng armature: ik_legs, ik_arms (0..1) điều khiển ảnh hưởng IK.
+Điều khiển IK: ik_hand_S, ik_foot_S (con của root). Thuộc tính tuỳ chỉnh trên đối tượng armature: ik_legs, ik_arms (0..1) điều khiển ảnh hưởng IK. Đổi mặt: Empty `<nv>_face`, thuộc tính `face` 0..14 (W.EMO_LIST).
 Tay chân là mesh được gán trọng số mượt theo đường đi của ống; mọi phần còn lại (đầu, nón, quần áo, tay nắm, giày) gắn cứng vào xương gần nhất."""
 import math, re, sys
 from pathlib import Path
@@ -75,8 +75,9 @@ def rig(n, c, ik=True):
     for key in ("arm_l", "arm_r", "leg_l", "leg_r"):
         o = byname[f"{n}_{key}"]; pts = poly_of(o); mi, L = mid_index(pts); J[key] = dict(obj=o, pts=pts, mid=mi, L=L)
     hip_z = sum(J[k]["pts"][0].z for k in ("leg_l", "leg_r")) / 2
-    head = byname[f"{n}_head"]; hz = head.location.z
-    neck_z = hz - (.36 * D if n == "beep" else R * .95); top_z = hz + (.36 * D if n == "beep" else R)
+    head = byname[f"{n}_head"]
+    bb = [head.matrix_basis @ Vector(v) for v in head.bound_box]; hz = sum(v.z for v in bb) / 8; hh = (max(v.z for v in bb) - min(v.z for v in bb)) / 2   # tâm + nửa cao thật của đầu (vị trí đối tượng có thể = 0 với hộp)
+    neck_z = hz - hh * .95; top_z = hz + hh
     ymid = 0.0
     # ---- tạo armature
     ad = bpy.data.armatures.new(n + "_rig"); arm = bpy.data.objects.new(n + "_rig", ad); bpy.context.collection.objects.link(arm); arm.parent = root; arm.show_in_front = True
@@ -119,6 +120,15 @@ def rig(n, c, ik=True):
         else: attach_bone(o, "spine")
     # ---- IK (mặc định tắt; bật bằng thuộc tính ik_legs / ik_arms trên đối tượng armature)
     arm["ik_legs"] = 0.0; arm["ik_arms"] = 0.0
+    # ---- núm đổi mặt: Empty điều khiển "<nv>_face" (con của root) có thuộc tính "face" = 0..14 theo W.EMO_LIST.
+    #      Đặt keyframe cho ctrl["face"] để đổi biểu cảm. (Driver đọc trực tiếp từ armature KHÔNG chạy khi đầu là con của xương → dùng Empty riêng.)
+    ctrl = bpy.data.objects.new(n + "_face", None); ctrl.empty_display_type = "SPHERE"; ctrl.empty_display_size = .05 * D; bpy.context.collection.objects.link(ctrl); ctrl.parent = root; ctrl.location = (0, 0, top_z + .35 * D)
+    ctrl["face"] = 0.0; ctrl["face_names"] = ", ".join(f"{i}={e}" for i, e in enumerate(W.EMO_LIST))
+    ctrl.id_properties_ui("face").update(min=0.0, max=float(len(W.EMO_LIST) - 1), description="Biểu cảm: " + ctrl["face_names"])
+    arm["face_control"] = ctrl.name
+    for o in kids:   # đối tượng có chất liệu atlas (đầu, màn hình Beep): thuộc tính "face" của nó được driver từ ctrl
+        if o.type == "MESH" and any(m and m.node_tree and "face_idx" in m.node_tree.nodes for m in o.data.materials):
+            o["face"] = 0.0; dr = o.driver_add('["face"]').driver; dr.type = "SCRIPTED"; v = dr.variables.new(); v.name = "f"; v.targets[0].id = ctrl; v.targets[0].data_path = '["face"]'; dr.expression = "f"
     if ik:
         bpy.context.view_layer.objects.active = arm; bpy.ops.object.mode_set(mode="POSE")
         for S in ("L", "R"):
@@ -140,7 +150,7 @@ def pose_demo(arm, spec):
 if __name__ == "__main__":
     a = sys.argv[sys.argv.index("--") + 1:]; out = Path(a[0]); out.mkdir(parents=True, exist_ok=True)
     names = [x for x in a[1:] if x in ("bob", "shadow", "grumpy", "beep")] or ["bob", "shadow", "grumpy", "beep"]
-    W.POSE = "turn"
+    W.POSE = "turn"; W.ATLAS = True
     for n in names:
         sbl.reset(); W.studio(640, 900); c = W.build(n, (0, 0, 0), 0, "normal"); arm = rig(n, c)
         W.blob_shadow("blob", (0, 0), D * 1.3, D * .32)
@@ -152,5 +162,15 @@ if __name__ == "__main__":
             bpy.ops.object.mode_set(mode="OBJECT")
             if spec: pose_demo(arm, spec)
             bpy.context.view_layer.update(); sbl.render(out / f"rig-{n}-{tag}.png")
+        if "faces" in a:
+            EX = dict(bob=["normal", "serious", "happy", "surprised", "angry", "sad"], shadow=["normal", "smirk", "suspicious", "surprised", "angry", "laughing"], grumpy=["normal", "angry", "annoyed", "surprised", "thinking", "tired"], beep=["happy", "excited", "sad", "surprised", "angry", "confused"])
+            bpy.context.view_layer.objects.active = arm; bpy.ops.object.mode_set(mode="POSE")
+            for pb in arm.pose.bones: pb.rotation_mode = "XYZ"; pb.rotation_euler = (0, 0, 0)
+            bpy.ops.object.mode_set(mode="OBJECT"); bpy.context.view_layer.update()
+            h_ = bpy.data.objects[f"{n}_head"]; bb = [h_.matrix_world @ Vector(v) for v in h_.bound_box]; hz = sum(v.z for v in bb) / 8
+            sbl.camera((0, -1.7, hz), (0, 0, hz - .01), lens=85)
+            for e_ in EX[n]:
+                bpy.data.objects[f"{n}_face"]["face"] = float(W.EMO_LIST.index(e_)); bpy.context.view_layer.update(); sbl.render(out / f"rigface-{n}-{e_}.png")
+            bpy.data.objects[f"{n}_face"]["face"] = 0.0
         bpy.ops.wm.save_as_mainfile(filepath=str(out / f"{n}_rig.blend"))
         print("RIGGED", n, len(arm.data.bones), "bones")

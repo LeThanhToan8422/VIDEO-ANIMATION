@@ -17,6 +17,9 @@ D = .40   # đường kính đầu (m)
 
 import os
 CYC = bool(os.environ.get("WT_CYC"))   # đặt WT_CYC=1 để render bằng Cycles (bóng/ánh sáng gián tiếp thật, mềm như đất sét)
+ATLAS = False   # True (rig): ảnh mặt là một atlas 4x4, chọn ô bằng thuộc tính "face" trên armature (driver)
+EMO_LIST = ["normal", "serious", "happy", "angry", "surprised", "sad", "smirk", "suspicious", "laughing", "annoyed", "thinking", "tired", "excited", "confused", "sleepy"]
+
 POSE = "hero"   # "hero" = tư thế trên ảnh lớn của mẫu; "turn" = đứng chuẩn (tay buông, mặt cân giữa) như bảng các góc nhìn
 
 
@@ -24,20 +27,42 @@ def T(name, emo): return str(TEX / (f"{name}-{emo}-n.png" if POSE == "turn" and 
 
 
 
-def clay(name, col, rough=.52, tex=None, uvscale=1.0, bump=.035, coat=.14, sss=.10, spec=.42, ribs=0, spiral=None, ring=None, nscale=160):
+def atlas_uv(nt, u_out, v_out, idx_out, cols=4, rows=4):
+    """Từ u,v trong ô (0..1) và chỉ số ô -> toạ độ trong atlas cols x rows (ô 0 ở góc trên-trái)."""
+    N = nt.nodes
+    col = N.new("ShaderNodeMath"); col.operation = "FLOORED_MODULO"; col.inputs[1].default_value = cols; nt.links.new(idx_out, col.inputs[0])
+    dv = N.new("ShaderNodeMath"); dv.operation = "DIVIDE"; dv.inputs[1].default_value = cols; nt.links.new(idx_out, dv.inputs[0])
+    row = N.new("ShaderNodeMath"); row.operation = "FLOOR"; nt.links.new(dv.outputs[0], row.inputs[0])
+    inv = N.new("ShaderNodeMath"); inv.operation = "SUBTRACT"; inv.inputs[0].default_value = rows - 1; nt.links.new(row.outputs[0], inv.inputs[1])
+    ua = N.new("ShaderNodeMath"); ua.operation = "ADD"; nt.links.new(u_out, ua.inputs[0]); nt.links.new(col.outputs[0], ua.inputs[1])
+    ub = N.new("ShaderNodeMath"); ub.operation = "DIVIDE"; ub.inputs[1].default_value = cols; nt.links.new(ua.outputs[0], ub.inputs[0])
+    va = N.new("ShaderNodeMath"); va.operation = "ADD"; nt.links.new(v_out, va.inputs[0]); nt.links.new(inv.outputs[0], va.inputs[1])
+    vb = N.new("ShaderNodeMath"); vb.operation = "DIVIDE"; vb.inputs[1].default_value = rows; nt.links.new(va.outputs[0], vb.inputs[0])
+    return ub.outputs[0], vb.outputs[0]
+
+
+
+def clay(name, col, rough=.52, tex=None, uvscale=1.0, bump=.035, coat=.14, sss=.10, spec=.42, ribs=0, spiral=None, ring=None, nscale=160, atlas=False, ring_off=None):
     """Đất sét: Principled mềm (tán xạ dưới bề mặt nhẹ, bóng sơn mỏng) + gồ vân tay rất nhẹ. tex = ảnh RGBA dán mặt trước (-Y)."""
     m = bpy.data.materials.new(name); m.use_nodes = True; nt = m.node_tree; N = nt.nodes; b = N["Principled BSDF"]
     b.inputs["Base Color"].default_value = (*col, 1); b.inputs["Roughness"].default_value = rough
     for k, v in (("Subsurface Weight", sss), ("Specular IOR Level", spec), ("Coat Weight", coat), ("Coat Roughness", .30)):
         if k in b.inputs: b.inputs[k].default_value = v
     if "Subsurface Radius" in b.inputs: b.inputs["Subsurface Radius"].default_value = (.025, .012, .008)
-    coord = N.new("ShaderNodeTexCoord"); ring_out = None
+    coord = N.new("ShaderNodeTexCoord"); ring_out = None; idx_out = None
+    if atlas:
+        iv = N.new("ShaderNodeAttribute"); iv.attribute_type = "OBJECT"; iv.attribute_name = '["face"]'; iv.name = "face_idx"; idx_out = iv.outputs["Fac"]   # đọc thuộc tính tuỳ chỉnh "face" của chính đối tượng (được driver từ armature)
     if ring:    # ring = (z_dưới, z_trên, màu) theo toạ độ vật thể: nhuộm một dải quanh đầu (mặt nạ Shadow)
         rsp = N.new("ShaderNodeSeparateXYZ"); nt.links.new(coord.outputs["Object"], rsp.inputs["Vector"])
         g1 = N.new("ShaderNodeMath"); g1.operation = "GREATER_THAN"; g1.inputs[1].default_value = ring[0]; nt.links.new(rsp.outputs["Z"], g1.inputs[0])
         l1 = N.new("ShaderNodeMath"); l1.operation = "LESS_THAN"; l1.inputs[1].default_value = ring[1]; nt.links.new(rsp.outputs["Z"], l1.inputs[0])
         mm = N.new("ShaderNodeMath"); mm.operation = "MULTIPLY"; nt.links.new(g1.outputs[0], mm.inputs[0]); nt.links.new(l1.outputs[0], mm.inputs[1])
-        rx_ = N.new("ShaderNodeMix"); rx_.data_type = "RGBA"; rx_.inputs["A"].default_value = (*col, 1); rx_.inputs["B"].default_value = (*ring[2], 1); nt.links.new(mm.outputs[0], rx_.inputs["Factor"])
+        rx_ = N.new("ShaderNodeMix"); rx_.data_type = "RGBA"; rx_.inputs["A"].default_value = (*col, 1); rx_.inputs["B"].default_value = (*ring[2], 1); mfac = mm.outputs[0]
+        if atlas and ring_off is not None:   # tắt mặt nạ ở biểu cảm có chỉ số ring_off (Shadow "laughing")
+            cp = N.new("ShaderNodeMath"); cp.operation = "COMPARE"; cp.inputs[1].default_value = ring_off; cp.inputs[2].default_value = .1; nt.links.new(idx_out, cp.inputs[0])
+            iv2 = N.new("ShaderNodeMath"); iv2.operation = "SUBTRACT"; iv2.inputs[0].default_value = 1.0; nt.links.new(cp.outputs[0], iv2.inputs[1])
+            m2 = N.new("ShaderNodeMath"); m2.operation = "MULTIPLY"; nt.links.new(mm.outputs[0], m2.inputs[0]); nt.links.new(iv2.outputs[0], m2.inputs[1]); mfac = m2.outputs[0]
+        nt.links.new(mfac, rx_.inputs["Factor"])
         ring_out = rx_.outputs["Result"]
         if not tex: nt.links.new(ring_out, b.inputs["Base Color"])
     if bump:
@@ -63,7 +88,9 @@ def clay(name, col, rough=.52, tex=None, uvscale=1.0, bump=.035, coat=.14, sss=.
         sep = N.new("ShaderNodeSeparateXYZ"); nt.links.new(coord.outputs["Object"], sep.inputs["Vector"])
         mx = N.new("ShaderNodeMath"); mx.operation = "MULTIPLY_ADD"; nt.links.new(sep.outputs["X"], mx.inputs[0]); mx.inputs[1].default_value = uvscale; mx.inputs[2].default_value = .5
         mz = N.new("ShaderNodeMath"); mz.operation = "MULTIPLY_ADD"; nt.links.new(sep.outputs["Z"], mz.inputs[0]); mz.inputs[1].default_value = uvscale; mz.inputs[2].default_value = .5
-        cb = N.new("ShaderNodeCombineXYZ"); nt.links.new(mx.outputs[0], cb.inputs["X"]); nt.links.new(mz.outputs[0], cb.inputs["Y"])
+        cb = N.new("ShaderNodeCombineXYZ"); uo, vo = (mx.outputs[0], mz.outputs[0])
+        if atlas: uo, vo = atlas_uv(nt, uo, vo, idx_out)
+        nt.links.new(uo, cb.inputs["X"]); nt.links.new(vo, cb.inputs["Y"])
         img = N.new("ShaderNodeTexImage"); img.image = bpy.data.images.load(tex); img.extension = "CLIP"; nt.links.new(cb.outputs["Vector"], img.inputs["Vector"])
         fr = N.new("ShaderNodeMath"); fr.operation = "LESS_THAN"; nt.links.new(sep.outputs["Y"], fr.inputs[0]); fr.inputs[1].default_value = 0.0
         fa = N.new("ShaderNodeMath"); fa.operation = "MULTIPLY"; nt.links.new(img.outputs["Alpha"], fa.inputs[0]); nt.links.new(fr.outputs[0], fa.inputs[1])
@@ -162,8 +189,8 @@ class Rig:
         s.root.location = s.loc; s.root.rotation_euler = (0, 0, s.yaw); return s
 
 
-def head_sphere(r, name, tex, parts, loc, ring=None):
-    h = sbl.sphere(name + "_head", r, tuple(loc)); h.data.materials.append(clay(name + "_skin", (.91, .87, .91), rough=.55, tex=tex, uvscale=.390625 / r, bump=.004, sss=.18, ring=ring)); sbl.outline(h, D * .012); parts.append(h); return h
+def head_sphere(r, name, tex, parts, loc, ring=None, ring_off=None):
+    h = sbl.sphere(name + "_head", r, tuple(loc)); h.data.materials.append(clay(name + "_skin", (.91, .87, .91), rough=.55, tex=(str(TEX / f"{name}-atlas.png") if ATLAS else tex), uvscale=.390625 / r, bump=.004, sss=.18, ring=ring, atlas=ATLAS, ring_off=ring_off)); sbl.outline(h, D * .012); parts.append(h); return h
 
 
 # ------------------------------------------------------------------ BOB (số đo từ bảng mẫu, đơn vị D = đường kính đầu: thân hình thang đáy .44 đỉnh .30 cao .59; chân .98; tay dày .07; chân dày .05; tổng ≈ 2.58 D)
@@ -282,7 +309,7 @@ def beep(loc=(0, 0, 0), yaw=0, emo="normal"):
     hw, hh, hd = D * 1.34, D * .92, D * 1.0
     head = sbl.box("beep_head", (hw, hd, hh), tuple(hc)); bv = head.modifiers.new("bv", "BEVEL"); bv.width = D * .32; bv.segments = 10; bpy.context.view_layer.objects.active = head; bpy.ops.object.modifier_apply(modifier="bv"); sbl.smooth(head); add(P, head, yel, D * .012)
     scr = sbl.box("beep_screen", (hw * .88, D * .02, hh * .72), (hc.x, hc.y - hd / 2 - D * .002, hc.z + hh * .02)); mm = scr.modifiers.new("bv", "BEVEL"); mm.width = D * .14; mm.segments = 8; bpy.context.view_layer.objects.active = scr; bpy.ops.object.modifier_apply(modifier="bv")
-    scr.data.materials.append(screen_mat(T("beep", emo))); uv_front(scr); P.append(scr)
+    scr.data.materials.append(screen_mat(str(TEX / "beep-atlas.png") if ATLAS else T("beep", emo), atlas=ATLAS)); uv_front(scr); P.append(scr)
     for k in (-1, 1): e = sbl.cyl(f"beep_ear{k}", D * .27, D * .14, (hc.x + k * (hw / 2 + D * .02), hc.y, hc.z - D * .02), (0, math.radians(90), 0), mat=org, v=48); sbl.outline(e, D * .010); P.append(e)
     P.append(sbl.cyl("beep_ant", D * .03, D * .32, (hc.x, hc.y, hc.z + hh / 2 + D * .14), mat=blk()))
     ball = sbl.sphere("beep_ball", D * .11, (hc.x, hc.y, hc.z + hh / 2 + D * .33)); add(P, ball, yel, D * .008)
@@ -314,9 +341,12 @@ def uv_front(o):
     bm.to_mesh(me); bm.free()
 
 
-def screen_mat(path):
+def screen_mat(path, atlas=False):
     m = bpy.data.materials.new("beep_screen"); m.use_nodes = True; nt = m.node_tree; nt.nodes.clear(); N = nt.nodes
     out = N.new("ShaderNodeOutputMaterial"); img = N.new("ShaderNodeTexImage"); img.image = bpy.data.images.load(path); img.extension = "CLIP"
+    if atlas:
+        iv = N.new("ShaderNodeAttribute"); iv.attribute_type = "OBJECT"; iv.attribute_name = '["face"]'; iv.name = "face_idx"; tc = N.new("ShaderNodeTexCoord"); sp = N.new("ShaderNodeSeparateXYZ"); cb = N.new("ShaderNodeCombineXYZ")
+        nt.links.new(tc.outputs["UV"], sp.inputs["Vector"]); uo, vo = atlas_uv(nt, sp.outputs["X"], sp.outputs["Y"], iv.outputs["Fac"]); nt.links.new(uo, cb.inputs["X"]); nt.links.new(vo, cb.inputs["Y"]); nt.links.new(cb.outputs["Vector"], img.inputs["Vector"])
     base = N.new("ShaderNodeEmission"); base.inputs["Color"].default_value = (.025, .03, .04, 1); gl = N.new("ShaderNodeEmission"); mix = N.new("ShaderNodeMixShader")
     nt.links.new(img.outputs["Color"], gl.inputs["Color"]); gl.inputs["Strength"].default_value = 2.2; nt.links.new(img.outputs["Alpha"], mix.inputs["Fac"]); nt.links.new(base.outputs["Emission"], mix.inputs[1]); nt.links.new(gl.outputs["Emission"], mix.inputs[2]); nt.links.new(mix.outputs["Shader"], out.inputs["Surface"]); return m
 
@@ -422,7 +452,7 @@ def rbox(name, size, loc, mat, bev=.03, rot=(0, 0, 0), ol=None):
 # ------------------------------------------------------------------ SHADOW (đo từ mẫu; D_sheet=288, đầu tâm (215,381), sàn y=955)
 def shadow(loc=(0, 0, 0), yaw=0, emo="normal"):
     s = Ch("shadow", loc, yaw, D / 288.0, 215, 955); R = D / 2; P = s.parts; hc = s.V(215, 381)
-    head_sphere(R, "shadow", T("shadow", emo), P, hc, ring=(None if emo == "laughing" else ((-.205 if POSE == "hero" else -.175) * D, .20 * D, lin(24, 20, 30))))
+    head_sphere(R, "shadow", T("shadow", emo), P, hc, ring=(None if (emo == "laughing" and not ATLAS) else ((-.205 if POSE == "hero" else -.175) * D, .20 * D, lin(24, 20, 30))), ring_off=EMO_LIST.index("laughing"))
     s.lm = clay("sh_limb", lin(30, 25, 40), rough=.6, bump=.012)
     hood = clay("sh_hood", lin(38, 32, 50), rough=.7, bump=.22, nscale=9); dk = clay("sh_dk", lin(44, 38, 56), rough=.6, bump=.05)
     bean = clay("sh_bean", lin(46, 40, 60), rough=.65, bump=0, ribs=46, coat=.04)
@@ -477,7 +507,7 @@ def grumpy(loc=(0, 0, 0), yaw=0, emo="normal"):
         if o.name == "grumpy_head":
             for m in list(o.modifiers):
                 if m.type == "SOLIDIFY": m.thickness = D * .022
-            o.data.materials[0] = (clay("grumpy_skin", (.84, .80, .86), rough=.6, tex=T("grumpy", emo), uvscale=.390625 / R, bump=0, sss=.05))
+            o.data.materials[0] = (clay("grumpy_skin", (.84, .80, .86), rough=.6, tex=(str(TEX / "grumpy-atlas.png") if ATLAS else T("grumpy", emo)), uvscale=.390625 / R, bump=0, sss=.05, atlas=ATLAS))
     for o in P:
         if o.name == "grumpy_head":
             for m in list(o.modifiers):
@@ -585,7 +615,7 @@ def beep(loc=(0, 0, 0), yaw=0, emo="normal"):
     hw, hh, hd = D, .72 * D, .80 * D
     head = rbox("beep_head", (hw, hd, hh), tuple(hc), yel, bev=.30, ol=D * .010); P.append(head)
     scw, sch = .68 * D, .50 * D
-    scr = screen_mesh("beep_screen", scw, sch, .10 * D, .03 * D, (hc.x, hc.y - hd / 2 + .026 * D, hc.z - .006 * D)); scr.data.materials.append(screen_mat(T("beep", emo))); uv_front(scr); P.append(scr)
+    scr = screen_mesh("beep_screen", scw, sch, .10 * D, .03 * D, (hc.x, hc.y - hd / 2 + .026 * D, hc.z - .006 * D)); scr.data.materials.append(screen_mat(str(TEX / "beep-atlas.png") if ATLAS else T("beep", emo), atlas=ATLAS)); uv_front(scr); P.append(scr)
     for sg in (-1, 1):
         e = sbl.cyl(f"beep_ear{sg}", .160 * D, .20 * D, (hc.x + sg * (hw / 2 + .0), hc.y, s.Z(483)), (0, math.radians(90), 0), mat=org, v=64); sbl.outline(e, D * .010); P.append(e)
         P.append(sbl.cyl(f"beep_earring{sg}", .110 * D, .035 * D, (hc.x + sg * (hw / 2 + .108 * D), hc.y, s.Z(483)), (0, math.radians(90), 0), mat=dk, v=48))

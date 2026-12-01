@@ -140,6 +140,8 @@ Dự án đang làm: dựng lại `tham-khao/film-submarine/video.mp4` bằng 3D
 
 - **1/12/2026 — Grumpy mất viền đen quanh đầu (người dùng phát hiện, đầu nhìn chói)**: nguyên nhân: đổi chất liệu đầu bằng `materials.clear()` rồi `append` làm mất khe vật liệu thứ 2 mà viền (Solidify, `material_offset`) cần. Cách đúng: gán `materials[0] = chất liệu mới`, KHÔNG xoá cả danh sách. Sau mỗi lần đổi vật liệu phải xem lại viền ở ảnh.
 
+- **1/12/2026 — WEIRD TOWN: rig + núm đổi mặt**: (1) `wt_rig.py`: 20 xương/nhân vật, tay chân gán trọng số mượt theo đường ống, phần còn lại gắn cứng vào xương (`parent_type=BONE` cần `matrix_parent_inverse` = nghịch đảo (bone.matrix_local · dịch theo length)). Điểm xoay cổ phải lấy từ KHUNG BAO của đầu, KHÔNG từ `location` (hộp bị bake vị trí vào mesh → Beep rớt đầu). (2) Đổi mặt: atlas 4x4 (15 ô theo `EMO_LIST`) + nút Attribute (OBJECT, `["face"]`) đọc thuộc tính của chính đối tượng; thuộc tính được driver từ Empty `<nv>_face`. Driver đọc thẳng từ đối tượng ARMATURE không chạy (cây phụ thuộc, đầu là con của xương) → dùng Empty riêng, đặt keyframe cho `<nv>_face["face"]`. Driver trên Value node trong node tree cũng không áp dụng.  (3) Cycles: viền Solidify phải trong suốt với mọi tia trừ tia máy quay, và `use_backface_culling` không có tác dụng; SSS bán kính lớn làm vật đen.
+
 ## F. VIỆC CÒN TỒN (cập nhật 1/12/2026, sau đợt bụng/chân/màu; xoá mục khi xong)
 **Phông**
 - Quầng đèn boong sương còn cứng; cabin cảnh tàu đâm (8.2–9.3 s) chưa kiểm.

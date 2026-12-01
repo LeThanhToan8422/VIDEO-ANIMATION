@@ -222,6 +222,15 @@ def dollar(path):
     big = big.rotate(8, resample=Image.BICUBIC, center=(512 * S, 512 * S)); _fin(big).save(path)
 
 
+def make_atlas():
+    """Atlas 4x4 (15 ô theo EMOS) cho mỗi nhân vật: ảnh mặt trung tính, để chọn biểu cảm bằng thuộc tính `face` của armature."""
+    for n in FACES:
+        ims = [Image.open(OUT / f"{n}-{e}-n.png") for e in EMOS]; w, h = ims[0].size; cw, ch = 768, int(768 * h / w)
+        at = Image.new("RGBA", (cw * 4, ch * 4), (0, 0, 0, 0))
+        for i, im in enumerate(ims): at.paste(im.resize((cw, ch), Image.LANCZOS), ((i % 4) * cw, (i // 4) * ch))
+        at.save(OUT / f"{n}-atlas.png")
+
+
 def make_all():
     OUT.mkdir(parents=True, exist_ok=True)
     global NEUTRAL
@@ -238,4 +247,4 @@ def make_all():
         sh.save(OUT / f"_{n}-faces.jpg", quality=88)
 
 
-if __name__ == "__main__": make_all(); print("ok", OUT)
+if __name__ == "__main__": make_all(); make_atlas(); print("ok", OUT)
