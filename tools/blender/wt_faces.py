@@ -231,6 +231,57 @@ def make_atlas():
         at.save(OUT / f"{n}-atlas.png")
 
 
+# ======================================================================== KHẨU HÌNH (viseme) — atlas 4x2 ô, mỗi ô = ảnh phủ vùng miệng (miếng da che miệng của biểu cảm + hình miệng)
+VISEMES = ["MBP", "AI", "E", "O", "U", "FV", "L", "REST"]      # 0 ngậm (m,b,p) | 1 há to (a) | 2 bè (e,i) | 3 tròn (o) | 4 chúm (u) | 5 răng-môi (f,v) | 6 lưỡi (l,th) | 7 nghỉ
+SKIN = dict(bob=(244, 240, 244), shadow=(244, 240, 244), grumpy=(236, 231, 238))       # = sRGB của màu da đầu trong chất liệu
+MOUTH_POS = dict(bob=(512, 690, 1.0, "flat"), shadow=(512, 740, 1.15, "smile"), grumpy=(512, 715, .9, "frown"))    # tâm miệng trên texture, hệ số kích cỡ, dáng nghỉ
+PATCH = dict(bob=(512 - 215, 655, 512 + 215, 810), shadow=(512 - 200, 672, 512 + 200, 840), grumpy=(512 - 160, 672, 512 + 160, 815))
+
+
+def mouth_cell(n, v):
+    if n == "beep": return beep_mouth(v)
+    im, d = _new(); sk = SKIN[n]; cx, cy, sc, rest = MOUTH_POS[n]; p = PATCH[n]
+    d.rectangle((p[0] * S, p[1] * S, p[2] * S, p[3] * S), fill=sk + (255,))
+    w = lambda a: a * sc
+    if v == 0: _line(d, [(cx - w(52), cy), (cx + w(52), cy)], 13)
+    elif v == 1: _open_mouth(d, cx, cy - w(18), w(170), w(105))
+    elif v == 2: d.rounded_rectangle(((cx - w(105)) * S, (cy - w(30)) * S, (cx + w(105)) * S, (cy + w(30)) * S), radius=w(24) * S, fill=K); d.rectangle(((cx - w(88)) * S, (cy - w(28)) * S, (cx + w(88)) * S, (cy - w(8)) * S), fill=(255, 255, 255, 255))
+    elif v == 3: _ell(d, (cx, cy + w(8)), w(42), w(52), fill=K); _ell(d, (cx, cy + w(26)), w(22), w(20), fill=(200, 40, 50, 255))
+    elif v == 4: _ell(d, (cx, cy + w(4)), w(30), w(30), fill=K)
+    elif v == 5: d.rounded_rectangle(((cx - w(75)) * S, (cy - w(26)) * S, (cx + w(75)) * S, (cy + w(8)) * S), radius=w(10) * S, fill=(255, 255, 255, 255), outline=K, width=int(9 * S)); _line(d, [(cx - w(70), cy + w(10)), (cx + w(70), cy + w(10))], 11)
+    elif v == 6: _open_mouth(d, cx, cy - w(14), w(130), w(70), tongue=False); _ell(d, (cx, cy + w(2)), w(36), w(20), fill=(200, 40, 50, 255))
+    else:
+        if rest == "smile": _line(d, _arc_pts(cx, cy - w(18), w(60), w(34), 20, 160), 15)
+        elif rest == "frown": _line(d, _arc_pts(cx, cy + w(30), w(46), w(26), 200, 340), 17)
+        else: _line(d, [(cx - w(62), cy + 2), (cx, cy - 2), (cx + w(62), cy + 4)], 11)
+    return _fin(im)
+
+
+def beep_mouth(v):
+    W, H = 1024, 752; im, d = _new(W, H); glow = (225, 242, 252, 255); cx, cy = 512, 665
+    d.rectangle((150 * S, 612 * S, 874 * S, 740 * S), fill=(46, 52, 60, 255))
+    if v == 0: d.rounded_rectangle(((cx - 85) * S, (cy - 7) * S, (cx + 85) * S, (cy + 7) * S), radius=7 * S, fill=glow)
+    elif v == 1: d.rounded_rectangle(((cx - 115) * S, (cy - 42) * S, (cx + 115) * S, (cy + 42) * S), radius=32 * S, fill=glow)
+    elif v == 2: d.rounded_rectangle(((cx - 150) * S, (cy - 24) * S, (cx + 150) * S, (cy + 24) * S), radius=22 * S, fill=glow)
+    elif v == 3: _ell(d, (cx, cy), 48, 52, fill=glow); _ell(d, (cx, cy), 26, 30, fill=(46, 52, 60, 255))
+    elif v == 4: _ell(d, (cx, cy), 30, 30, fill=glow)
+    elif v == 5: d.rounded_rectangle(((cx - 105) * S, (cy - 24) * S, (cx + 105) * S, (cy - 4) * S), radius=10 * S, fill=glow); d.rounded_rectangle(((cx - 70) * S, (cy + 8) * S, (cx + 70) * S, (cy + 20) * S), radius=6 * S, fill=glow)
+    elif v == 6: d.rounded_rectangle(((cx - 100) * S, (cy - 20) * S, (cx + 100) * S, (cy + 20) * S), radius=18 * S, fill=glow); _ell(d, (cx, cy + 4), 30, 12, fill=(46, 52, 60, 255))
+    else: _line(d, _arc_pts(cx, cy - 22, 70, 36, 25, 155), 14, glow)
+    return _fin(im, W, H)
+
+
+def make_mouth_atlas():
+    OUT.mkdir(parents=True, exist_ok=True)
+    for n in ("bob", "shadow", "grumpy", "beep"):
+        cells = [mouth_cell(n, v) for v in range(8)]; w, h = cells[0].size; cw, ch = 768, int(768 * h / w)
+        at = Image.new("RGBA", (cw * 4, ch * 2), (0, 0, 0, 0))
+        for i, c in enumerate(cells): at.paste(c.resize((cw, ch), Image.LANCZOS), ((i % 4) * cw, (i // 4) * ch))
+        at.save(OUT / f"{n}-mouth-atlas.png")
+        sh = Image.new("RGB", (cw * 4 // 3, ch * 2 // 3), (250, 250, 250)); bg = Image.new("RGB", at.size, (250, 250, 250)); bg.paste(at, (0, 0), at); bg.resize((cw * 4 // 3, ch * 2 // 3)).save(OUT / f"_{n}-mouths.jpg", quality=88)
+
+
+
 def make_all():
     OUT.mkdir(parents=True, exist_ok=True)
     global NEUTRAL
@@ -247,4 +298,4 @@ def make_all():
         sh.save(OUT / f"_{n}-faces.jpg", quality=88)
 
 
-if __name__ == "__main__": make_all(); make_atlas(); print("ok", OUT)
+if __name__ == "__main__": make_all(); make_atlas(); make_mouth_atlas(); print("ok", OUT)

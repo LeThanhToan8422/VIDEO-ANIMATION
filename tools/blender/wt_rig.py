@@ -123,12 +123,14 @@ def rig(n, c, ik=True):
     # ---- núm đổi mặt: Empty điều khiển "<nv>_face" (con của root) có thuộc tính "face" = 0..14 theo W.EMO_LIST.
     #      Đặt keyframe cho ctrl["face"] để đổi biểu cảm. (Driver đọc trực tiếp từ armature KHÔNG chạy khi đầu là con của xương → dùng Empty riêng.)
     ctrl = bpy.data.objects.new(n + "_face", None); ctrl.empty_display_type = "SPHERE"; ctrl.empty_display_size = .05 * D; bpy.context.collection.objects.link(ctrl); ctrl.parent = root; ctrl.location = (0, 0, top_z + .35 * D)
+    ctrl["mouth"] = 7.0; ctrl["talk"] = 0.0; ctrl["mouth_names"] = "0=MBP 1=AI 2=E 3=O 4=U 5=FV 6=L 7=REST"
     ctrl["face"] = 0.0; ctrl["face_names"] = ", ".join(f"{i}={e}" for i, e in enumerate(W.EMO_LIST))
     ctrl.id_properties_ui("face").update(min=0.0, max=float(len(W.EMO_LIST) - 1), description="Biểu cảm: " + ctrl["face_names"])
     arm["face_control"] = ctrl.name
     for o in kids:   # đối tượng có chất liệu atlas (đầu, màn hình Beep): thuộc tính "face" của nó được driver từ ctrl
         if o.type == "MESH" and any(m and m.node_tree and "face_idx" in m.node_tree.nodes for m in o.data.materials):
-            o["face"] = 0.0; dr = o.driver_add('["face"]').driver; dr.type = "SCRIPTED"; v = dr.variables.new(); v.name = "f"; v.targets[0].id = ctrl; v.targets[0].data_path = '["face"]'; dr.expression = "f"
+            for prop in ("face", "mouth", "talk"):     # đổi mặt + khẩu hình (viseme 0..7) + cờ đang nói (0/1)
+                o[prop] = 0.0; dr = o.driver_add(f'["{prop}"]').driver; dr.type = "SCRIPTED"; v = dr.variables.new(); v.name = "f"; v.targets[0].id = ctrl; v.targets[0].data_path = f'["{prop}"]'; dr.expression = "f"
     if ik:
         bpy.context.view_layer.objects.active = arm; bpy.ops.object.mode_set(mode="POSE")
         for S in ("L", "R"):

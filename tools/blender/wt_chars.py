@@ -42,7 +42,7 @@ def atlas_uv(nt, u_out, v_out, idx_out, cols=4, rows=4):
 
 
 
-def clay(name, col, rough=.52, tex=None, uvscale=1.0, bump=.035, coat=.14, sss=.10, spec=.42, ribs=0, spiral=None, ring=None, nscale=160, atlas=False, ring_off=None):
+def clay(name, col, rough=.52, tex=None, uvscale=1.0, bump=.035, coat=.14, sss=.10, spec=.42, ribs=0, spiral=None, ring=None, nscale=160, atlas=False, ring_off=None, mouth_tex=None):
     """Đất sét: Principled mềm (tán xạ dưới bề mặt nhẹ, bóng sơn mỏng) + gồ vân tay rất nhẹ. tex = ảnh RGBA dán mặt trước (-Y)."""
     m = bpy.data.materials.new(name); m.use_nodes = True; nt = m.node_tree; N = nt.nodes; b = N["Principled BSDF"]
     b.inputs["Base Color"].default_value = (*col, 1); b.inputs["Roughness"].default_value = rough
@@ -95,7 +95,16 @@ def clay(name, col, rough=.52, tex=None, uvscale=1.0, bump=.035, coat=.14, sss=.
         fr = N.new("ShaderNodeMath"); fr.operation = "LESS_THAN"; nt.links.new(sep.outputs["Y"], fr.inputs[0]); fr.inputs[1].default_value = 0.0
         fa = N.new("ShaderNodeMath"); fa.operation = "MULTIPLY"; nt.links.new(img.outputs["Alpha"], fa.inputs[0]); nt.links.new(fr.outputs[0], fa.inputs[1])
         mf = N.new("ShaderNodeMix"); mf.data_type = "RGBA"; mf.inputs["A"].default_value = (*col, 1); (nt.links.new(ring_out, mf.inputs["A"]) if ring_out else None); nt.links.new(fa.outputs[0], mf.inputs["Factor"]); nt.links.new(img.outputs["Color"], mf.inputs["B"])
-        nt.links.new(mf.outputs["Result"], b.inputs["Base Color"])
+        last = mf.outputs["Result"]
+        if mouth_tex:   # lớp khẩu hình: ô theo thuộc tính ["mouth"] (0..7), chỉ hiện khi ["talk"] = 1
+            mi = N.new("ShaderNodeAttribute"); mi.attribute_type = "OBJECT"; mi.attribute_name = '["mouth"]'; mi.name = "mouth_idx"
+            tk = N.new("ShaderNodeAttribute"); tk.attribute_type = "OBJECT"; tk.attribute_name = '["talk"]'; tk.name = "talk_flag"
+            uo2, vo2 = atlas_uv(nt, mx.outputs[0], mz.outputs[0], mi.outputs["Fac"], 4, 2); cb2 = N.new("ShaderNodeCombineXYZ"); nt.links.new(uo2, cb2.inputs["X"]); nt.links.new(vo2, cb2.inputs["Y"])
+            im2 = N.new("ShaderNodeTexImage"); im2.image = bpy.data.images.load(mouth_tex); im2.extension = "CLIP"; nt.links.new(cb2.outputs["Vector"], im2.inputs["Vector"])
+            f1 = N.new("ShaderNodeMath"); f1.operation = "MULTIPLY"; nt.links.new(im2.outputs["Alpha"], f1.inputs[0]); nt.links.new(fr.outputs[0], f1.inputs[1])
+            f2 = N.new("ShaderNodeMath"); f2.operation = "MULTIPLY"; nt.links.new(f1.outputs[0], f2.inputs[0]); nt.links.new(tk.outputs["Fac"], f2.inputs[1])
+            mm2 = N.new("ShaderNodeMix"); mm2.data_type = "RGBA"; nt.links.new(last, mm2.inputs["A"]); nt.links.new(im2.outputs["Color"], mm2.inputs["B"]); nt.links.new(f2.outputs[0], mm2.inputs["Factor"]); last = mm2.outputs["Result"]
+        nt.links.new(last, b.inputs["Base Color"])
     return m
 
 
@@ -190,7 +199,7 @@ class Rig:
 
 
 def head_sphere(r, name, tex, parts, loc, ring=None, ring_off=None):
-    h = sbl.sphere(name + "_head", r, tuple(loc)); h.data.materials.append(clay(name + "_skin", (.91, .87, .91), rough=.55, tex=(str(TEX / f"{name}-atlas.png") if ATLAS else tex), uvscale=.390625 / r, bump=.004, sss=.18, ring=ring, atlas=ATLAS, ring_off=ring_off)); sbl.outline(h, D * .012); parts.append(h); return h
+    h = sbl.sphere(name + "_head", r, tuple(loc)); h.data.materials.append(clay(name + "_skin", (.91, .87, .91), rough=.55, tex=(str(TEX / f"{name}-atlas.png") if ATLAS else tex), uvscale=.390625 / r, bump=.004, sss=.18, ring=ring, atlas=ATLAS, ring_off=ring_off, mouth_tex=(str(TEX / f"{name}-mouth-atlas.png") if ATLAS else None))); sbl.outline(h, D * .012); parts.append(h); return h
 
 
 # ------------------------------------------------------------------ BOB (số đo từ bảng mẫu, đơn vị D = đường kính đầu: thân hình thang đáy .44 đỉnh .30 cao .59; chân .98; tay dày .07; chân dày .05; tổng ≈ 2.58 D)
@@ -348,7 +357,18 @@ def screen_mat(path, atlas=False):
         iv = N.new("ShaderNodeAttribute"); iv.attribute_type = "OBJECT"; iv.attribute_name = '["face"]'; iv.name = "face_idx"; tc = N.new("ShaderNodeTexCoord"); sp = N.new("ShaderNodeSeparateXYZ"); cb = N.new("ShaderNodeCombineXYZ")
         nt.links.new(tc.outputs["UV"], sp.inputs["Vector"]); uo, vo = atlas_uv(nt, sp.outputs["X"], sp.outputs["Y"], iv.outputs["Fac"]); nt.links.new(uo, cb.inputs["X"]); nt.links.new(vo, cb.inputs["Y"]); nt.links.new(cb.outputs["Vector"], img.inputs["Vector"])
     base = N.new("ShaderNodeEmission"); base.inputs["Color"].default_value = (.025, .03, .04, 1); gl = N.new("ShaderNodeEmission"); mix = N.new("ShaderNodeMixShader")
-    nt.links.new(img.outputs["Color"], gl.inputs["Color"]); gl.inputs["Strength"].default_value = 2.2; nt.links.new(img.outputs["Alpha"], mix.inputs["Fac"]); nt.links.new(base.outputs["Emission"], mix.inputs[1]); nt.links.new(gl.outputs["Emission"], mix.inputs[2]); nt.links.new(mix.outputs["Shader"], out.inputs["Surface"]); return m
+    nt.links.new(img.outputs["Color"], gl.inputs["Color"]); gl.inputs["Strength"].default_value = 2.2; nt.links.new(img.outputs["Alpha"], mix.inputs["Fac"]); nt.links.new(base.outputs["Emission"], mix.inputs[1]); nt.links.new(gl.outputs["Emission"], mix.inputs[2])
+    last = mix.outputs["Shader"]
+    mp = TEX / "beep-mouth-atlas.png"
+    if atlas and mp.exists():    # lớp khẩu hình trên màn hình: dải sáng; ô theo ["mouth"], hiện khi ["talk"] = 1
+        mi = N.new("ShaderNodeAttribute"); mi.attribute_type = "OBJECT"; mi.attribute_name = '["mouth"]'; mi.name = "mouth_idx"; tk = N.new("ShaderNodeAttribute"); tk.attribute_type = "OBJECT"; tk.attribute_name = '["talk"]'; tk.name = "talk_flag"
+        uo2, vo2 = atlas_uv(nt, sp.outputs["X"], sp.outputs["Y"], mi.outputs["Fac"], 4, 2); cb2 = N.new("ShaderNodeCombineXYZ"); nt.links.new(uo2, cb2.inputs["X"]); nt.links.new(vo2, cb2.inputs["Y"])
+        im2 = N.new("ShaderNodeTexImage"); im2.image = bpy.data.images.load(str(mp)); im2.extension = "CLIP"; nt.links.new(cb2.outputs["Vector"], im2.inputs["Vector"])
+        bw = N.new("ShaderNodeRGBToBW"); nt.links.new(im2.outputs["Color"], bw.inputs["Color"]); st = N.new("ShaderNodeMath"); st.operation = "MULTIPLY_ADD"; st.inputs[1].default_value = 1.8; st.inputs[2].default_value = 1.0; nt.links.new(bw.outputs["Val"], st.inputs[0])
+        em2 = N.new("ShaderNodeEmission"); nt.links.new(im2.outputs["Color"], em2.inputs["Color"]); nt.links.new(st.outputs[0], em2.inputs["Strength"])
+        f2 = N.new("ShaderNodeMath"); f2.operation = "MULTIPLY"; nt.links.new(im2.outputs["Alpha"], f2.inputs[0]); nt.links.new(tk.outputs["Fac"], f2.inputs[1])
+        mix2 = N.new("ShaderNodeMixShader"); nt.links.new(f2.outputs[0], mix2.inputs["Fac"]); nt.links.new(last, mix2.inputs[1]); nt.links.new(em2.outputs["Emission"], mix2.inputs[2]); last = mix2.outputs["Shader"]
+    nt.links.new(last, out.inputs["Surface"]); return m
 
 
 BUILD = dict(bob=bob, shadow=shadow, grumpy=grumpy, beep=beep)
@@ -507,7 +527,7 @@ def grumpy(loc=(0, 0, 0), yaw=0, emo="normal"):
         if o.name == "grumpy_head":
             for m in list(o.modifiers):
                 if m.type == "SOLIDIFY": m.thickness = D * .022
-            o.data.materials[0] = (clay("grumpy_skin", (.84, .80, .86), rough=.6, tex=(str(TEX / "grumpy-atlas.png") if ATLAS else T("grumpy", emo)), uvscale=.390625 / R, bump=0, sss=.05, atlas=ATLAS))
+            o.data.materials[0] = (clay("grumpy_skin", (.84, .80, .86), rough=.6, tex=(str(TEX / "grumpy-atlas.png") if ATLAS else T("grumpy", emo)), uvscale=.390625 / R, bump=0, sss=.05, atlas=ATLAS, mouth_tex=(str(TEX / "grumpy-mouth-atlas.png") if ATLAS else None)))
     for o in P:
         if o.name == "grumpy_head":
             for m in list(o.modifiers):

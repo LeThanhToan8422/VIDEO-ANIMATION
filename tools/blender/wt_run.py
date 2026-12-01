@@ -31,16 +31,16 @@ def run_pose(k, hip_drop=0.0):
     return rot, loc
 
 
-def key_cycle(arm):
-    PO.reset_pose(arm); bpy.context.scene.frame_start = 1; bpy.context.scene.frame_end = N_FRAMES; bpy.context.scene.render.fps = 12
+def key_cycle(arm, step=1, end=None):
+    PO.reset_pose(arm); bpy.context.scene.frame_start = 1; bpy.context.scene.frame_end = end or N_FRAMES; bpy.context.scene.render.fps = 12
     bpy.context.view_layer.objects.active = arm; bpy.ops.object.mode_set(mode="POSE")
     for pb in arm.pose.bones: pb.rotation_mode = "XYZ"
     for k in range(N_FRAMES + 1):         # khung 9 = khung 1 để vòng lặp khép kín
         rot, loc = run_pose(k % N_FRAMES)
         for pb in arm.pose.bones:
             pb.rotation_euler = tuple(math.radians(a) for a in rot.get(pb.name, (0, 0, 0))); pb.location = loc.get(pb.name, (0, 0, 0))
-            pb.keyframe_insert("rotation_euler", frame=k + 1)
-            if pb.name in loc: pb.keyframe_insert("location", frame=k + 1)
+            pb.keyframe_insert("rotation_euler", frame=k * step + 1)
+            if pb.name in loc: pb.keyframe_insert("location", frame=k * step + 1)
     bpy.ops.object.mode_set(mode="OBJECT")
     # nội suy trơn + lặp (Cycles modifier)
     act = arm.animation_data.action
