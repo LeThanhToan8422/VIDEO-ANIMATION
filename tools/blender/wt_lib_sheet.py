@@ -18,7 +18,7 @@ if __name__ == "__main__":
             ctrl["face"] = float(W.EMO_LIST.index(L.EMOTIONS[cur]["face"]))
             for o in [o for o in bpy.data.objects if o.name.startswith(("tear", "Text", "txt"))]: o.hide_render = True
             for nm, objs in p.props.items():
-                for o in objs: o.hide_render = nm not in L.EMOTIONS[cur].get("props", ())
+                for o in objs: o.hide_render = nm not in p.props_visible(f)
             bpy.context.view_layer.update(); sbl.render(out / n / f"{tag}.png")
         for g, (fn, dur, note) in L.GESTURES.items():
             if only and g not in only: continue
@@ -27,7 +27,7 @@ if __name__ == "__main__":
         for e in L.EMOTIONS:
             if only and e not in only: continue
             p = L.Perf(n, arm, ctrl); p.base("idle", 1, 300); p.emotion(e, 50); shot(p, 70, f"e-{e}")
-        for b in ("idle", "walk", "run", "sneak", "stomp", "sit"):
+        for b in ("idle", "walk", "walk_proud", "run", "sneak", "stomp", "sit"):
             if only and b not in only: continue
             p = L.Perf(n, arm, ctrl, props=False); p.base(b, 1, 300, xfade=1); shot(p, 4 if b != "walk" else 6, f"b-{b}-0"); shot(p, 12, f"b-{b}-1")
         print("LIBSHEET", n, flush=True)

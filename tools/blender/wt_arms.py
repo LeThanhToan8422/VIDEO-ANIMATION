@@ -101,6 +101,10 @@ def targets(M):
     T["facepalm"] = {"R": (V(hx + .06 * D, hy - .50 * D, hz + .06 * D), None, 0, True)}
     T["think"] = {"R": (V(hx + .12 * D, hy - .44 * D, hz - .44 * D), None, 0, True), "L": (rel("L", .24, .46, -.62), None, 0, False)}
     T["scratch_head"] = {"R": (V(hx + .34 * D, hy - .02 * D, hz + .38 * D), V(hx + .24 * D, hy - .10 * D, hz + .41 * D), 7, True)}
+    T["adjust_cap"] = {"R": (V(hx + .31 * D, hy - .36 * D, hz + .36 * D), V(hx + .26 * D, hy - .30 * D, hz + .41 * D), 2, True)}
+    T["pat_chest"] = {"R": (rel("R", .22, .46, -.30), rel("R", .17, .52, -.26), 2, False)}
+    T["chest_out"] = both(lambda k: (rel(k, -.20, .20, -.70), None, 0, False))
+    T["thumbs_up_self"] = {"R": (rel("R", .02, .64, -.06), rel("R", .02, .64, .03), 2, False)}
     T["cry"] = both(lambda k: (V(hx + sgn[k] * .17 * D, hy - .48 * D, hz - .02 * D), None, 0, True))
     T["cross_arms"] = both(lambda k: (rel(k, .50, .42, -.34), None, 0, False))
     T["clap"] = both(lambda k: (rel(k, .24, .52, -.30), rel(k, -.08, .46, -.30), 4, False))

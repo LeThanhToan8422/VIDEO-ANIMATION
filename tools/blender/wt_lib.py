@@ -44,6 +44,16 @@ def base_walk(k, st):
     R.N_FRAMES = 24; return WK.walk_pose(int(k) % 24)
 
 
+def base_walk_proud(k, st):
+    """Đi tự tin của Bob: đầu ngẩng, ưỡn ngực, tay vung mạnh hơn, hai chân bước không đều một chút."""
+    R.N_FRAMES = 24; rot, loc = WK.walk_pose(int(k) % 24); rot = dict(rot)
+    for b in ("arm_up_L", "arm_up_R"): rot[b] = (rot[b][0] * 1.7, rot[b][1], rot[b][2] * 1.2)
+    for b in ("arm_low_L", "arm_low_R"): rot[b] = (rot[b][0] * 1.3 - 8, rot[b][1], rot[b][2])
+    rot["spine"] = (rot["spine"][0] - 9, rot["spine"][1], rot["spine"][2] * 1.2); rot["head"] = (rot["head"][0] - 6, rot["head"][1], rot["head"][2])
+    rot["leg_up_L"] = (rot["leg_up_L"][0] * 1.12, 0, 0); rot["leg_up_R"] = (rot["leg_up_R"][0] * .9, 0, 0)          # bước không đều
+    return rot, {"root": (0, loc["root"][1] * 1.4, 0)}
+
+
 def base_run(k, st):
     R.N_FRAMES = 16; return R.run_pose(int(k) % 16)
 
@@ -101,6 +111,30 @@ def g_hop(t): return {"spine": (-4, 0, 0), **_arms(R_out=40 * S(math.pi * t), L_
 def g_beep_scan(t): return {"head": (0, 38 * S(4 * math.pi * t), 0)}
 
 
+def g_adjust_cap(t): return {"head": (-4, 0, 3), "spine": (-3, 0, 0)}
+def g_pat_chest(t): return {"head": (-6, 0, 0), "spine": (-5 - 2 * S(4 * math.pi * t), 0, 0)}
+def g_chest_out(t): return {"spine": (-13, 0, 0), "head": (-9, 0, 0)}
+def g_thumbs_up_self(t): return {"head": (-5, 0, 0), "spine": (-6, 0, 0)}
+
+
+def g_trip_recover(t):
+    """Vấp bậc cửa: lấy đà (mũi chân vướng) → chúi người về trước, tay quơ → bật thẳng quá đà → lắc nhẹ → đứng thẳng giả vờ như không có gì."""
+    def seg(a, b): return smooth((t - a) / (b - a))
+    fwd = seg(.12, .38) - seg(.38, .62)                    # chúi tới rồi trở lại
+    back = seg(.52, .66) - seg(.66, .82)                   # bật quá đà về sau
+    wob = S(10 * math.pi * max(0, t - .7)) * (1 - seg(.7, 1.0)) * 3
+    spine = 38 * fwd - 12 * back + wob; head = 18 * fwd - 8 * back
+    flail = fwd * 1.0
+    return {"spine": (spine, 0, 0), "head": (head, 0, 0),
+            "arm_up_R": (-30 * flail + 20 * back, 0, -75 * flail), "arm_up_L": (-30 * flail + 20 * back, 0, 75 * flail),
+            "arm_low_R": (-30 * flail, 0, 0), "arm_low_L": (-30 * flail, 0, 0),
+            "leg_up_R": (-34 * seg(.05, .2) * (1 - seg(.3, .45)), 0, 0), "leg_low_R": (30 * seg(.05, .2) * (1 - seg(.3, .45)), 0, 0)}
+
+
+def loc_trip(t):
+    return {"root": (0, -.05 * (S(math.pi * max(0.0, min(1.0, (t - .12) / .5)))) + .03 * S(math.pi * max(0.0, min(1.0, (t - .55) / .2))), 0)}
+
+
 # nhịp bật cho cử chỉ cần chuyển động theo envelope riêng (hop: nhảy)
 def loc_hop(t): return {"root": (0, .17 * 4 * t * (1 - t), 0)}
 
@@ -111,9 +145,9 @@ GESTURES = {"nod": (g_nod, 20, "gật đầu"), "shake_head": (g_shake_head, 22,
             "point_side": (g_point_side, 30, "chỉ sang bên"), "wave": (g_wave, 36, "vẫy tay"), "think": (g_think, 48, "chống cằm suy nghĩ"), "facepalm": (g_facepalm, 36, "ôm mặt chán"),
             "cross_arms": (g_cross_arms, 60, "khoanh tay"), "scratch_head": (g_scratch_head, 42, "gãi đầu"), "salute": (g_salute, 36, "chào kiểu cảnh sát"), "clap": (g_clap, 36, "vỗ tay"),
             "startle": (g_startle, 14, "giật mình"), "laugh": (g_laugh, 48, "cười lăn"), "cry": (g_cry, 60, "khóc"), "angry": (g_angry, 42, "giận run"),
-            "hop": (g_hop, 14, "nhảy lên"), "beep_scan": (g_beep_scan, 48, "quét đầu (Beep)")}
-GESTURE_LOC = {"hop": loc_hop}
-BASES = {"idle": (base_idle, "đứng thở, dồn trọng tâm"), "talk": (base_talk, "đứng nói chuyện, tay ra hiệu"), "walk": (base_walk, "đi bộ"), "run": (base_run, "chạy"),
+            "hop": (g_hop, 14, "nhảy lên"), "adjust_cap": (g_adjust_cap, 40, "chỉnh mũ (Bob)"), "pat_chest": (g_pat_chest, 40, "vuốt ngực áo (Bob)"), "chest_out": (g_chest_out, 36, "ưỡn ngực ngẩng đầu"), "thumbs_up_self": (g_thumbs_up_self, 48, "giơ ngón cái với chính mình"), "trip_recover": (g_trip_recover, 48, "vấp, chúi người, đứng thẳng giả vờ như không có gì"), "beep_scan": (g_beep_scan, 48, "quét đầu (Beep)")}
+GESTURE_LOC = {"hop": loc_hop, "trip_recover": loc_trip}
+BASES = {"walk_proud": (base_walk_proud, "đi tự tin: ngẩng đầu, ưỡn ngực, tay vung mạnh (Bob)"), "idle": (base_idle, "đứng thở, dồn trọng tâm"), "talk": (base_talk, "đứng nói chuyện, tay ra hiệu"), "walk": (base_walk, "đi bộ"), "run": (base_run, "chạy"),
          "sneak": (base_sneak, "đi rón rén (Shadow)"), "stomp": (base_stomp, "đi giậm giận dữ (Grumpy)"), "sit": (base_sit, "ngồi")}
 MOTIONS = {**{k: dict(kind="base", note=v[1]) for k, v in BASES.items()}, **{k: dict(kind="gesture", frames=v[1], note=v[2]) for k, v in GESTURES.items()}}
 
@@ -163,7 +197,16 @@ def make_props(nv, arm, ctrl):
     keep("tear", T._obj("tear", bm, tuple(hc + Vector((.13 * D, -.205 * D, -.10 * D))), (0, 0, 0), mats["tear"], None, True))
     top = hc + Vector((0, -.02 * D, 1.0 * D))
     for body, name, m in (("?", "question", mats["qm"]), ("!", "exclaim", mats["mark"])): keep(name, T.text(None, body, .9 * D, tuple(top), m, rot=(90, 0, 0), ext=.08))
+    # ngón cái (gắn xương bàn tay phải; ngón hướng về TRƯỚC lúc nghỉ → khi cẳng tay gập ra trước 90° thì ngón chĩa LÊN)
+    bn = arm.data.bones["hand_R"]; Mt = bn.matrix_local @ Matrix.Translation((0, bn.length, 0)); p1 = bn.head_local
+    bm2 = T.bmesh.new(); T.bmesh.ops.create_cone(bm2, cap_ends=True, cap_tris=False, segments=12, radius1=.04 * D, radius2=.034 * D, depth=.16 * D)
+    for v in bm2.verts: v.co = Vector((v.co.x, v.co.z, v.co.y))                           # trục cone dọc Y
+    th = T._obj("thumb", bm2, tuple(p1 + Vector((0, -.10 * D, .03 * D))), (0, 0, 0), mk("p_thumb", (28, 28, 34), .1), None, True)
+    mw = th.matrix_basis.copy(); th.parent = arm; th.parent_type = "BONE"; th.parent_bone = "hand_R"; th.matrix_parent_inverse = Mt.inverted(); th.matrix_basis = mw; th.hide_render = True; th.hide_viewport = True; out["thumb"] = [th]
     return out
+
+
+GESTURE_PROPS = {"thumb": ("thumbs_up_self",)}          # đạo cụ chỉ hiện trong cử chỉ này
 
 
 # ============================================================================ BỘ DIỄN: xếp lớp, hoà chéo, khoá từng khung
@@ -196,7 +239,7 @@ class Perf:
         """(xoay, vị trí) tại khung f: nền (hoà chéo) + dáng biểu cảm + cử chỉ phủ + phong cách."""
         rot, loc, tot = {}, {}, 0.0
         for b, w in s._base_weights(f):
-            fn = BASES[b["name"]][0]; k = (f - b["f0"]) * s.st["tempo"] if b["name"] in ("walk", "run", "sneak", "stomp", "idle", "talk") else 0
+            fn = BASES[b["name"]][0]; k = (f - b["f0"]) * s.st["tempo"] if b["name"] in ("walk", "walk_proud", "run", "sneak", "stomp", "idle", "talk") else 0
             r, l = fn(k, s.st); tot += w
             for bn, v in r.items(): rot[bn] = tuple(a + w * x for a, x in zip(rot.get(bn, (0, 0, 0)), v))
             for bn, v in l.items(): loc[bn] = tuple(a + w * x for a, x in zip(loc.get(bn, (0, 0, 0)), v))
@@ -241,6 +284,15 @@ class Perf:
         if cur is s.emos[0] or cur[1] > f: return [(cur[0], 1.0)]
         w = smooth((f - cur[1]) / 8.0); return [(prev[0], 1 - w), (cur[0], w)] if w < 1 else [(cur[0], 1.0)]
 
+    def props_visible(s, f):
+        """Tên đạo cụ hiện tại khung f: theo biểu cảm đang có + theo cử chỉ đang chạy."""
+        cur = [n for n, f0 in s.emos if f0 <= f]; cur = cur[-1] if cur else "normal"; vis = set(EMOTIONS[cur].get("props", ()))
+        for g in s.gests:
+            if g["f0"] <= f <= g["f0"] + g["dur"]:
+                for nm, names in GESTURE_PROPS.items():
+                    if g["name"] in names: vis.add(nm)
+        return vis
+
     def bake(s, nf, start=1):
         PO.reset_pose(s.arm); bpy.context.view_layer.objects.active = s.arm; bpy.ops.object.mode_set(mode="POSE")
         for pb in s.arm.pose.bones: pb.rotation_mode = "XYZ"
@@ -276,8 +328,7 @@ class Perf:
         # đạo cụ theo biểu cảm
         for nm, objs in s.props.items():
             for f in range(start, nf + 1):
-                cur = [n for n, f0 in s.emos if f0 <= f]; cur = cur[-1] if cur else "normal"; show = nm in EMOTIONS[cur].get("props", ())
-                if nm == "tear": show = show or False
+                show = nm in s.props_visible(f)
                 for o in objs:
                     if f == start or o.get("_v") != show: o.hide_render = not show; o.hide_viewport = not show; o["_v"] = show; o.keyframe_insert("hide_render", frame=f); o.keyframe_insert("hide_viewport", frame=f)
             for o in objs:
