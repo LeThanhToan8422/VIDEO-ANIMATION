@@ -1,7 +1,7 @@
 # WEIRD TOWN — Thị trấn kỳ quái (file chính của kênh)
 
 Kênh hài hước. Một thị trấn nhỏ nơi mọi thứ đều hơi sai sai. 4 nhân vật chính xuất hiện xuyên suốt.
-Trạng thái: **v0.1 — thiết kế nhân vật lần 1 (chờ người dùng duyệt hoặc gửi mẫu).**
+Trạng thái (1/12/2026): **nhân vật đã dựng 3D theo mẫu của người dùng, có xương, biểu cảm, khẩu hình** — xem `HUONG-3D-BLENDER.md`. Phần "ngoại hình" ở các mục 1–4 dưới đây là thiết kế chữ ban đầu; ngoại hình chuẩn hiện hành là mẫu trong `episodes/weird-town/ref/` (ví dụ Bob đội nón bê-rê xanh, Shadow mặc hoodie đen và đeo mặt nạ, Grumpy tóc nâu xoáy và tạp dề đỏ, Beep đầu hộp vàng màn hình đen). Tính cách, giọng, quan hệ và gag vẫn đúng.
 
 ---
 

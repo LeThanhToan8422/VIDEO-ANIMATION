@@ -1,6 +1,6 @@
 # Toon Studio: làm video hoạt hình từ kịch bản văn bản
 
-> **Trạng thái 30/11/2026:** dự án đã reset về core (xem `TIEN-DO.md`). Đã dọn 1/12/2026: `episodes/` chỉ còn `sub/ref` (ảnh tham chiếu) và `sub3d`; hướng hiện tại là 3D Blender (`HUONG-3D-BLENDER.md`). Bộ máy web `src/` bên dưới là code cũ không dùng cho hướng này. Quy trình làm tập: `QUY-TRINH-LAM-TAP.md`.
+> **Trạng thái 1/12/2026:** dự án hiện làm **WEIRD TOWN** (kênh hài, 4 nhân vật 3D Blender có xương): đọc `CLAUDE.md`, `WEIRD-TOWN.md`, `HUONG-3D-BLENDER.md`, `TIEN-DO.md`. Mọi dự án cũ (film-submarine, cao bồi…) đã xoá. Bộ máy web `src/` bên dưới là code cũ không dùng cho hướng này. Quy trình làm tập: `QUY-TRINH-LAM-TAP.md`.
 
 Bạn viết kịch bản dạng văn bản. Studio sẽ dựng cảnh 3D theo nét vẽ toon 2D (viền nâu đậm, đổ bóng 2 tông), tự tính thời gian, tự chọn góc máy, khớp miệng theo giọng đọc rồi xuất ra file MP4.
 

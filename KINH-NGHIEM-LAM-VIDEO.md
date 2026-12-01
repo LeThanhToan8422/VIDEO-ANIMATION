@@ -1,8 +1,8 @@
 # SỔ KINH NGHIỆM LÀM VIDEO (cập nhật sau MỖI phần hoàn thiện)
 
 Mục đích: mỗi lần làm xong một phần, ghi lại điều đã học để video sau không lặp lại lỗi cũ. **Quy tắc: xong phần nào, ghi phần đó vào đây ngay (mục ngày, lỗi → nguyên nhân → cách làm đúng).**
-Dự án đang làm: dựng lại `tham-khao/film-submarine/video.mp4` bằng 3D Blender (xem `HUONG-3D-BLENDER.md`). Mã nguồn: `tools/blender/sub3d*.py`.
-**Dọn 1/12/2026:** mọi công cụ/dự án 2D đã xoá (chỉ còn `tools/rig2/face.py`); các mục cũ trong sổ nhắc `sub-dung.py`, `stage.py`, `viseme.py`… là lịch sử, không còn file.
+Dự án đang làm: **WEIRD TOWN** — 4 nhân vật 3D Blender có xương (xem `HUONG-3D-BLENDER.md`; mã `tools/blender/wt_*.py`). Các mục từ A đến đầu mục E ngày 30/11–1/12 (buổi sáng) viết cho dự án film-submarine 3D ("sub3d") ĐÃ XOÁ: bài học chung (cách đo, ánh sáng, toon, lỗi Blender trên Windows) vẫn đúng; tên file `sub3d*.py`, `bodies.py`, `faces.py`, `so_canh.py`, `tham-khao/…` là lịch sử, không còn.
+**Dọn 1/12/2026:** mọi công cụ/dự án 2D đã xoá (chỉ còn `tools/rig2/face.py`), rồi tới sub3d + ảnh tham chiếu film-submarine; các mục cũ trong sổ nhắc những file đó là lịch sử.
 
 ---
 
@@ -144,18 +144,22 @@ Dự án đang làm: dựng lại `tham-khao/film-submarine/video.mp4` bằng 3D
 
 - **1/12/2026 — WEIRD TOWN: khẩu hình (lip-sync)**: (1) Miệng là LỚP riêng trong chất liệu đầu (atlas 4x2 ô = 8 viseme MBP/AI/E/O/U/FV/L/REST, mỗi ô gồm miếng da che miệng của biểu cảm nền + hình miệng), hiện khi `<nv>_face["talk"]=1`, ô chọn bằng `["mouth"]`; miếng da phải đúng màu da (sRGB của màu đầu). Beep: miệng là dải sáng trên màn hình (độ sáng phát = 1 + 1.8·độ chói). (2) `tools/wt-lipsync.py` (numpy/scipy, không cần văn bản): năng lượng + ZCR + formant F1/F2 bằng LPC -> viseme từng khung; năng lượng tụt giữa lời -> MBP; ma sát -> FV; làm mượt giữ ≥2 khung. (3) `wt_lipsync.py`: keyframe `mouth`/`talk` CONSTANT mỗi khung + idle chạy song song (`key_cycle(step=2)`), Blender tự ghép tiếng vào mp4 (sequencer `new_sound` + FFMPEG, không cần ffmpeg ngoài). (4) Không có ffmpeg trên PATH: dùng `.venv-tts/.../imageio_ffmpeg` để xem thông tin video; cv2 đọc khung để kiểm.
 
-## F. VIỆC CÒN TỒN (cập nhật 1/12/2026, sau đợt bụng/chân/màu; xoá mục khi xong)
-**Phông**
-- Quầng đèn boong sương còn cứng; cabin cảnh tàu đâm (8.2–9.3 s) chưa kiểm.
-- Bình đồng/đồng hồ hành lang cảnh gần còn mờ; mặt thuyền trưởng cảnh cuối ngả xanh (gốc xám tối); phòng tối cuối phim còn sáng hơn gốc.
-- Mưa còn đều; vệt sáng/dây cáp dưới nước còn đều đặn; nền teal (đáy biển) chưa sâu bằng gốc.
-**Nhân vật**
-- Đầu: tóc `mar3` chưa có lọn dài nhọn như gốc; chưa có mũi; kiểu mắt `rb` (chấm/vòng theo cảm xúc) chưa kiểm trong phim; chưa kiểm tóc ở góc quay lưng/nghiêng hẳn.
-- Biểu cảm TỪNG CẢNH chưa gán lại theo gốc từng giây (mới sửa bộ mặt chung).
-- Thân: hệ số bụng (`BELLY` 1.08/.96) và đáy dẹt (`FLAT` .55) chọn bằng mắt, chưa đo từng nhân vật; hoạ tiết chỉ dán mặt trước (méo khi quay ngang); bóng thân chưa mịn hoàn toàn.
-- Chân: dài 1.7 D chưa đo lại; khoảng cách hai chân khi bước đi chưa kiểm.
-- Phụ kiện: bóng đổ của vành mũ lên trán; tấm vuông mũ thợ lặn nhỏ hơn gốc; huy hiệu ở cỡ khung phim chỉ còn là chấm; đầu cờ-lê chưa có hàm ống thật.
-- Tư thế cầm đạo cụ: gốc cầm thấp bên hông, 3D giơ cao theo nhịp gõ (chưa xem chuyển động nên chưa đổi).
-- Màu: gi-lê thợ lặn nâu và áo nhân viên văn phòng còn cao hơn gốc ~.1 (đã hạ nhưng chưa đo lại); mảnh trắng cổ áo `off` dưới ánh ấm.
+## F. VIỆC CÒN TỒN (cập nhật 1/12/2026 — WEIRD TOWN; xoá mục khi xong)
+**Nhân vật (so với mẫu, đo bằng mắt)**
+- Tóc xoáy Grumpy: giống nón hơn cuộn đất sét; chưa có nếp xoắn lớn, chân tóc còn ranh giới với đầu.
+- Đầu Bob còn trắng phẳng (mẫu ngả lilac hồng); nón Bob chưa mềm như bê-rê của mẫu; vai áo còn khối.
+- Hoodie Shadow chưa có nếp vải mềm và mũ trùm phồng như mẫu; mặt nạ đã liền nhưng mỏng hơn mẫu ở góc bên.
+- Beep: đầu/tai chưa tròn mềm như mẫu; màn hình nhô nhẹ ở góc bên.
+- Mặt chỉ dán nửa trước đầu: nhìn ngang/sau không có mặt (mắt, miệng).
+- Biểu cảm còn thiếu chi tiết: Grumpy "Thinking" chưa có tay chống cằm; Bob "Sad" chưa có nước mắt; Beep "Confused" chưa có dấu hỏi.
+- Chất liệu: bóng/mềm còn kém mẫu; hạt nhiễu ở vùng tối trong Cycles.
+**Rig / hoạt ảnh**
+- Tư thế hero (chống hông, khoanh tay) chưa có xương.
+- IK chưa dùng: chân trượt khi chạy/đi tại chỗ; chưa có chu kỳ chạy/đi tịnh tiến theo nền.
+- Chưa xem chuyển động thật, chỉ ảnh tĩnh; chưa nghe video bằng tai.
+**Giọng / khẩu hình**
+- Khẩu hình theo chữ căn âm tiết bằng năng lượng nên có thể lệch vài khung; âm "l" và "ô" ít xuất hiện; độ há miệng chưa theo âm lượng; biểu cảm chưa đổi theo cảm xúc lời nói.
+- Bob đọc "Ơ khoan" thay "À khoan"; chưa có ASR độc lập ngoài Gemini để kiểm lời.
 **Chung**
-- Bản v2 đã xuất (`output/rig2/sub3d/film-submarine-3d-v2.mp4`); CHƯA xem được chuyển động thật, mới xem khung tĩnh. Mốc cắt cảnh lệch tới ≈ .5 s ở vài chỗ (ví dụ 15.0 s).
+- Chưa có phông thị trấn, kịch bản, cảnh phim hoàn chỉnh.
+- Cần tránh: gán `obj.scale` ghi đè kích thước hộp; `materials.clear()` làm mất viền đen; driver đọc thẳng từ armature không chạy (dùng Empty `<nv>_face`).

@@ -1,69 +1,36 @@
-# HƯỚNG CHÍNH THỨC: 3D THẬT BẰNG BLENDER (chốt 30/11/2026) — ĐỌC FILE NÀY ĐẦU TIÊN KHI MỞ PHIÊN MỚI
+# 3D BLENDER cho WEIRD TOWN — ĐỌC FILE NÀY ĐẦU TIÊN KHI MỞ PHIÊN MỚI (cập nhật 1/12/2026)
 
-**Quyết định của người dùng:** hướng 2D (ảnh FLUX + bản đồ độ sâu) là SAI; chuyển hẳn sang 3D thật. Lý do: video mẫu của người dùng (film-kite, film-submarine) là cảnh 3D thật + nhân vật rất đơn giản (đầu cầu, thân viên thuốc, tay chân dây); 3D cho miễn phí máy quay tự do, nhòe nét, ánh sáng/bóng đổ, che khuất đúng, nhân vật xoay mọi góc, đi vào nhà/ngồi bàn/cưỡi ngựa. (Người dùng cũng hỏi về creatorize.io — app dựng video "3D Cartoon Shorts"; không dùng nó, chỉ là gợi ý hướng.)
-**Mục tiêu hiện tại:** dựng lại `tham-khao/film-submarine/video.mp4` (37,8 s, 9:16) bằng 3D, đạt giống bản gốc nhất có thể. Người dùng nói: khi bản này "hoàn hảo" thì mới tính tiếp (làm lại video cao bồi bằng 3D, rồi làm series).
+Dự án: kênh hài "Thị trấn kỳ quái" với 4 nhân vật 3D đất sét có xương: **BOB, SHADOW, MR. GRUMPY, BEEP**. Hồ sơ nhân vật (tính cách, giọng, quan hệ, gag): `WEIRD-TOWN.md`. Quy trình bám mẫu: `HUONG-LAM-NHAN-VAT.md`. Bài học kỹ thuật chi tiết: `KINH-NGHIEM-LAM-VIDEO.md`.
+(Dự án film-submarine "sub3d" và mọi thứ cũ đã xoá 1/12/2026.)
 
 ## 1. Môi trường
-- Blender 4.2.3 portable: `.tools/blender-4.2.3-windows-x64/blender.exe` (thư mục `.tools/` nằm trong `.gitignore`; nếu mất thì tải `https://download.blender.org/release/Blender4.2/blender-4.2.3-windows-x64.zip` và giải nén vào `.tools/`).
-- Chạy ngầm: `.tools/blender-4.2.3-windows-x64/blender.exe -b -P tools/blender/<script>.py -- <ra.png> <w> <h>` (Git Bash; dùng đường dẫn tuyệt đối `D:/Projects/VIDEOS-2D-ANIMATION/...` cho tham số ra).
-- GPU: RTX 3050 Laptop 4 GB; render EEVEE Next chạy được ở chế độ nền. Khung đầu ~44 s (chủ yếu biên dịch shader) — CHƯA đo tốc độ khi dựng hàng loạt: phải dựng cả chuỗi khung trong MỘT phiên Blender (vòng lặp `scene.frame_set` + `render`) để không trả giá biên dịch mỗi khung.
-- Python hệ thống (cho PIL/face.py): `.venv-tts/Scripts/python`. ffmpeg: `.venv-tts/Lib/site-packages/imageio_ffmpeg/binaries/ffmpeg-win-x86_64-v9.0.2.exe`.
+- Blender 4.2.3 portable: `.tools/blender-4.2.3-windows-x64/blender.exe` (`.tools/` trong `.gitignore`; mất thì tải `https://download.blender.org/release/Blender4.2/blender-4.2.3-windows-x64.zip` giải nén vào `.tools/`).
+- Chạy ngầm (Git Bash), đường dẫn ra TUYỆT ĐỐI (tương đối sẽ lưu vào `C:\output`): `.tools/blender-4.2.3-windows-x64/blender.exe -b -P tools/blender/<script>.py -- D:/Projects/VIDEOS-2D-ANIMATION/output/wt [tham số]`. **Blender không có PIL**: ghép ảnh làm bằng Python thường (`wt_compare.py`, `wt_turn_cmp.py`, `wt_pose_sheet.py`, `wt_run_sheet.py`).
+- Python hệ thống có numpy/scipy/cv2/PIL (phân tích giọng, ghép bảng). ffmpeg không có trên PATH: dùng `.venv-tts/Lib/site-packages/imageio_ffmpeg/binaries/ffmpeg-win-x86_64-v9.0.2.exe`; Blender tự ghép tiếng vào mp4 (sequencer `new_sound` + FFMPEG).
+- Render: EEVEE (nhanh, phẳng) mặc định; **`WT_CYC=1` = Cycles CPU** (bóng mềm, ánh sáng bật nảy, ~17 s/ảnh 640×900 ở 64 mẫu); `WT_SAMPLES`, `WT_LGAIN` (mặc định .5), `WT_WGAIN` (.35).
+- Thư mục `output/` bị `.gitignore`: sản phẩm render chỉ ở máy. `output/wt/` hiện giữ video, GIF, bảng tổng hợp, `*_rig.blend`, `giong/`.
 
-## 2. Code đã có
-- `tools/blender/sbl.py` — thư viện (chạy TRONG Blender): `reset`, `setup_render`, `world(fog…)`, `mat_pbr`, `mat_toon` (toon 3 bậc bằng Shader-to-RGB + ColorRamp; tham số `tex`+`uvscale` dán texture mặt phẳng lên mặt trước -Y của quả cầu), `outline` (viền = vỏ lộn Solidify lật pháp tuyến + vật liệu đen cull mặt sau), `sphere/pill/box/cyl`, `curve_line` (dây Bezier có độ dày), `class Character` (đầu cầu D≈0.30 m + thân viên thuốc dài 1,7 D + chân 2,9 D + tay 1,6 D; `.limbs(pose)`, `.add_cap()`, `.add_detail_front()`), `camera(..., focus, fstop)` (DOF thật), `light`, `render`.
-  Quy ước: máy quay nhìn +Y; nhân vật quay mặt về -Y; X phải, Z lên; mét.
-- `tools/blender/make_face_tex.py` — tạo texture mặt RGBA 1024² bằng `tools/rig2/face.py` (đầu = tròn tâm (512,512) r=400). Có sẵn `episodes/sub3d/tex/mat-capt-serious.png`.
-- `tools/blender/sub_pilot.py` — hành lang tàu ngầm + thuyền trưởng (bài thử). Kết quả: `output/rig2/sub3d/pilot3.png`; so với khung gốc: `output/rig2/sub3d/so-sanh-0.png`.
-- Tái dùng từ phần 2D cũ (còn lại): `tools/rig2/face.py` (mặt: mắt/mí/lông mày/miệng theo viseme/nước mắt/kính/quay mặt), `tham-khao/film-submarine/tu.json` (thời điểm từng từ), kế hoạch cảnh + vị trí đầu trong `tools/blender/sub3d_plan.py` (20 cảnh: giờ, nhân vật, cảm xúc, phông, vị trí đầu hx/hy/hd), giọng/âm thanh gốc `tham-khao/film-submarine/video.mp4`.
-- **Dọn 1/12/2026:** toàn bộ phần 2D đã XOÁ (`tools/rig2/*` trừ `face.py`, `episodes/*` trừ `sub/ref` + `sub3d`, `output/rig2/*` trừ `sub3d`, `tham-khao/film-kite`). `stage.py`, `viseme.py`, `sub-dung.py`, `sub-canh.py` không còn: phụ đề nay ở `sub3d_post.py` (`groups()`/`caption()`), kế hoạch cảnh ở `sub3d_plan.py`. Còn dùng: `tools/rig2/face.py`.
+## 2. Mã nguồn (`tools/blender/`)
+- `sbl.py` — thư viện chung (chạy TRONG Blender): reset/render/máy quay/đèn, `mat_black` (viền đen vỏ lộn, tương thích Cycles), `curve_line`… Quy ước: máy quay nhìn +Y, nhân vật quay mặt -Y; X phải, Z lên; mét; D = đường kính đầu = 0,4 m.
+- `wt_chars.py` — dựng nhân vật: `build(tên, loc, yaw, emo)`; bộ phận rời dưới Empty `<nv>_root`. `POSE = "hero"` (ảnh lớn của mẫu) hoặc `"turn"` (đứng chuẩn, tỉ lệ bảng góc nhìn, dùng cho rig); `ATLAS = True` (mặt đổi được bằng atlas). Tọa độ dựng theo ẢNH MẪU (`Ch`: `X=(x-ox)*sc`, `Z=(sàn-y)*sc`, `REMAP` co giãn chân/thân khi `turn`). Vật liệu `clay()` (Principled mềm, bump, `ring` (mặt nạ Shadow), `spiral`/`ribs`, atlas mặt + lớp miệng). Lệnh: `... -- <ra> [bob|shadow|grumpy|beep] [turn|expr|big|front]` (mặc định ảnh `front` + `q34`; `turn` 7 góc; `expr` 6 biểu cảm; `big` ảnh lớn).
+- `wt_faces.py` (Python thường) — texture mặt PIL: 15 tên biểu cảm (`EMOS`) × bố cục lệch/cân giữa (`-n`), atlas 4×4 `<nv>-atlas.png`, atlas miệng 4×2 `<nv>-mouth-atlas.png` (8 viseme). Chạy: `python tools/blender/wt_faces.py` → `episodes/weird-town/tex/`.
+- `wt_rig.py` — gắn xương (20 xương: root, hips, spine, head; tay 3 đoạn, chân 3 đoạn; IK `ik_hand_*`, `ik_foot_*` với núm `ik_arms`/`ik_legs` trên armature). Tay chân gán trọng số mượt, phần còn lại gắn cứng vào xương. **Núm đổi mặt/miệng nằm ở Empty `<nv>_face`**: `face` 0..14 (`EMO_LIST`), `mouth` 0..7, `talk` 0/1 (driver từ Empty; driver đọc thẳng từ armature KHÔNG chạy).
+- `wt_pose.py` (chạy/ngồi/nhảy), `wt_run.py` (chu kỳ chạy 8 khung), `wt_walk.py` (đi bộ 8 khung), `wt_idle.py` (đứng nói chuyện 16 khung, có đổi mặt): keyframe thật, lặp. Ghép bảng + GIF: `python tools/blender/wt_run_sheet.py [run|walk|idle]`, `wt_pose_sheet.py`.
+- `wt_lipsync.py` — video nói chuyện có tiếng: `... -- <ra> <wav> <json> [nv...]` → `lipsync-<nv>.mp4`.
+- So sánh với mẫu: `wt_compare.py <nv>` (mẫu | mặt trước | 3/4), `wt_turn_cmp.py` (7 góc).
+- Ngoài Blender: `tools/wt-giong.py` (giọng thoại Gemini Fenrir + cao độ từng vai → `output/wt/giong/<vai>.wav`), `tools/wt-lipsync.py` (viseme theo âm thanh: năng lượng, ZCR, formant LPC), `tools/wt-lipsync-chu.py <wav> "<lời>"` (viseme theo CHỮ: căn âm tiết vào đường năng lượng, chữ Việt → viseme). Cả hai ra JSON `{fps, frames:[[talk, mouth]…]}`.
 
-## 3. Kết quả bài thử và việc cần sửa cho nhân vật 3D (so với khung gốc f_0.2)
-Đã khớp: hình dạng (đầu cầu + thân viên thuốc cao + chân dây dài), phối cảnh/ống/đèn/sương, nhòe nét thật, mặt dán lên đầu có khối.
-Còn thiếu (làm theo thứ tự):
-1. **Ánh sáng**: bản gốc TỐI, tương phản mạnh, đèn chiếu nghiêng làm đầu nửa sáng nửa tối rõ; của mình sáng nâu phẳng → giảm exposure, đèn nhỏ mạnh, tường tối, thêm đèn nghiêng + rim; tăng độ tương phản bậc toon.
-2. **Chi tiết áo**: cổ áo, cà vạt, túi, thắt lưng có khoá; màu kem ấm (đang xám). In phẳng lên thân (texture/decals hoặc khối mỏng).
-3. **Nón**: vành phẳng rộng + dải vàng (đang tròn như mũ nồi).
-4. **Nét viền** dày/đậm hơn; thêm **vật tiền cảnh** nhòe (cột/ống), bokeh bóng đèn.
-5. Thân đang xám nhạt do bậc toon + sương: chỉnh màu bậc sáng.
-**Cập nhật cuối phiên (pilot4, `output/rig2/sub3d/so-sanh-1.png`):** ĐÃ làm: nón vành phẳng + dải vàng, cổ áo chữ V, cà vạt, túi, viền dày hơn. CHƯA ĐẠT: (a) ảnh vẫn sáng nâu phẳng — giảm exposure không đủ, nguyên nhân có thể là bóng đèn phát sáng + sương thể tích + màu world; cần thử tắt/giảm sương (`fog`), đổi `view_transform`/exposure mạnh hơn (-1.5), giảm năng lượng đèn điểm, thêm tường tối/đèn nghiêng một phía; (b) thân vẫn xám-ô-liu thay vì kem ấm (bậc toon `shadow/mid` nhân .5/.78 và tỉ lệ chiếu sáng thấp) — tăng bậc sáng, đổi `steps`; (c) đầu chưa có nửa sáng-nửa tối rõ như gốc: đặt đèn nghiêng mạnh ở một bên.
+## 3. Trạng thái (1/12/2026)
+**Xong:** 4 nhân vật dựng theo số đo mẫu (ảnh lớn + bảng 7 góc), 6 biểu cảm/nhân vật khớp bảng, chất liệu đất sét + Cycles, xương + núm IK + núm đổi mặt, tư thế chạy/ngồi/nhảy, chu kỳ chạy/đi/idle, khẩu hình theo âm và theo chữ, giọng thật của kênh cho 4 câu thử.
+**Còn lệch so với mẫu (so bằng mắt, chưa đo):** tóc xoáy Grumpy giống nón hơn cuộn đất sét; đầu Bob còn trắng phẳng (mẫu ngả lilac); hoodie Shadow chưa mềm; tai/đầu Beep chưa tròn như mẫu; mặt phía bên/sau chỉ có phần dán nửa trước đầu (nhìn ngang không thấy mặt); Grumpy "Thinking" chưa có tay chống cằm; Bob Sad chưa có nước mắt, Beep Confused chưa có dấu hỏi.
+**Chưa làm:** tư thế hero chưa có xương; IK chưa dùng cho chân bám sàn; khẩu hình chưa đổi biểu cảm theo cảm xúc lời/độ há theo âm lượng; chưa có phông (thị trấn: phố chính, đồn cảnh sát, tiệm Grumpy, hang Shadow), chưa có kịch bản, chưa dựng cảnh phim hoàn chỉnh; chưa xem chuyển động thật (chỉ ảnh tĩnh) và chưa nghe video bằng tai.
 
-Tỉ lệ bản gốc (đã đo, ghi trong CLAUDE.md mục 4 điểm 8): đầu cầu, thân viên thuốc rộng ≈ đầu & dài ≈ 1,5–2 D, không vai/tay áo/bàn tay; chân ≈ 2,9 D; tay ≈ 1,6 D; nét ≈ 0,05 D; tổng ≈ 6 đầu.
-
-## 4. Kế hoạch tiếp theo (theo thứ tự)
-1. Sửa thuyền trưởng cho khớp (mục 3) rồi so lại với `f_0.2` (khung gốc trích sẵn ở `tham-khao/film-submarine/full/`, crop nhân vật ở `episodes/sub/ref/*.png`).
-2. **Thư viện nhân vật 3D** theo bảng thông số: capt (đồng phục kem, nón đen), mar1 (băng đỏ, áo xanh nhạt), mar2 (mũ len đen, áo khoác xanh đậm), mar3 (tóc cam, áo sọc, khăn đỏ), cg (nón trắng vàng, râu đen, áo xanh đậm cúc vàng), rb (mũ len đỏ có chỏm, khăn vàng), off (hói, kính tròn, áo xanh lá), div1 (mũ lặn vàng, đồ xanh xám), div2 (mũ lặn đồng, đồ đỏ). Tham chiếu hình: crop gốc `episodes/sub/ref/`; (thư mục thiết kế lại bằng FLUX `episodes/sub/nv2` đã xoá khi dọn dự án; chỉ còn crop gốc `episodes/sub/ref`).
-3. **Thư viện cảnh 3D** bằng khối cơ bản + texture (FLUX làm texture/họa tiết): hành lang tàu ngầm (đã có bản thử), boong đêm sương + lan can, dưới nước (tia sáng, bụi, thân tàu, đáy cát), boong bão mưa, văn phòng (bàn, đèn xanh, cửa sổ mưa), phòng tối.
-4. **Hoạt ảnh**: keyframe cho điểm điều khiển tay/chân (Bezier), chu kỳ đi, quay đầu (xoay quả cầu), chớp mắt, hình miệng theo âm (đổi texture mặt theo khung: tạo sẵn texture cho mỗi (cảm xúc, hình miệng, mở) hoặc viết lại bộ tính viseme, vì viseme.py đã xoá), cử chỉ phụ, máy quay chuyển động (dolly/pan/handheld), thở/đung đưa nền.
-5. **Dựng phim**: một phiên Blender dựng toàn bộ chuỗi khung (540×960 hoặc 1080×1920) → PNG → ffmpeg ghép âm thanh gốc; phụ đề bằng PIL hoặc Blender. Đo thời gian/khung.
-6. So sánh từng cảnh với bản gốc (bảng ghép) + tự soát 5 quy tắc CLAUDE.md mục 4; báo % trung thực.
-7. Sau khi người dùng chấp nhận film-submarine: tính video tiếp theo bằng 3D rồi series. (Kịch bản + giọng cao bồi `episodes/cao-boi-chien` đã bị xoá khi dọn dự án 1/12; làm lại từ đầu nếu cần.)
+## 4. Việc tiếp theo (gợi ý theo thứ tự)
+1. Người dùng xem video khẩu hình + bảng chạy/đi/idle, nêu chỗ lệch → sửa.
+2. Phông thị trấn bằng khối cơ bản + texture, cỡ cảnh trung/rộng (CLAUDE.md mục 4).
+3. Kịch bản tập thử theo `CACH-VIET-HAI.md` + `QUY-TRINH-SOAT-NOI-DUNG.md`, giọng bằng `wt-giong.py`.
+4. Dựng một cảnh hoàn chỉnh: nhân vật + phông + thoại + khẩu hình + phụ đề.
+5. Dùng IK cho chân bám sàn; mặt phía bên; các chi tiết còn lệch ở mục 3.
 
 ## 5. Quy tắc không đổi (CLAUDE.md)
-Kaggle: job QUEUED → huỷ và đẩy lại bằng `tools/kaggle-xep-hang.sh` chạy nền (mục 1); quy trình thiết kế nhân vật + bám ảnh gốc, đo tỉ lệ (mục 2, 4); báo cáo trung thực, chưa xem được video chuyển động chỉ xem khung hình (mục 3). Giọng kênh: LoRA qua `tools/lora-tts-kaggle.py` (mô tả ở QUY-TRINH-LAM-TAP.md); không dùng Edge TTS.
-Chưa commit/push các thay đổi gần đây (code 3D, dọn dự án 1/12, tài liệu…): hãy commit + push khi người dùng yêu cầu (loại `.tools/`, `output/`, `episodes/*` ảnh sinh ra; giữ ảnh mẫu của người dùng).
-
-## 6. CẬP NHẬT 30/11 (tối): BẢN 3D ĐẦY ĐỦ v1 ĐÃ CHẠY ĐƯỢC
-Người dùng duyệt nhân vật 3D (so với crop gốc `episodes/sub/ref`) rồi yêu cầu làm phông + dàn 20 cảnh. Kết quả: `output/rig2/sub3d/film-submarine-3d-v1.mp4` (907 khung, 24 fps, âm thanh gốc). Render 2 tiến trình Blender song song ≈ 10 phút cho cả phim (≈0,9–3,6 s/khung ở 540×960, 28 mẫu).
-Pipeline (đều ở `tools/blender/`):
-1. `sub3d.py` — `Actor` (9 nhân vật theo bảng `SPEC`: mũ/tóc/râu/mũ lặn/áo sọc; tay chân dây đen phát sáng; `.pose(...)`, `.set_face(png)`).
-2. `faces.py` — ảnh mặt theo (nhân vật, cảm xúc, miệng, nhìn, chớp) bằng `tools/rig2/face.py`, có cache; kiểu mặt riêng mỗi nhân vật.
-3. `sub3d_sets.py` — phông: hanhlang, bongdem, bienvacham, duoinuoc, votau, bao, vanphong, toi.
-4. `sub3d_plan.py` — LỊCH 20 cảnh (thuần Python): đặt nhân vật theo (hx,hy,hd px) → toạ độ 3D bằng máy quay cơ sở; xuất `output/rig2/sub3d/plan.json` (hoặc `plan-test.json` nếu truyền giây). `python sub3d_plan.py 0.3 2.5` để dựng thử vài khung.
-5. `sub3d_render.py` — Blender: `blender -b -P tools/blender/sub3d_render.py -- plan.json <thư mục khung> --samples 28 --range a b` (khung tồn tại thì bỏ qua; `--force`).
-6. `sub3d_post.py` — hậu kỳ (màu, bloom, vignette, hạt, mưa/bụi/bọt/vòng gõ/ống thở, phụ đề, fade) rồi `mp4` ghép âm thanh gốc.
-7. `so_canh.py` — bảng so sánh (trên: gốc, dưới: 3D): `python so_canh.py output/rig2/sub3d/post out.jpg t1 t2 …`.
-Quy ước đã chốt: hd = đường kính ĐẦU (mũ lặn = 1,55× hd); máy quay nhìn +Y, thấp theo nhân vật chính; ánh sáng key = 0,30×keyE.
-CÒN THIẾU so với bản gốc: (a) đầu/thân phẳng, thiếu nửa sáng–nửa tối + ánh viền rõ như gốc; (b) phông còn "khối hộp", thiếu chi tiết (đường ống, thân tàu chìm, xác tàu, boong bão có cabin); (c) mặt ít biểu cảm (nghiến răng, nhăn mặt); (d) cử chỉ tay còn ít; (e) tàu đâm cảnh 7 chưa kiểm; (f) chưa xem được chuyển động, chỉ xem khung/bảng chuỗi.
-
-
-## 7. CẬP NHẬT 1/12/2026: NHÂN VẬT + PHÔNG ĐÃ NÂNG CẤP (đọc cùng `KINH-NGHIEM-LAM-VIDEO.md`)
-**Đừng đọc mục 6 như hiện trạng**: nhiều chỗ "CÒN THIẾU" ở mục 6 đã làm xong. Hiện trạng:
-- **Tỉ lệ thân** (`sub3d.py`): `PR = tw .88, tl 1.3, leg 1.7, arm 1.3` (theo D); `BELLY=(1.08,.96)` bụng phình, `FLAT=.55` đáy dẹt; đầu chồng thân .3 D (`hz = tt + .30D`); đổi `PR`/`hz` thì đổi cả `HZ` trong `sub3d_plan.py`. Chân gắn ở ±.30 tw, tay buông có khuỷu cong ra ngoài.
-- **Hoạ tiết áo vẽ PHẲNG** (`bodies.py`, chạy bằng Python thường; `sub3d_plan.py` gọi `bodies.make_all()` mỗi lần): cổ áo, cà vạt, túi, cúc, thắt lưng, ve áo, khăn (có nếp) → `output/rig2/sub3d/bodies/<nv>.png`, dán lên thân bằng `mat_toon(tex=…, tex_shade=True)`.
-- **Mặt** (`faces.py` + `tools/rig2/face.py`): 10 cảm xúc, lông mày thon (`brow_k`, `arch`), miệng `grin/grit/mếu`, râu ria, tóc VẼ trên mặt (`hair=`), kính có gọng; xem nhanh bằng `python tools/blender/test_faces2d.py` (bảng 9×10). Xoá `output/rig2/sub3d/faces/*.png` sau khi sửa `face.py`.
-- **Vật liệu** (`sbl.mat_toon`): `smooth` (chuyển sáng-tối mềm), `gloss` (quầng bóng mềm — gốc nhìn như nhựa bóng), `half` (nửa tối cứng), `rim` (viền Fresnel), `shine` (vệt bóng mũ), `tex_shade`, `ramp_pos`. Da: `ramp_pos=(.14,.46)`; thân/đầu dùng `smooth`+`gloss`; mũ len dùng `half=SPLIT`+`shine`.
-- **Mũ/phụ kiện**: mũ thợ lặn (tấm vuông trái, vòng nối phải, núm lục giác + cáp, vòng cổ phao dày), mũ nhọn có huy hiệu, mũ len + cục bông, đạo cụ cờ-lê/búa theo gốc (`sub3d_render.make_prop`).
-- **Phông** (`sub3d_sets.py`): hành lang vòm, `sky()` có đường chân trời, `_sunken_scene` (thân tàu chìm, cáp, vệt sáng, cát), phòng bão, văn phòng (bàn nhỏ theo cỡ người), phòng tối = hành lang giảm đèn (`_dim_scene`).
-- **Hậu kỳ** (`sub3d_post.py`): `EXPO=.80`, tương phản 1.16, bão hoà theo cảnh (`SAT`), `expo` riêng từng cảnh (`shot(expo=…)`), mưa `rain`/`rainl`.
-- **Máy/plan**: `pitch` nghiêng xuống (nâng máy bù), `head_roll` nghiêng đầu; `fstop` 3.2 cho cảnh dưới nước + văn phòng (cảnh khác kẹp ≤ 1.3).
-**Quy trình sửa chuẩn** (đã dùng ~30 lần): ghép bảng gốc/3D cùng thời điểm → ĐO (HSV, px) → sửa → render vài khung (`sub3d_plan.py t1 t2…` → `sub3d_render.py plan-test.json <thư mục> --force --samples 28` → `sub3d_post.py frames`) → so lại → ghi sổ. Cả phim: `sub3d_plan.py` (không đối số), hai tiến trình `sub3d_render.py --range 0 454` và `--range 454 907` chạy nền, rồi `sub3d_post.py frames` + `mp4`.
+Kaggle: QUEUED → huỷ và đẩy lại (mục 1). Bám mẫu và đo bằng lưới (mục 4.8). Báo cáo trung thực (mục 3). Ghi sổ kinh nghiệm ngay khi xong từng phần (mục 6). Khi người dùng yêu cầu commit/push: loại `.tools/`, `output/`; giữ ảnh mẫu `episodes/weird-town/ref/`.

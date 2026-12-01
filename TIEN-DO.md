@@ -1,15 +1,18 @@
 # Tiến độ dự án
 
 ## Trạng thái (1/12/2026) — ĐỌC `HUONG-3D-BLENDER.md`
-- **Đã dọn dự án:** chỉ giữ film-submarine bản 3D Blender. Đã xoá mọi video/tập 2D khác (cao bồi, kite, op, op2, coffin, cảnh quán, film-submarine 2D), output Kaggle ảnh, và công cụ 2D `tools/rig2/*` (chỉ còn `face.py`).
-- **Còn lại:** `tools/blender/` + `episodes/sub3d` + `output/rig2/sub3d` (bản v2 đã xuất: `output/rig2/sub3d/film-submarine-3d-v2.mp4`); tham chiếu `tham-khao/film-submarine` và `episodes/sub/ref`; giọng/LoRA (`output/lora-*`, `output/kaggle-lora*`, `tools/lora-*`, `tools/tao-giong*`); `assets/sfx`, `sfx-nguon`; `src/` cũ; các file hướng dẫn .md.
-- Việc còn tồn của bản 3D: mục F `KINH-NGHIEM-LAM-VIDEO.md`. Chưa xem được chuyển động thật, mới xem khung tĩnh.
-- Chưa commit các thay đổi (code 3D, dọn dự án, tài liệu).
+- **Dự án hiện tại: WEIRD TOWN** — 4 nhân vật 3D Blender có xương: BOB, SHADOW, MR. GRUMPY, BEEP (`WEIRD-TOWN.md`).
+- **Đã dọn:** mọi dự án cũ đã xoá (film-submarine 2D và 3D "sub3d", cao bồi, kite, op/op2, coffin, cảnh quán), `tools/rig2/*` (trừ `face.py`), ảnh tham chiếu film-submarine (`tham-khao/`, `episodes/sub/`). Còn giữ: giọng/LoRA (`output/lora-*`, `output/kaggle-lora*`), thư viện SFX (`assets/sfx`), mã `src/` cũ, tài liệu.
+- **Đã làm:** nhân vật dựng theo số đo mẫu (ảnh lớn + 7 góc), 6 biểu cảm riêng/nhân vật, chất liệu đất sét + Cycles, xương + IK + núm đổi mặt, tư thế (chạy/ngồi/nhảy), chu kỳ chạy/đi/idle, khẩu hình theo âm thanh và theo chữ, giọng thật của kênh cho 4 câu thử.
+- **Còn lệch so với mẫu và chưa làm:** xem `HUONG-3D-BLENDER.md` mục 3. Chưa xem được chuyển động thật (chỉ ảnh tĩnh), chưa nghe video bằng tai.
+- Mã và tài liệu đã commit/push tới thời điểm này, trừ phần xoá sub3d + cập nhật tài liệu (xem `git status`).
 
 ## Bước tiếp theo
-1. Hoàn thiện film-submarine 3D theo mục F sổ kinh nghiệm; người dùng chấp nhận rồi mới tính video mới.
-2. Gom dữ liệu giọng Gemini thật hằng ngày → huấn luyện lại LoRA ở ~15/30 phút (`QUY-TRINH-LAM-TAP.md` mục 3). Adapter LoRA hiện chỉ nằm trên Kaggle.
-3. Video mới (bằng 3D): viết kịch bản theo `CACH-VIET-HAI.md` và `QUY-TRINH-SOAT-NOI-DUNG.md`.
+1. Người dùng xem video khẩu hình + chu kỳ chạy/đi/idle và nêu chỗ lệch.
+2. Phông thị trấn (phố chính, đồn cảnh sát, tiệm Grumpy, hang Shadow, chỗ Beep rơi xuống).
+3. Kịch bản tập thử (`CACH-VIET-HAI.md`, `QUY-TRINH-SOAT-NOI-DUNG.md`) + giọng bằng `tools/wt-giong.py`.
+4. Dựng cảnh hoàn chỉnh: nhân vật + phông + thoại + khẩu hình + phụ đề.
+5. Gom dữ liệu giọng Gemini thật hằng ngày → huấn luyện lại LoRA ở ~15/30 phút (`QUY-TRINH-LAM-TAP.md` mục 3).
 
 ## Quy tắc đã chốt
 Xem `CLAUDE.md` và `QUY-TRINH-LAM-TAP.md` mục 1.
