@@ -217,7 +217,7 @@ class Perf:
             if arms:                                                          # tay theo IK: bỏ góc tay cố định; cử chỉ chạm mặt → ngả thân/cúi đầu đúng mức đã giải
                 pose_g = {k: v for k, v in pose_g.items() if not k.startswith("arm_")}
                 if lean[0] or lean[1]:
-                    h = pose_g.get("head", (0, 0, 0)); sp = pose_g.get("spine", (0, 0, 0)); pose_g["head"] = (h[0] + lean[1], h[1], h[2]); pose_g["spine"] = (sp[0] + lean[0], sp[1], sp[2])
+                    h = pose_g.get("head", (0, 0, 0)); sp = pose_g.get("spine", (0, 0, 0)); pose_g["head"] = (lean[1], h[1], h[2]); pose_g["spine"] = (lean[0], sp[1], sp[2])      # thay (không cộng) góc cúi cũ của cử chỉ: đã có trong lean
             for bn, v in pose_g.items():
                 v = tuple(x * (s.st["amp"] if not bn.startswith("arm_") else 1.0) for x in v)
                 base = rot.get(bn, (0, 0, 0)); rot[bn] = tuple(a * (1 - min(w, 1)) + x * min(w, 1) for a, x in zip(base, v))
