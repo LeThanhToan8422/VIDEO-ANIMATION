@@ -4,7 +4,7 @@ Gồm: thở (thân), gật đầu theo nhịp nói, đầu quay nhẹ, tay ph�
 -> output/wt/idle/<nv>-<front|q34>-<01..16>.png, output/wt/<nv>_idle.blend. Ghép bảng + GIF: python tools/blender/wt_run_sheet.py idle"""
 import math, sys
 from pathlib import Path
-ROOT = Path("D:/Projects/VIDEOS-2D-ANIMATION"); sys.path.insert(0, str(ROOT / "tools/blender"))
+ROOT = Path(__import__("os").environ.get("WT_ROOT", "D:/Projects/VIDEOS-2D-ANIMATION")); sys.path.insert(0, str(ROOT / "tools/blender"))
 import bpy
 import wt_chars as W, wt_rig as RG, wt_run as R, sbl
 

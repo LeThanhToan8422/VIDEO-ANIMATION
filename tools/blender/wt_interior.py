@@ -3,7 +3,7 @@
 Mỗi phòng là một hộp hở mặt trước (-Y), máy quay đứng ở mặt hở nhìn vào +Y. Đơn vị mét, cỡ đồ vật theo cỡ đồ chơi như phần ngoài (cửa cao 3 m)."""
 import math, os, sys
 from pathlib import Path
-ROOT = Path("D:/Projects/VIDEOS-2D-ANIMATION"); sys.path.insert(0, str(ROOT / "tools/blender"))
+ROOT = Path(__import__("os").environ.get("WT_ROOT", "D:/Projects/VIDEOS-2D-ANIMATION")); sys.path.insert(0, str(ROOT / "tools/blender"))
 import bpy, bmesh
 import wt_town as T
 import wt_chars as W

@@ -3,7 +3,7 @@ Nhân vật dựng ở cỡ gốc (D = 0,4 m, cao ≈ 0,94 m tư thế đứng c
   WT_CYC=1 blender -b -P tools/blender/wt_town_cast.py -- D:/.../output/wt/town [police|shop|plaza|all]   (WT_CHAR_SCALE đổi tỉ lệ)"""
 import math, os, sys
 from pathlib import Path
-ROOT = Path("D:/Projects/VIDEOS-2D-ANIMATION"); sys.path.insert(0, str(ROOT / "tools/blender"))
+ROOT = Path(__import__("os").environ.get("WT_ROOT", "D:/Projects/VIDEOS-2D-ANIMATION")); sys.path.insert(0, str(ROOT / "tools/blender"))
 import bpy
 import wt_chars as W
 import sbl

@@ -7,7 +7,7 @@ Xương (L = phía x âm, R = x dương):  root > hips > spine > head ; spine > 
 Tay chân là mesh được gán trọng số mượt theo đường đi của ống; mọi phần còn lại (đầu, nón, quần áo, tay nắm, giày) gắn cứng vào xương gần nhất."""
 import math, re, sys
 from pathlib import Path
-ROOT = Path("D:/Projects/VIDEOS-2D-ANIMATION"); sys.path.insert(0, str(ROOT / "tools/blender"))
+ROOT = Path(__import__("os").environ.get("WT_ROOT", "D:/Projects/VIDEOS-2D-ANIMATION")); sys.path.insert(0, str(ROOT / "tools/blender"))
 import bpy
 from mathutils import Vector, Matrix
 import wt_chars as W

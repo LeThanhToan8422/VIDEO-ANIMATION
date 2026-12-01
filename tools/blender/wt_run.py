@@ -5,7 +5,7 @@ Ghép bảng + GIF: python tools/blender/wt_run_sheet.py
 Quy ước góc xương: xương đi xuống (tay/chân) xoay quanh X: ÂM = ra trước (-Y), DƯƠNG = ra sau; xương đi lên (thân/đầu): DƯƠNG = ngả ra trước."""
 import math, sys
 from pathlib import Path
-ROOT = Path("D:/Projects/VIDEOS-2D-ANIMATION"); sys.path.insert(0, str(ROOT / "tools/blender"))
+ROOT = Path(__import__("os").environ.get("WT_ROOT", "D:/Projects/VIDEOS-2D-ANIMATION")); sys.path.insert(0, str(ROOT / "tools/blender"))
 import bpy
 import wt_chars as W, wt_rig as RG, wt_pose as PO, sbl
 

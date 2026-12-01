@@ -1,7 +1,7 @@
 """Kiểm xe 3D từ 4 góc: blender -b -P tools/blender/wt_car_test.py -- D:/.../output/wt/town"""
 import math, sys
 from pathlib import Path
-sys.path.insert(0, "D:/Projects/VIDEOS-2D-ANIMATION/tools/blender")
+sys.path.insert(0, str(__import__("pathlib").Path(__file__).resolve().parent))
 import bpy, sbl, wt_town as T
 out = Path(sys.argv[sys.argv.index("--") + 1]); sbl.reset(); sc = sbl.setup_render(640, 360, samples=32); T.lighting()
 T.box(None, (60, 60, .2), (0, 0, -.1), T.mat("asphalt")); c = T.car(0, 0, 0, "car", police=True)

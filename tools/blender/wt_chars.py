@@ -4,7 +4,7 @@ Chạy: .tools/blender-4.2.3-windows-x64/blender.exe -b -P tools/blender/wt_char
 Dùng như thư viện: import wt_chars; c = wt_chars.build("bob", loc, yaw, emo)."""
 import math, sys
 from pathlib import Path
-ROOT = Path("D:/Projects/VIDEOS-2D-ANIMATION"); sys.path.insert(0, str(ROOT / "tools/blender"))
+ROOT = Path(__import__("os").environ.get("WT_ROOT", "D:/Projects/VIDEOS-2D-ANIMATION")); sys.path.insert(0, str(ROOT / "tools/blender"))
 import bpy, bmesh
 from mathutils import Vector
 import sbl

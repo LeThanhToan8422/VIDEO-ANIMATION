@@ -4,7 +4,7 @@ tháp nước "WEIRD TOWN", nhà ở, cây, đèn đường, ghế, xe… Vật 
 Đơn vị: mét. Quảng trường tâm (0,0). Máy ở phía -Y nhìn +Y. Đồn cảnh sát bên -X, Crazy Shop bên +X, tháp đồng hồ ở +Y."""
 import math, os, random, sys
 from pathlib import Path
-ROOT = Path("D:/Projects/VIDEOS-2D-ANIMATION"); sys.path.insert(0, str(ROOT / "tools/blender"))
+ROOT = Path(__import__("os").environ.get("WT_ROOT", "D:/Projects/VIDEOS-2D-ANIMATION")); sys.path.insert(0, str(ROOT / "tools/blender"))
 import bpy, bmesh
 from mathutils import Vector
 import wt_chars as W

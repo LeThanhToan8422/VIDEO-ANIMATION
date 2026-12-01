@@ -3,7 +3,7 @@
 -> output/wt/pose-<nv>-<tư thế>-<góc>.png  (góc: q34 = 3/4 trước, side = nhìn ngang). Ghép bảng: python tools/blender/wt_pose_sheet.py"""
 import math, sys
 from pathlib import Path
-ROOT = Path("D:/Projects/VIDEOS-2D-ANIMATION"); sys.path.insert(0, str(ROOT / "tools/blender"))
+ROOT = Path(__import__("os").environ.get("WT_ROOT", "D:/Projects/VIDEOS-2D-ANIMATION")); sys.path.insert(0, str(ROOT / "tools/blender"))
 import bpy
 from mathutils import Vector
 import wt_chars as W, wt_rig as RG, sbl

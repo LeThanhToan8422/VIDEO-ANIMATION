@@ -4,7 +4,7 @@
 Cơ chế: <nv>_face["mouth"] = viseme 0..7, ["talk"] = 0/1 được keyframe (CONSTANT) theo từng khung; chất liệu đầu/màn hình đọc qua driver."""
 import json, math, sys
 from pathlib import Path
-ROOT = Path("D:/Projects/VIDEOS-2D-ANIMATION"); sys.path.insert(0, str(ROOT / "tools/blender"))
+ROOT = Path(__import__("os").environ.get("WT_ROOT", "D:/Projects/VIDEOS-2D-ANIMATION")); sys.path.insert(0, str(ROOT / "tools/blender"))
 import bpy
 from mathutils import Vector
 import wt_chars as W, wt_rig as RG, wt_run as R, wt_idle as ID, sbl
