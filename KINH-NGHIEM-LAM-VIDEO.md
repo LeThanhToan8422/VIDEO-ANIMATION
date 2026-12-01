@@ -163,3 +163,11 @@ Dự án đang làm: **WEIRD TOWN** — 4 nhân vật 3D Blender có xương (xe
 **Chung**
 - Chưa có phông thị trấn, kịch bản, cảnh phim hoàn chỉnh.
 - Cần tránh: gán `obj.scale` ghi đè kích thước hộp; `materials.clear()` làm mất viền đen; driver đọc thẳng từ armature không chạy (dùng Empty `<nv>_face`).
+
+### Thị trấn Blender (1/12/2026)
+- Hàng nghìn vật dựng bằng `bpy.ops` primitive: >10 phút → dùng `bmesh.ops.create_*` (15 s).
+- Gạch tường sọc dọc: texture phải dùng toạ độ 2D (x+y, z).
+- Camera bị cây chắn: thêm vùng cấm cây quanh tầm nhìn; khoảng cách máy cho công trình ≈ 25 m, tiêu cự 30.
+- Nội thất (1/12): máy quay đặt ngoài phòng hở mặt → thấy trời phía trên: kéo dài sàn/trần/tường bên. Ghi chú/ghim đặt trùng mặt bảng → đen (z-fight): đặt trước mặt bảng ≥ 0,03 m. Đèn Cycles 700 W/phòng cháy sáng → ~260 W + trời 0,45.
+- Sửa mã Blender bằng sed/python mà thiếu dấu ngoặc → Blender báo SyntaxError nhưng ảnh cũ vẫn nằm đó: luôn kiểm giờ sửa ảnh/đọc lỗi `SyntaxError` trước khi tin ảnh. Hai hộp đường chồng cùng độ cao gây ô đen → lệch độ cao hoặc tách đoạn.
+- Thị trấn (1/12): đặt camera bằng toạ độ thế giới ước chừng sai nhiều lần; dùng hàm đổi toạ độ cục bộ→thế giới (`L2W`). Vật dựng bằng hàm trả G ngoài công trình phải được gắn cha vào nhóm công trình. So sánh với mẫu của người dùng: mẫu là tranh AI dày chi tiết, khối đơn giản chỉ đạt ~40–55%.
