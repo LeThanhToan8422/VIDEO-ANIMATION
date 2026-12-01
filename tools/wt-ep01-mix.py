@@ -1,10 +1,10 @@
 """WEIRD TOWN EP01: trộn âm thanh một shot (thoại + SFX + nhạc nền) từ file cue JSON rồi ghép vào video.
   python tools/wt-ep01-mix.py <cue.json> <video.mp4> [ra.mp4]
 Cue JSON (episodes/weird-town/ep01/cues/<shot>.json):
-  {"music": {"file": "assets/music/ep01-m1.wav", "gain_db": -20, "from": 0, "to": 10, "dips": [[7.3, 8.3, -18]]},
+  {"music": {"file": "assets/music/ep01-m1.wav", "gain_db": -12, "from": 0, "to": 10, "dips": [[7.3, 8.3, -18]]},
    "dialogue": [{"id": "B01", "t": 10.4}], "sfx": [{"file": "assets/sfx/cua_mo_1.ogg", "t": 0.4, "gain_db": -8}]}
 - Thoại lấy từ output/wt/ep01/giong/<ID>.wav. Nhạc tự hạ thêm 8 dB khi có thoại (ducking mềm), "dips" = hạ thêm trong khoảng (nhạc dừng khi vấp).
-- Không nghe được âm thanh: mức dB theo quy ước (thoại ≈ −12, SFX ≈ −18, nhạc ≈ −22 dBFS), cần người dùng nghe duyệt."""
+- Không nghe được âm thanh: mức dB theo quy ước (thoại RMS ≈ −17, SFX ≈ −24, nhạc ≈ −26 dBFS (đo bằng RMS từng giây)), cần người dùng nghe duyệt."""
 import json, subprocess, sys
 from pathlib import Path
 import numpy as np, soundfile as sf
@@ -33,8 +33,8 @@ if __name__ == "__main__":
     dur = video_dur(vid); n = int(dur * SR); dia = np.zeros(n); sfx = np.zeros(n); mus = np.zeros(n)
     voice_mask = np.zeros(n)
     for d in cue.get("dialogue", []):
-        x = load(ROOT / f"output/wt/ep01/giong/{d['id']}.wav"); put(dia, x, d["t"], d.get("gain_db", -12 - 20 * np.log10(max(1e-9, np.abs(x).max())) * 0)); i = int(d["t"] * SR); voice_mask[i:i + len(x)] = 1
-    for s in cue.get("sfx", []): put(sfx, load(ROOT / s["file"]), s["t"], s.get("gain_db", -14))
+        x = load(ROOT / f"output/wt/ep01/giong/{d['id']}.wav"); put(dia, x, d["t"], d.get("gain_db", -2)); i = int(d["t"] * SR); voice_mask[i:i + len(x)] = 1
+    for s in cue.get("sfx", []): put(sfx, load(ROOT / s["file"]), s["t"], s.get("gain_db", -10))
     m = cue.get("music")
     if m:
         x = load(ROOT / m["file"]); t0 = m.get("from", 0); t1 = m.get("to", dur); length = int((t1 - t0) * SR); loop = np.tile(x, int(np.ceil(length / len(x))) + 1)[:length]
