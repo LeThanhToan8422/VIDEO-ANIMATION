@@ -6,7 +6,7 @@ import math, os, sys
 from pathlib import Path
 ROOT = Path(os.environ.get("WT_ROOT", "D:/Projects/VIDEOS-2D-ANIMATION")); sys.path.insert(0, str(ROOT / "tools/blender"))
 import bpy
-import wt_chars as W, wt_rig as RG, wt_run as R, wt_walk as WK, wt_idle as ID, wt_pose as PO, sbl
+import wt_chars as W, wt_rig as RG, wt_lib as L, sbl
 import wt_town as T
 
 SCALE = float(os.environ.get("WT_CHAR_SCALE", "2.2")); FPS = int(os.environ.get("WT_FPS", "24")); NFR = 144
@@ -14,34 +14,19 @@ WALK_T, IDLE_T = 24, 32                              # chu kỳ đi 24 khung (1 
 CAST = {"bob": (-4.2, "normal"), "grumpy": (-1.4, "annoyed"), "beep": (1.4, "happy"), "shadow": (4.2, "smirk")}
 Y0, Y1 = -3.6, -8.4                                  # đi từ gần đài phun ra phía máy
 END_YAW = {"bob": 16, "grumpy": 6, "beep": -6, "shadow": -16}
-FACES = {"bob": ("normal", "happy", "serious"), "shadow": ("smirk", "suspicious", "smirk"), "grumpy": ("annoyed", "angry", "annoyed"), "beep": ("happy", "excited", "happy")}
 
 
-def smooth(t): t = max(0.0, min(1.0, t)); return t * t * (3 - 2 * t)
-
-
-def blend(a, b, w):
-    out = {}
-    for k in set(a) | set(b):
-        va, vb = a.get(k, (0, 0, 0)), b.get(k, (0, 0, 0)); out[k] = tuple(x * (1 - w) + y * w for x, y in zip(va, vb))
-    return out
-
-
-def key_timeline(arm, n):
-    """Khoá từng khung cho mọi xương: đi bộ (khung 1–72) hoà dần sang idle (66–80 → 144)."""
-    PO.reset_pose(arm); bpy.context.view_layer.objects.active = arm; bpy.ops.object.mode_set(mode="POSE")
-    for pb in arm.pose.bones: pb.rotation_mode = "XYZ"
-    R.N_FRAMES = WALK_T; ID.NF = IDLE_T
-    for f in range(1, NFR + 1):
-        w = smooth((f - 66) / 14.0); rw, lw = WK.walk_pose((f - 1) % WALK_T); ri, li = ID.idle_pose((f - 73) % IDLE_T) if f >= 60 else ID.idle_pose(0)
-        rot = blend(rw, ri, w); loc = blend(lw, li, w)
-        for pb in arm.pose.bones:
-            pb.rotation_euler = tuple(math.radians(a) for a in rot.get(pb.name, (0, 0, 0))); pb.location = loc.get(pb.name, (0, 0, 0))
-            pb.keyframe_insert("rotation_euler", frame=f)
-            if pb.name in loc: pb.keyframe_insert("location", frame=f)
-    bpy.ops.object.mode_set(mode="OBJECT")
-    for fc in arm.animation_data.action.fcurves:
-        for kp in fc.keyframe_points: kp.interpolation = "LINEAR"
+# Kịch bản cue (giây) cho thư viện wt_lib: đi bộ về phía máy 3 s → đứng nói chuyện, mỗi người một cử chỉ/biểu cảm riêng
+CUES = [
+    {"t": 0, "who": "bob", "base": "walk"}, {"t": 0, "who": "grumpy", "base": "stomp"}, {"t": 0, "who": "beep", "base": "walk"}, {"t": 0, "who": "shadow", "base": "sneak"},
+    {"t": 2.9, "who": "all", "base": "talk"},
+    {"t": 3.0, "who": "bob", "emotion": "happy"}, {"t": 3.1, "who": "bob", "gesture": "wave", "dur": 1.4},
+    {"t": 3.2, "who": "grumpy", "emotion": "annoyed"}, {"t": 3.9, "who": "grumpy", "gesture": "cross_arms", "dur": 1.8},
+    {"t": 3.3, "who": "beep", "emotion": "excited"}, {"t": 3.4, "who": "beep", "gesture": "beep_scan", "dur": 1.4},
+    {"t": 3.4, "who": "shadow", "emotion": "suspicious"}, {"t": 3.6, "who": "shadow", "gesture": "look_left", "dur": 1.2},
+    {"t": 4.6, "who": "bob", "gesture": "point_side", "dur": 1.0}, {"t": 4.6, "who": "bob", "emotion": "surprised"},
+    {"t": 4.7, "who": "beep", "gesture": "hop", "dur": .6}, {"t": 4.8, "who": "shadow", "gesture": "shrug", "dur": 1.0}, {"t": 5.0, "who": "grumpy", "emotion": "angry"},
+]
 
 
 def enable_gpu(sc):
@@ -63,15 +48,13 @@ if __name__ == "__main__":
     res = os.environ.get("WT_RES", "1280x720").split("x"); W.POSE = "turn"; W.ATLAS = True
     sbl.reset(); sc = sbl.setup_render(int(res[0]), int(res[1]), samples=int(os.environ.get("WT_SAMPLES", "48"))); T.lighting(); T.build_town()
     sc.render.fps = FPS; sc.frame_start = 1; sc.frame_end = NFR
+    PERF = {}
     for n, (x, face0) in CAST.items():
         c = W.build(n, (x, Y0, .1), 0, face0); c.root.scale = (SCALE, SCALE, SCALE); arm = RG.rig(n, c)
-        key_timeline(arm, n)
+        ctrl = bpy.data.objects[f"{n}_face"]; PERF[n] = L.Perf(n, arm, ctrl)
         c.root.location = (x, Y0, .1); c.root.keyframe_insert("location", frame=1); c.root.location = (x, Y1, .1); c.root.keyframe_insert("location", frame=72); c.root.keyframe_insert("location", frame=NFR)
         c.root.rotation_euler = (0, 0, 0); c.root.keyframe_insert("rotation_euler", frame=58); c.root.rotation_euler = (0, 0, math.radians(END_YAW[n])); c.root.keyframe_insert("rotation_euler", frame=84)
-        ctrl = bpy.data.objects[f"{n}_face"]; e0, e1, e2 = FACES[n]
-        for fr, e in ((1, e0), (74, e1), (100, e0), (122, e2)): ctrl["face"] = float(W.EMO_LIST.index(e)); ctrl.keyframe_insert('["face"]', frame=fr)
-        for fc in ctrl.animation_data.action.fcurves:
-            for kp in fc.keyframe_points: kp.interpolation = "CONSTANT"
+    L.perform(PERF, CUES, NFR)
     cam = sbl.camera((0, -37.0, 3.0), (0, -6.0, 3.3), lens=32, focus=(0, -8.0, 2.0), fstop=4.0)
     cam.location = (0, -37.0, 3.0); cam.keyframe_insert("location", frame=1); cam.location = (0, -31.5, 2.7); cam.keyframe_insert("location", frame=NFR)
     if W.CYC:

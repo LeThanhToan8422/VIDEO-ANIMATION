@@ -14,7 +14,7 @@ from pathlib import Path
 ROOT = Path(os.environ.get("WT_ROOT", "D:/Projects/VIDEOS-2D-ANIMATION")); sys.path.insert(0, str(ROOT / "tools/blender"))
 import bpy
 from mathutils import Vector
-import wt_chars as W, wt_run as R, wt_walk as WK, wt_idle as ID, wt_pose as PO
+import wt_chars as W, wt_run as R, wt_walk as WK, wt_idle as ID, wt_pose as PO, wt_arms as AR
 
 FPS = 24
 UPPER = ("spine", "head", "arm_up_L", "arm_low_L", "arm_up_R", "arm_low_R")
@@ -24,13 +24,6 @@ S = math.sin
 
 # ============================================================================ phong cách riêng từng nhân vật
 # amp: biên độ cử chỉ; tempo: tốc độ chu kỳ; lean: ngả thân thường trực (độ); crouch: hạ hông (m cục bộ); wobble: lắc hậu đậu; stiff: >0 = máy móc (giữ khung, làm tròn góc)
-# độ với tay (tay trên + tay dưới, đơn vị D, đo từ bộ xương): Bob .69, Shadow .53, Grumpy .26 (tay ngắn theo mẫu!), Beep .53 → cử chỉ đưa tay lên mặt/đầu không với tới được với tay ngắn
-REACH = {"bob": .69, "shadow": .53, "grumpy": .26, "beep": .53}
-HEAD_GESTURES = ("think", "facepalm", "scratch_head", "salute")
-SHORT_ARM = {"think": {"head": (22, 0, 8), "spine": (10, 0, 0), "arm_up_R": (-34, 0, -8), "arm_low_R": (-95, 0, 6), "arm_up_L": (-30, 0, 6), "arm_low_L": (-90, 0, 0)},
-             "facepalm": {"head": (30, 0, 0), "spine": (14, 0, 0), "arm_up_R": (-40, 0, -6), "arm_low_R": (-105, 0, 0), "arm_up_L": (6, 0, 6), "arm_low_L": (-12, 0, 0)},
-             "scratch_head": {"head": (6, 0, 12), "spine": (2, 0, 4), "arm_up_R": (-24, 0, -40), "arm_low_R": (-70, 0, 0), "arm_up_L": (6, 0, 6), "arm_low_L": (-12, 0, 0)},
-             "salute": {"head": (-4, 0, 0), "spine": (-4, 0, 0), "arm_up_R": (-28, 0, -34), "arm_low_R": (-80, 0, 0), "arm_up_L": (4, 0, 4), "arm_low_L": (-6, 0, 0)}}
 STYLE = {"bob": dict(amp=1.15, tempo=1.0, lean=2, crouch=0.0, wobble=1.0, stiff=0),        # cảnh sát hậu đậu, to tay, hay lắc
          "shadow": dict(amp=.85, tempo=.9, lean=7, crouch=.025, wobble=.0, stiff=0),         # tên trộm: khom, lén
          "grumpy": dict(amp=.8, tempo=.8, lean=3, crouch=.0, wobble=.0, stiff=0),            # chủ tiệm cau có: nặng nề, chậm
@@ -176,6 +169,7 @@ class Perf:
         s.nv, s.arm, s.ctrl = nv, arm, ctrl; s.st = STYLE[nv]; s.bases = []; s.gests = []; s.emos = [("normal", 1)]; s.xfade = 8
         if not PO_POSES: PO_POSES.update(PO.poses(arm))
         s.props = make_props(nv, arm, ctrl) if props else {}
+        s.rig = AR.ArmRig(arm)         # IK tay: cử chỉ theo vị trí bàn tay, tự thích ứng độ dài xương từng nhân vật
 
     def base(s, name, f0, f1, xfade=None): s.bases.append(dict(name=name, f0=f0, f1=f1, xf=xfade if xfade is not None else s.xfade)); return s
     def gesture(s, name, f0, dur=None, intensity=1.0): s.gests.append(dict(name=name, f0=f0, dur=dur or GESTURES[name][1], k=intensity)); return s
@@ -216,9 +210,16 @@ class Perf:
             t, w = s._env(g, f)
             if not t and t != 0: continue
             if w <= 0: continue
-            fn = GESTURES[g["name"]][0]; pose_g = SHORT_ARM[g["name"]] if (REACH[s.nv] < .35 and g["name"] in HEAD_GESTURES) else fn(t)
+            pose_g = dict(GESTURES[g["name"]][0](t)); arms, short = AR.arm_pose(s.rig, g["name"], t)
+            if arms:                                                          # tay theo IK: bỏ góc tay cố định, bù đầu/thân nếu tay không với tới
+                pose_g = {k: v for k, v in pose_g.items() if not k.startswith("arm_")}
+                if short > .04:
+                    lean = min(short, .6); h = pose_g.get("head", (0, 0, 0)); sp = pose_g.get("spine", (0, 0, 0))
+                    pose_g["head"] = (h[0] + lean * 45, h[1], h[2]); pose_g["spine"] = (sp[0] + lean * 28, sp[1], sp[2])
             for bn, v in pose_g.items():
-                v = tuple(x * s.st["amp"] if bn not in ("arm_up_L", "arm_up_R", "arm_low_L", "arm_low_R") or True else x for x in v)
+                v = tuple(x * (s.st["amp"] if not bn.startswith("arm_") else 1.0) for x in v)
+                base = rot.get(bn, (0, 0, 0)); rot[bn] = tuple(a * (1 - min(w, 1)) + x * min(w, 1) for a, x in zip(base, v))
+            for bn, v in arms.items():
                 base = rot.get(bn, (0, 0, 0)); rot[bn] = tuple(a * (1 - min(w, 1)) + x * min(w, 1) for a, x in zip(base, v))
             if g["name"] in GESTURE_LOC:
                 for bn, v in GESTURE_LOC[g["name"]](t).items(): loc[bn] = tuple(a + w * x for a, x in zip(loc.get(bn, (0, 0, 0)), v))
