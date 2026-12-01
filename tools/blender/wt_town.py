@@ -14,6 +14,7 @@ random.seed(7)
 MATS = {}
 PLACED = []
 CARS = {}
+DOORS = {}      # cửa mở được: tên → (trục bản lề trái, trục bản lề phải); xem key_door()
 TOPI = (60, 140, 46)
 PAL = dict(redc=(214, 46, 40), steel=(126, 130, 142), mount=(112, 140, 196), grass=(92, 184, 48), grass2=(86, 150, 54), asphalt=(86, 86, 102), curb=(206, 196, 178), plaza=(222, 192, 158), plaza2=(196, 166, 134), wall=(238, 234, 238), blue=(44, 78, 196),
            roofred=(204, 52, 52), roofblue=(64, 74, 194), roofpurple=(110, 80, 190), beige=(240, 202, 144), yellow=(240, 200, 112), wood=(156, 94, 52), lamp=(34, 32, 40), glass=(150, 206, 244),
@@ -220,11 +221,29 @@ def lantern(g, x, y, z):
     box(g, (.1, .24, .1), (x, y + .12, z + .3), mat("lamp"))
 
 
-def door_double(g, cx, y, w, h, col="door", handle=True):
-    box(g, (w + .5, .3, h + .35), (cx, y - .02, h / 2 + .1), mat("lamp" if col == "door" else "brown"), bev=.05)
-    for dx in (-1, 1): box(g, (w / 2 - .06, .12, h - .15), (cx + dx * (w / 4 + .02), y - .18, h / 2 + .05), mat(col), bev=.03); box(g, (w / 2 - .5, .12, h * .55), (cx + dx * (w / 4 + .02), y - .26, h * .56), glass())
-    if handle:
-        for dx in (-1, 1): cyl(g, .05, .55, (cx + dx * .18, y - .34, h * .46), mat("gold"), v=8)
+def door_double(g, cx, y, w, h, col="door", handle=True, hinged=False, base=0.0):
+    """Cửa đôi. hinged=True: khung 3 mảnh (không có tấm chắn) + hai cánh gắn vào TRỤC BẢN LỀ (Empty) ở hai mép; trả (trục_trái, trục_phải); xoay trục quanh Z để mở (mở ra phía -Y: trái -θ, phải +θ)."""
+    if not hinged:
+        box(g, (w + .5, .3, h + .35), (cx, y - .02, h / 2 + .1), mat("lamp" if col == "door" else "brown"), bev=.05)
+        for dx in (-1, 1): box(g, (w / 2 - .06, .12, h - .15), (cx + dx * (w / 4 + .02), y - .18, h / 2 + .05), mat(col), bev=.03); box(g, (w / 2 - .5, .12, h * .55), (cx + dx * (w / 4 + .02), y - .26, h * .56), glass())
+        if handle:
+            for dx in (-1, 1): cyl(g, .05, .55, (cx + dx * .18, y - .34, h * .46), mat("gold"), v=8)
+        return None
+    fm = mat("lamp" if col == "door" else "brown")
+    for sx in (-1, 1): box(g, (.28, .3, h + .35), (cx + sx * (w / 2 + .14), y - .02, h / 2 + .1), fm, bev=.04)
+    box(g, (w + .56, .3, .28), (cx, y - .02, h + .135), fm, bev=.04)
+    piv = []
+    for sg in (-1, 1):
+        P = G("doorpiv", (cx + sg * w / 2, y - .18, base), 0); P.e.parent = g.e; lx = -sg * (w / 4 - .02)
+        box(P, (w / 2 - .06, .12, h - .15), (lx, 0, h / 2 + .05), mat(col), bev=.03); box(P, (w / 2 - .5, .12, h * .55), (lx, -.08, h * .56), glass())
+        if handle: cyl(P, .05, .55, (-sg * (w / 2 - .18), -.16, h * .46), mat("gold"), v=8)
+        piv.append(P)
+    return tuple(piv)
+
+
+def key_door(name, frame, deg):
+    """Khoá góc mở (độ) của cửa `name` tại khung `frame` (0 = đóng)."""
+    for P, sg in zip(DOORS[name], (-1, 1)): P.e.rotation_euler[2] = math.radians(deg) * sg; P.e.keyframe_insert("rotation_euler", frame=frame)
 
 
 # ------------------------------------------------------------------ đạo cụ
@@ -402,13 +421,16 @@ def police():
     box(g, (17, 10, 6.8), (0, 0, 3.4), wl, bev=.12); box(g, (17.6, 10.6, .55), (0, 0, 3.55), bl, bev=.06)          # dải xanh giữa hai tầng
     box(g, (17.6, 10.6, 1.0), (0, 0, 7.15), bl, bev=.08); box(g, (16.4, 9.4, .3), (0, 0, 7.8), mat("blue2"), bev=.05)   # gờ mái xanh
     box(g, (5.5, 4, 1.4), (-5.2, 1.5, 8.5), bl, bev=.1); box(g, (4.2, 3, 1.1), (4.8, -1, 8.4), bl, bev=.1)          # khối kỹ thuật trên mái
-    box(g, (7.8, 3.2, 6.8), (0, -6.5, 3.4), wl, bev=.1); box(g, (8.2, 3.6, .55), (0, -6.5, 3.55), bl, bev=.06); box(g, (8.4, 3.8, 1.0), (0, -6.5, 7.15), bl, bev=.08)   # sảnh nhô ra
+    for sx in (-1, 1): box(g, (2.15, 3.2, 6.8), (sx * 2.825, -6.5, 3.4), wl, bev=.1)              # hai trụ hai bên ô cửa rộng 3,5 m
+    box(g, (3.5, 3.2, 3.45), (0, -6.5, 5.075), wl, bev=.08)                                          # dầm trên ô cửa (cao 3,35 m)
+    box(g, (3.5, 3.1, .08), (0, -6.55, .26), mat("plaza2")); box(g, (3.4, .04, 3.2), (0, -5.03, 1.75), glow("lobby_back", (255, 214, 150), .55)); box(g, (3.4, 2.8, .06), (0, -6.5, 3.3), glow("lobby_ceil", (255, 226, 180), .8))
+    box(g, (8.2, 3.6, .55), (0, -6.5, 3.55), bl, bev=.06); box(g, (8.4, 3.8, 1.0), (0, -6.5, 7.15), bl, bev=.08)   # sảnh nhô ra
     for z in (1.8, 5.1):
         for cx in (-7.0, -3.9, 3.9, 7.0): arch_window(g, cx, z, 1.5, 1.9, y=-5.0, frame=lav, arch=False)
     arch_window(g, 0, 5.2, 1.3, 1.5, y=-8.1, frame=lav, arch=False) if False else None
     # cửa chính + mái đón + bậc thềm rộng có tường má + lan can + đèn tường
-    door_double(g, 0, -8.15, 3.0, 3.0); box(g, (7.2, 1.6, .5), (0, -8.6, 3.6), mat("stone", coat=.2), bev=.08); box(g, (7.0, 1.5, .12), (0, -8.6, 3.38), bl, bev=.03)
-    for i in range(4): box(g, (7.4 - i * .1, 1.2, .22), (0, -9.3 - i * .6, .11 + i * .22), mat("stone"), bev=.05)
+    DOORS["police"] = door_double(g, 0, -8.15, 3.0, 3.0, hinged=True, base=.3); box(g, (7.2, 1.6, .5), (0, -8.6, 3.6), mat("stone", coat=.2), bev=.08); box(g, (7.0, 1.5, .12), (0, -8.6, 3.38), bl, bev=.03)
+    box(g, (7.4, 1.2, .22), (0, -9.0, .19), mat("stone"), bev=.05); box(g, (7.3, 1.2, .1), (0, -10.2, .1), mat("stone"), bev=.04)     # hai bậc xuống: đỉnh 0,30 rồi 0,15 (mặt sân 0,10)
     for sx in (-1, 1):
         box(g, (.8, 3.4, .9), (sx * 4.1, -10.2, .45), mat("stone"), bev=.06); box(g, (1.0, 3.6, .14), (sx * 4.1, -10.2, .95), mat("cream"), bev=.04)
         for k in (-1, 0, 1): cyl(g, .05, 1.0, (sx * 3.6, -10.2 + k * 1.1, 1.45), mat("lamp"), v=6)
@@ -600,6 +622,7 @@ def build_town():
     # toà nhà chính
     h_ = hall(); h_.e.location = (0, 40, 0)
     p = police(); p.e.location = (-38, 25, 0); p.e.rotation_euler[2] = math.radians(58)
+    if os.environ.get("WT_DOOR_OPEN"): key_door("police", 1, float(os.environ["WT_DOOR_OPEN"]))
     s = shop(); s.e.location = (38, 25, 0); s.e.rotation_euler[2] = math.radians(-58)
     car(-16, -24, 0, "red"); car(28, -22, 180, "yellowc")
     for hx in (-22, 22, -40, 40): hydrant(hx, -6.5)

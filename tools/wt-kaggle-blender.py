@@ -26,12 +26,12 @@ sh("cd /kaggle/working && wget -q https://download.blender.org/release/Blender4.
 BL = "/kaggle/working/blender-4.2.3-linux-x64/blender"; print("blender ready", round(time.time() - t0), "s", flush=True)
 sh("nvidia-smi -L")
 FR = "/kaggle/working/frames"; os.makedirs(FR, exist_ok=True)
-env = dict(os.environ, WT_ROOT=src, WT_CYC="1", WT_GPU="1", WT_SAMPLES=str(JOB["samples"]), WT_RES=JOB["res"], WT_FPS=str(JOB["fps"]), WT_ANIM="1", WT_VIEW=JOB.get("view", "close"), PYTHONDONTWRITEBYTECODE="1", PYTHONUNBUFFERED="1")
+env = dict(os.environ, WT_ROOT=src, WT_CYC="1", WT_GPU="1", WT_SAMPLES=str(JOB["samples"]), WT_RES=JOB["res"], WT_FPS=str(JOB["fps"]), WT_ANIM="1", WT_VIEW=JOB.get("view", "close"), WT_SHOT=JOB.get("shot", ""), WT_STEP=str(JOB.get("step", 1)), PYTHONDONTWRITEBYTECODE="1", PYTHONUNBUFFERED="1")
 args = [BL, "-b", "-P", src + "/tools/blender/" + JOB["scene"], "--", FR] + ([str(JOB["f0"]), str(JOB["f1"])] if JOB.get("f0") else [])
 t1 = time.time(); r = subprocess.run(args, env=env); print("blender exit", r.returncode, "after", round(time.time() - t1), "s", flush=True)
 n = len(glob.glob(FR + "/f*.png")); print("frames", n, flush=True)
 if n:
-    sh(f"ffmpeg -y -loglevel error -framerate {JOB['fps']} -start_number {JOB.get('f0') or 1} -i {FR}/f%%04d.png -c:v libx264 -pix_fmt yuv420p -crf 20 /kaggle/working/{JOB['out']}.mp4")
+    sh(f"ffmpeg -y -loglevel error -framerate {JOB['fps'] / JOB.get('step', 1)} -pattern_type glob -i '{FR}/f*.png' -r {JOB['fps']} -c:v libx264 -pix_fmt yuv420p -crf 20 /kaggle/working/{JOB['out']}.mp4")
     os.makedirs("/kaggle/working/stills", exist_ok=True)
     fs = sorted(glob.glob(FR + "/f*.png"))
     for p in fs[:: max(1, len(fs) // 6)]: shutil.copy(p, "/kaggle/working/stills/")
@@ -69,7 +69,7 @@ def make_dataset(owner):
 
 
 def write_kernel(owner, f0=None, f1=None):
-    job = dict(samples=int(os.environ.get("WT_SAMPLES", "48")), res=os.environ.get("WT_RES", "1280x720"), fps=int(os.environ.get("WT_FPS", "24")), scene=os.environ.get("WT_SCENE", "wt_town_scene.py"), out="town-dien-xuat", view=os.environ.get("WT_VIEW", "close"), f0=f0, f1=f1)
+    job = dict(samples=int(os.environ.get("WT_SAMPLES", "48")), res=os.environ.get("WT_RES", "1280x720"), fps=int(os.environ.get("WT_FPS", "24")), scene=os.environ.get("WT_SCENE", "wt_town_scene.py"), out=os.environ.get("WT_OUT", "town-dien-xuat"), view=os.environ.get("WT_VIEW", "close"), shot=os.environ.get("WT_SHOT", ""), step=int(os.environ.get("WT_STEP", "1")), f0=f0, f1=f1)
     k = STAGE / "kernel"; shutil.rmtree(k, ignore_errors=True); k.mkdir(parents=True); (k / "render.py").write_text(KERNEL % json.dumps(job), encoding="utf-8")
     (k / "kernel-metadata.json").write_text(json.dumps({"id": f"{owner}/{SLUG}", "title": SLUG, "code_file": "render.py", "language": "python", "kernel_type": "script", "is_private": True, "enable_gpu": True, "enable_internet": True,
         "machine_shape": "NvidiaTeslaT4", "dataset_sources": [f"{owner}/{DSLUG}"], "competition_sources": [], "kernel_sources": [], "model_sources": []}, indent=2))
