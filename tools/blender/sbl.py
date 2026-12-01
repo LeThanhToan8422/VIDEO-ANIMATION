@@ -101,7 +101,15 @@ def mat_toon(name, color, shadow=None, mid=None, steps=(0.30, 0.62), tex=None, u
 
 def mat_black(name="outline"):
     m = bpy.data.materials.new(name); m.use_nodes = True; nt = m.node_tree; nt.nodes.clear(); out = nt.nodes.new("ShaderNodeOutputMaterial"); em = nt.nodes.new("ShaderNodeEmission")
-    em.inputs["Color"].default_value = (0.008, 0.006, 0.007, 1); em.inputs["Strength"].default_value = 1.0; nt.links.new(em.outputs["Emission"], out.inputs["Surface"])
+    em.inputs["Color"].default_value = (0.008, 0.006, 0.007, 1); em.inputs["Strength"].default_value = 1.0
+    # Cycles không có "backface culling": mặt quay lưng (theo pháp tuyến đã lật) phải trong suốt, chỉ giữ vành viền ở rìa
+    gm = nt.nodes.new("ShaderNodeNewGeometry"); tr = nt.nodes.new("ShaderNodeBsdfTransparent"); mxs = nt.nodes.new("ShaderNodeMixShader")
+    cyc = bool(os.environ.get("WT_CYC"))
+    nt.links.new(gm.outputs["Backfacing"], mxs.inputs["Fac"]); nt.links.new(tr.outputs["BSDF"], mxs.inputs[2]); nt.links.new(em.outputs["Emission"], mxs.inputs[1]); 
+    if cyc:   # viền chỉ thấy bởi máy quay; tia sáng/bóng xuyên qua (không thì vỏ viền che tối cả vật)
+        lp_ = nt.nodes.new("ShaderNodeLightPath"); tr2 = nt.nodes.new("ShaderNodeBsdfTransparent"); mx2 = nt.nodes.new("ShaderNodeMixShader")
+        nt.links.new(lp_.outputs["Is Camera Ray"], mx2.inputs["Fac"]); nt.links.new(tr2.outputs["BSDF"], mx2.inputs[1]); nt.links.new(mxs.outputs["Shader"], mx2.inputs[2]); nt.links.new(mx2.outputs["Shader"], out.inputs["Surface"]); m.use_backface_culling = False
+    else: nt.links.new(mxs.outputs["Shader"], out.inputs["Surface"])
     try: m.use_backface_culling = True
     except Exception: pass
     return m
