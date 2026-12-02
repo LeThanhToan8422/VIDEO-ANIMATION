@@ -215,7 +215,10 @@ class Character:
 
 # ------------------------------------------------------------------ máy quay / đèn
 def camera(loc, target, lens=35, focus=None, fstop=2.0):
-    cd = bpy.data.cameras.new("cam"); cd.lens = lens; cd.sensor_width = 36; o = bpy.data.objects.new("cam", cd); bpy.context.collection.objects.link(o); o.location = loc
+    cd = bpy.data.cameras.new("cam"); cd.lens = lens; cd.sensor_width = 36
+    rs = bpy.context.scene.render
+    if rs.resolution_y > rs.resolution_x: cd.sensor_fit = "VERTICAL"; cd.sensor_height = 36 * 9 / 16     # khung dọc 9:16: giữ góc nhìn DỌC như khung 16:9 (nhân vật cùng cỡ, chỉ cắt hai bên)
+    o =bpy.data.objects.new("cam", cd); bpy.context.collection.objects.link(o); o.location = loc
     d = Vector(target) - Vector(loc); o.rotation_euler = d.to_track_quat("-Z", "Y").to_euler(); bpy.context.scene.camera = o
     cd.dof.use_dof = focus is not None
     if focus is not None: cd.dof.focus_distance = (Vector(focus) - Vector(loc)).length; cd.dof.aperture_fstop = fstop

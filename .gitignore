@@ -20,3 +20,5 @@ episodes/*/tranh/
 !output/lora-data/**/*.wav
 episodes/cao-boi/mat/ghep/
 .tools/
+
+.kaggle-keys/

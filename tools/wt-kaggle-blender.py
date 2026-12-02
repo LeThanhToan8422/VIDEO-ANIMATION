@@ -20,6 +20,11 @@ for p in glob.glob("/kaggle/input/**/tools/blender/wt_chars.py", recursive=True)
     src = os.path.dirname(os.path.dirname(os.path.dirname(p))); break
 print("SRC", src, flush=True)
 assert src, "không thấy dataset mã"
+import socket
+_gpu = subprocess.run("nvidia-smi -L", shell=True, capture_output=True, text=True).stdout.strip(); print("GPU:", _gpu or "KHONG CO", flush=True)
+try: socket.gethostbyname("download.blender.org"); _net = True
+except Exception as e: _net = False; print("INTERNET: KHONG CO", e, flush=True)
+if not _gpu or not _net: print("KIEM TRA THAT BAI: " + ("khong co GPU " if not _gpu else "") + ("khong co Internet" if not _net else "") + " (tai khoan chua xac minh dien thoai / chua bat Internet-GPU?)", flush=True); sys.exit(1)
 sh("apt-get update -qq; DEBIAN_FRONTEND=noninteractive apt-get install -y -qq libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libxkbcommon0 libsm6 libegl1 xz-utils ffmpeg > /dev/null 2>&1")
 t0 = time.time()
 sh("cd /kaggle/working && wget -q https://download.blender.org/release/Blender4.2/blender-4.2.3-linux-x64.tar.xz && tar -xf blender-4.2.3-linux-x64.tar.xz && rm blender-4.2.3-linux-x64.tar.xz")
@@ -28,7 +33,10 @@ sh("nvidia-smi -L")
 FR = "/kaggle/working/frames"; os.makedirs(FR, exist_ok=True)
 env = dict(os.environ, WT_ROOT=src, WT_CYC="1", WT_GPU="1", WT_SAMPLES=str(JOB["samples"]), WT_RES=JOB["res"], WT_FPS=str(JOB["fps"]), WT_ANIM="1", WT_VIEW=JOB.get("view", "close"), WT_SHOT=JOB.get("shot", ""), WT_STEP=str(JOB.get("step", 1)), PYTHONDONTWRITEBYTECODE="1", PYTHONUNBUFFERED="1")
 args = [BL, "-b", "-P", src + "/tools/blender/" + JOB["scene"], "--", FR] + ([str(JOB["f0"]), str(JOB["f1"])] if JOB.get("f0") else [])
-t1 = time.time(); r = subprocess.run(args, env=env); print("blender exit", r.returncode, "after", round(time.time() - t1), "s", flush=True)
+t1 = time.time()
+try: r = subprocess.run(args, env=env, timeout=JOB.get("timeout", 5400)); rc = r.returncode      # chống treo (job s01-03 từng kẹt 12 giờ): quá giờ thì dừng Blender
+except subprocess.TimeoutExpired: rc = "TIMEOUT"
+print("blender exit", rc, "after", round(time.time() - t1), "s", flush=True)
 n = len(glob.glob(FR + "/f*.png")); print("frames", n, flush=True)
 if n:
     sh(f"ffmpeg -y -loglevel error -framerate {JOB['fps'] / JOB.get('step', 1)} -pattern_type glob -i '{FR}/f*.png' -r {JOB['fps']} -c:v libx264 -pix_fmt yuv420p -crf 20 /kaggle/working/{JOB['out']}.mp4")
@@ -70,7 +78,7 @@ def make_dataset(owner):
 
 
 def write_kernel(owner, f0=None, f1=None):
-    job = dict(samples=int(os.environ.get("WT_SAMPLES", "48")), res=os.environ.get("WT_RES", "1280x720"), fps=int(os.environ.get("WT_FPS", "24")), scene=os.environ.get("WT_SCENE", "wt_town_scene.py"), out=os.environ.get("WT_OUT", "town-dien-xuat"), view=os.environ.get("WT_VIEW", "close"), shot=os.environ.get("WT_SHOT", ""), step=int(os.environ.get("WT_STEP", "1")), f0=f0, f1=f1)
+    job = dict(samples=int(os.environ.get("WT_SAMPLES", "48")), res=os.environ.get("WT_RES", "1920x1080"), fps=int(os.environ.get("WT_FPS", "24")), scene=os.environ.get("WT_SCENE", "wt_town_scene.py"), out=os.environ.get("WT_OUT", "town-dien-xuat"), view=os.environ.get("WT_VIEW", "close"), shot=os.environ.get("WT_SHOT", ""), step=int(os.environ.get("WT_STEP", "1")), f0=f0, f1=f1)
     k = STAGE / "kernel"; shutil.rmtree(k, ignore_errors=True); k.mkdir(parents=True); (k / "render.py").write_text(KERNEL % json.dumps(job), encoding="utf-8")
     (k / "kernel-metadata.json").write_text(json.dumps({"id": f"{owner}/{SLUG}", "title": SLUG, "code_file": "render.py", "language": "python", "kernel_type": "script", "is_private": True, "enable_gpu": True, "enable_internet": True,
         "machine_shape": "NvidiaTeslaT4", "dataset_sources": [f"{owner}/{DSLUG}"], "competition_sources": [], "kernel_sources": [], "model_sources": []}, indent=2))

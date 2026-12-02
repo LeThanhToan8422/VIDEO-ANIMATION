@@ -1,4 +1,4 @@
-"""WEIRD TOWN EP01: tạo GIỌNG THOẠI TIẾNG ANH từng câu theo `episodes/weird-town/ep01/03-dialogue-sheet.md` (mỗi câu một lượt gọi Gemini Fenrir), chỉnh cao độ theo vai.
+"""WEIRD TOWN EP01: tạo GIỌNG THOẠI TIẾNG VIỆT (cột phụ đề VI của dialogue sheet) từng câu theo `episodes/weird-town/ep01/03-dialogue-sheet.md` (mỗi câu một lượt gọi Gemini Fenrir), chỉnh cao độ theo vai.
   python tools/wt-ep01-giong.py B01 B02 ...      (không đối số: tất cả 42 câu; câu đã có file thô thì dùng lại)
 Ra: .cache/wt-ep01-giong/<ID>.wav (thô), output/wt/ep01/giong/<ID>.wav (đã chỉnh cao độ/tốc độ) và output/wt/ep01/giong/giong.json {ID: {vai, text, giây}}.
 Cao độ vai (nửa cung): BOB 0, SHADOW −2 (đã duyệt), GRUMPY −4, BEEP +6 + hiệu ứng robot nhẹ (CHƯA duyệt: chỉ thử, xem dialogue sheet câu hỏi mở 2). Tốc độ chung ×1.12 như giọng kênh.
@@ -15,11 +15,11 @@ def load(name, file):
 
 
 G = load("taogiong", "tao-giong.py"); T = load("tangtoc", "tang-toc.py")
-STYLE = "You are a lively cartoon comedy voice actor, expressive and a little exaggerated, clear American English"
+STYLE = "You are a lively cartoon comedy voice actor, expressive and a little exaggerated, natural northern Vietnamese accent, speak ONLY Vietnamese"
 PITCH = {"BOB": 0, "SHADOW": -2, "GRUMPY": -4, "BEEP": 6}
 VOICE = {"BOB": "medium male voice, confident, gets higher when panicked", "SHADOW": "deep husky male voice, calm and quiet", "GRUMPY": "deep gruff male voice, grumpy, speaks faster when angry", "BEEP": "clear synthetic robot voice, innocent and curious"}
 NOTE = {   # hướng đọc ngắn bằng tiếng Anh (từ cột "Cảm xúc / Hướng giọng" của dialogue sheet)
-    "B01": "cheerful, confident, a little boastful, stress the words 'beautiful day' and 'protect'", "B02": "confident and warm, proud of himself", "B03": "overly serious and solemn",
+    "B01": "cheerful, confident, a little boastful", "B02": "confident and warm, proud of himself", "B03": "overly serious and solemn",
     "S01": "quiet whisper, mildly surprised", "S02": "quietly, a bit bored", "S03": "calling out loudly but calm, well-meaning", "S04": "hurried, calling while running",
     "B04": "shouting an order, confident", "S05": "confused, cut off mid-sentence", "B05": "bossy, interrupting him", "S06": "annoyed, interrupted again", "S07": "disbelieving, low",
     "B06": "into a radio, overly serious and dramatic", "S08": "urgent, pleading", "B07": "heroic and boastful", "S09": "angry shout, frustrated",
@@ -34,12 +34,12 @@ def lines():
     out = {}
     for ln in (ROOT / "episodes/weird-town/ep01/03-dialogue-sheet.md").read_text(encoding="utf-8").splitlines():
         m = re.match(r"\|\s*([A-Z]+\d+)\s*\|\s*(S\d\d-\d\d)\s*\|\s*([A-Z. ]+?)\s*\|\s*(.+?)\s*\|\s*(.+?)\s*\|", ln)
-        if m: out[m.group(1)] = dict(shot=m.group(2), who=m.group(3).replace("MR. ", "").strip(), text=m.group(4))
+        if m: out[m.group(1)] = dict(shot=m.group(2), who=m.group(3).replace("MR. ", "").strip(), text=m.group(5))
     return out
 
 
 def synth(text, who, note):
-    prompts = [f"{STYLE}, {VOICE[who]}. Read exactly these words and add nothing, {note}: {text}", f"Say in a lively cartoon voice, {note}: {text}", f"Read aloud, {note}: {text}"]
+    prompts = [f"{STYLE}, {VOICE[who]}. Read exactly these Vietnamese words and add nothing, {note}: {text}", f"Say in Vietnamese in a lively cartoon voice, {note}: {text}", f"Đọc to bằng giọng hài hước, {note}: {text}"]
     last = None
     for model in G.MODELS:
         for k, prompt in enumerate(prompts):

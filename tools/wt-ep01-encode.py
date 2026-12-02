@@ -6,5 +6,5 @@ ROOT = Path(__file__).resolve().parent.parent; FF = next((ROOT / ".venv-tts/Lib/
 d = Path(sys.argv[1]); out = Path(sys.argv[2]); fps = float(sys.argv[3]) if len(sys.argv) > 3 else 12.0
 fs = sorted(d.glob("f*.png")); lst = d / "_list.txt"
 lst.write_text("".join(f"file '{f.resolve().as_posix()}'\nduration {1 / fps:.6f}\n" for f in fs) + f"file '{fs[-1].resolve().as_posix()}'\n", encoding="utf-8")
-subprocess.run([str(FF), "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-r", "24", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "22", str(out)], check=True)
+subprocess.run([str(FF), "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-r", "24", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "18", str(out)], check=True)
 print("->", out, len(fs), "khung")
