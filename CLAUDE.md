@@ -15,15 +15,9 @@ Cách làm bắt buộc mỗi lần đưa job lên Kaggle (FLUX, giọng, LoRA):
 
 Chi tiết và lý do: `QUY-TRINH-LAM-TAP.md` mục 1b.
 
-## 2. DỰ ÁN HIỆN TẠI: WEIRD TOWN (Thị trấn kỳ quái) — nhân vật 3D Blender có xương
-Kênh hài với 4 nhân vật chính: **BOB** (cảnh sát hậu đậu), **SHADOW** (tên trộm), **MR. GRUMPY** (chủ tiệm), **BEEP** (robot). Đọc theo thứ tự: `WEIRD-TOWN.md` (hồ sơ nhân vật, tính cách, giọng, quan hệ) → `HUONG-3D-BLENDER.md` (môi trường, mã, lệnh, trạng thái) → `HUONG-LAM-NHAN-VAT.md` (quy trình bám mẫu).
-**Đã xoá 1/12/2026:** mọi dự án trước (film-submarine 2D và 3D "sub3d", cao bồi, kite, op/op2, coffin, cảnh quán), `tools/rig2/*` (trừ `face.py`), ảnh/video tham chiếu film-submarine (`tham-khao/`, `episodes/sub/`).
-**Ảnh mẫu của người dùng (KHÔNG xoá):** `episodes/weird-town/ref/` — 4 bảng nhân vật (`bob-sheet.png`, `shadow-sheet.png`, `grumpy-sheet.png`, `beep-sheet.png`: ảnh lớn tư thế "hero" + 7 góc + biểu cảm + tư thế) và `turnaround-sheet.png` (bảng 7 góc + 6 biểu cảm của cả bốn). Hai tư thế trong mẫu có TỈ LỆ KHÁC NHAU (ảnh lớn chân dài ≈ 2,6 đầu; bảng góc nhìn đầu to chân ngắn ≈ 2,35 đầu) — rig dùng bảng góc nhìn (`POSE = "turn"`).
-**Phong cách (người dùng quy định):** đất sét 3D mềm; đầu cầu/hộp to có viền đen dày; thân nhỏ nhiều chi tiết trang phục; tay chân dây đen dày (≈ .12 D tay, .10 D chân), nắm tay và giày to; phong phú nằm ở nón/tóc, mặt, trang phục, vật mang theo.
-**Nguyên tắc thiết kế (đã chốt):**
-- **KHÔNG dùng ảnh nhân vật toàn thân liền khối từ FLUX** — không rig được (người dùng bác 1/12). Nhân vật là các bộ phận rời trong Blender (`tools/blender/wt_chars.py`).
-- Người dùng cung cấp mẫu → bám mẫu ĐẾN TỪNG CHI TIẾT (mục 4 điểm 8). Không đoán bằng mắt.
-- Sau mỗi lần đổi chất liệu/ánh sáng phải xem lại viền đen quanh đầu và tỉ lệ ở ảnh (đã có lỗi mất viền Grumpy).
+## 2. DỰ ÁN HIỆN TẠI: CHUYỆN TỐI KỂ (nhánh `chuyen-toi-ke`, mở 3/12/2026)
+Nội dung hoàn toàn mới, chưa bắt đầu. Nhánh này đã dọn sạch mọi dự án cũ (WEIRD TOWN, film-submarine, cao bồi…): chỉ còn phần lõi (khung `src/`, công cụ giọng/LoRA/Kaggle/xuất video, thư viện SFX, `tools/blender/sbl.py`, các sổ quy trình). Dự án WEIRD TOWN còn nguyên ở nhánh `master`.
+Các mục 4, 5 dưới đây là quy tắc/ghi chú của dự án cũ: giữ làm tham khảo, bỏ phần nào không hợp với nội dung mới. Khi chốt hướng làm, ghi hồ sơ dự án mới vào đây.
 
 ## 3. Trung thực khi báo cáo
 Chưa xem được video chuyển động (chỉ xem ảnh chụp khung) và chưa nghe được âm thanh — nói rõ điều này. Ước lượng phần trăm phải kèm lý do, không phóng đại. Khi kiểm giọng: chỉ có bản chép chữ của Gemini, không phải nghe bằng tai.
