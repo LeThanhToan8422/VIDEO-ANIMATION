@@ -178,5 +178,245 @@
   "nhom": "phi",
   "muc": 3,
   "text": "Một con vịt đi vào ngân hàng xin vay tiền, nhân viên chỉ nhẹ nhàng hỏi nó thế chấp bằng gì."
+ },
+ {
+  "nhom": "soc",
+  "muc": 3,
+  "text": "Cái gì?! Con gà đó biết nói á?! Nó vừa gọi tên tôi đầy đủ họ lẫn tên đệm luôn!"
+ },
+ {
+  "nhom": "soc",
+  "muc": 3,
+  "text": "Không! Không phải chứ! Cái bánh sinh nhật mười người ăn mà biến mất sạch trong một giây?!"
+ },
+ {
+  "nhom": "soc",
+  "muc": 2,
+  "text": "Ơ kìa. Cái cửa này hồi nãy là tường mà. Ai đó vừa đục tường à?"
+ },
+ {
+  "nhom": "soc",
+  "muc": 3,
+  "text": "Trời ơi! Mở hộp ra thấy cả một đàn vịt đang họp nhau bàn chuyện tôi!"
+ },
+ {
+  "nhom": "ngo",
+  "muc": 2,
+  "text": "Ủa khoan. Tôi đi mua muối, sao về nhà lại mang theo một con cá heo vậy trời?"
+ },
+ {
+  "nhom": "ngo",
+  "muc": 3,
+  "text": "Hả? Tôi? Làm vua? Từ lúc nào vậy? Sao không ai báo cho tôi biết trước?"
+ },
+ {
+  "nhom": "ngo",
+  "muc": 2,
+  "text": "Hmm, để xem nào. Hai cộng hai bằng cá. Không đúng à? Vậy bằng khoai tây?"
+ },
+ {
+  "nhom": "ngo",
+  "muc": 3,
+  "text": "Ơ, cái đồng hồ này chạy ngược mà sao bữa trưa lại đến trước bữa sáng nhỉ?"
+ },
+ {
+  "nhom": "gian",
+  "muc": 3,
+  "text": "Ai! Ai đã ăn mất cái đùi gà cuối cùng của tôi?! Nhận đi! Tôi đếm đến ba thôi đấy!"
+ },
+ {
+  "nhom": "gian",
+  "muc": 3,
+  "text": "Tôi nói cho mà nghe! Tôi nhịn anh từ sáng đến giờ rồi! Đừng có thử tôi nữa!"
+ },
+ {
+  "nhom": "gian",
+  "muc": 2,
+  "text": "Được thôi. Rất tốt. Cứ làm tiếp đi. Cứ giẫm lên luống hoa của tôi đi. Tôi bình tĩnh mà."
+ },
+ {
+  "nhom": "gian",
+  "muc": 3,
+  "text": "Bao nhiêu lần rồi hả?! Bao nhiêu lần tôi bảo đừng có đụng vào cái nồi của tôi?!"
+ },
+ {
+  "nhom": "so",
+  "muc": 3,
+  "text": "Á á á! Nó đang đến! Nó đang đến! Chạy đi! Đừng có quay đầu lại! Chạy đi trời ơi!"
+ },
+ {
+  "nhom": "so",
+  "muc": 2,
+  "text": "Khoan. Anh có nghe thấy không? Có tiếng gì đó ở dưới gầm giường. Nó vừa cười đấy."
+ },
+ {
+  "nhom": "so",
+  "muc": 3,
+  "text": "Đừng! Làm ơn đừng mở cái cửa đó! Tôi vẫn còn trẻ! Tôi còn chưa kịp ăn hết món tráng miệng!"
+ },
+ {
+  "nhom": "so",
+  "muc": 2,
+  "text": "Tôi, tôi đâu có làm gì đâu. Anh, anh bình tĩnh đi. Cái chày đó nặng lắm đó nha."
+ },
+ {
+  "nhom": "khoc",
+  "muc": 3,
+  "text": "Hu hu hu! Sao ông trời lại đối xử với tôi như vậy chứ! Cái bánh cuối cùng của tôi đâu rồi!"
+ },
+ {
+  "nhom": "khoc",
+  "muc": 2,
+  "text": "Thôi, không sao đâu. Tôi quen rồi. Hôm nay sinh nhật mà đến chó còn quên chúc tôi."
+ },
+ {
+  "nhom": "khoc",
+  "muc": 3,
+  "text": "Oa oa oa! Tui không chịu đâu! Tui muốn về nhà! Tui muốn mẹ cơ! Tui muốn ăn cơm mẹ nấu!"
+ },
+ {
+  "nhom": "khoc",
+  "muc": 2,
+  "text": "Mười năm. Mười năm tôi làm việc không nghỉ. Vậy mà sếp chỉ nói đúng ba chữ: ừ, được rồi."
+ },
+ {
+  "nhom": "khinh",
+  "muc": 3,
+  "text": "Ồ, thật hả? Anh nghĩ vậy thật hả? Thế thì chúc mừng anh nhé. Vì anh là người duy nhất nghĩ thế."
+ },
+ {
+  "nhom": "khinh",
+  "muc": 2,
+  "text": "Ừ thì cũng được thôi. Không tệ lắm đâu. Nếu tiêu chuẩn của anh là thấp đến thế."
+ },
+ {
+  "nhom": "khinh",
+  "muc": 3,
+  "text": "Đáng yêu ghê. Cậu tưởng cậu chạy nhanh hơn tôi à? Tôi còn chưa thèm khởi động đâu cưng."
+ },
+ {
+  "nhom": "khinh",
+  "muc": 2,
+  "text": "Tôi không nói là anh ngốc. Tôi chỉ nói là ngay cả cái ghế cũng có vẻ thông minh hơn anh thôi."
+ },
+ {
+  "nhom": "ghe",
+  "muc": 3,
+  "text": "Eo ôi! Cái gì dính trên giày tôi vậy! Có ai thấy nó vừa mới động đậy không! Ghê quá đi mất!"
+ },
+ {
+  "nhom": "ghe",
+  "muc": 2,
+  "text": "Anh vừa ăn cái đó thật à? Cả cái vỏ luôn? Tôi nhìn mà muốn xỉu theo."
+ },
+ {
+  "nhom": "ghe",
+  "muc": 3,
+  "text": "Ọe! Mùi này là sao? Ai để quả trứng thối ngay cạnh tủ lạnh vậy hả! Tôi sắp ngất đến nơi rồi!"
+ },
+ {
+  "nhom": "ghe",
+  "muc": 2,
+  "text": "Cậu vừa nói chuyện với cái nồi đó à? Và còn cười nữa? Thôi tôi đi chỗ khác chơi."
+ },
+ {
+  "nhom": "cuoi",
+  "muc": 3,
+  "text": "Ha ha ha! Trời ơi! Ôi cái mặt anh kìa! Tôi không thở nổi nữa! Ha ha ha! Đau bụng quá!"
+ },
+ {
+  "nhom": "cuoi",
+  "muc": 3,
+  "text": "Thắng rồi! Thắng thật rồi! Trời ơi, tôi trúng số rồi! Mọi người ơi, tối nay tôi bao hết!"
+ },
+ {
+  "nhom": "cuoi",
+  "muc": 2,
+  "text": "Hi hi. Nghe này, tôi có một bí mật nhỏ xíu, nhưng mà vui lắm lắm luôn đó nha."
+ },
+ {
+  "nhom": "cuoi",
+  "muc": 3,
+  "text": "Oa! Một con thỏ hồng! Nó đang nhảy múa! Vui quá đi mất! Hôm nay là ngày tuyệt vời nhất!"
+ },
+ {
+  "nhom": "ngu",
+  "muc": 3,
+  "text": "Ưm. Cho tôi ngủ thêm chút nữa thôi. Ba tiếng thôi mà. Cả thế giới có thể chờ mà."
+ },
+ {
+  "nhom": "ngu",
+  "muc": 2,
+  "text": "Hôm nay tôi đã định làm rất nhiều việc. Nhưng mà cái gối này nó đẹp quá. Chắc để mai."
+ },
+ {
+  "nhom": "ngu",
+  "muc": 3,
+  "text": "Huhuaaa. Chán quá đi. Sao ngày thứ hai lại cứ đến hoài vậy nhỉ. Tôi muốn ngủ đến mùa xuân."
+ },
+ {
+  "nhom": "ngu",
+  "muc": 2,
+  "text": "Ừ thì. Cũng được. Sao cũng được. Làm gì cũng được. Miễn là đừng có bắt tôi đứng dậy."
+ },
+ {
+  "nhom": "tham",
+  "muc": 3,
+  "text": "Của tôi! Tất cả là của tôi! Cái đùi gà này, cái bánh này, cả cái nồi này nữa! Không ai được chạm vào!"
+ },
+ {
+  "nhom": "tham",
+  "muc": 2,
+  "text": "Chỉ một miếng nhỏ thôi. Một miếng thôi mà. Ai mà biết được đâu. Thôi ăn luôn cả cái cũng được."
+ },
+ {
+  "nhom": "tham",
+  "muc": 3,
+  "text": "Vàng! Là vàng thật kìa! Tôi giàu rồi! Tôi sẽ mua cả cái làng này và đặt tên theo tôi!"
+ },
+ {
+  "nhom": "tham",
+  "muc": 2,
+  "text": "Anh nói đó là phần của cả nhà à? Ừm. Thế thì cho tôi phần của cả nhà nhé."
+ },
+ {
+  "nhom": "ngai",
+  "muc": 3,
+  "text": "Ơ, chào, chào anh. Em, em là, ý em là, em không phải là, ờ, thôi em xin lỗi vì làm phiền."
+ },
+ {
+  "nhom": "ngai",
+  "muc": 2,
+  "text": "Cảm ơn anh. À mà thôi, em vừa nói cảm ơn hai lần rồi nhỉ. Em xin lỗi. Ơ, lại xin lỗi nữa."
+ },
+ {
+  "nhom": "ngai",
+  "muc": 3,
+  "text": "Ôi trời, em đi nhầm vào phòng họp rồi à? Em tưởng đây là nhà vệ sinh. Em xin phép đi ra ạ."
+ },
+ {
+  "nhom": "ngai",
+  "muc": 2,
+  "text": "Anh khen em đẹp trai à? Hì hì. Thôi đừng nói vậy. Em ngại lắm. Mặt em đỏ như cà chua rồi nè."
+ },
+ {
+  "nhom": "phi",
+  "muc": 3,
+  "text": "Theo nghiên cứu của tôi, mặt trăng chính là một cái phô mai khổng lồ, và chuột đã ăn nó mỗi đêm!"
+ },
+ {
+  "nhom": "phi",
+  "muc": 3,
+  "text": "Từ hôm nay, luật mới có hiệu lực. Tất cả mọi người phải đi lùi, và chỉ được nói chuyện bằng tiếng gà!"
+ },
+ {
+  "nhom": "phi",
+  "muc": 2,
+  "text": "Tôi đã tính rất kỹ. Nếu tôi nhảy từ cái nóc nhà này xuống, tôi sẽ bay. Có lẽ. Gần như chắc chắn."
+ },
+ {
+  "nhom": "phi",
+  "muc": 3,
+  "text": "Cuối cùng cũng tìm ra rồi! Bí mật của vũ trụ là phải cho đàn ngỗng ăn đúng bảy hạt đậu mỗi sáng!"
  }
 ]

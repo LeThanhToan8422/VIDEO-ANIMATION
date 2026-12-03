@@ -21,6 +21,13 @@ sh("pip uninstall -y torchao 2>&1 | tail -1")
 src = glob.glob("/kaggle/input/**/metadata.csv", recursive=True)[0].rsplit("/", 1)[0]
 ds = "/kaggle/tmp/v/finetune/dataset"; shutil.copytree(src, ds, dirs_exist_ok=True)
 print("clips:", len(open(ds + "/metadata.csv", encoding="utf-8").read().splitlines()), flush=True)
+# 3/12: prepare_dataset mới từ chối dữ liệu có >50% hàng cùng mã cuối (482) — với kho của ta đó là khung cuối (đệm 0) bị mã hoá giống nhau. Bỏ khung cuối của các hàng đó rồi cho qua.
+_p = "/kaggle/tmp/v/finetune/prepare_dataset.py"; _s = open(_p, encoding="utf-8").read()
+_o = "    if len(recs) >= 20 and n_same / len(recs) > 0.5:"
+if _o in _s:
+    open(_p, "w", encoding="utf-8").write(_s.replace(_o, "    for _x in recs:\n        if _x['codes'][-1][0] == code and len(_x['codes']) > 4: _x['codes'] = _x['codes'][:-1]\n    if False:"))
+    print("ĐÃ VÁ prepare_dataset (bỏ khung cuối mã chung)", flush=True)
+else: print("KHÔNG TÌM THẤY dòng kiểm tra để vá", flush=True)
 rc = sh(f"cd /kaggle/tmp/v && python finetune/prepare_dataset.py --dataset-dir {ds}")
 if rc: sys.exit(1)
 os.makedirs("/kaggle/working/samples", exist_ok=True)

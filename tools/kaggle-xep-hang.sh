@@ -12,5 +12,5 @@ for n in $(seq 1 80); do
   echo "lần $n: $s"
   case "$s" in *RUNNING*) echo "ĐANG CHẠY"; exit 0;; *ERROR*) echo "lỗi"; exit 1;; esac
   kaggle kernels delete ${KAGGLE_USERNAME:-minchill}/$SLUG -y >/dev/null 2>&1
-  PYTHONIOENCODING=utf-8 kaggle kernels push -p "$DIR" 2>&1 | tail -1
+  PYTHONIOENCODING=utf-8 timeout 120 kaggle kernels push -p "$DIR" 2>&1 | tail -1  # timeout: push từng treo >3 phút (3/12)
 done

@@ -193,3 +193,16 @@ Dự án đang làm: **WEIRD TOWN** — 4 nhân vật 3D Blender có xương (xe
 - Dữ liệu: `tools/ctk-lora-giong.py` (câu từ spec tập, hoặc `--ngan-hang` theo `emotions/giong-cam-xuc.json`, 36 câu/12 nhóm cảm xúc). Kho 100 → 136 clip (9,6 phút), đợt cuối 36/36 clip đạt.
 - Huấn luyện: eval loss thấp nhất quanh epoch ~10; v2 dùng 12 epoch, 121 clip hợp lệ (15 bị bỏ), eval 4,455. Độ khớp whisper 5 mẫu v1 → v2: 0,79/0,73/0,93/0,67/0,67 → 0,88/0,91/0,87/0,81/0,67 (TB 0,76 → 0,83). Còn sai "căn hậu", "xói", "nhà heo". Chưa nghe bằng tai: cần người nghe chấm nhấn nhá/cảm xúc.
 - Kaggle: job cần `os.makedirs("/kaggle/tmp")`; train SDXL fp16 cần `--mixed_precision=fp16` truyền cho train.py.
+
+### Giọng: tham chiếu cảm xúc, 3.1 vs 3.8, hậu kỳ nhấn nhá (3/12/2026)
+- VieNeu v3 Turbo: `style` bị bỏ, cảm xúc đi theo audio THAM CHIẾU (`infer(text, ref_audio=…)`); chỉ có 3 nhãn không lời `[cười]/[thở dài]/[hắng giọng]`, nhãn kiểu `[giận]` không hoạt động. Mặc định `make_voice` lấy file đầu theo tên (không phải file mình nghĩ) → chỉ định tham chiếu rõ ràng.
+- Thử 8 tham chiếu cảm xúc (`tools/lora-ref-thu.py`): tốc độ 3,0–4,4 chữ/giây, F0 giữa 167–256 Hz đổi theo; người dùng chấm LoRA ~6/10, clip Gemini 3.8 theo thư viện biểu cảm ≥ 8/10, và thích 3.1 (có chỉ dẫn cảm xúc, `tools/ctk-so-sanh-31-38.py`) hơn 3.8. Hạn mức 3.1 cũng thấp (~14 clip/ngày/11 key), cờ khoá cả hai model reset 15:00.
+- Gemini ảnh: key chỉ gói miễn phí, hạn mức ảnh = 0 (HTTP 429, `FreeTier limit: 0`).
+- `tools/ctk-nhan-nha.py` (thêm nghỉ + nhấn từ theo dấu câu/tone): người dùng nghe `voice_hk` ≈ bản gốc gần 100% → luật thô, tác động nhỏ, KHÔNG áp dụng cho cả tập; muốn nhấn nhá thật thì làm ở dữ liệu/LoRA.
+- Kaggle: `kaggle kernels logs -f <slug>` xem log trực tiếp khi RUNNING (không có `-f` thì rỗng); `| tail -N` sau lệnh train che mất tiến độ; `kernels output` không lấy được gì khi đang chạy.
+
+### LoRA ảnh nhân vật SDXL (Kaggle T4) — thất bại (3/12/2026)
+- 1500 bước × tích luỹ 4 ở 768px trên T4 mất 13.600 s (≈3,8 giờ) — không phải 2,5 giờ như ước; mốc dừng 80 phút tính từ đầu job nên bước sinh 83 cảnh bị bỏ (chỉ có 6 ảnh thử). Lệnh train có `| tail -40` nên không thấy tiến độ. Lần sau: đo tốc độ trước, đặt hạn giờ cho BƯỚC TRAIN, bỏ `tail`, tách train/sinh ảnh thành hai kernel.
+- Kết quả: từ khoá ctkti/ctksoi/ctkba/ctkme KHÔNG tạo đúng nhân vật (Sói ra thành người đàn ông mặc tạp dề, Bà/Mẹ ra đầu bếp, đám đông mặt người) → 118 ảnh crop quá ít/không đủ đa dạng để học 4 nhân vật; không dùng cho ep01, giữ ảnh FLUX.
+- Gemini ảnh: key gói miễn phí có hạn mức ảnh = 0.
+- Kaggle CLI trên Windows: đặt `PYTHONIOENCODING=utf-8 PYTHONUTF8=1` khi `kernels logs/output`, nếu không lỗi `charmap` cắt cụt log; `kaggle kernels push` có thể treo → `timeout 120` trong xếp hàng.
