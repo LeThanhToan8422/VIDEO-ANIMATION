@@ -1,0 +1,1547 @@
+{
+ "ep": 6,
+ "title": "Cóc Hoàng Tử – Nụ hôn định mệnh hay một sự cố hiểu lầm?",
+ "music": "vui",
+ "characters": [
+  {
+   "id": "ke",
+   "name": "Người kể",
+   "voice_kind": "narrator",
+   "desc_en": ""
+  },
+  {
+   "id": "an",
+   "name": "Công chúa An",
+   "voice_kind": "young_woman",
+   "desc_en": "a cartoon clever young princess named An, round head, long brown hair tied neatly, simple elegant teal dress, small understated golden crown, practical low shoes, calm intelligent face"
+  },
+  {
+   "id": "coc",
+   "name": "Cóc",
+   "voice_kind": "creature_gruff",
+   "desc_en": "a charming small green frog with a pale yellow belly, large expressive eyes, short limbs, a tiny slightly crooked red bow tie, standing upright like a little gentleman"
+  },
+  {
+   "id": "hoangtu",
+   "name": "Hoàng tử",
+   "voice_kind": "young_man",
+   "desc_en": "a cartoon young man, round head, short brown hair, simple dark teal-blue tunic, a tiny slightly crooked red bow tie at the collar, no crown, kind slightly bewildered face"
+  },
+  {
+   "id": "quan",
+   "name": "Quan quản lý",
+   "voice_kind": "deep_man",
+   "desc_en": "a meticulous middle-aged royal palace administrator, neat combed hair, round glasses, dark plum uniform, holding a clipboard and a quill pen, stiff formal posture"
+  },
+  {
+   "id": "tien",
+   "name": "Nhà tiên tri",
+   "voice_kind": "old_woman",
+   "desc_en": "a small elderly royal fortune teller woman, purple shawl, thick round glasses, holding a crystal ball, kind absent-minded expression"
+  },
+  {
+   "id": "chim",
+   "name": "Chim sẻ",
+   "voice_kind": "creature_squeaky",
+   "desc_en": "a tiny brown sparrow messenger with a small mail satchel, lively curious expression"
+  }
+ ],
+ "lines": [
+  {
+   "id": "001",
+   "who": "ke",
+   "text": "Ngày xửa ngày xưa, trong một vương quốc nọ, có công chúa An nổi tiếng thông minh.",
+   "tone": "warm, storybook",
+   "pause_after": 0.3
+  },
+  {
+   "id": "002",
+   "who": "ke",
+   "text": "Nàng không tin mọi lời đồn, không thích những câu trả lời mơ hồ, và đặc biệt không thích ai tự nhiên xuất hiện rồi đòi nàng làm việc gì đó.",
+   "tone": "warm, dry humor",
+   "pause_after": 0.5
+  },
+  {
+   "id": "003",
+   "who": "an",
+   "text": "Quả bóng của ta...",
+   "tone": "soft, dismayed",
+   "pause_after": 0.4
+  },
+  {
+   "id": "004",
+   "who": "coc",
+   "text": "Xin chào, công chúa!",
+   "tone": "cheerful, grand",
+   "pause_after": 0.3
+  },
+  {
+   "id": "005",
+   "who": "an",
+   "text": "Ai vừa nói?",
+   "tone": "startled",
+   "pause_after": 0.3
+  },
+  {
+   "id": "006",
+   "who": "coc",
+   "text": "Là tôi. Một vị hoàng tử bị lời nguyền biến thành cóc.",
+   "tone": "pompous, proud",
+   "pause_after": 0.4
+  },
+  {
+   "id": "007",
+   "who": "an",
+   "text": "Ồ. Ngài có giấy tờ chứng minh không?",
+   "tone": "calm deadpan",
+   "pause_after": 0.5
+  },
+  {
+   "id": "008",
+   "who": "coc",
+   "text": "Ta có phong thái hoàng gia.",
+   "tone": "grand, dignified",
+   "pause_after": 0.4
+  },
+  {
+   "id": "009",
+   "who": "an",
+   "text": "Ngài đang ngồi trong giếng.",
+   "tone": "dry deadpan",
+   "pause_after": 0.5
+  },
+  {
+   "id": "010",
+   "who": "coc",
+   "text": "Đó là... nơi ở tạm thời.",
+   "tone": "flustered",
+   "pause_after": 0.5
+  },
+  {
+   "id": "011",
+   "who": "chim",
+   "text": "Nghe giống khách thuê nhà chưa đóng tiền.",
+   "tone": "quick, sassy",
+   "pause_after": 0.7
+  },
+  {
+   "id": "012",
+   "who": "coc",
+   "text": "Ta đang chịu một lời nguyền!",
+   "tone": "indignant, loud",
+   "pause_after": 0.3
+  },
+  {
+   "id": "013",
+   "who": "an",
+   "text": "Được. Vậy ngài cần gì?",
+   "tone": "calm, patient",
+   "pause_after": 0.3
+  },
+  {
+   "id": "014",
+   "who": "coc",
+   "text": "Một nụ hôn.",
+   "tone": "deep breath, solemn",
+   "pause_after": 0.6
+  },
+  {
+   "id": "015",
+   "who": "an",
+   "text": "Không.",
+   "tone": "flat, firm",
+   "pause_after": 1.0
+  },
+  {
+   "id": "016",
+   "who": "coc",
+   "text": "Công chúa chưa nghe hết lời nguyền. Một nụ hôn chân thành sẽ phá giải phép thuật, và ta sẽ trở lại thành hoàng tử.",
+   "tone": "pleading, grand",
+   "pause_after": 0.4
+  },
+  {
+   "id": "017",
+   "who": "an",
+   "text": "Và sau đó?",
+   "tone": "dry, curious",
+   "pause_after": 0.3
+  },
+  {
+   "id": "018",
+   "who": "coc",
+   "text": "Sau đó... chúng ta có thể tìm hiểu nhau.",
+   "tone": "hopeful, sheepish",
+   "pause_after": 0.5
+  },
+  {
+   "id": "019",
+   "who": "an",
+   "text": "Ngài vừa đề nghị một người lạ hôn mình, rồi mới tính chuyện làm quen?",
+   "tone": "incredulous, deadpan",
+   "pause_after": 0.4
+  },
+  {
+   "id": "020",
+   "who": "coc",
+   "text": "Trong truyện cổ tích, quy trình thường như vậy.",
+   "tone": "defensive, proud",
+   "pause_after": 0.4
+  },
+  {
+   "id": "021",
+   "who": "an",
+   "text": "Trong cung điện của ta, quy trình là làm quen trước. Không có chuyện ký hợp đồng bằng môi.",
+   "tone": "dry deadpan",
+   "pause_after": 0.7
+  },
+  {
+   "id": "022",
+   "who": "chim",
+   "text": "Ta thích quy trình mới.",
+   "tone": "quick, cheeky",
+   "pause_after": 0.4
+  },
+  {
+   "id": "023",
+   "who": "coc",
+   "text": "Nhưng ta đã chờ ở cái giếng này nhiều năm!",
+   "tone": "desperate, loud",
+   "pause_after": 0.3
+  },
+  {
+   "id": "024",
+   "who": "an",
+   "text": "Ta rất tiếc. Nhưng thời gian chờ không tạo ra quyền được người khác hôn.",
+   "tone": "calm, firm",
+   "pause_after": 0.7
+  },
+  {
+   "id": "025",
+   "who": "coc",
+   "text": "Ta đã luyện tập lời thoại suốt ba tháng.",
+   "tone": "sulky, pouting",
+   "pause_after": 0.4
+  },
+  {
+   "id": "026",
+   "who": "an",
+   "text": "Vậy ngài nên luyện thêm phần giới thiệu bản thân.",
+   "tone": "dry deadpan",
+   "pause_after": 0.3
+  },
+  {
+   "id": "027",
+   "who": "coc",
+   "text": "Ta là hoàng tử.",
+   "tone": "stubborn, proud",
+   "pause_after": 0.3
+  },
+  {
+   "id": "028",
+   "who": "an",
+   "text": "Đó là chức danh, không phải giới thiệu.",
+   "tone": "flat deadpan",
+   "pause_after": 0.8
+  },
+  {
+   "id": "029",
+   "who": "ke",
+   "text": "Cóc nhận ra chiến thuật lãng mạn không hiệu quả. Và như mọi người đang tuyệt vọng, chú quyết định tìm đến bộ máy hành chính.",
+   "tone": "warm, wry",
+   "pause_after": 0.6
+  },
+  {
+   "id": "030",
+   "who": "quan",
+   "text": "Xin chào. Ngài cần giải quyết thủ tục gì?",
+   "tone": "monotone, formal",
+   "pause_after": 0.3
+  },
+  {
+   "id": "031",
+   "who": "coc",
+   "text": "Tôi cần công chúa hôn để phá lời nguyền.",
+   "tone": "impatient, earnest",
+   "pause_after": 0.4
+  },
+  {
+   "id": "032",
+   "who": "quan",
+   "text": "Đây là yêu cầu hôn nhân, phép thuật hay khiếu nại dịch vụ?",
+   "tone": "monotone, formal",
+   "pause_after": 0.4
+  },
+  {
+   "id": "033",
+   "who": "coc",
+   "text": "Cả ba?",
+   "tone": "hesitant, hopeful",
+   "pause_after": 0.4
+  },
+  {
+   "id": "034",
+   "who": "quan",
+   "text": "Xin ngài chọn một mục.",
+   "tone": "monotone, firm",
+   "pause_after": 0.4
+  },
+  {
+   "id": "035",
+   "who": "an",
+   "text": "Có thể ghi là yêu cầu xác minh lời nguyền trước không?",
+   "tone": "calm, practical",
+   "pause_after": 0.4
+  },
+  {
+   "id": "036",
+   "who": "quan",
+   "text": "Có mẫu mười bảy B: Xác minh tình trạng biến hình do tác động phép thuật. Mẫu mười bảy C: Yêu cầu can thiệp từ hoàng gia. Mẫu mười bảy D...",
+   "tone": "monotone, rattling off",
+   "pause_after": 0.5
+  },
+  {
+   "id": "037",
+   "who": "coc",
+   "text": "Có mẫu nào để biến tôi thành hoàng tử ngay không?",
+   "tone": "eager, hopeful",
+   "pause_after": 0.3
+  },
+  {
+   "id": "038",
+   "who": "quan",
+   "text": "Có. Nhưng phải có xác nhận từ người ban lời nguyền.",
+   "tone": "monotone, formal",
+   "pause_after": 0.4
+  },
+  {
+   "id": "039",
+   "who": "coc",
+   "text": "Người đó là ai?",
+   "tone": "puzzled",
+   "pause_after": 0.3
+  },
+  {
+   "id": "040",
+   "who": "quan",
+   "text": "Ngài có biết không?",
+   "tone": "dry, formal",
+   "pause_after": 0.4
+  },
+  {
+   "id": "041",
+   "who": "coc",
+   "text": "Không.",
+   "tone": "small, deflated",
+   "pause_after": 0.5
+  },
+  {
+   "id": "042",
+   "who": "quan",
+   "text": "Vậy chúng ta bắt đầu từ mẫu mười bảy B.",
+   "tone": "monotone, final",
+   "pause_after": 0.5
+  },
+  {
+   "id": "043",
+   "who": "chim",
+   "text": "Chúc mừng, ngài đã được biến thành... hồ sơ.",
+   "tone": "quick, teasing",
+   "pause_after": 0.7
+  },
+  {
+   "id": "044",
+   "who": "coc",
+   "text": "Ta từng là hoàng tử!",
+   "tone": "outraged, loud",
+   "pause_after": 0.4
+  },
+  {
+   "id": "045",
+   "who": "quan",
+   "text": "Trong hệ thống hiện tại, ngài là một cá thể lưỡng cư chưa xác minh.",
+   "tone": "deadpan, serious",
+   "pause_after": 1.0
+  },
+  {
+   "id": "046",
+   "who": "tien",
+   "text": "Để xem nào... hoàng tử bị biến thành cóc... lời nguyền cổ... điều kiện phá giải...",
+   "tone": "slow, mysterious",
+   "pause_after": 0.5
+  },
+  {
+   "id": "047",
+   "who": "coc",
+   "text": "Đúng rồi! Chỉ cần nụ hôn của công chúa!",
+   "tone": "eager, excited",
+   "pause_after": 0.4
+  },
+  {
+   "id": "048",
+   "who": "tien",
+   "text": "Ừm. Ta không thấy dòng đó.",
+   "tone": "slow, mild",
+   "pause_after": 0.4
+  },
+  {
+   "id": "049",
+   "who": "coc",
+   "text": "Không thể nào!",
+   "tone": "shocked, loud",
+   "pause_after": 0.4
+  },
+  {
+   "id": "050",
+   "who": "tien",
+   "text": "Ở đây ghi: Khi người mang hình hài cóc thực hiện một hành động tử tế mà không mong nhận phần thưởng, lời nguyền sẽ được phá giải.",
+   "tone": "slow, reading aloud",
+   "pause_after": 0.6
+  },
+  {
+   "id": "051",
+   "who": "coc",
+   "text": "Cái gì? Không có nụ hôn sao?",
+   "tone": "stunned, shrill",
+   "pause_after": 0.4
+  },
+  {
+   "id": "052",
+   "who": "an",
+   "text": "Vậy từ đầu đến giờ ngài đòi nhầm người rồi.",
+   "tone": "dry deadpan",
+   "pause_after": 0.6
+  },
+  {
+   "id": "053",
+   "who": "coc",
+   "text": "Nhưng ta nhớ rất rõ có người nói phải được công chúa hôn!",
+   "tone": "flustered, defensive",
+   "pause_after": 0.4
+  },
+  {
+   "id": "054",
+   "who": "tien",
+   "text": "Có ghi chú bên lề: Một số người kể lại câu chuyện đã thêm chi tiết nụ hôn cho lãng mạn.",
+   "tone": "slow, reading, amused",
+   "pause_after": 0.7
+  },
+  {
+   "id": "055",
+   "who": "an",
+   "text": "Vậy là ngài nghe phiên bản truyền miệng?",
+   "tone": "dry, teasing",
+   "pause_after": 0.5
+  },
+  {
+   "id": "056",
+   "who": "coc",
+   "text": "Ta đã chờ đợi dựa trên một tin đồn?",
+   "tone": "dazed, hollow",
+   "pause_after": 0.7
+  },
+  {
+   "id": "057",
+   "who": "chim",
+   "text": "Tin đồn có thể bay xa. Nhưng hồ sơ thì nằm im trong kho.",
+   "tone": "quick, wry",
+   "pause_after": 0.7
+  },
+  {
+   "id": "058",
+   "who": "tien",
+   "text": "Còn một điều nữa. Hành động tử tế phải tự nguyện. Nếu làm chỉ để đổi lấy phép màu, điều kiện không được tính.",
+   "tone": "slow, plain, important",
+   "pause_after": 1.0
+  },
+  {
+   "id": "059",
+   "who": "ke",
+   "text": "Cóc nhìn xuống, im lặng.",
+   "tone": "soft, quiet",
+   "pause_after": 1.0
+  },
+  {
+   "id": "060",
+   "who": "ke",
+   "text": "Cóc quyết định làm một việc tử tế. Nhưng vì đã quen nghĩ mọi thứ đều có phần thưởng, chú bắt đầu bằng cách tìm người chứng kiến.",
+   "tone": "warm, wry",
+   "pause_after": 0.5
+  },
+  {
+   "id": "061",
+   "who": "coc",
+   "text": "Ta sẽ giúp ai đó. Công chúa sẽ thấy. Lời nguyền sẽ tan. Ta sẽ trở lại hoàng tử. Kế hoạch hoàn hảo.",
+   "tone": "muttering, scheming",
+   "pause_after": 0.5
+  },
+  {
+   "id": "062",
+   "who": "coc",
+   "text": "Ôi! Ta đang làm một việc tốt! Hoàn toàn tự nguyện!",
+   "tone": "loud, theatrical",
+   "pause_after": 0.4
+  },
+  {
+   "id": "063",
+   "who": "an",
+   "text": "Ngài vừa thông báo việc tốt của mình cho cả khu vườn.",
+   "tone": "dry deadpan",
+   "pause_after": 0.5
+  },
+  {
+   "id": "064",
+   "who": "coc",
+   "text": "Để mọi người biết ta có phẩm chất hoàng gia.",
+   "tone": "pompous",
+   "pause_after": 0.4
+  },
+  {
+   "id": "065",
+   "who": "an",
+   "text": "Ngài đang nhặt táo hay đang vận động tranh cử?",
+   "tone": "dry deadpan",
+   "pause_after": 0.4
+  },
+  {
+   "id": "066",
+   "who": "coc",
+   "text": "Cả hai nếu cần.",
+   "tone": "shameless, cheerful",
+   "pause_after": 0.7
+  },
+  {
+   "id": "067",
+   "who": "ke",
+   "text": "Một quả táo lăn xuống dốc. Cóc lao theo, trượt chân, và rơi thẳng vào giỏ.",
+   "tone": "lively, fast",
+   "pause_after": 0.4
+  },
+  {
+   "id": "068",
+   "who": "chim",
+   "text": "Chiến dịch tranh cử có vẻ chưa thuận lợi.",
+   "tone": "quick, sassy",
+   "pause_after": 0.8
+  },
+  {
+   "id": "069",
+   "who": "coc",
+   "text": "Ta cần một cơ hội khác.",
+   "tone": "grumpy, muffled",
+   "pause_after": 1.0
+  },
+  {
+   "id": "070",
+   "who": "ke",
+   "text": "Rồi một chuyện nhỏ xảy ra. Không có công chúa đứng xem, không có quan quản lý ghi biên bản, cũng chẳng có ai hứa trao thưởng.",
+   "tone": "soft, slow",
+   "pause_after": 0.7
+  },
+  {
+   "id": "071",
+   "who": "chim",
+   "text": "Giúp tôi với! Chân tôi mắc vào dây rồi!",
+   "tone": "panicked, small",
+   "pause_after": 0.6
+  },
+  {
+   "id": "072",
+   "who": "coc",
+   "text": "Đợi một chút.",
+   "tone": "gentle, calm",
+   "pause_after": 0.8
+  },
+  {
+   "id": "073",
+   "who": "ke",
+   "text": "Cóc dùng miệng kéo nhẹ sợi dây, dùng chân giữ cành cây, cẩn thận gỡ chân chim. Chú làm chậm và tập trung, không khoe khoang.",
+   "tone": "soft, slow, tender",
+   "pause_after": 0.8
+  },
+  {
+   "id": "074",
+   "who": "chim",
+   "text": "Cảm ơn anh!",
+   "tone": "grateful, bright",
+   "pause_after": 0.4
+  },
+  {
+   "id": "075",
+   "who": "coc",
+   "text": "Không có gì. Lần sau bay cẩn thận nhé.",
+   "tone": "warm, gentle",
+   "pause_after": 0.5
+  },
+  {
+   "id": "076",
+   "who": "chim",
+   "text": "Anh không cần tôi kể với công chúa sao?",
+   "tone": "curious, small",
+   "pause_after": 0.6
+  },
+  {
+   "id": "077",
+   "who": "coc",
+   "text": "Không. Em cứ bay về đi.",
+   "tone": "quiet, sincere",
+   "pause_after": 1.0
+  },
+  {
+   "id": "078",
+   "who": "ke",
+   "text": "Một ánh sáng ấm áp bao quanh cóc. Và chú biến thành một chàng trai trẻ mặc áo xanh đậm, tóc nâu, không đội vương miện.",
+   "tone": "soft, wondering",
+   "pause_after": 0.7
+  },
+  {
+   "id": "079",
+   "who": "hoangtu",
+   "text": "Ta... trở lại rồi?",
+   "tone": "stunned, breathy",
+   "pause_after": 0.6
+  },
+  {
+   "id": "080",
+   "who": "chim",
+   "text": "Anh cao lên nhiều quá. Nói chuyện hơi khó nghe rồi.",
+   "tone": "quick, cheeky",
+   "pause_after": 0.9
+  },
+  {
+   "id": "081",
+   "who": "an",
+   "text": "Ngài là chú cóc lúc nãy?",
+   "tone": "surprised, calm",
+   "pause_after": 0.3
+  },
+  {
+   "id": "082",
+   "who": "hoangtu",
+   "text": "Đúng vậy. Ta đã được giải lời nguyền.",
+   "tone": "relieved, proud",
+   "pause_after": 0.4
+  },
+  {
+   "id": "083",
+   "who": "an",
+   "text": "Bằng nụ hôn?",
+   "tone": "dry, teasing",
+   "pause_after": 0.3
+  },
+  {
+   "id": "084",
+   "who": "hoangtu",
+   "text": "Không. Ta đã giúp một chú chim bị mắc dây.",
+   "tone": "earnest, humble",
+   "pause_after": 0.5
+  },
+  {
+   "id": "085",
+   "who": "an",
+   "text": "Và ngài không làm điều đó để được thưởng?",
+   "tone": "gentle, probing",
+   "pause_after": 0.4
+  },
+  {
+   "id": "086",
+   "who": "hoangtu",
+   "text": "Ban đầu ta định làm vậy. Nhưng rồi... ta quên mất chuyện đó.",
+   "tone": "honest, sincere",
+   "pause_after": 0.7
+  },
+  {
+   "id": "087",
+   "who": "quan",
+   "text": "Xin chúc mừng. Tôi cần cập nhật tình trạng từ cá thể lưỡng cư chưa xác minh sang người đã giải lời nguyền.",
+   "tone": "monotone, formal",
+   "pause_after": 0.6
+  },
+  {
+   "id": "088",
+   "who": "hoangtu",
+   "text": "Ta có thể lấy lại danh hiệu hoàng tử không?",
+   "tone": "hopeful",
+   "pause_after": 0.3
+  },
+  {
+   "id": "089",
+   "who": "quan",
+   "text": "Có giấy tờ chứng minh thân phận không?",
+   "tone": "monotone, formal",
+   "pause_after": 0.4
+  },
+  {
+   "id": "090",
+   "who": "hoangtu",
+   "text": "Ta là hoàng tử mà!",
+   "tone": "indignant",
+   "pause_after": 0.3
+  },
+  {
+   "id": "091",
+   "who": "quan",
+   "text": "Đó là lời khai. Chúng ta cần giấy tờ.",
+   "tone": "monotone, final",
+   "pause_after": 0.7
+  },
+  {
+   "id": "092",
+   "who": "an",
+   "text": "Ngài thấy chưa? Bây giờ ngài đã hiểu cảm giác bị yêu cầu chứng minh rồi.",
+   "tone": "dry, amused",
+   "pause_after": 0.7
+  },
+  {
+   "id": "093",
+   "who": "hoangtu",
+   "text": "Ta nghĩ ta sẽ bắt đầu từ việc xin cấp lại giấy khai sinh.",
+   "tone": "sighing, resigned",
+   "pause_after": 1.0
+  },
+  {
+   "id": "094",
+   "who": "hoangtu",
+   "text": "Công chúa An, cảm ơn nàng đã giúp ta tìm ra sự thật. Ta xin lỗi vì đã nghĩ nàng phải hôn ta chỉ vì một lời đồn.",
+   "tone": "sincere, warm",
+   "pause_after": 0.5
+  },
+  {
+   "id": "095",
+   "who": "an",
+   "text": "Ta chấp nhận lời xin lỗi. Và chúc mừng ngài đã trở lại.",
+   "tone": "warm, calm",
+   "pause_after": 0.5
+  },
+  {
+   "id": "096",
+   "who": "hoangtu",
+   "text": "Nếu nàng không phiền, ta có thể mời nàng uống trà một hôm nào đó không? Không có lời nguyền, không có điều kiện, không có biểu mẫu.",
+   "tone": "shy, hopeful",
+   "pause_after": 0.5
+  },
+  {
+   "id": "097",
+   "who": "an",
+   "text": "Nghe được đấy. Nhưng ta sẽ tự chọn quán.",
+   "tone": "warm, playful",
+   "pause_after": 0.4
+  },
+  {
+   "id": "098",
+   "who": "hoangtu",
+   "text": "Đương nhiên.",
+   "tone": "quick, happy",
+   "pause_after": 0.4
+  },
+  {
+   "id": "099",
+   "who": "chim",
+   "text": "Có cần đặt bàn trước không? Tôi có thể đưa thư.",
+   "tone": "quick, eager",
+   "pause_after": 0.4
+  },
+  {
+   "id": "100",
+   "who": "an",
+   "text": "Không cần. Lần này cứ hỏi trực tiếp là được.",
+   "tone": "warm, amused",
+   "pause_after": 0.7
+  },
+  {
+   "id": "101",
+   "who": "ke",
+   "text": "Và thế là, thay vì một nụ hôn định mệnh, câu chuyện bắt đầu bằng một lời mời lịch sự. Đôi khi đó mới là phép màu đáng giá nhất.",
+   "tone": "warm, sincere",
+   "pause_after": 1.0
+  },
+  {
+   "id": "102",
+   "who": "hoangtu",
+   "text": "Vậy là xong hết thủ tục rồi chứ?",
+   "tone": "hopeful, tired",
+   "pause_after": 0.4
+  },
+  {
+   "id": "103",
+   "who": "quan",
+   "text": "Gần xong. Ngài còn thiếu mẫu mười bảy E: Xác nhận đã từng là động vật.",
+   "tone": "monotone, formal",
+   "pause_after": 0.5
+  },
+  {
+   "id": "104",
+   "who": "hoangtu",
+   "text": "Ta không muốn nhớ chuyện đó nữa.",
+   "tone": "pleading",
+   "pause_after": 0.4
+  },
+  {
+   "id": "105",
+   "who": "quan",
+   "text": "Rất tiếc. Hệ thống cần lịch sử biến đổi.",
+   "tone": "monotone, firm",
+   "pause_after": 0.5
+  },
+  {
+   "id": "106",
+   "who": "chim",
+   "text": "Còn đây là đơn đăng ký... không làm cóc lại.",
+   "tone": "quick, deadpan",
+   "pause_after": 0.6
+  },
+  {
+   "id": "107",
+   "who": "hoangtu",
+   "text": "Cái đó cũng có mẫu sao?",
+   "tone": "alarmed",
+   "pause_after": 0.4
+  },
+  {
+   "id": "108",
+   "who": "quan",
+   "text": "Chưa có. Nhưng ngài vừa cho tôi một ý tưởng.",
+   "tone": "monotone, serious",
+   "pause_after": 1.0
+  },
+  {
+   "id": "109",
+   "who": "ke",
+   "text": "Nếu một chú cóc nói chỉ cần bạn hôn một cái là hóa thành hoàng tử, bạn sẽ làm gì? Tin ngay, hỏi giấy tờ, hay gọi bộ phận tiếp dân? Hãy bình luận cho mình biết nhé.",
+   "tone": "warm, playful",
+   "pause_after": 1.0
+  }
+ ],
+ "images": [
+  {
+   "id": "I01",
+   "prompt": "Wide shot of a peaceful royal garden with an old round stone well and flower bushes. The princess sits beside the well reading a book, a small golden ball just slipping from her hand, calm sunny light. Character: a cartoon clever young princess named An, round head, long brown hair tied neatly, simple elegant teal dress, small understated golden crown, practical low shoes, calm intelligent face.",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I02",
+   "prompt": "Close shot of the dark water inside a stone well, only the two big eyes of the frog rising above the water surface, small ripples around them, comedic mysterious mood. Character: a charming small green frog with a pale yellow belly, large expressive eyes, short limbs, a tiny slightly crooked red bow tie, standing upright like a little gentleman.",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I03",
+   "prompt": "Royal garden beside the stone well, medium-wide shot. The princess stands with arms crossed and one eyebrow raised, the frog on the well edge with chest puffed out proudly, the sparrow perched on the well rim looking amused. Character: a cartoon clever young princess named An, round head, long brown hair tied neatly, simple elegant teal dress, small understated golden crown, practical low shoes, calm intelligent face. Character: a charming small green frog with a pale yellow belly, large expressive eyes, short limbs, a tiny slightly crooked red bow tie, standing upright like a little gentleman. Character: a tiny brown sparrow messenger with a small mail satchel, lively curious expression.",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I04",
+   "prompt": "Close medium shot at the stone well edge: the frog sulking with a pouting sad face, one front leg half raised, the sparrow beside him tilting its head to listen, sunny garden background. Character: a charming small green frog with a pale yellow belly, large expressive eyes, short limbs, a tiny slightly crooked red bow tie, standing upright like a little gentleman. Character: a tiny brown sparrow messenger with a small mail satchel, lively curious expression.",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I05",
+   "prompt": "Humorous royal palace public service office with a wooden reception counter, waiting bench and shelves of stacked forms. The administrator sits behind the counter sorting papers, the frog stands on a small chair to reach counter height looking impatient, the princess stands beside observing. Character: a meticulous middle-aged royal palace administrator, neat combed hair, round glasses, dark plum uniform, holding a clipboard and a quill pen, stiff formal posture. Character: a charming small green frog with a pale yellow belly, large expressive eyes, short limbs, a tiny slightly crooked red bow tie, standing upright like a little gentleman. Character: a cartoon clever young princess named An, round head, long brown hair tied neatly, simple elegant teal dress, small understated golden crown, practical low shoes, calm intelligent face.",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I06",
+   "prompt": "Same palace office counter, close medium shot: the administrator opens a thick ledger with a straight face, the sparrow perched on a tall stack of files, the frog standing on the small chair looking offended. Character: a meticulous middle-aged royal palace administrator, neat combed hair, round glasses, dark plum uniform, holding a clipboard and a quill pen, stiff formal posture. Character: a charming small green frog with a pale yellow belly, large expressive eyes, short limbs, a tiny slightly crooked red bow tie, standing upright like a little gentleman. Character: a tiny brown sparrow messenger with a small mail satchel, lively curious expression.",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I07",
+   "prompt": "Old magical archive room with tall shelves of ancient books and scrolls, a table with a softly glowing crystal ball. The fortune teller leans over a thick book, the princess hands her a paper, the frog stands on the table trying to look dignified. Character: a small elderly royal fortune teller woman, purple shawl, thick round glasses, holding a crystal ball, kind absent-minded expression. Character: a cartoon clever young princess named An, round head, long brown hair tied neatly, simple elegant teal dress, small understated golden crown, practical low shoes, calm intelligent face. Character: a charming small green frog with a pale yellow belly, large expressive eyes, short limbs, a tiny slightly crooked red bow tie, standing upright like a little gentleman.",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I08",
+   "prompt": "Magical archive room, medium shot: the frog on the table looking down in silence with a deflated stunned face, the old fortune teller beside him holding the open thick book gently. Character: a charming small green frog with a pale yellow belly, large expressive eyes, short limbs, a tiny slightly crooked red bow tie, standing upright like a little gentleman. Character: a small elderly royal fortune teller woman, purple shawl, thick round glasses, holding a crystal ball, kind absent-minded expression.",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I09",
+   "prompt": "Open palace garden courtyard with a tipped wicker basket and apples scattered on a stone path. The frog picks up apples with both front legs while glancing sideways to check if anyone is watching, the princess stands far away in the background with arms folded. Character: a charming small green frog with a pale yellow belly, large expressive eyes, short limbs, a tiny slightly crooked red bow tie, standing upright like a little gentleman. Character: a cartoon clever young princess named An, round head, long brown hair tied neatly, simple elegant teal dress, small understated golden crown, practical low shoes, calm intelligent face.",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I10",
+   "prompt": "Palace courtyard, close shot: the frog sits stuck inside the tipped wicker basket among apples looking embarrassed and grumpy, the sparrow on the basket rim commenting with a smirk. Character: a charming small green frog with a pale yellow belly, large expressive eyes, short limbs, a tiny slightly crooked red bow tie, standing upright like a little gentleman. Character: a tiny brown sparrow messenger with a small mail satchel, lively curious expression.",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I11",
+   "prompt": "Quiet edge of a small palace pond with reeds and a low bush in soft late afternoon light. A small sparrow lies with its foot tangled in a thin string, its mail satchel fallen beside it, and the frog gently and carefully frees its foot, focused and tender, nobody else around. Character: a charming small green frog with a pale yellow belly, large expressive eyes, short limbs, a tiny slightly crooked red bow tie, standing upright like a little gentleman. Character: a tiny brown sparrow messenger with a small mail satchel, lively curious expression.",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I12",
+   "prompt": "Pond edge in warm late afternoon light with a soft glowing magical flash. A young man stands where the frog was, looking at his own hands with wide astonished eyes, a small sparrow looks up at him tilting its head. Character: a cartoon young man, round head, short brown hair, simple dark teal-blue tunic, a tiny slightly crooked red bow tie at the collar, no crown, kind slightly bewildered face. Character: a tiny brown sparrow messenger with a small mail satchel, lively curious expression.",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I13",
+   "prompt": "Palace garden courtyard. The princess and the administrator examine files together, the young man steps in awkwardly and shyly, the princess raising an eyebrow in recognition, the administrator opening his ledger. Character: a cartoon clever young princess named An, round head, long brown hair tied neatly, simple elegant teal dress, small understated golden crown, practical low shoes, calm intelligent face. Character: a meticulous middle-aged royal palace administrator, neat combed hair, round glasses, dark plum uniform, holding a clipboard and a quill pen, stiff formal posture. Character: a cartoon young man, round head, short brown hair, simple dark teal-blue tunic, a tiny slightly crooked red bow tie at the collar, no crown, kind slightly bewildered face.",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I14",
+   "prompt": "Garden beside the stone well in gentle afternoon sun. The young man bows politely, the princess smiles warmly at a comfortable distance, the sparrow perches on the well rim watching them. Character: a cartoon young man, round head, short brown hair, simple dark teal-blue tunic, a tiny slightly crooked red bow tie at the collar, no crown, kind slightly bewildered face. Character: a cartoon clever young princess named An, round head, long brown hair tied neatly, simple elegant teal dress, small understated golden crown, practical low shoes, calm intelligent face. Character: a tiny brown sparrow messenger with a small mail satchel, lively curious expression.",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I15",
+   "prompt": "Palace public service office, the administrator stamping a document at his desk, the young man standing beside holding a stack of forms almost as tall as his head, the sparrow flying across carrying one more sheet of paper. Character: a meticulous middle-aged royal palace administrator, neat combed hair, round glasses, dark plum uniform, holding a clipboard and a quill pen, stiff formal posture. Character: a cartoon young man, round head, short brown hair, simple dark teal-blue tunic, a tiny slightly crooked red bow tie at the collar, no crown, kind slightly bewildered face. Character: a tiny brown sparrow messenger with a small mail satchel, lively curious expression.",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I16",
+   "prompt": "Close-up on the face of the young man in a dark teal-blue tunic, a happy smile slowly fading into a worried blank stare, plain soft background. Character: a cartoon young man, round head, short brown hair, simple dark teal-blue tunic, a tiny slightly crooked red bow tie at the collar, no crown, kind slightly bewildered face.",
+   "w": 1344,
+   "h": 768
+  }
+ ],
+ "shots": [
+  {
+   "lines": [
+    "001",
+    "002"
+   ],
+   "image": "I01",
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "003"
+   ],
+   "image": "I01",
+   "motion": "still",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "sfx": [
+    {
+     "name": "pop",
+     "at": "end"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "004",
+    "005"
+   ],
+   "image": "I02",
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sfx": [
+    {
+     "name": "pop",
+     "at": "start"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "006",
+    "007",
+    "008"
+   ],
+   "image": "I03",
+   "motion": "zoom_in",
+   "focus": [
+    0.6,
+    0.45
+   ]
+  },
+  {
+   "lines": [
+    "009",
+    "010",
+    "011"
+   ],
+   "image": "I03",
+   "motion": "still",
+   "focus": [
+    0.4,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "012",
+    "013",
+    "014"
+   ],
+   "image": "I03",
+   "motion": "shake",
+   "focus": [
+    0.6,
+    0.45
+   ]
+  },
+  {
+   "lines": [
+    "015"
+   ],
+   "image": "I03",
+   "motion": "zoom_in",
+   "focus": [
+    0.4,
+    0.4
+   ],
+   "sfx": [
+    {
+     "name": "stamp",
+     "at": "start"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "016",
+    "017",
+    "018"
+   ],
+   "image": "I04",
+   "motion": "pan_right",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "019",
+    "020",
+    "021"
+   ],
+   "image": "I03",
+   "motion": "zoom_in",
+   "focus": [
+    0.35,
+    0.4
+   ]
+  },
+  {
+   "lines": [
+    "022",
+    "023",
+    "024"
+   ],
+   "image": "I03",
+   "motion": "still",
+   "focus": [
+    0.7,
+    0.55
+   ]
+  },
+  {
+   "lines": [
+    "025",
+    "026",
+    "027",
+    "028"
+   ],
+   "image": "I04",
+   "motion": "zoom_in",
+   "focus": [
+    0.35,
+    0.45
+   ]
+  },
+  {
+   "lines": [
+    "029"
+   ],
+   "image": "I04",
+   "motion": "zoom_out",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "030",
+    "031",
+    "032"
+   ],
+   "image": "I05",
+   "motion": "pan_left",
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "sfx": [
+    {
+     "name": "door",
+     "at": "start"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "033",
+    "034",
+    "035"
+   ],
+   "image": "I05",
+   "motion": "still",
+   "focus": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "lines": [
+    "036"
+   ],
+   "image": "I06",
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sfx": [
+    {
+     "name": "stamp",
+     "at": "end"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "037",
+    "038",
+    "039",
+    "040",
+    "041"
+   ],
+   "image": "I06",
+   "motion": "still",
+   "focus": [
+    0.4,
+    0.55
+   ]
+  },
+  {
+   "lines": [
+    "042",
+    "043"
+   ],
+   "image": "I06",
+   "motion": "pan_right",
+   "focus": [
+    0.7,
+    0.4
+   ]
+  },
+  {
+   "lines": [
+    "044",
+    "045"
+   ],
+   "image": "I06",
+   "motion": "shake",
+   "focus": [
+    0.4,
+    0.55
+   ],
+   "sfx": [
+    {
+     "name": "stamp",
+     "at": "end"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "046",
+    "047"
+   ],
+   "image": "I07",
+   "motion": "zoom_in",
+   "focus": [
+    0.35,
+    0.5
+   ],
+   "sfx": [
+    {
+     "name": "magic",
+     "at": "start"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "048",
+    "049",
+    "050"
+   ],
+   "image": "I07",
+   "motion": "still",
+   "focus": [
+    0.35,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "051",
+    "052",
+    "053"
+   ],
+   "image": "I07",
+   "motion": "zoom_in",
+   "focus": [
+    0.65,
+    0.55
+   ]
+  },
+  {
+   "lines": [
+    "054",
+    "055",
+    "056"
+   ],
+   "image": "I08",
+   "motion": "pan_left",
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "sfx": [
+    {
+     "name": "scratch",
+     "at": "start"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "057",
+    "058"
+   ],
+   "image": "I08",
+   "motion": "still",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "059"
+   ],
+   "image": "I08",
+   "motion": "zoom_in",
+   "focus": [
+    0.4,
+    0.4
+   ]
+  },
+  {
+   "lines": [
+    "060",
+    "061"
+   ],
+   "image": "I09",
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "062",
+    "063"
+   ],
+   "image": "I09",
+   "motion": "pan_right",
+   "focus": [
+    0.4,
+    0.55
+   ],
+   "sfx": [
+    {
+     "name": "steps",
+     "at": "start"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "064",
+    "065",
+    "066"
+   ],
+   "image": "I09",
+   "motion": "still",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "067",
+    "068"
+   ],
+   "image": "I10",
+   "motion": "shake",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "sfx": [
+    {
+     "name": "thud",
+     "at": "start"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "069"
+   ],
+   "image": "I10",
+   "motion": "zoom_in",
+   "focus": [
+    0.4,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "070",
+    "071"
+   ],
+   "image": "I11",
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "072",
+    "073"
+   ],
+   "image": "I11",
+   "motion": "still",
+   "focus": [
+    0.45,
+    0.55
+   ]
+  },
+  {
+   "lines": [
+    "074",
+    "075",
+    "076",
+    "077"
+   ],
+   "image": "I11",
+   "motion": "still",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "078",
+    "079",
+    "080"
+   ],
+   "image": "I12",
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "sfx": [
+    {
+     "name": "magic",
+     "at": "start"
+    },
+    {
+     "name": "bell",
+     "at": "end"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "081",
+    "082",
+    "083",
+    "084"
+   ],
+   "image": "I13",
+   "motion": "zoom_out",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "085",
+    "086",
+    "087"
+   ],
+   "image": "I13",
+   "motion": "still",
+   "focus": [
+    0.35,
+    0.45
+   ]
+  },
+  {
+   "lines": [
+    "088",
+    "089",
+    "090",
+    "091"
+   ],
+   "image": "I13",
+   "motion": "pan_right",
+   "focus": [
+    0.7,
+    0.45
+   ],
+   "sfx": [
+    {
+     "name": "stamp",
+     "at": "end"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "092",
+    "093"
+   ],
+   "image": "I13",
+   "motion": "zoom_in",
+   "focus": [
+    0.35,
+    0.4
+   ]
+  },
+  {
+   "lines": [
+    "094",
+    "095"
+   ],
+   "image": "I14",
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "lines": [
+    "096",
+    "097",
+    "098"
+   ],
+   "image": "I14",
+   "motion": "still",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "099",
+    "100",
+    "101"
+   ],
+   "image": "I14",
+   "motion": "pan_left",
+   "focus": [
+    0.7,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "102",
+    "103",
+    "104",
+    "105"
+   ],
+   "image": "I15",
+   "motion": "pan_right",
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "sfx": [
+    {
+     "name": "stamp",
+     "at": "start"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "106",
+    "107",
+    "108"
+   ],
+   "image": "I15",
+   "motion": "zoom_in",
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": "start"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "109"
+   ],
+   "image": "I16",
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "sfx": [
+    {
+     "name": "trombone",
+     "at": "start"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2255 @@
+{
+ "ep": 1,
+ "title": "Chú bé quàng khăn đỏ – Khi Sói gặp nhầm đối thủ",
+ "music": "vui",
+ "characters": [
+  {
+   "id": "ke",
+   "name": "Người kể",
+   "voice_kind": "narrator",
+   "desc_en": ""
+  },
+  {
+   "id": "ti",
+   "name": "Tí",
+   "voice_kind": "boy",
+   "desc_en": "a cartoon boy named Ti, about 10-12 years old, big round head, messy spiky dark brown hair fringe, big brown eyes, brick-red hooded cape with the hood down, cream beige shirt with a small black bow at the collar, charcoal gray shorts, brown shoes"
+  },
+  {
+   "id": "soi",
+   "name": "Sói",
+   "voice_kind": "deep_man",
+   "desc_en": "a cartoon tall thin slightly hunched gray wolf, pointed ears with pink insides, long snout with black nose, pale yellow eyes, thick dark eyebrows, a tuft of fur on top of the head, light gray chest, no clothes"
+  },
+  {
+   "id": "ba",
+   "name": "Bà",
+   "voice_kind": "old_woman",
+   "desc_en": "a cartoon short slightly plump elderly grandmother, silver hair in a neat bun, small round black glasses, rosy cheeks, plum purple dress, light pink apron, house slippers, holding a wooden cane"
+  },
+  {
+   "id": "me",
+   "name": "Mẹ",
+   "voice_kind": "woman",
+   "desc_en": "a cartoon adult woman, dark brown hair in a low bun, small earrings, jade-green buttoned blouse, orange-brown skirt, black shoes"
+  }
+ ],
+ "lines": [
+  {
+   "id": "001",
+   "who": "ke",
+   "text": "Đây là Sói. Mười năm làm kẻ đáng sợ nhất khu rừng.",
+   "tone": "movie trailer, pompous",
+   "pause_after": 0.4
+  },
+  {
+   "id": "002",
+   "who": "ke",
+   "text": "Và đây là Sói vào năm giờ chiều hôm nay. Đeo tạp dề. Cầm chổi. Không lương.",
+   "tone": "deadpan, dry",
+   "pause_after": 0.5
+  },
+  {
+   "id": "003",
+   "who": "soi",
+   "text": "Ta muốn chuyển nghề…",
+   "tone": "tired, distant",
+   "pause_after": 0.8
+  },
+  {
+   "id": "004",
+   "who": "ke",
+   "text": "Để hiểu chuyện gì đã xảy ra, ta phải quay về buổi sáng hôm ấy. Khi một giỏ bánh bắt đầu hành trình của nó.",
+   "tone": "warm, storytelling",
+   "pause_after": 0.6
+  },
+  {
+   "id": "005",
+   "who": "ke",
+   "text": "Ngày xửa ngày xưa, có một chú bé tên Tí được mẹ giao một nhiệm vụ nghe vô cùng đơn giản: mang bánh sang nhà bà ngoại.",
+   "tone": "dry, storytelling",
+   "pause_after": 0.3
+  },
+  {
+   "id": "006",
+   "who": "me",
+   "text": "Con mang giỏ bánh này sang cho bà nhé. Đi thẳng đến nhà bà, không la cà, không nói chuyện với người lạ. Nhớ chưa?",
+   "tone": "warm but stern",
+   "pause_after": 0.3
+  },
+  {
+   "id": "007",
+   "who": "ti",
+   "text": "Mẹ cứ yên tâm. Con là người giao hàng chuyên nghiệp. Giao đúng địa chỉ, đúng thời gian, không phát sinh chi phí!",
+   "tone": "overconfident, proud",
+   "pause_after": 0.5
+  },
+  {
+   "id": "008",
+   "who": "me",
+   "text": "Mẹ chỉ cần con đừng gây chuyện là được.",
+   "tone": "doubtful, slow",
+   "pause_after": 0.3
+  },
+  {
+   "id": "009",
+   "who": "ti",
+   "text": "Mẹ cứ tin con!",
+   "tone": "firm, confident",
+   "pause_after": 0.4
+  },
+  {
+   "id": "010",
+   "who": "ke",
+   "text": "Mẹ nhìn con trai. Con trai nhìn mẹ. Cả hai đều biết người có khả năng gây chuyện cao nhất trong nhà vừa nhận nhiệm vụ.",
+   "tone": "dry deadpan",
+   "pause_after": 0.8
+  },
+  {
+   "id": "011",
+   "who": "ke",
+   "text": "Thế là Tí lên đường. Cậu đi rất nhanh, rất thẳng, và hoàn toàn không có ý định làm bất cứ chuyện gì ngoài nhiệm vụ.",
+   "tone": "dry, narrating",
+   "pause_after": 0.3
+  },
+  {
+   "id": "012",
+   "who": "ti",
+   "text": "Giao bánh đúng giờ. Không phát sinh chi phí. Không nhận đơn ngoài. Không…",
+   "tone": "muttering, self-checking",
+   "pause_after": 0.5
+  },
+  {
+   "id": "013",
+   "who": "ke",
+   "text": "Cậu vừa nói tới đó thì nhìn thấy một bông hoa rất đẹp.",
+   "tone": "dry, interrupting",
+   "pause_after": 0.3
+  },
+  {
+   "id": "014",
+   "who": "ti",
+   "text": "Ồ! Hoa đẹp thế này mà không hái tặng bà thì phí quá!",
+   "tone": "excited, bright",
+   "pause_after": 0.3
+  },
+  {
+   "id": "015",
+   "who": "ke",
+   "text": "Năm phút sau, cậu có thêm ba bông hoa, hai chiếc lá đẹp, một viên đá hình thù kỳ lạ… và vẫn chưa đi được bao xa.",
+   "tone": "dry deadpan",
+   "pause_after": 0.4
+  },
+  {
+   "id": "016",
+   "who": "ti",
+   "text": "Cái này chắc đáng giá lắm.",
+   "tone": "whispering, admiring",
+   "pause_after": 0.8
+  },
+  {
+   "id": "017",
+   "who": "ke",
+   "text": "Đúng lúc ấy, trong bụi cây gần đó, một sinh vật nguy hiểm đang rình rập. Đôi mắt sắc lạnh. Hàm răng nhọn hoắt. Bộ lông xám đáng sợ. Đó chính là… Sói!",
+   "tone": "low, mock mysterious",
+   "pause_after": 0.6
+  },
+  {
+   "id": "018",
+   "who": "soi",
+   "text": "He he he… hôm nay vận may cuối cùng cũng mỉm cười với ta!",
+   "tone": "deep, menacing, trying",
+   "pause_after": 0.5
+  },
+  {
+   "id": "019",
+   "who": "ke",
+   "text": "Thực ra nó đã nấp ở đó gần hai tiếng, sau một cái cây nhỏ hơn nó khá nhiều. Chỉ là từ sáng đến giờ chưa có ai đi ngang để nó thể hiện.",
+   "tone": "deadpan, matter-of-fact",
+   "pause_after": 0.5
+  },
+  {
+   "id": "020",
+   "who": "soi",
+   "text": "Đứng tê cả chân. Làm phản diện mà không có khách hàng tiềm năng thì cũng khó sống thật.",
+   "tone": "grumbling, annoyed",
+   "pause_after": 0.4
+  },
+  {
+   "id": "021",
+   "who": "ke",
+   "text": "Nó đã luyện cho khoảnh khắc này suốt cả tuần. Trước gương.",
+   "tone": "dry deadpan",
+   "pause_after": 0.8
+  },
+  {
+   "id": "022",
+   "who": "soi",
+   "text": "Chào cháu bé! Cháu đi đâu mà xách giỏ bánh đáng yêu thế?",
+   "tone": "unnaturally sweet",
+   "pause_after": 0.3
+  },
+  {
+   "id": "023",
+   "who": "ti",
+   "text": "Đi giao hàng ạ.",
+   "tone": "calm, flat",
+   "pause_after": 0.3
+  },
+  {
+   "id": "024",
+   "who": "soi",
+   "text": "À… giao cho ai vậy?",
+   "tone": "sly, casual",
+   "pause_after": 0.3
+  },
+  {
+   "id": "025",
+   "who": "ti",
+   "text": "Khách hàng ạ.",
+   "tone": "calm, flat",
+   "pause_after": 0.4
+  },
+  {
+   "id": "026",
+   "who": "soi",
+   "text": "Ta biết rồi. Ý ta là… khách hàng tên gì?",
+   "tone": "startled, forced casual",
+   "pause_after": 0.3
+  },
+  {
+   "id": "027",
+   "who": "ti",
+   "text": "Chú hỏi để làm gì? Chú định gọi điện xác nhận đơn à?",
+   "tone": "squinting, suspicious",
+   "pause_after": 0.8
+  },
+  {
+   "id": "028",
+   "who": "soi",
+   "text": "Không, không! Ta chỉ quan tâm thôi mà. Ta sống ở cái hang dưới gốc sồi già, quanh đây ta rành lắm, nên mới thấy cần quan tâm hàng xóm chứ!",
+   "tone": "nervous laugh, fast",
+   "pause_after": 0.5
+  },
+  {
+   "id": "029",
+   "who": "ke",
+   "text": "Sói bắt đầu nhận ra cuộc trò chuyện này không giống những gì nó đã tập trước gương.",
+   "tone": "dry deadpan",
+   "pause_after": 0.7
+  },
+  {
+   "id": "030",
+   "who": "ti",
+   "text": "À, chú muốn đến thăm bà cháu?",
+   "tone": "innocent, curious",
+   "pause_after": 0.3
+  },
+  {
+   "id": "031",
+   "who": "soi",
+   "text": "Đúng! Ta rất quý người lớn tuổi!",
+   "tone": "secretly pleased, fake polite",
+   "pause_after": 0.3
+  },
+  {
+   "id": "032",
+   "who": "ti",
+   "text": "Chú có vẻ không giống người đi thăm hỏi. Chú giống người đi đòi nợ hơn.",
+   "tone": "deadpan, sizing up",
+   "pause_after": 0.4
+  },
+  {
+   "id": "033",
+   "who": "soi",
+   "text": "Này! Ta có lòng tốt mà!",
+   "tone": "offended",
+   "pause_after": 0.3
+  },
+  {
+   "id": "034",
+   "who": "ti",
+   "text": "Lòng tốt thì được. Nhưng muốn biết địa chỉ thì phải có xác nhận.",
+   "tone": "calm, bureaucratic",
+   "pause_after": 0.3
+  },
+  {
+   "id": "035",
+   "who": "soi",
+   "text": "Xác nhận gì?",
+   "tone": "confused",
+   "pause_after": 0.3
+  },
+  {
+   "id": "036",
+   "who": "ti",
+   "text": "Xác nhận chú không ăn người.",
+   "tone": "dead serious",
+   "pause_after": 0.7
+  },
+  {
+   "id": "037",
+   "who": "ke",
+   "text": "Sói im lặng. Lần đầu tiên trong đời, nó bị yêu cầu xuất trình giấy tờ chứng minh mình là người tử tế.",
+   "tone": "dry deadpan",
+   "pause_after": 0.9
+  },
+  {
+   "id": "038",
+   "who": "soi",
+   "text": "Thôi được rồi. Cháu cứ đi đường này nhé. Ta biết một con đường tắt đến nhà bà cháu.",
+   "tone": "forced calm",
+   "pause_after": 0.3
+  },
+  {
+   "id": "039",
+   "who": "ti",
+   "text": "Sao chú biết nhà bà cháu ở đâu?",
+   "tone": "suspicious",
+   "pause_after": 0.3
+  },
+  {
+   "id": "040",
+   "who": "soi",
+   "text": "Ờ… ta… có… bản đồ!",
+   "tone": "stammering",
+   "pause_after": 0.3
+  },
+  {
+   "id": "041",
+   "who": "ti",
+   "text": "Chú có bản đồ nhà bà cháu mà không biết bà cháu là ai?",
+   "tone": "skeptical, flat",
+   "pause_after": 0.3
+  },
+  {
+   "id": "042",
+   "who": "soi",
+   "text": "Ta… thích nghiên cứu địa lý!",
+   "tone": "flustered",
+   "pause_after": 0.4
+  },
+  {
+   "id": "043",
+   "who": "ke",
+   "text": "Một lời nói dối rất tệ. Nhưng Sói quyết định không sửa, vì nó đã lỡ nói rồi.",
+   "tone": "dry deadpan",
+   "pause_after": 0.4
+  },
+  {
+   "id": "044",
+   "who": "soi",
+   "text": "Không sao. Ta sẽ đến trước, giả làm cháu của bà, rồi chờ thằng nhóc đến. Kế hoạch hoàn hảo!",
+   "tone": "determined, muttering",
+   "pause_after": 0.5
+  },
+  {
+   "id": "045",
+   "who": "ke",
+   "text": "Kế hoạch nghe có vẻ ổn. Trừ một chi tiết nhỏ: Sói chưa từng gặp bà ngoại.",
+   "tone": "dry, pausing",
+   "pause_after": 0.9
+  },
+  {
+   "id": "046",
+   "who": "ke",
+   "text": "Sói chạy đường tắt, thở hổn hển, đến nhà bà ngoại trước. Nó chỉnh lại lông, hít một hơi thật sâu rồi gõ cửa ba tiếng.",
+   "tone": "narrating, brisk",
+   "pause_after": 0.4
+  },
+  {
+   "id": "047",
+   "who": "soi",
+   "text": "Bà ơi! Cháu của bà đến thăm đây!",
+   "tone": "fake sweet voice",
+   "pause_after": 0.3
+  },
+  {
+   "id": "048",
+   "who": "ba",
+   "text": "Cháu nào?",
+   "tone": "calm, unhurried",
+   "pause_after": 0.4
+  },
+  {
+   "id": "049",
+   "who": "soi",
+   "text": "Dạ… cháu… cháu Khăn Đỏ!",
+   "tone": "startled, improvising",
+   "pause_after": 0.4
+  },
+  {
+   "id": "050",
+   "who": "ba",
+   "text": "Ta không có đứa cháu nào tên Khăn Đỏ. Cháu ta chỉ quàng khăn đỏ thôi, còn tên nó là Tí.",
+   "tone": "calm, steady",
+   "pause_after": 0.8
+  },
+  {
+   "id": "051",
+   "who": "ke",
+   "text": "Sói bắt đầu hiểu rằng khâu chuẩn bị của mình có vài lỗ hổng. Còn bà thì vừa đi chợ về, đang cất túi đồ, và chẳng vội vàng gì.",
+   "tone": "dry deadpan",
+   "pause_after": 0.5
+  },
+  {
+   "id": "052",
+   "who": "ba",
+   "text": "Cháu đội mũ gì mà tai nhọn thế?",
+   "tone": "calm, scrutinizing",
+   "pause_after": 0.3
+  },
+  {
+   "id": "053",
+   "who": "soi",
+   "text": "Dạ… mốt mới ạ.",
+   "tone": "flustered",
+   "pause_after": 0.3
+  },
+  {
+   "id": "054",
+   "who": "ba",
+   "text": "Còn cái mõm?",
+   "tone": "calm, scrutinizing",
+   "pause_after": 0.3
+  },
+  {
+   "id": "055",
+   "who": "soi",
+   "text": "Dạ… cháu dùng để ngửi hoa.",
+   "tone": "flustered, weak",
+   "pause_after": 0.3
+  },
+  {
+   "id": "056",
+   "who": "ba",
+   "text": "Thế răng?",
+   "tone": "calm, scrutinizing",
+   "pause_after": 0.3
+  },
+  {
+   "id": "057",
+   "who": "soi",
+   "text": "Dạ… để cười cho duyên.",
+   "tone": "forced laugh, fading",
+   "pause_after": 0.5
+  },
+  {
+   "id": "058",
+   "who": "ba",
+   "text": "Vào nhà đi. Ta muốn xem cháu còn định bịa được bao nhiêu câu nữa.",
+   "tone": "polite, dangerous calm",
+   "pause_after": 0.6
+  },
+  {
+   "id": "059",
+   "who": "ke",
+   "text": "Sói bước vào nhà. Nó bắt đầu nghi ngờ rằng mình không phải thợ săn, mà là người vừa tự nguyện bước vào một buổi phỏng vấn tuyển dụng rất kỳ lạ.",
+   "tone": "sarcastic, dry",
+   "pause_after": 0.6
+  },
+  {
+   "id": "060",
+   "who": "ke",
+   "text": "Một lúc sau, Tí cũng đến nơi. Cậu gõ cửa và gọi lớn.",
+   "tone": "dry, narrating",
+   "pause_after": 0.3
+  },
+  {
+   "id": "061",
+   "who": "ti",
+   "text": "Bà ơi! Cháu mang bánh đến đây!",
+   "tone": "cheerful, loud",
+   "pause_after": 0.3
+  },
+  {
+   "id": "062",
+   "who": "ba",
+   "text": "Vào đi cháu. Hôm nay bà có một vị khách rất đặc biệt.",
+   "tone": "gentle, knowing",
+   "pause_after": 0.4
+  },
+  {
+   "id": "063",
+   "who": "ti",
+   "text": "Ủa? Chú giao hàng lúc nãy cũng ở đây à?",
+   "tone": "mildly surprised",
+   "pause_after": 0.3
+  },
+  {
+   "id": "064",
+   "who": "soi",
+   "text": "Hai người quen nhau?",
+   "tone": "startled",
+   "pause_after": 0.3
+  },
+  {
+   "id": "065",
+   "who": "ti",
+   "text": "Không ạ. Cháu chỉ gặp chú ấy ngoài đường. Chú ấy hỏi địa chỉ nhà bà, còn đòi xem giấy xác nhận nữa.",
+   "tone": "innocent, matter-of-fact",
+   "pause_after": 0.4
+  },
+  {
+   "id": "066",
+   "who": "soi",
+   "text": "Ta không có đòi! Ta chỉ hỏi thăm thôi!",
+   "tone": "panicked, fast",
+   "pause_after": 0.4
+  },
+  {
+   "id": "067",
+   "who": "ba",
+   "text": "Không sao. Ta nghĩ cả ba chúng ta sắp có một buổi nói chuyện rất thú vị.",
+   "tone": "soft, ominous sweet",
+   "pause_after": 0.8
+  },
+  {
+   "id": "068",
+   "who": "soi",
+   "text": "Được rồi! Ta không diễn nữa! Ta là Sói! Ta sẽ ăn cả hai người!",
+   "tone": "loud, menacing",
+   "pause_after": 0.4
+  },
+  {
+   "id": "069",
+   "who": "ti",
+   "text": "Bà ơi, hình như khách của bà đói rồi.",
+   "tone": "calm, unbothered",
+   "pause_after": 0.3
+  },
+  {
+   "id": "070",
+   "who": "ba",
+   "text": "Vậy à? Thế ăn xong thì ai rửa bát?",
+   "tone": "calm, practical",
+   "pause_after": 0.4
+  },
+  {
+   "id": "071",
+   "who": "soi",
+   "text": "Hả?",
+   "tone": "frozen, confused",
+   "pause_after": 0.4
+  },
+  {
+   "id": "072",
+   "who": "ba",
+   "text": "Nhà ta có quy định. Ai gây chuyện thì phải dọn dẹp. Đây, chổi ở góc kia. Bát đĩa trên bàn.",
+   "tone": "firm, calm",
+   "pause_after": 0.5
+  },
+  {
+   "id": "073",
+   "who": "soi",
+   "text": "Nhưng… ta là Sói!",
+   "tone": "protesting weakly",
+   "pause_after": 0.3
+  },
+  {
+   "id": "074",
+   "who": "ti",
+   "text": "Chú có giấy xác nhận chưa?",
+   "tone": "deadpan, innocent",
+   "pause_after": 0.3
+  },
+  {
+   "id": "075",
+   "who": "soi",
+   "text": "Ta là Sói! Ta không cần giấy xác nhận!",
+   "tone": "irritated, loud",
+   "pause_after": 0.3
+  },
+  {
+   "id": "076",
+   "who": "ba",
+   "text": "Thì sao? Sói cũng phải biết giữ vệ sinh.",
+   "tone": "gentle but firm",
+   "pause_after": 0.4
+  },
+  {
+   "id": "077",
+   "who": "ti",
+   "text": "Đúng rồi. Văn minh lên chú.",
+   "tone": "nodding, approving",
+   "pause_after": 0.4
+  },
+  {
+   "id": "078",
+   "who": "ke",
+   "text": "Và thế là, thay vì một bữa tiệc thịt người, Sói có một ca làm việc không lương.",
+   "tone": "dry deadpan",
+   "pause_after": 1.0
+  },
+  {
+   "id": "079",
+   "who": "ti",
+   "text": "Bà ơi, lần sau bà nhớ thuê người giao hàng khác nhé. Chú này thái độ phục vụ kém quá.",
+   "tone": "chewing, casual",
+   "pause_after": 0.4
+  },
+  {
+   "id": "080",
+   "who": "soi",
+   "text": "Này! Ta có phải nhân viên giao hàng đâu!",
+   "tone": "indignant, spinning around",
+   "pause_after": 0.3
+  },
+  {
+   "id": "081",
+   "who": "ba",
+   "text": "Không sao. Nó sẽ còn quay lại. Nhà ta đang cần người quét sân.",
+   "tone": "smiling, sweet",
+   "pause_after": 0.5
+  },
+  {
+   "id": "082",
+   "who": "soi",
+   "text": "Ta không bao giờ quay lại đây nữa.",
+   "tone": "hollow, defeated",
+   "pause_after": 0.6
+  },
+  {
+   "id": "083",
+   "who": "ba",
+   "text": "Hang dưới gốc sồi già, đúng không?",
+   "tone": "slow, reading aloud",
+   "pause_after": 1.0
+  },
+  {
+   "id": "084",
+   "who": "soi",
+   "text": "…Mai mấy giờ ạ?",
+   "tone": "small voice, defeated",
+   "pause_after": 1.0
+  },
+  {
+   "id": "085",
+   "who": "ke",
+   "text": "Từ hôm đó, khu rừng có một con sói rất chăm chỉ. Không phải vì nó đã hoàn lương… mà vì bà ngoại biết địa chỉ nhà nó.",
+   "tone": "slow, emphasized",
+   "pause_after": 1.0
+  },
+  {
+   "id": "086",
+   "who": "ke",
+   "text": "Câu chuyện hôm nay đến đây là hết. Nếu thấy Sói đáng thương, hãy để lại một lời động viên. Còn nếu thấy bà ngoại đáng sợ… thì cứ im lặng. Bà đang đọc bình luận đấy.",
+   "tone": "light, playful",
+   "pause_after": 0.8
+  },
+  {
+   "id": "087",
+   "who": "me",
+   "text": "Hôm nay đi giao bánh có chuyện gì không con?",
+   "tone": "suspicious, warm",
+   "pause_after": 0.3
+  },
+  {
+   "id": "088",
+   "who": "ti",
+   "text": "Dạ không. Chỉ có một chú sói qua nhà bà rửa bát thôi.",
+   "tone": "casual, deadpan",
+   "pause_after": 0.6
+  },
+  {
+   "id": "089",
+   "who": "me",
+   "text": "…Con có nói chuyện với người lạ không?",
+   "tone": "slow, doubtful",
+   "pause_after": 0.4
+  },
+  {
+   "id": "090",
+   "who": "ti",
+   "text": "Không ạ. Chú ấy tự nói.",
+   "tone": "innocent, flat",
+   "pause_after": 0.8
+  },
+  {
+   "id": "091",
+   "who": "ke",
+   "text": "Mẹ nhìn con trai. Con trai nhìn mẹ. Lần này, cả hai cùng thở dài.",
+   "tone": "dry deadpan",
+   "pause_after": 0.5
+  }
+ ],
+ "images": [
+  {
+   "id": "G01",
+   "prompt": "Epic movie-poster parody, extreme low angle: a cartoon tall thin slightly hunched gray wolf, pointed ears with pink insides, long snout with black nose, pale yellow eyes, thick dark eyebrows, a tuft of fur on top of the head, light gray chest, no clothes, standing on a rock in heroic pose, cape of storm clouds, lightning behind, glowing yellow eyes, huge ridiculous toothy snarl, claws spread, dramatic red sky",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G02",
+   "prompt": "Medium shot at dusk in front of a log cabin: a cartoon tall thin slightly hunched gray wolf, pointed ears with pink insides, long snout with black nose, pale yellow eyes, thick dark eyebrows, a tuft of fur on top of the head, light gray chest, no clothes, wearing a white kitchen apron with a frilly ruffled pink apron, solo portrait of a lone character, only one wolf, holding exactly one single broom, dead hollow eyes with huge dark bags under them, drooping ears, a heap of leaves around him, hopeless face",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G03",
+   "prompt": "Extreme close-up of the sad face of a cartoon tall thin slightly hunched gray wolf, pointed ears with pink insides, long snout with black nose, pale yellow eyes, thick dark eyebrows, a tuft of fur on top of the head, light gray chest, no clothes, one giant tear rolling down the snout, eyes glittering looking at the sunset, trembling lower lip, melodramatic soap-opera face",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G04",
+   "prompt": "A wicker basket full of cookies and cakes on a wooden kitchen table, glowing like a holy relic with golden god-rays and sparkles, dawn light through the window, epic parody of a treasure, no people",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G05",
+   "prompt": "Cozy kitchen, wide shot: a cartoon adult woman, dark brown hair in a low bun, small earrings, jade-green buttoned blouse, orange-brown skirt, black shoes holding out a wicker basket solemnly, while a cartoon boy named Ti, about 10-12 years old, big round head, messy spiky dark brown hair fringe, big brown eyes, brick-red hooded cape with the hood down, cream beige shirt with a small black bow at the collar, charcoal gray shorts, brown shoes stands stiffly saluting like a soldier receiving a mission, chest puffed, tiny serious face",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G06",
+   "prompt": "Giant close-up of a cartoon adult woman, dark brown hair in a low bun, small earrings, jade-green buttoned blouse, orange-brown skirt, black shoes wagging a huge pointing finger right at the camera, furrowed eyebrows, stern mouth, shouting; tiny a cartoon boy named Ti, about 10-12 years old, big round head, messy spiky dark brown hair fringe, big brown eyes, brick-red hooded cape with the hood down, cream beige shirt with a small black bow at the collar, charcoal gray shorts, brown shoes cowering at the bottom corner with big scared eyes",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G07",
+   "prompt": "a cartoon boy named Ti, about 10-12 years old, big round head, messy spiky dark brown hair fringe, big brown eyes, brick-red hooded cape with the hood down, cream beige shirt with a small black bow at the collar, charcoal gray shorts, brown shoes, heroic pose with hands on hips and chin raised, upright head with normal anatomy, face clearly visible in front view, giant sparkly proud eyes, ridiculous huge grin, stars twinkling around him, holding a wicker basket high like a trophy, kitchen background, medium full shot",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G08",
+   "prompt": "Close-up of a cartoon adult woman, dark brown hair in a low bun, small earrings, jade-green buttoned blouse, orange-brown skirt, black shoes, one eyebrow raised impossibly high, flat doubtful mouth, tiny dot pupils looking sideways, a huge sweat drop on her forehead, deadpan",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G09",
+   "prompt": "a cartoon boy named Ti, about 10-12 years old, big round head, messy spiky dark brown hair fringe, big brown eyes, brick-red hooded cape with the hood down, cream beige shirt with a small black bow at the collar, charcoal gray shorts, brown shoes giving an enormous thumbs-up straight to the camera, shiny teeth sparkle ting, eyes closed in a smug grin, sparkles everywhere, mother's blurry worried face in the background",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G10",
+   "prompt": "Kitchen, comedic face-off: a cartoon adult woman, dark brown hair in a low bun, small earrings, jade-green buttoned blouse, orange-brown skirt, black shoes on the left and a cartoon boy named Ti, about 10-12 years old, big round head, messy spiky dark brown hair fringe, big brown eyes, brick-red hooded cape with the hood down, cream beige shirt with a small black bow at the collar, charcoal gray shorts, brown shoes on the right staring at each other, both with tiny dot eyes and flat mouths, big sweat drops, a dark shadow with little devil horns looming behind the boy",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G11",
+   "prompt": "a cartoon boy named Ti, about 10-12 years old, big round head, messy spiky dark brown hair fringe, big brown eyes, brick-red hooded cape with the hood down, cream beige shirt with a small black bow at the collar, charcoal gray shorts, brown shoes speed-walking like a stiff Olympic race walker, arms swinging high, chin up, very serious determined face, dust cloud behind, holding wicker basket, sunny forest dirt path",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G12",
+   "prompt": "a cartoon boy named Ti, about 10-12 years old, big round head, messy spiky dark brown hair fringe, big brown eyes, brick-red hooded cape with the hood down, cream beige shirt with a small black bow at the collar, charcoal gray shorts, brown shoes counting rules on his fingers with eyes closed and lips moving, very serious self-checking face, forest background, a bird watching him",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G13",
+   "prompt": "a cartoon boy named Ti, about 10-12 years old, big round head, messy spiky dark brown hair fringe, big brown eyes, brick-red hooded cape with the hood down, cream beige shirt with a small black bow at the collar, charcoal gray shorts, brown shoes snapping his head sideways, eyes turned into giant glittering stars, jaw dropped, spotlight on one huge glowing flower beside the path, sparkles",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G14",
+   "prompt": "a cartoon boy named Ti, about 10-12 years old, big round head, messy spiky dark brown hair fringe, big brown eyes, brick-red hooded cape with the hood down, cream beige shirt with a small black bow at the collar, charcoal gray shorts, brown shoes flying through the air arms wide open diving into a field of colorful flowers, ecstatic wide-open mouth, petals exploding everywhere, basket dropped on the path",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G15",
+   "prompt": "a cartoon boy named Ti, about 10-12 years old, big round head, messy spiky dark brown hair fringe, big brown eyes, brick-red hooded cape with the hood down, cream beige shirt with a small black bow at the collar, charcoal gray shorts, brown shoes buried under an absurdly huge armful of flowers, leaves and lumpy rocks piled on his head, only eyes visible, wobbling, wicker basket abandoned far behind him, a long trail of dropped flowers behind him, no signs, no text",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G16",
+   "prompt": "Extreme close-up of a cartoon boy named Ti, about 10-12 years old, big round head, messy spiky dark brown hair fringe, big brown eyes, brick-red hooded cape with the hood down, cream beige shirt with a small black bow at the collar, charcoal gray shorts, brown shoes holding up an ugly lumpy rock right at his face, eyes enormous and sparkling in awe, rock shining with cartoon glints",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G17",
+   "prompt": "Dark spooky bush, only two glowing yellow eyes and a toothy grin of a cartoon tall thin slightly hunched gray wolf, pointed ears with pink insides, long snout with black nose, pale yellow eyes, thick dark eyebrows, a tuft of fur on top of the head, light gray chest, no clothes peeking out between leaves, dramatic evil spotlight and mist, parody horror movie, in the far background a tiny boy skipping",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G18",
+   "prompt": "a cartoon tall thin slightly hunched gray wolf, pointed ears with pink insides, long snout with black nose, pale yellow eyes, thick dark eyebrows, a tuft of fur on top of the head, light gray chest, no clothes, rubbing paws together with a huge evil grin showing every tooth, eyebrows in a deep V, red glowing eyes, lightning flash behind the bush, over-the-top villain laugh",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G19",
+   "prompt": "a cartoon tall thin slightly hunched gray wolf, pointed ears with pink insides, long snout with black nose, pale yellow eyes, thick dark eyebrows, a tuft of fur on top of the head, light gray chest, no clothes, hiding behind a ridiculously thin sapling that is far too skinny, body sticking out on both sides, a leaf stuck on his head, a bird nest and spider web between his ears, face poker-straight, only ONE wolf in the picture trying to look hidden",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G20",
+   "prompt": "a cartoon tall thin slightly hunched gray wolf, pointed ears with pink insides, long snout with black nose, pale yellow eyes, thick dark eyebrows, a tuft of fur on top of the head, light gray chest, no clothes ONE single wolf standing on one leg shaking the other numb leg, a snail crawling over his foot and ants on his tail, cheeks puffed, grumpy squinting eyes, in a bush",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G21",
+   "prompt": "a cartoon tall thin slightly hunched gray wolf, pointed ears with pink insides, long snout with black nose, pale yellow eyes, thick dark eyebrows, a tuft of fur on top of the head, light gray chest, no clothes in his messy den practicing a scary face in front of a mirror, ridiculous cheesy pose with claws up, mirror reflection shows an even sillier face, crumpled paper balls on the floor",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G22",
+   "prompt": "a cartoon tall thin slightly hunched gray wolf, pointed ears with pink insides, long snout with black nose, pale yellow eyes, thick dark eyebrows, a tuft of fur on top of the head, light gray chest, no clothes leaning toward the camera with a huge unnaturally sweet fake smile, sparkly pupils, head tilted, a flower hidden behind his back, extremely creepy yet cute, forest path",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G23",
+   "prompt": "Close-up of a cartoon boy named Ti, about 10-12 years old, big round head, messy spiky dark brown hair fringe, big brown eyes, brick-red hooded cape with the hood down, cream beige shirt with a small black bow at the collar, charcoal gray shorts, brown shoes with completely flat dot eyes and a flat line mouth, utterly unimpressed deadpan face, holding a wicker basket, forest background",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G24",
+   "prompt": "a cartoon tall thin slightly hunched gray wolf, pointed ears with pink insides, long snout with black nose, pale yellow eyes, thick dark eyebrows, a tuft of fur on top of the head, light gray chest, no clothes leaning way down toward a small boy, one eye squinting slyly, a fake casual smile with one fang showing, sweat drop, forest path",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G25",
+   "prompt": "Two shot: a cartoon tall thin slightly hunched gray wolf, pointed ears with pink insides, long snout with black nose, pale yellow eyes, thick dark eyebrows, a tuft of fur on top of the head, light gray chest, no clothes twitching with eyes darting sideways and huge sweat drops flying off, forced casual grin, while small a cartoon boy named Ti, about 10-12 years old, big round head, messy spiky dark brown hair fringe, big brown eyes, brick-red hooded cape with the hood down, cream beige shirt with a small black bow at the collar, charcoal gray shorts, brown shoes in the foreground stares at him with flat dot eyes, forest",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G26",
+   "prompt": "a cartoon boy named Ti, about 10-12 years old, big round head, messy spiky dark brown hair fringe, big brown eyes, brick-red hooded cape with the hood down, cream beige shirt with a small black bow at the collar, charcoal gray shorts, brown shoes squinting hard with one eye bigger than the other, pointing an accusing finger up at the camera like a tiny detective, lips pursed, suspicious",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G27",
+   "prompt": "a cartoon tall thin slightly hunched gray wolf, pointed ears with pink insides, long snout with black nose, pale yellow eyes, thick dark eyebrows, a tuft of fur on top of the head, light gray chest, no clothes laughing nervously with sweat spraying from his head in all directions, spiral eyes, forced grin, waving both hands and pointing at a distant oak, motion lines, forest",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G28",
+   "prompt": "a cartoon tall thin slightly hunched gray wolf, pointed ears with pink insides, long snout with black nose, pale yellow eyes, thick dark eyebrows, a tuft of fur on top of the head, light gray chest, no clothes slumped in despair with glassy eyes, a pile of crumpled script papers flying away in the wind around him, face of total failure, forest",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G29",
+   "prompt": "a cartoon boy named Ti, about 10-12 years old, big round head, messy spiky dark brown hair fringe, big brown eyes, brick-red hooded cape with the hood down, cream beige shirt with a small black bow at the collar, charcoal gray shorts, brown shoes looking up with huge innocent sparkly eyes and tilted head, while a cartoon tall thin slightly hunched gray wolf, pointed ears with pink insides, long snout with black nose, pale yellow eyes, thick dark eyebrows, a tuft of fur on top of the head, light gray chest, no clothes behind him holds a little fake golden halo on a stick above his own head and smiles an obviously fake angelic smile",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G30",
+   "prompt": "A small boy a cartoon boy named Ti, about 10-12 years old, big round head, messy spiky dark brown hair fringe, big brown eyes, brick-red hooded cape with the hood down, cream beige shirt with a small black bow at the collar, charcoal gray shorts, brown shoes squinting suspiciously in the foreground; in a cartoon thought bubble at upper right, a wolf dressed as a tough mafia loan shark in a sharp suit, dark sunglasses and cracking knuckles",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G31",
+   "prompt": "a cartoon tall thin slightly hunched gray wolf, pointed ears with pink insides, long snout with black nose, pale yellow eyes, thick dark eyebrows, a tuft of fur on top of the head, light gray chest, no clothes, gasping with a paw dramatically over his chest, mouth in a giant O, one tear, eyebrows up, drama-queen offended face, forest",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G32",
+   "prompt": "a cartoon boy named Ti, about 10-12 years old, big round head, messy spiky dark brown hair fringe, big brown eyes, brick-red hooded cape with the hood down, cream beige shirt with a small black bow at the collar, charcoal gray shorts, brown shoes sitting behind a tiny wooden desk like a strict government clerk, holding a giant rubber stamp, bored face, stacks of blank papers on the desk, humorous, no signs, no text",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G33",
+   "prompt": "a cartoon tall thin slightly hunched gray wolf, pointed ears with pink insides, long snout with black nose, pale yellow eyes, thick dark eyebrows, a tuft of fur on top of the head, light gray chest, no clothes with spiral swirling eyes and head tilted, mouth open, total confusion, three question-mark shapes floating around his head",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G34",
+   "prompt": "Extreme close-up of a cartoon boy named Ti, about 10-12 years old, big round head, messy spiky dark brown hair fringe, big brown eyes, brick-red hooded cape with the hood down, cream beige shirt with a small black bow at the collar, charcoal gray shorts, brown shoes with laser-serious narrowed eyes and deadly calm face, dramatic spotlight from below, ominous, parody of a thriller",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G35",
+   "prompt": "a cartoon tall thin slightly hunched gray wolf, pointed ears with pink insides, long snout with black nose, pale yellow eyes, thick dark eyebrows, a tuft of fur on top of the head, light gray chest, no clothes frozen stiff like a stone statue, face pale gray and cracked, mouth open, eyes empty dots, a bird sitting on his head, tumbleweed rolling past, forest path",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G36",
+   "prompt": "a cartoon tall thin slightly hunched gray wolf, pointed ears with pink insides, long snout with black nose, pale yellow eyes, thick dark eyebrows, a tuft of fur on top of the head, light gray chest, no clothes, rigid forced smile with a twitching eyebrow and a popping vein, one finger stiffly pointing down a path, exaggerated calm, forest",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G37",
+   "prompt": "a cartoon boy named Ti, about 10-12 years old, big round head, messy spiky dark brown hair fringe, big brown eyes, brick-red hooded cape with the hood down, cream beige shirt with a small black bow at the collar, charcoal gray shorts, brown shoes with narrowed suspicious eyes, head tilted, one eyebrow raised, hand on hip, looking up at the camera, forest",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G38",
+   "prompt": "a cartoon tall thin slightly hunched gray wolf, pointed ears with pink insides, long snout with black nose, pale yellow eyes, thick dark eyebrows, a tuft of fur on top of the head, light gray chest, no clothes stammering and sweating, holding a crumpled torn map UPSIDE DOWN, eyes darting, sweat drops, tongue tied in a knot, forest",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G39",
+   "prompt": "a cartoon boy named Ti, about 10-12 years old, big round head, messy spiky dark brown hair fringe, big brown eyes, brick-red hooded cape with the hood down, cream beige shirt with a small black bow at the collar, charcoal gray shorts, brown shoes with one eyebrow raised sky high and a flat unimpressed mouth, arms crossed, small boy looking up, deadpan sarcasm",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G40",
+   "prompt": "a cartoon tall thin slightly hunched gray wolf, pointed ears with pink insides, long snout with black nose, pale yellow eyes, thick dark eyebrows, a tuft of fur on top of the head, light gray chest, no clothes hugging a huge globe with a sweaty fake grin, nodding, eyes darting, library shelves behind, ridiculous",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G41",
+   "prompt": "a cartoon tall thin slightly hunched gray wolf, pointed ears with pink insides, long snout with black nose, pale yellow eyes, thick dark eyebrows, a tuft of fur on top of the head, light gray chest, no clothes looking guiltily at the camera, snout growing comically long like Pinocchio's nose, giant sweat drop, awkward embarrassed smile, forest",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G42",
+   "prompt": "a cartoon tall thin slightly hunched gray wolf, pointed ears with pink insides, long snout with black nose, pale yellow eyes, thick dark eyebrows, a tuft of fur on top of the head, light gray chest, no clothes squeezing a way-too-small red hooded cape over his head, ears poking out, snout stuck out, evil determined grin, rubbing paws, alone in a plain dim cave den with a plain empty brown wall behind him, evil scheming eyes, no writing, no text, no paper",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G43",
+   "prompt": "Close-up of a cartoon tall thin slightly hunched gray wolf, pointed ears with pink insides, long snout with black nose, pale yellow eyes, thick dark eyebrows, a tuft of fur on top of the head, light gray chest, no clothes looking up with worried eyes, a thought bubble above him showing a blurry grandmother silhouette with a huge question mark, comedic realization",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G44",
+   "prompt": "a cartoon tall thin slightly hunched gray wolf, pointed ears with pink insides, long snout with black nose, pale yellow eyes, thick dark eyebrows, a tuft of fur on top of the head, light gray chest, no clothes, collapsed panting on the doorstep of a small cottage, tongue hanging out, sweat flying, hurriedly smoothing his fur with a comb, one paw raised to knock, flowers by the door",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G45",
+   "prompt": "a cartoon tall thin slightly hunched gray wolf, pointed ears with pink insides, long snout with black nose, pale yellow eyes, thick dark eyebrows, a tuft of fur on top of the head, light gray chest, no clothes at a cottage door wearing a too-small red hood, hands clasped under his chin, fluttering long eyelashes in a cute baby pose, holding a bunch of flowers, ridiculously fake sweet",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G46",
+   "prompt": "a cartoon short slightly plump elderly grandmother, silver hair in a neat bun, small round black glasses, rosy cheeks, plum purple dress, light pink apron, house slippers, holding a wooden cane peeking out of a half-opened wooden door, completely calm sleepy eyes behind round glasses, flat mouth, holding her cane, utterly unimpressed",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G47",
+   "prompt": "a cartoon tall thin slightly hunched gray wolf, pointed ears with pink insides, long snout with black nose, pale yellow eyes, thick dark eyebrows, a tuft of fur on top of the head, light gray chest, no clothes in panic with eyes bulging out and jaw dropped, red hood sliding off one ear, sweat spraying, improvising wildly with waving paws, at a cottage door",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G48",
+   "prompt": "a cartoon short slightly plump elderly grandmother, silver hair in a neat bun, small round black glasses, rosy cheeks, plum purple dress, light pink apron, house slippers, holding a wooden cane calmly tapping her cane on the floor and pointing at the wolf with a sleepy flat expression, eyes half closed, door behind her, tiny a cartoon tall thin slightly hunched gray wolf, pointed ears with pink insides, long snout with black nose, pale yellow eyes, thick dark eyebrows, a tuft of fur on top of the head, light gray chest, no clothes cowering before her",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G49",
+   "prompt": "a cartoon short slightly plump elderly grandmother, silver hair in a neat bun, small round black glasses, rosy cheeks, plum purple dress, light pink apron, house slippers, holding a wooden cane holding two shopping bags with a leek sticking out, completely calm and relaxed, while a cartoon tall thin slightly hunched gray wolf, pointed ears with pink insides, long snout with black nose, pale yellow eyes, thick dark eyebrows, a tuft of fur on top of the head, light gray chest, no clothes stands stiff in front of her with a wide sweaty frozen smile, in a doorway",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G50",
+   "prompt": "Close-up: a cartoon short slightly plump elderly grandmother, silver hair in a neat bun, small round black glasses, rosy cheeks, plum purple dress, light pink apron, house slippers, holding a wooden cane pointing at the wolf's ear with huge magnified eyes behind round glasses, while a cartoon tall thin slightly hunched gray wolf, pointed ears with pink insides, long snout with black nose, pale yellow eyes, thick dark eyebrows, a tuft of fur on top of the head, light gray chest, no clothes strikes a fashion-model pose with one paw on hip, big fake smile, sweat drop",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G51",
+   "prompt": "a cartoon short slightly plump elderly grandmother, silver hair in a neat bun, small round black glasses, rosy cheeks, plum purple dress, light pink apron, house slippers, holding a wooden cane pointing sharply at the wolf's long snout; a cartoon tall thin slightly hunched gray wolf, pointed ears with pink insides, long snout with black nose, pale yellow eyes, thick dark eyebrows, a tuft of fur on top of the head, light gray chest, no clothes cross-eyed sniffing a daisy with his huge snout, sweat drop, weak desperate smile",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G52",
+   "prompt": "Extreme close-up of the toothy open mouth of a cartoon tall thin slightly hunched gray wolf, pointed ears with pink insides, long snout with black nose, pale yellow eyes, thick dark eyebrows, a tuft of fur on top of the head, light gray chest, no clothes with every pointy fang shown in a fading forced laugh, tiny sweat drops, a cartoon short slightly plump elderly grandmother, silver hair in a neat bun, small round black glasses, rosy cheeks, plum purple dress, light pink apron, house slippers, holding a wooden cane peering into his mouth with a magnifying glass",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G53",
+   "prompt": "Extreme close-up of a cartoon short slightly plump elderly grandmother, silver hair in a neat bun, small round black glasses, rosy cheeks, plum purple dress, light pink apron, house slippers, holding a wooden cane with a sweet gentle smile but dark glowing menacing eyes behind her glasses, dark aura around her, parody horror, tiny a cartoon tall thin slightly hunched gray wolf, pointed ears with pink insides, long snout with black nose, pale yellow eyes, thick dark eyebrows, a tuft of fur on top of the head, light gray chest, no clothes trembling in the background doorway",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G54",
+   "prompt": "Job interview parody: a cartoon tall thin slightly hunched gray wolf, pointed ears with pink insides, long snout with black nose, pale yellow eyes, thick dark eyebrows, a tuft of fur on top of the head, light gray chest, no clothes sitting on a small stool nervously gripping a resume paper that is trembling, while a cartoon short slightly plump elderly grandmother, silver hair in a neat bun, small round black glasses, rosy cheeks, plum purple dress, light pink apron, house slippers, holding a wooden cane sits behind a desk wearing glasses and holding a clipboard, looking strict, cozy cottage room",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G55",
+   "prompt": "a cartoon boy named Ti, about 10-12 years old, big round head, messy spiky dark brown hair fringe, big brown eyes, brick-red hooded cape with the hood down, cream beige shirt with a small black bow at the collar, charcoal gray shorts, brown shoes at a wooden cottage door mid-knock with both hands cupped around his mouth shouting cheerfully, mouth wide open, basket on arm, sunny",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G56",
+   "prompt": "Cottage interior: a cartoon short slightly plump elderly grandmother, silver hair in a neat bun, small round black glasses, rosy cheeks, plum purple dress, light pink apron, house slippers, holding a wooden cane welcoming on the left, a cartoon boy named Ti, about 10-12 years old, big round head, messy spiky dark brown hair fringe, big brown eyes, brick-red hooded cape with the hood down, cream beige shirt with a small black bow at the collar, charcoal gray shorts, brown shoes in the middle pointing a finger in surprise, and a cartoon tall thin slightly hunched gray wolf, pointed ears with pink insides, long snout with black nose, pale yellow eyes, thick dark eyebrows, a tuft of fur on top of the head, light gray chest, no clothes at right sitting stiffly on a stool with a nervous frozen grin and a sweat drop",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G57",
+   "prompt": "Close-up of a cartoon tall thin slightly hunched gray wolf, pointed ears with pink insides, long snout with black nose, pale yellow eyes, thick dark eyebrows, a tuft of fur on top of the head, light gray chest, no clothes startled, eyes huge, pupils tiny, fur standing on end, mouth stretched, sweat drop",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G58",
+   "prompt": "a cartoon boy named Ti, about 10-12 years old, big round head, messy spiky dark brown hair fringe, big brown eyes, brick-red hooded cape with the hood down, cream beige shirt with a small black bow at the collar, charcoal gray shorts, brown shoes tattling with an innocent angelic face, pointing a finger sideways, big sparkly innocent eyes, matter-of-fact, cottage interior, only one character in the picture",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G59",
+   "prompt": "a cartoon tall thin slightly hunched gray wolf, pointed ears with pink insides, long snout with black nose, pale yellow eyes, thick dark eyebrows, a tuft of fur on top of the head, light gray chest, no clothes panicking, both paws waving in the air, sweat exploding from his head, eyes bulging, shouting, motion lines, cottage interior",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G60",
+   "prompt": "Extreme close-up of a cartoon short slightly plump elderly grandmother, silver hair in a neat bun, small round black glasses, rosy cheeks, plum purple dress, light pink apron, house slippers, holding a wooden cane with a soft sweet smile and clasped hands, eyes glowing creepy, dark swirling background, ominous",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G61",
+   "prompt": "a cartoon tall thin slightly hunched gray wolf, pointed ears with pink insides, long snout with black nose, pale yellow eyes, thick dark eyebrows, a tuft of fur on top of the head, light gray chest, no clothes jumping up from a stool and tearing off the tiny red hood, roaring with mouth wide open full of fangs, claws spread, lightning flash, tea cups and plates flying around him, over-the-top villain moment",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G62",
+   "prompt": "a cartoon boy named Ti, about 10-12 years old, big round head, messy spiky dark brown hair fringe, big brown eyes, brick-red hooded cape with the hood down, cream beige shirt with a small black bow at the collar, charcoal gray shorts, brown shoes calmly chewing a cookie with cheeks full, totally unbothered, in the foreground, while a blurred GRAY wolf roars in the background, cottage kitchen",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G63",
+   "prompt": "a cartoon short slightly plump elderly grandmother, silver hair in a neat bun, small round black glasses, rosy cheeks, plum purple dress, light pink apron, house slippers, holding a wooden cane raising one wise finger, calm practical face, huge mountain of dirty dishes piled up behind her on a table",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G64",
+   "prompt": "a cartoon tall thin slightly hunched gray wolf, pointed ears with pink insides, long snout with black nose, pale yellow eyes, thick dark eyebrows, a tuft of fur on top of the head, light gray chest, no clothes with his jaw dropped to the floor and eyes popped out on springs, completely frozen with shock, cottage kitchen",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G65",
+   "prompt": "a cartoon short slightly plump elderly grandmother, silver hair in a neat bun, small round black glasses, rosy cheeks, plum purple dress, light pink apron, house slippers, holding a wooden cane pointing sternly at a broom in the corner and a huge tower of dirty dishes, while a cartoon tall thin slightly hunched gray wolf, pointed ears with pink insides, long snout with black nose, pale yellow eyes, thick dark eyebrows, a tuft of fur on top of the head, light gray chest, no clothes stands holding the broom in confusion, cottage kitchen",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G66",
+   "prompt": "a cartoon tall thin slightly hunched gray wolf, pointed ears with pink insides, long snout with black nose, pale yellow eyes, thick dark eyebrows, a tuft of fur on top of the head, light gray chest, no clothes protesting weakly with puppy eyes, droopy ears, limp broom in his paw, pleading face, plain wall background, no text, no watermark, no logo, no signature",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G67",
+   "prompt": "a cartoon boy named Ti, about 10-12 years old, big round head, messy spiky dark brown hair fringe, big brown eyes, brick-red hooded cape with the hood down, cream beige shirt with a small black bow at the collar, charcoal gray shorts, brown shoes deadpan innocent holding up a blank paper form and a pen toward the camera like an official, flat dot eyes",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G68",
+   "prompt": "a cartoon tall thin slightly hunched gray wolf, pointed ears with pink insides, long snout with black nose, pale yellow eyes, thick dark eyebrows, a tuft of fur on top of the head, light gray chest, no clothes furious, face red, steam shooting from both ears, vein popping, stomping, fists clenched, roaring",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G69",
+   "prompt": "a cartoon short slightly plump elderly grandmother, silver hair in a neat bun, small round black glasses, rosy cheeks, plum purple dress, light pink apron, house slippers, holding a wooden cane shaking a soapy finger at the camera with gentle but firm face, one hand on her hip, plain cottage interior, no smoke, no steam",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G70",
+   "prompt": "a cartoon boy named Ti, about 10-12 years old, big round head, messy spiky dark brown hair fringe, big brown eyes, brick-red hooded cape with the hood down, cream beige shirt with a small black bow at the collar, charcoal gray shorts, brown shoes nodding sagely like a wise old man with arms crossed and eyes closed, tiny proud smile, cottage",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G71",
+   "prompt": "a cartoon tall thin slightly hunched gray wolf, pointed ears with pink insides, long snout with black nose, pale yellow eyes, thick dark eyebrows, a tuft of fur on top of the head, light gray chest, no clothes, wearing a white kitchen apron in pink rubber gloves washing a mountain of dishes, soap bubbles all over his head and ears, broken-spirit eyes, ridiculous frilly apron, cottage kitchen",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G72",
+   "prompt": "a cartoon boy named Ti, about 10-12 years old, big round head, messy spiky dark brown hair fringe, big brown eyes, brick-red hooded cape with the hood down, cream beige shirt with a small black bow at the collar, charcoal gray shorts, brown shoes sitting at the table happily chewing a huge cake with cheeks stuffed, crumbs everywhere, smug grin, with a tiny wolf washing dishes in the background",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G73",
+   "prompt": "a cartoon tall thin slightly hunched gray wolf, pointed ears with pink insides, long snout with black nose, pale yellow eyes, thick dark eyebrows, a tuft of fur on top of the head, light gray chest, no clothes spinning around furiously with a plate flying out of his paw, soap bubbles spraying everywhere, indignant face, motion lines",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G74",
+   "prompt": "a cartoon short slightly plump elderly grandmother, silver hair in a neat bun, small round black glasses, rosy cheeks, plum purple dress, light pink apron, house slippers, holding a wooden cane smiling sweetly with a bright sunshine halo and flowers around her, pointing a long broom handle toward a dusty yard, cottage porch",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G75",
+   "prompt": "a cartoon tall thin slightly hunched gray wolf, pointed ears with pink insides, long snout with black nose, pale yellow eyes, thick dark eyebrows, a tuft of fur on top of the head, light gray chest, no clothes slumped, face pale and drained of color, eyes empty dots, holding a tiny white surrender flag, soap bubble popping on his nose, hollow defeated",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G76",
+   "prompt": "a cartoon short slightly plump elderly grandmother, silver hair in a neat bun, small round black glasses, rosy cheeks, plum purple dress, light pink apron, house slippers, holding a wooden cane holding a small notepad and writing with a pencil, sweet eyes closed in a smile, a cartoon tall thin slightly hunched gray wolf, pointed ears with pink insides, long snout with black nose, pale yellow eyes, thick dark eyebrows, a tuft of fur on top of the head, light gray chest, no clothes shrinking in the foreground looking back at her in horror",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G77",
+   "prompt": "a cartoon tall thin slightly hunched gray wolf, pointed ears with pink insides, long snout with black nose, pale yellow eyes, thick dark eyebrows, a tuft of fur on top of the head, light gray chest, no clothes front view, one single snout, humble, wringing his paws, big teary puppy eyes, standing in a cottage doorway, small voice",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G78",
+   "prompt": "a cartoon tall thin slightly hunched gray wolf, pointed ears with pink insides, long snout with black nose, pale yellow eyes, thick dark eyebrows, a tuft of fur on top of the head, light gray chest, no clothes, wearing a white kitchen apron sweeping an already spotless yard with great effort at sunrise, sparkling clean ground, a cartoon short slightly plump elderly grandmother, silver hair in a neat bun, small round black glasses, rosy cheeks, plum purple dress, light pink apron, house slippers, holding a wooden cane watching from the porch with a notepad and a faint evil sweet smile",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G79",
+   "prompt": "a cartoon short slightly plump elderly grandmother, silver hair in a neat bun, small round black glasses, rosy cheeks, plum purple dress, light pink apron, house slippers, holding a wooden cane sitting in a rocking chair holding a glowing tablet, staring straight at the camera with a sweet but creepy smile, and a tiny wolf sweeping far away in the background",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G80",
+   "prompt": "Kitchen: a cartoon adult woman, dark brown hair in a low bun, small earrings, jade-green buttoned blouse, orange-brown skirt, black shoes bending forward with narrowed suspicious eyes to look closely at a cartoon boy named Ti, about 10-12 years old, big round head, messy spiky dark brown hair fringe, big brown eyes, brick-red hooded cape with the hood down, cream beige shirt with a small black bow at the collar, charcoal gray shorts, brown shoes, who answers with a deadpan casual face holding a lollipop",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G81",
+   "prompt": "Medium shot of a cartoon adult woman, dark brown hair in a low bun, small earrings, jade-green buttoned blouse, orange-brown skirt, black shoes standing in a kitchen with one eye twitching, flat mouth, huge sweat drop, deadpan, normal human proportions",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G82",
+   "prompt": "a cartoon boy named Ti, about 10-12 years old, big round head, messy spiky dark brown hair fringe, big brown eyes, brick-red hooded cape with the hood down, cream beige shirt with a small black bow at the collar, charcoal gray shorts, brown shoes with a fake golden halo over his head and an innocent angelic smile, big shiny eyes, kitchen",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "G83",
+   "prompt": "Kitchen: a cartoon adult woman, dark brown hair in a low bun, small earrings, jade-green buttoned blouse, orange-brown skirt, black shoes and a cartoon boy named Ti, about 10-12 years old, big round head, messy spiky dark brown hair fringe, big brown eyes, brick-red hooded cape with the hood down, cream beige shirt with a small black bow at the collar, charcoal gray shorts, brown shoes standing side by side both with tired half-closed eyes and flat mouths, drooping shoulders, tiny puffs of breath, same exhausted expression, warm light",
+   "w": 1344,
+   "h": 768
+  }
+ ],
+ "shots": [
+  {
+   "lines": [
+    "001"
+   ],
+   "image": "G01",
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "lines": [
+    "002"
+   ],
+   "image": "G02",
+   "motion": "still",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "sfx": [
+    {
+     "name": "trombone",
+     "at": "end"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "003"
+   ],
+   "image": "G03",
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "lines": [
+    "004"
+   ],
+   "image": "G04",
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sfx": [
+    {
+     "name": "magic",
+     "at": "start"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "005"
+   ],
+   "image": "G05",
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "006"
+   ],
+   "image": "G06",
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "lines": [
+    "007"
+   ],
+   "image": "G07",
+   "motion": "still",
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "lines": [
+    "008"
+   ],
+   "image": "G08",
+   "motion": "still",
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "lines": [
+    "009"
+   ],
+   "image": "G09",
+   "motion": "punch",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "sfx": [
+    {
+     "name": "ting",
+     "at": "start"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "010"
+   ],
+   "image": "G10",
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "011"
+   ],
+   "image": "G11",
+   "motion": "pan_right",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sfx": [
+    {
+     "name": "steps",
+     "at": "start"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "012"
+   ],
+   "image": "G12",
+   "motion": "still",
+   "focus": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "lines": [
+    "013"
+   ],
+   "image": "G13",
+   "motion": "punch",
+   "focus": [
+    0.4,
+    0.4
+   ],
+   "sfx": [
+    {
+     "name": "ting",
+     "at": "start"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "014"
+   ],
+   "image": "G14",
+   "motion": "shake",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": "start"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "015"
+   ],
+   "image": "G15",
+   "motion": "zoom_out",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "016"
+   ],
+   "image": "G16",
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "lines": [
+    "017"
+   ],
+   "image": "G17",
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sfx": [
+    {
+     "name": "scratch",
+     "at": "start"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "018"
+   ],
+   "image": "G18",
+   "motion": "punch",
+   "focus": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "lines": [
+    "019"
+   ],
+   "image": "G19",
+   "motion": "still",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "020"
+   ],
+   "image": "G20",
+   "motion": "shake",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "021"
+   ],
+   "image": "G21",
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "022"
+   ],
+   "image": "G22",
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "sfx": [
+    {
+     "name": "ting",
+     "at": "start"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "023"
+   ],
+   "image": "G23",
+   "motion": "still",
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "lines": [
+    "024"
+   ],
+   "image": "G24",
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "lines": [
+    "025",
+    "026"
+   ],
+   "image": "G25",
+   "motion": "shake",
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "lines": [
+    "027"
+   ],
+   "image": "G26",
+   "motion": "punch",
+   "focus": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "lines": [
+    "028"
+   ],
+   "image": "G27",
+   "motion": "shake",
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "lines": [
+    "029"
+   ],
+   "image": "G28",
+   "motion": "zoom_out",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sfx": [
+    {
+     "name": "trombone",
+     "at": "end"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "030",
+    "031"
+   ],
+   "image": "G29",
+   "motion": "still",
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "lines": [
+    "032"
+   ],
+   "image": "G30",
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "033"
+   ],
+   "image": "G31",
+   "motion": "punch",
+   "focus": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "lines": [
+    "034"
+   ],
+   "image": "G32",
+   "motion": "still",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sfx": [
+    {
+     "name": "stamp",
+     "at": "start"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "035"
+   ],
+   "image": "G33",
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "lines": [
+    "036"
+   ],
+   "image": "G34",
+   "motion": "punch",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "sfx": [
+    {
+     "name": "stamp",
+     "at": "start"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "037"
+   ],
+   "image": "G35",
+   "motion": "still",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "sfx": [
+    {
+     "name": "scratch",
+     "at": "start"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "038"
+   ],
+   "image": "G36",
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "lines": [
+    "039"
+   ],
+   "image": "G37",
+   "motion": "still",
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "lines": [
+    "040"
+   ],
+   "image": "G38",
+   "motion": "shake",
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "lines": [
+    "041"
+   ],
+   "image": "G39",
+   "motion": "still",
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "lines": [
+    "042"
+   ],
+   "image": "G40",
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "lines": [
+    "043"
+   ],
+   "image": "G41",
+   "motion": "zoom_in",
+   "focus": [
+    0.45,
+    0.45
+   ],
+   "sfx": [
+    {
+     "name": "boing",
+     "at": "start"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "044"
+   ],
+   "image": "G42",
+   "motion": "punch",
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "lines": [
+    "045"
+   ],
+   "image": "G43",
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "046"
+   ],
+   "image": "G44",
+   "motion": "pan_right",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sfx": [
+    {
+     "name": "steps",
+     "at": "start"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "047"
+   ],
+   "image": "G45",
+   "motion": "punch",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "sfx": [
+    {
+     "name": "knock",
+     "at": "start"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "048"
+   ],
+   "image": "G46",
+   "motion": "still",
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "lines": [
+    "049"
+   ],
+   "image": "G47",
+   "motion": "shake",
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "lines": [
+    "050"
+   ],
+   "image": "G48",
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "lines": [
+    "051"
+   ],
+   "image": "G49",
+   "motion": "zoom_out",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "052",
+    "053"
+   ],
+   "image": "G50",
+   "motion": "still",
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "lines": [
+    "054",
+    "055"
+   ],
+   "image": "G51",
+   "motion": "still",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "056",
+    "057"
+   ],
+   "image": "G52",
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "058"
+   ],
+   "image": "G53",
+   "motion": "punch",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "sfx": [
+    {
+     "name": "door",
+     "at": "start"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "059"
+   ],
+   "image": "G54",
+   "motion": "zoom_out",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "060",
+    "061"
+   ],
+   "image": "G55",
+   "motion": "still",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "sfx": [
+    {
+     "name": "knock",
+     "at": "start"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "062",
+    "063"
+   ],
+   "image": "G56",
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "064"
+   ],
+   "image": "G57",
+   "motion": "punch",
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "lines": [
+    "065"
+   ],
+   "image": "G58",
+   "motion": "still",
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "lines": [
+    "066"
+   ],
+   "image": "G59",
+   "motion": "shake",
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "lines": [
+    "067"
+   ],
+   "image": "G60",
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "sfx": [
+    {
+     "name": "scratch",
+     "at": "start"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "068"
+   ],
+   "image": "G61",
+   "motion": "shake",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "sfx": [
+    {
+     "name": "thud",
+     "at": "start"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "069"
+   ],
+   "image": "G62",
+   "motion": "still",
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "lines": [
+    "070"
+   ],
+   "image": "G63",
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "071"
+   ],
+   "image": "G64",
+   "motion": "punch",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "sfx": [
+    {
+     "name": "boing",
+     "at": "start"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "072"
+   ],
+   "image": "G65",
+   "motion": "pan_right",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "073"
+   ],
+   "image": "G66",
+   "motion": "still",
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "lines": [
+    "074"
+   ],
+   "image": "G67",
+   "motion": "still",
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "lines": [
+    "075"
+   ],
+   "image": "G68",
+   "motion": "shake",
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "lines": [
+    "076"
+   ],
+   "image": "G69",
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "lines": [
+    "077"
+   ],
+   "image": "G70",
+   "motion": "still",
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "lines": [
+    "078"
+   ],
+   "image": "G71",
+   "motion": "zoom_out",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sfx": [
+    {
+     "name": "pop",
+     "at": "start"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "079"
+   ],
+   "image": "G72",
+   "motion": "still",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "080"
+   ],
+   "image": "G73",
+   "motion": "shake",
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "lines": [
+    "081"
+   ],
+   "image": "G74",
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "lines": [
+    "082"
+   ],
+   "image": "G75",
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "sfx": [
+    {
+     "name": "trombone",
+     "at": "end"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "083"
+   ],
+   "image": "G76",
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "lines": [
+    "084"
+   ],
+   "image": "G77",
+   "motion": "punch",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sfx": [
+    {
+     "name": "pop",
+     "at": "start"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "085"
+   ],
+   "image": "G78",
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "086"
+   ],
+   "image": "G79",
+   "motion": "punch",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "sfx": [
+    {
+     "name": "ting",
+     "at": "end"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "087",
+    "088"
+   ],
+   "image": "G80",
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "089"
+   ],
+   "image": "G81",
+   "motion": "punch",
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "lines": [
+    "090"
+   ],
+   "image": "G82",
+   "motion": "still",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "sfx": [
+    {
+     "name": "ting",
+     "at": "start"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "091"
+   ],
+   "image": "G83",
+   "motion": "zoom_out",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sfx": [
+    {
+     "name": "trombone",
+     "at": "end"
+    }
+   ]
+  }
+ ]
+}

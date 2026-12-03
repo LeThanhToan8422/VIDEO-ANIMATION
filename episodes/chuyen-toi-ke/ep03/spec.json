@@ -1,0 +1,1973 @@
+{
+ "ep": 3,
+ "title": "Ba chú heo con – Xây nhà chống sói hay chống nhà thầu?",
+ "music": "pizzi",
+ "characters": [
+  {
+   "id": "ke",
+   "name": "Người kể",
+   "voice_kind": "narrator",
+   "desc_en": ""
+  },
+  {
+   "id": "mehe",
+   "name": "Heo mẹ",
+   "voice_kind": "woman",
+   "desc_en": "an older mother pig, warm pink skin, gentle sturdy build, simple muted plum dress and cream apron, kind but firm look"
+  },
+  {
+   "id": "heoca",
+   "name": "Heo cả",
+   "voice_kind": "young_man",
+   "desc_en": "a young anthropomorphic cartoon pig named Pig One, light pink skin, slightly round compact body, short simple green vest, small mustard scarf, eager impatient look, simple readable hands and feet"
+  },
+  {
+   "id": "heohai",
+   "name": "Heo hai",
+   "voice_kind": "man",
+   "desc_en": "a young anthropomorphic cartoon pig named Pig Two, peach-pink skin, slightly slimmer compact body, orange-gold short jacket with a small decorative neck bow, vain stylish look, often posing proudly"
+  },
+  {
+   "id": "heout",
+   "name": "Heo út",
+   "voice_kind": "boy",
+   "desc_en": "a young anthropomorphic cartoon pig named Pig Three, soft light pink skin, compact balanced body, teal-blue practical shirt, small crossbody tool bag, holding a notebook and pencil, calm intelligent look"
+  },
+  {
+   "id": "soi",
+   "name": "Sói",
+   "voice_kind": "deep_man",
+   "desc_en": "a fairytale wolf named the Wolf, blue-gray fur, tall lean but not frightening body, long expressive muzzle, pointed ears, dark red neck scarf and simple charcoal vest, clever overconfident look"
+  },
+  {
+   "id": "banrom",
+   "name": "Người bán rơm",
+   "voice_kind": "old_man",
+   "desc_en": "a gentle practical straw seller, round head, simple straw hat, brown work apron over a beige shirt, calm tired look"
+  },
+  {
+   "id": "banxo",
+   "name": "Người bán gỗ",
+   "voice_kind": "man",
+   "desc_en": "a neat lumber seller, round head, tidy olive work clothes, holding a measuring ruler and a wooden sample board"
+  },
+  {
+   "id": "nhathau",
+   "name": "Nhà thầu",
+   "voice_kind": "creature_gruff",
+   "desc_en": "an overconfident building contractor, round head, very wide confident grin, yellow hard hat, orange work vest, holding a thin sloppy folder of papers"
+  },
+  {
+   "id": "kiemlam",
+   "name": "Bác kiểm lâm",
+   "voice_kind": "old_man",
+   "desc_en": "a calm fair forest ranger, round head, simple olive-green uniform with a flat ranger hat, steady calm look"
+  }
+ ],
+ "lines": [
+  {
+   "id": "001",
+   "who": "ke",
+   "text": "Ngày xửa ngày xưa, có ba chú heo con sống cùng mẹ trong một căn nhà nhỏ. Một ngày nọ, mẹ gọi cả ba lại và nói.",
+   "tone": "calm fairytale deadpan",
+   "pause_after": 0.3
+  },
+  {
+   "id": "002",
+   "who": "mehe",
+   "text": "Các con đã lớn rồi. Đã đến lúc ra ngoài tự lập, tự xây nhà và tự lo cho cuộc sống của mình.",
+   "tone": "warm but firm",
+   "pause_after": 0.4
+  },
+  {
+   "id": "003",
+   "who": "heoca",
+   "text": "Tuyệt! Con sẽ xây một căn nhà thật nhanh để còn có thời gian nghỉ ngơi!",
+   "tone": "excited, fast",
+   "pause_after": 0.3
+  },
+  {
+   "id": "004",
+   "who": "heohai",
+   "text": "Con sẽ xây nhà thật đẹp. Phải có ban công, cửa sổ lớn và hàng rào trang trí.",
+   "tone": "vain, dreamy",
+   "pause_after": 0.4
+  },
+  {
+   "id": "005",
+   "who": "heout",
+   "text": "Con sẽ khảo sát đất, tính ngân sách, chọn vật liệu và tìm người thi công.",
+   "tone": "calm, steady",
+   "pause_after": 0.3
+  },
+  {
+   "id": "006",
+   "who": "heoca",
+   "text": "Em định xây nhà hay định mở công ty xây dựng?",
+   "tone": "teasing, fast",
+   "pause_after": 0.3
+  },
+  {
+   "id": "007",
+   "who": "heout",
+   "text": "Anh định xây nhà hay định dựng một cái lều rồi gọi đó là bất động sản?",
+   "tone": "calm, dry",
+   "pause_after": 0.5
+  },
+  {
+   "id": "008",
+   "who": "heohai",
+   "text": "Hai đứa đừng cãi. Quan trọng là nhà phải có phong cách. Anh muốn nhà theo phong cách tối giản.",
+   "tone": "vain, posing",
+   "pause_after": 0.3
+  },
+  {
+   "id": "009",
+   "who": "heoca",
+   "text": "Tối giản đến mức không có tường luôn à?",
+   "tone": "sarcastic, quick",
+   "pause_after": 0.7
+  },
+  {
+   "id": "010",
+   "who": "ke",
+   "text": "Heo mẹ nhìn ba đứa con, thở dài. Bà đã dặn chúng rất nhiều lần: đừng chỉ nhìn giá rẻ, hãy xem vật liệu có tốt không, móng có chắc không và người xây có đáng tin không.",
+   "tone": "dry deadpan",
+   "pause_after": 0.3
+  },
+  {
+   "id": "011",
+   "who": "mehe",
+   "text": "Nhớ nhé. Nhà là nơi để ở, không phải thứ làm cho có để chụp ảnh.",
+   "tone": "warm but firm",
+   "pause_after": 0.3
+  },
+  {
+   "id": "012",
+   "who": "heoca",
+   "text": "Mẹ yên tâm. Con có kế hoạch rồi.",
+   "tone": "confident, cheerful",
+   "pause_after": 0.3
+  },
+  {
+   "id": "013",
+   "who": "mehe",
+   "text": "Kế hoạch của con là gì?",
+   "tone": "suspicious, gentle",
+   "pause_after": 0.3
+  },
+  {
+   "id": "014",
+   "who": "heoca",
+   "text": "Làm sao xây xong trước bữa trưa.",
+   "tone": "proud, cheerful",
+   "pause_after": 0.4
+  },
+  {
+   "id": "015",
+   "who": "mehe",
+   "text": "Mẹ bắt đầu lo rồi đấy.",
+   "tone": "tired, worried",
+   "pause_after": 0.9
+  },
+  {
+   "id": "016",
+   "who": "ke",
+   "text": "Ba anh em chia nhau đi tìm vật liệu. Heo cả gặp một người bán rơm bên đường.",
+   "tone": "dry deadpan",
+   "pause_after": 0.3
+  },
+  {
+   "id": "017",
+   "who": "heoca",
+   "text": "Rơm bao nhiêu một bó?",
+   "tone": "eager, fast",
+   "pause_after": 0.2
+  },
+  {
+   "id": "018",
+   "who": "banrom",
+   "text": "Giá rất mềm. Mua nhiều tôi giảm thêm.",
+   "tone": "tired, flat",
+   "pause_after": 0.2
+  },
+  {
+   "id": "019",
+   "who": "heoca",
+   "text": "Tốt! Tôi cần loại rẻ nhất.",
+   "tone": "excited, fast",
+   "pause_after": 0.3
+  },
+  {
+   "id": "020",
+   "who": "banrom",
+   "text": "Anh xây chuồng hay xây nhà?",
+   "tone": "skeptical, flat",
+   "pause_after": 0.3
+  },
+  {
+   "id": "021",
+   "who": "heoca",
+   "text": "Nhà. Nhưng nếu có thể giảm giá bằng cách bỏ bớt vài thứ không cần thiết thì càng tốt.",
+   "tone": "airy, hopeful",
+   "pause_after": 0.3
+  },
+  {
+   "id": "022",
+   "who": "banrom",
+   "text": "Ví dụ?",
+   "tone": "wary, flat",
+   "pause_after": 0.3
+  },
+  {
+   "id": "023",
+   "who": "heoca",
+   "text": "Ví dụ như... độ bền?",
+   "tone": "sheepish, quick",
+   "pause_after": 0.4
+  },
+  {
+   "id": "024",
+   "who": "banrom",
+   "text": "Tôi bán rơm thôi, không bán phép màu.",
+   "tone": "dry deadpan",
+   "pause_after": 0.9
+  },
+  {
+   "id": "025",
+   "who": "ke",
+   "text": "Heo cả mua một đống rơm, không hỏi nguồn gốc, không kiểm tra chất lượng, cũng không cần hóa đơn. Cậu cho rằng mình vừa có một thương vụ thế kỷ.",
+   "tone": "dry deadpan",
+   "pause_after": 0.3
+  },
+  {
+   "id": "026",
+   "who": "heoca",
+   "text": "Tiết kiệm được bao nhiêu là lời bấy nhiêu!",
+   "tone": "proud, cheerful",
+   "pause_after": 0.6
+  },
+  {
+   "id": "027",
+   "who": "ke",
+   "text": "Heo hai thì tìm được một cửa hàng gỗ. Cậu chọn những tấm gỗ đẹp nhất, bóng nhất và có màu hợp với rèm cửa tương lai.",
+   "tone": "dry deadpan",
+   "pause_after": 0.3
+  },
+  {
+   "id": "028",
+   "who": "heohai",
+   "text": "Tấm này đẹp. Tấm kia cũng đẹp. Còn tấm này chụp ảnh chắc chắn rất nổi.",
+   "tone": "dreamy, vain",
+   "pause_after": 0.3
+  },
+  {
+   "id": "029",
+   "who": "banxo",
+   "text": "Anh có cần loại đã xử lý chống mối mọt, chịu lực tốt không?",
+   "tone": "patient, flat",
+   "pause_after": 0.3
+  },
+  {
+   "id": "030",
+   "who": "heohai",
+   "text": "Có loại nào lên hình đẹp không?",
+   "tone": "hopeful, vain",
+   "pause_after": 0.3
+  },
+  {
+   "id": "031",
+   "who": "banxo",
+   "text": "Tôi hỏi về chất lượng.",
+   "tone": "exasperated, flat",
+   "pause_after": 0.3
+  },
+  {
+   "id": "032",
+   "who": "heohai",
+   "text": "Tôi cũng vậy. Chất lượng... thẩm mỹ.",
+   "tone": "smug, theatrical",
+   "pause_after": 0.3
+  },
+  {
+   "id": "033",
+   "who": "banxo",
+   "text": "Còn kết cấu?",
+   "tone": "weary, flat",
+   "pause_after": 0.3
+  },
+  {
+   "id": "034",
+   "who": "heohai",
+   "text": "Miễn đừng che mất cửa sổ là được.",
+   "tone": "breezy, vain",
+   "pause_after": 0.8
+  },
+  {
+   "id": "035",
+   "who": "ke",
+   "text": "Heo hai mua gỗ đẹp, nhưng chọn loại mỏng và chưa được xử lý kỹ vì rẻ hơn. Cậu dành phần lớn ngân sách cho ban công, đèn trang trí và một chiếc bảng tên nhà.",
+   "tone": "dry deadpan",
+   "pause_after": 0.3
+  },
+  {
+   "id": "036",
+   "who": "heohai",
+   "text": "Nhà phải có gu. Sói có thể thổi bay nhà, nhưng không thể thổi bay phong cách!",
+   "tone": "proud, theatrical",
+   "pause_after": 0.7
+  },
+  {
+   "id": "037",
+   "who": "ke",
+   "text": "Trong khi đó, heo út đi hỏi nhiều nơi, so sánh báo giá, kiểm tra vật liệu và yêu cầu hợp đồng rõ ràng. Cậu gặp một đội thợ xây.",
+   "tone": "dry deadpan",
+   "pause_after": 0.3
+  },
+  {
+   "id": "038",
+   "who": "heout",
+   "text": "Tôi muốn xây nhà chắc chắn. Cho tôi xem báo giá chi tiết, loại vật liệu, thời gian thi công và điều khoản bảo hành.",
+   "tone": "calm, steady",
+   "pause_after": 0.3
+  },
+  {
+   "id": "039",
+   "who": "nhathau",
+   "text": "Ôi dào, anh cứ yên tâm. Chúng tôi làm nghề lâu năm. Uy tín là trên hết.",
+   "tone": "oily, overconfident",
+   "pause_after": 0.3
+  },
+  {
+   "id": "040",
+   "who": "heout",
+   "text": "Có hồ sơ công trình đã làm không?",
+   "tone": "calm, steady",
+   "pause_after": 0.3
+  },
+  {
+   "id": "041",
+   "who": "nhathau",
+   "text": "Có chứ. Đây là ảnh.",
+   "tone": "cheerful, smug",
+   "pause_after": 0.3
+  },
+  {
+   "id": "042",
+   "who": "heout",
+   "text": "Ảnh này là căn nhà hay mô hình đồ chơi?",
+   "tone": "calm, dry",
+   "pause_after": 0.3
+  },
+  {
+   "id": "043",
+   "who": "nhathau",
+   "text": "Góc chụp thôi. Ngoài đời trông to hơn.",
+   "tone": "slick, quick",
+   "pause_after": 0.3
+  },
+  {
+   "id": "044",
+   "who": "heout",
+   "text": "Còn hợp đồng?",
+   "tone": "calm, steady",
+   "pause_after": 0.3
+  },
+  {
+   "id": "045",
+   "who": "nhathau",
+   "text": "Anh không tin tôi à?",
+   "tone": "fake hurt, oily",
+   "pause_after": 0.3
+  },
+  {
+   "id": "046",
+   "who": "heout",
+   "text": "Tôi tin. Nhưng giấy tờ giúp cả hai bên khỏi phải nhớ bằng trí tưởng tượng.",
+   "tone": "calm, dry",
+   "pause_after": 0.8
+  },
+  {
+   "id": "047",
+   "who": "ke",
+   "text": "Heo út chọn đội thợ có giấy phép, kiểm tra vật liệu, chốt bản vẽ và tiến độ. Cậu không chọn giá rẻ nhất, mà chọn phương án phù hợp với ngân sách và an toàn.",
+   "tone": "dry deadpan",
+   "pause_after": 0.3
+  },
+  {
+   "id": "048",
+   "who": "heoca",
+   "text": "Em ơi! Xây nhà thôi mà, có cần làm luận án không?",
+   "tone": "shouting, teasing",
+   "pause_after": 0.3
+  },
+  {
+   "id": "049",
+   "who": "heout",
+   "text": "Anh cứ xây đi. Nhưng nhớ chừa chỗ cho cửa.",
+   "tone": "calm, dry",
+   "pause_after": 0.9
+  },
+  {
+   "id": "050",
+   "who": "ke",
+   "text": "Chẳng bao lâu, ba căn nhà lần lượt hoàn thành. Nhà heo cả làm bằng rơm, dựng lên nhanh đến mức cậu chưa kịp uống hết ly nước.",
+   "tone": "dry deadpan",
+   "pause_after": 0.3
+  },
+  {
+   "id": "051",
+   "who": "heoca",
+   "text": "Xong! Một căn nhà trong một buổi sáng. Đúng là hiệu suất!",
+   "tone": "proud, excited",
+   "pause_after": 0.3
+  },
+  {
+   "id": "052",
+   "who": "heohai",
+   "text": "Nhà em có ban công, cửa sổ, đèn treo và bảng tên. Anh nhìn đi: Biệt thự Gỗ Mộng Mơ.",
+   "tone": "vain, proud",
+   "pause_after": 0.3
+  },
+  {
+   "id": "053",
+   "who": "heoca",
+   "text": "Nhà em có cả tên nữa à?",
+   "tone": "impressed, fast",
+   "pause_after": 0.3
+  },
+  {
+   "id": "054",
+   "who": "heohai",
+   "text": "Đương nhiên. Nhà không có tên thì làm sao có thương hiệu?",
+   "tone": "smug, theatrical",
+   "pause_after": 0.4
+  },
+  {
+   "id": "055",
+   "who": "ke",
+   "text": "Nhà heo út mất nhiều thời gian hơn. Nhưng móng được làm cẩn thận, tường chắc, mái kín và cửa được lắp đúng kỹ thuật.",
+   "tone": "dry deadpan",
+   "pause_after": 0.3
+  },
+  {
+   "id": "056",
+   "who": "heoca",
+   "text": "Em xây lâu thế, mùa đông tới nơi rồi!",
+   "tone": "impatient, fast",
+   "pause_after": 0.3
+  },
+  {
+   "id": "057",
+   "who": "heout",
+   "text": "Em còn phải kiểm tra lần cuối.",
+   "tone": "calm, steady",
+   "pause_after": 0.3
+  },
+  {
+   "id": "058",
+   "who": "heohai",
+   "text": "Nhà anh đẹp, nhà anh nhanh. Còn nhà em... nhìn giống một cái hộp.",
+   "tone": "vain, teasing",
+   "pause_after": 0.3
+  },
+  {
+   "id": "059",
+   "who": "heout",
+   "text": "Một cái hộp có thể đứng vững còn hơn một tác phẩm nghệ thuật bay theo gió.",
+   "tone": "calm, dry",
+   "pause_after": 0.4
+  },
+  {
+   "id": "060",
+   "who": "heohai",
+   "text": "Em không hiểu nghệ thuật.",
+   "tone": "offended, vain",
+   "pause_after": 0.3
+  },
+  {
+   "id": "061",
+   "who": "heout",
+   "text": "Anh không hiểu trọng lực.",
+   "tone": "calm, deadpan",
+   "pause_after": 1.0
+  },
+  {
+   "id": "062",
+   "who": "ke",
+   "text": "Ở khu rừng gần đó có một con sói. Nó nổi tiếng đáng sợ, thích rình rập và đặc biệt thích ăn thịt heo.",
+   "tone": "dry deadpan",
+   "pause_after": 0.3
+  },
+  {
+   "id": "063",
+   "who": "soi",
+   "text": "Hôm nay ta sẽ có một bữa tối thịnh soạn. Ba chú heo con. Ba căn nhà. Một kế hoạch hoàn hảo.",
+   "tone": "theatrical, smug",
+   "pause_after": 0.4
+  },
+  {
+   "id": "064",
+   "who": "soi",
+   "text": "Ta sẽ bắt đầu từ căn nhà dễ nhất. Một con sói chuyên nghiệp phải biết chọn mục tiêu có rủi ro thấp.",
+   "tone": "smug, pompous",
+   "pause_after": 0.5
+  },
+  {
+   "id": "065",
+   "who": "ke",
+   "text": "Nó tiến đến căn nhà rơm của heo cả và gõ cửa.",
+   "tone": "dry deadpan",
+   "pause_after": 0.3
+  },
+  {
+   "id": "066",
+   "who": "soi",
+   "text": "Heo con ơi, mở cửa cho ta vào chơi nào!",
+   "tone": "fake sweet, polite",
+   "pause_after": 0.3
+  },
+  {
+   "id": "067",
+   "who": "heoca",
+   "text": "Ai đấy?",
+   "tone": "nervous, quiet",
+   "pause_after": 0.3
+  },
+  {
+   "id": "068",
+   "who": "soi",
+   "text": "Một người bạn mới. Ta mang theo... tình bạn.",
+   "tone": "sly, sweet",
+   "pause_after": 0.3
+  },
+  {
+   "id": "069",
+   "who": "heoca",
+   "text": "Bạn gì mà răng nhọn thế?",
+   "tone": "suspicious, fast",
+   "pause_after": 0.3
+  },
+  {
+   "id": "070",
+   "who": "soi",
+   "text": "Ta bị di truyền thôi. Mở cửa nào!",
+   "tone": "irritated, quick",
+   "pause_after": 0.3
+  },
+  {
+   "id": "071",
+   "who": "heoca",
+   "text": "Không! Tôi biết anh là sói!",
+   "tone": "panicked, fast",
+   "pause_after": 0.4
+  },
+  {
+   "id": "072",
+   "who": "soi",
+   "text": "Được rồi. Ta đã thử cách văn minh.",
+   "tone": "sighing, theatrical",
+   "pause_after": 0.5
+  },
+  {
+   "id": "073",
+   "who": "soi",
+   "text": "Ta sẽ thổi! Ta sẽ thổi! Ta sẽ thổi bay căn nhà này!",
+   "tone": "dramatic, booming",
+   "pause_after": 0.4
+  },
+  {
+   "id": "074",
+   "who": "ke",
+   "text": "Chỉ một hơi, căn nhà rơm bay tung. Heo cả hét lên, chạy thục mạng sang nhà heo hai.",
+   "tone": "dry deadpan",
+   "pause_after": 0.3
+  },
+  {
+   "id": "075",
+   "who": "heoca",
+   "text": "Cứu! Sói đến! Nhà anh bay mất rồi!",
+   "tone": "panicked, fast",
+   "pause_after": 0.3
+  },
+  {
+   "id": "076",
+   "who": "heohai",
+   "text": "Sao anh không gọi trước? Em chưa kịp dọn nhà!",
+   "tone": "flustered, vain",
+   "pause_after": 0.3
+  },
+  {
+   "id": "077",
+   "who": "heoca",
+   "text": "Nhà anh vừa biến mất, em nghĩ anh còn thời gian đặt lịch à?",
+   "tone": "panicked, fast",
+   "pause_after": 0.9
+  },
+  {
+   "id": "078",
+   "who": "ke",
+   "text": "Hai anh em khóa cửa căn nhà gỗ. Heo hai cố tỏ ra bình tĩnh.",
+   "tone": "dry deadpan",
+   "pause_after": 0.3
+  },
+  {
+   "id": "079",
+   "who": "heohai",
+   "text": "Anh đừng lo. Nhà em bằng gỗ. Chắc chắn hơn rơm nhiều.",
+   "tone": "forced calm, vain",
+   "pause_after": 0.3
+  },
+  {
+   "id": "080",
+   "who": "heoca",
+   "text": "Em có kiểm tra chưa?",
+   "tone": "anxious, fast",
+   "pause_after": 0.3
+  },
+  {
+   "id": "081",
+   "who": "heohai",
+   "text": "Anh nhìn đi. Gỗ bóng, vân đẹp, màu rất sang.",
+   "tone": "proud, vain",
+   "pause_after": 0.3
+  },
+  {
+   "id": "082",
+   "who": "heoca",
+   "text": "Anh hỏi có chắc không.",
+   "tone": "irritated, fast",
+   "pause_after": 0.3
+  },
+  {
+   "id": "083",
+   "who": "heohai",
+   "text": "Chắc là... nhìn rất chắc.",
+   "tone": "unsure, quiet",
+   "pause_after": 0.6
+  },
+  {
+   "id": "084",
+   "who": "soi",
+   "text": "Hai chú heo con! Mở cửa nào!",
+   "tone": "booming, confident",
+   "pause_after": 0.3
+  },
+  {
+   "id": "085",
+   "who": "heohai",
+   "text": "Không đời nào!",
+   "tone": "defiant, shaky",
+   "pause_after": 0.3
+  },
+  {
+   "id": "086",
+   "who": "soi",
+   "text": "Ta sẽ thổi bay căn nhà này!",
+   "tone": "booming, confident",
+   "pause_after": 0.3
+  },
+  {
+   "id": "087",
+   "who": "heohai",
+   "text": "Anh cứ thử xem! Đây là gỗ cao cấp!",
+   "tone": "bluffing, vain",
+   "pause_after": 0.3
+  },
+  {
+   "id": "088",
+   "who": "soi",
+   "text": "Cao cấp theo tiêu chuẩn nào?",
+   "tone": "smug, curious",
+   "pause_after": 0.3
+  },
+  {
+   "id": "089",
+   "who": "heohai",
+   "text": "Theo tiêu chuẩn... giá tiền!",
+   "tone": "weak, desperate",
+   "pause_after": 0.7
+  },
+  {
+   "id": "090",
+   "who": "ke",
+   "text": "Căn nhà rung lên. Ban công nghiêng xuống. Một tấm ván bung ra. Chiếc bảng tên Biệt thự Gỗ Mộng Mơ rơi trúng đầu heo hai.",
+   "tone": "dry deadpan",
+   "pause_after": 0.3
+  },
+  {
+   "id": "091",
+   "who": "heohai",
+   "text": "Á! Bảng tên nhà em!",
+   "tone": "shocked, wailing",
+   "pause_after": 0.3
+  },
+  {
+   "id": "092",
+   "who": "heoca",
+   "text": "Em lo cái bảng hơn cái nhà à?",
+   "tone": "incredulous, fast",
+   "pause_after": 0.3
+  },
+  {
+   "id": "093",
+   "who": "heohai",
+   "text": "Bảng đó đặt riêng, không hoàn tiền!",
+   "tone": "heartbroken, wailing",
+   "pause_after": 1.0
+  },
+  {
+   "id": "094",
+   "who": "ke",
+   "text": "Sói thổi thêm một hơi. Căn nhà gỗ đổ sập. Hai chú heo chạy thoát, lao đến nhà heo út.",
+   "tone": "dry deadpan",
+   "pause_after": 0.3
+  },
+  {
+   "id": "095",
+   "who": "heohai",
+   "text": "Mở cửa! Mở cửa!",
+   "tone": "panicked, fast",
+   "pause_after": 0.3
+  },
+  {
+   "id": "096",
+   "who": "heout",
+   "text": "Hai anh mang theo gì đấy?",
+   "tone": "calm, dry",
+   "pause_after": 0.3
+  },
+  {
+   "id": "097",
+   "who": "heoca",
+   "text": "Nỗi sợ.",
+   "tone": "gloomy, flat",
+   "pause_after": 0.4
+  },
+  {
+   "id": "098",
+   "who": "heohai",
+   "text": "Và một ít mảnh gỗ. Anh nghĩ có thể tái sử dụng.",
+   "tone": "sheepish, hopeful",
+   "pause_after": 1.0
+  },
+  {
+   "id": "099",
+   "who": "ke",
+   "text": "Heo út đóng cửa, kiểm tra chốt khóa và đưa hai anh vào trong. Căn nhà gạch đứng vững giữa gió rừng.",
+   "tone": "dry deadpan",
+   "pause_after": 0.3
+  },
+  {
+   "id": "100",
+   "who": "heoca",
+   "text": "Em chắc nhà này chịu được không?",
+   "tone": "nervous, fast",
+   "pause_after": 0.3
+  },
+  {
+   "id": "101",
+   "who": "heout",
+   "text": "Móng, tường và mái đều đã kiểm tra. Cửa cũng có chốt an toàn. Hai anh ở yên trong nhà, đừng tự ý mở cửa.",
+   "tone": "calm, steady",
+   "pause_after": 0.3
+  },
+  {
+   "id": "102",
+   "who": "heohai",
+   "text": "Nếu sói đập cửa thì sao?",
+   "tone": "anxious, quick",
+   "pause_after": 0.3
+  },
+  {
+   "id": "103",
+   "who": "heout",
+   "text": "Chúng ta gọi người hỗ trợ và giữ an toàn. Không ai cần ra ngoài đối đầu với nó.",
+   "tone": "calm, steady",
+   "pause_after": 0.5
+  },
+  {
+   "id": "104",
+   "who": "soi",
+   "text": "Mở cửa! Ta biết các ngươi ở trong đó!",
+   "tone": "booming, angry",
+   "pause_after": 0.3
+  },
+  {
+   "id": "105",
+   "who": "heoca",
+   "text": "Không có ai ở nhà!",
+   "tone": "panicked, high",
+   "pause_after": 0.3
+  },
+  {
+   "id": "106",
+   "who": "soi",
+   "text": "Ta nghe thấy tiếng ngươi!",
+   "tone": "growling, angry",
+   "pause_after": 0.3
+  },
+  {
+   "id": "107",
+   "who": "heoca",
+   "text": "Đó là cái radio!",
+   "tone": "bluffing, fast",
+   "pause_after": 0.3
+  },
+  {
+   "id": "108",
+   "who": "heout",
+   "text": "Anh đang đứng ngay sau cửa mà.",
+   "tone": "calm, deadpan",
+   "pause_after": 0.3
+  },
+  {
+   "id": "109",
+   "who": "heoca",
+   "text": "Anh đang cố đánh lạc hướng.",
+   "tone": "whispering, fast",
+   "pause_after": 0.6
+  },
+  {
+   "id": "110",
+   "who": "soi",
+   "text": "Được! Ta sẽ thổi bay căn nhà này!",
+   "tone": "booming, dramatic",
+   "pause_after": 0.5
+  },
+  {
+   "id": "111",
+   "who": "ke",
+   "text": "Căn nhà không nhúc nhích. Sói nhìn bức tường. Rồi nhìn hai bàn chân mình. Nó thử thổi lần nữa.",
+   "tone": "dry deadpan",
+   "pause_after": 0.9
+  },
+  {
+   "id": "112",
+   "who": "soi",
+   "text": "Phù, phù... Sao không bay?",
+   "tone": "out of breath, confused",
+   "pause_after": 0.3
+  },
+  {
+   "id": "113",
+   "who": "heout",
+   "text": "Vì nhà tôi xây đúng kỹ thuật.",
+   "tone": "calm, deadpan",
+   "pause_after": 0.8
+  },
+  {
+   "id": "114",
+   "who": "soi",
+   "text": "Ta chưa thua! Ta chỉ... đang khởi động.",
+   "tone": "wheezing, defensive",
+   "pause_after": 0.3
+  },
+  {
+   "id": "115",
+   "who": "heohai",
+   "text": "Anh khởi động từ nãy đến giờ rồi.",
+   "tone": "teasing, dry",
+   "pause_after": 0.3
+  },
+  {
+   "id": "116",
+   "who": "soi",
+   "text": "Im đi! Ta là sói đáng sợ nhất khu rừng!",
+   "tone": "angry, hoarse",
+   "pause_after": 0.3
+  },
+  {
+   "id": "117",
+   "who": "heoca",
+   "text": "Anh có giấy chứng nhận không?",
+   "tone": "teasing, fast",
+   "pause_after": 0.3
+  },
+  {
+   "id": "118",
+   "who": "soi",
+   "text": "Ta có hàm răng!",
+   "tone": "indignant, hoarse",
+   "pause_after": 0.3
+  },
+  {
+   "id": "119",
+   "who": "heout",
+   "text": "Hàm răng không thay thế được giấy phép xây dựng.",
+   "tone": "calm, deadpan",
+   "pause_after": 0.3
+  },
+  {
+   "id": "120",
+   "who": "soi",
+   "text": "Ta không cần giấy phép! Ta chỉ cần vào nhà!",
+   "tone": "furious, hoarse",
+   "pause_after": 0.3
+  },
+  {
+   "id": "121",
+   "who": "heout",
+   "text": "Vậy anh đang xâm nhập trái phép đấy.",
+   "tone": "calm, dry",
+   "pause_after": 0.3
+  },
+  {
+   "id": "122",
+   "who": "soi",
+   "text": "Ta ghét những con heo biết đọc quy định!",
+   "tone": "furious, exhausted",
+   "pause_after": 1.0
+  },
+  {
+   "id": "123",
+   "who": "ke",
+   "text": "Thổi mãi không được, sói quyết định tìm lối khác. Nó đi vòng ra sau nhà và phát hiện ống khói.",
+   "tone": "dry deadpan",
+   "pause_after": 0.3
+  },
+  {
+   "id": "124",
+   "who": "soi",
+   "text": "Ha! Nếu không vào được cửa, ta sẽ xuống từ mái nhà. Một kế hoạch thiên tài!",
+   "tone": "smug, whispering",
+   "pause_after": 0.4
+  },
+  {
+   "id": "125",
+   "who": "heohai",
+   "text": "Nó đang leo lên mái!",
+   "tone": "alarmed, fast",
+   "pause_after": 0.3
+  },
+  {
+   "id": "126",
+   "who": "heoca",
+   "text": "Em có thiết kế nhà chống sói trên mái không?",
+   "tone": "panicked, fast",
+   "pause_after": 0.3
+  },
+  {
+   "id": "127",
+   "who": "heout",
+   "text": "Em có thiết kế ống khói đúng quy chuẩn và có lưới chắn. Nhưng chúng ta vẫn phải giữ khoảng cách và gọi người hỗ trợ.",
+   "tone": "calm, steady",
+   "pause_after": 0.3
+  },
+  {
+   "id": "128",
+   "who": "heout",
+   "text": "Bác kiểm lâm! Có sói đang tìm cách đột nhập nhà chúng tôi!",
+   "tone": "calling out, loud",
+   "pause_after": 0.6
+  },
+  {
+   "id": "129",
+   "who": "ke",
+   "text": "Sói chui vào ống khói. Nhưng đường ống hẹp hơn nó tưởng. Hai vai mắc lại, đuôi thò ra ngoài.",
+   "tone": "dry deadpan",
+   "pause_after": 0.3
+  },
+  {
+   "id": "130",
+   "who": "soi",
+   "text": "Ơ... Sao cái ống này bé thế?",
+   "tone": "muffled, confused",
+   "pause_after": 0.3
+  },
+  {
+   "id": "131",
+   "who": "heoca",
+   "text": "Anh có đọc thông số kỹ thuật trước khi chui vào không?",
+   "tone": "teasing, fast",
+   "pause_after": 0.3
+  },
+  {
+   "id": "132",
+   "who": "soi",
+   "text": "Ta đâu có biết nhà này có tiêu chuẩn!",
+   "tone": "muffled, whiny",
+   "pause_after": 0.3
+  },
+  {
+   "id": "133",
+   "who": "heohai",
+   "text": "Nhà nào chẳng có tiêu chuẩn?",
+   "tone": "puzzled, quick",
+   "pause_after": 0.3
+  },
+  {
+   "id": "134",
+   "who": "soi",
+   "text": "Nhà của ta không có!",
+   "tone": "muffled, defensive",
+   "pause_after": 0.3
+  },
+  {
+   "id": "135",
+   "who": "heout",
+   "text": "Đó là lý do anh đang sống trong hang.",
+   "tone": "calm, deadpan",
+   "pause_after": 0.8
+  },
+  {
+   "id": "136",
+   "who": "ke",
+   "text": "Sói cố xoay người, làm một mảng bụi bồ hóng rơi xuống. Nó hắt hơi liên tục.",
+   "tone": "dry deadpan",
+   "pause_after": 0.3
+  },
+  {
+   "id": "137",
+   "who": "soi",
+   "text": "Hắt xì! Hắt xì! Mở cho ta ra!",
+   "tone": "sneezing, muffled",
+   "pause_after": 0.3
+  },
+  {
+   "id": "138",
+   "who": "heout",
+   "text": "Chúng tôi không mở cửa khi anh đang cố đột nhập. Bác kiểm lâm đang đến.",
+   "tone": "calm, firm",
+   "pause_after": 0.3
+  },
+  {
+   "id": "139",
+   "who": "soi",
+   "text": "Ta không sợ kiểm lâm!",
+   "tone": "muffled, defiant",
+   "pause_after": 0.3
+  },
+  {
+   "id": "140",
+   "who": "heoca",
+   "text": "Vậy sao anh đang run?",
+   "tone": "teasing, fast",
+   "pause_after": 0.3
+  },
+  {
+   "id": "141",
+   "who": "soi",
+   "text": "Ta... đang rung theo nhịp ống khói!",
+   "tone": "muffled, pathetic",
+   "pause_after": 1.0
+  },
+  {
+   "id": "142",
+   "who": "ke",
+   "text": "Một lúc sau, bác kiểm lâm đến. Sói được đưa ra khỏi ống khói và cảnh cáo vì hành vi đột nhập, phá hoại tài sản. Không ai bị thương.",
+   "tone": "dry deadpan",
+   "pause_after": 0.3
+  },
+  {
+   "id": "143",
+   "who": "kiemlam",
+   "text": "Sói, lần sau muốn vào nhà người khác thì phải được đồng ý. Không được phá cửa, phá tường hay leo ống khói.",
+   "tone": "calm, fair",
+   "pause_after": 0.3
+  },
+  {
+   "id": "144",
+   "who": "soi",
+   "text": "Tôi chỉ muốn ăn tối thôi mà!",
+   "tone": "whiny, sooty",
+   "pause_after": 0.3
+  },
+  {
+   "id": "145",
+   "who": "kiemlam",
+   "text": "Muốn ăn tối thì đi kiếm thức ăn hợp pháp. Không phải biến nhà người khác thành công trường.",
+   "tone": "calm, fair",
+   "pause_after": 0.6
+  },
+  {
+   "id": "146",
+   "who": "ke",
+   "text": "Sau chuyện đó, heo cả và heo hai nhìn lại những căn nhà đã sập. Họ nhận ra số tiền tưởng như tiết kiệm được đã biến thành một khoản thiệt hại lớn hơn nhiều.",
+   "tone": "dry gentle",
+   "pause_after": 0.3
+  },
+  {
+   "id": "147",
+   "who": "heoca",
+   "text": "Anh nghĩ... lần sau anh nên hỏi kỹ trước khi mua vật liệu.",
+   "tone": "sheepish, thoughtful",
+   "pause_after": 0.3
+  },
+  {
+   "id": "148",
+   "who": "heohai",
+   "text": "Còn anh sẽ bớt chi tiền cho trang trí. Có lẽ cửa sổ không cần viền vàng thật.",
+   "tone": "embarrassed, sheepish",
+   "pause_after": 0.4
+  },
+  {
+   "id": "149",
+   "who": "heout",
+   "text": "Hai anh có thể sửa lại. Em sẽ giúp kiểm tra bản vẽ và tìm đội thợ phù hợp. Nhưng lần này phải có hợp đồng và nghiệm thu.",
+   "tone": "calm, warm",
+   "pause_after": 0.3
+  },
+  {
+   "id": "150",
+   "who": "heoca",
+   "text": "Anh đồng ý. Anh không muốn căn nhà tiếp theo bay đi trước cả chủ nhà nữa.",
+   "tone": "sincere, wry",
+   "pause_after": 0.3
+  },
+  {
+   "id": "151",
+   "who": "heohai",
+   "text": "Anh cũng không muốn bảng tên nhà rơi trúng đầu lần nữa.",
+   "tone": "sincere, wry",
+   "pause_after": 0.6
+  },
+  {
+   "id": "152",
+   "who": "ke",
+   "text": "Ba anh em bắt đầu xây lại. Lần này, họ cùng nhau lên kế hoạch, chọn vật liệu tốt và kiểm tra từng hạng mục. Sói thì bị buộc phải bồi thường phần thiệt hại theo quy định.",
+   "tone": "dry deadpan",
+   "pause_after": 0.3
+  },
+  {
+   "id": "153",
+   "who": "soi",
+   "text": "Cái gì?! Tiền sửa nhà, tiền thay cửa, tiền vệ sinh ống khói, tiền kiểm tra kết cấu... Sao nhiều thế?!",
+   "tone": "horrified, shrill",
+   "pause_after": 0.3
+  },
+  {
+   "id": "154",
+   "who": "heout",
+   "text": "Anh đã gây ra thiệt hại thì phải chịu trách nhiệm.",
+   "tone": "calm, firm",
+   "pause_after": 0.3
+  },
+  {
+   "id": "155",
+   "who": "soi",
+   "text": "Ta thà thổi bay ba căn nhà còn hơn nhìn hóa đơn này!",
+   "tone": "wailing, hoarse",
+   "pause_after": 0.3
+  },
+  {
+   "id": "156",
+   "who": "heoca",
+   "text": "Lần này anh thổi thử xem. Hóa đơn có bay đâu.",
+   "tone": "teasing, gleeful",
+   "pause_after": 0.4
+  },
+  {
+   "id": "157",
+   "who": "heohai",
+   "text": "Mà anh nhớ giữ hóa đơn. Biết đâu được bảo hành... hành vi phá hoại.",
+   "tone": "teasing, vain",
+   "pause_after": 0.3
+  },
+  {
+   "id": "158",
+   "who": "heout",
+   "text": "Không có bảo hành cho việc cố tình phá hoại đâu anh.",
+   "tone": "calm, deadpan",
+   "pause_after": 1.0
+  },
+  {
+   "id": "159",
+   "who": "ke",
+   "text": "Từ đó, ba chú heo con hiểu rằng xây nhà không phải cuộc thi xem ai hoàn thành nhanh nhất hay ai trang trí đẹp nhất. Còn sói hiểu thêm một điều: có những thứ trên đời không thể thổi bay được.",
+   "tone": "warm, dry",
+   "pause_after": 0.8
+  },
+  {
+   "id": "160",
+   "who": "ke",
+   "text": "Đặc biệt là... hóa đơn sửa chữa.",
+   "tone": "dry deadpan, slow",
+   "pause_after": 1.0
+  },
+  {
+   "id": "161",
+   "who": "ke",
+   "text": "Nếu bạn phải xây nhà, bạn sẽ ưu tiên điều gì nhất: giá rẻ, vẻ đẹp hay độ bền? Và bạn có từng gặp nhà thầu sói ngoài đời chưa? Hãy bình luận bên dưới nhé!",
+   "tone": "friendly, upbeat",
+   "pause_after": 0.5
+  }
+ ],
+ "images": [
+  {
+   "id": "I01",
+   "prompt": "cozy woodland cottage interior with a wooden kitchen table and warm morning light, medium wide shot: the mother pig stands in the middle speaking gently while Pig One on the left grins eagerly and Pig Two on the right strikes a proud pose. Characters: an older mother pig, warm pink skin, gentle sturdy build, simple muted plum dress and cream apron, kind but firm look. a young anthropomorphic cartoon pig named Pig One, light pink skin, slightly round compact body, short simple green vest, small mustard scarf, eager impatient look, simple readable hands and feet. a young anthropomorphic cartoon pig named Pig Two, peach-pink skin, slightly slimmer compact body, orange-gold short jacket with a small decorative neck bow, vain stylish look, often posing proudly. No text or lettering anywhere in the image.",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I02",
+   "prompt": "cozy woodland cottage interior, warm morning light, medium shot: Pig Three on the left calmly writes in his notebook while the mother pig on the right looks worried and sighs, Pig One in the middle looks overconfident. Characters: a young anthropomorphic cartoon pig named Pig Three, soft light pink skin, compact balanced body, teal-blue practical shirt, small crossbody tool bag, holding a notebook and pencil, calm intelligent look. an older mother pig, warm pink skin, gentle sturdy build, simple muted plum dress and cream apron, kind but firm look. a young anthropomorphic cartoon pig named Pig One, light pink skin, slightly round compact body, short simple green vest, small mustard scarf, eager impatient look, simple readable hands and feet. No text or lettering anywhere in the image.",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I03",
+   "prompt": "woodland path with a roadside straw stall, daylight, wide shot: Pig One happily hugs a huge bundle of straw while the straw seller stands behind the stall with a flat unimpressed look. Characters: a young anthropomorphic cartoon pig named Pig One, light pink skin, slightly round compact body, short simple green vest, small mustard scarf, eager impatient look, simple readable hands and feet. a gentle practical straw seller, round head, simple straw hat, brown work apron over a beige shirt, calm tired look. No text or lettering anywhere in the image.",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I04",
+   "prompt": "lumber shop in the woods with rows of shiny wooden planks and sample boards, wide shot: Pig Two admires a shiny plank dreamily while the lumber seller holds up a thin plank and looks patient and exasperated. Characters: a young anthropomorphic cartoon pig named Pig Two, peach-pink skin, slightly slimmer compact body, orange-gold short jacket with a small decorative neck bow, vain stylish look, often posing proudly. a neat lumber seller, round head, tidy olive work clothes, holding a measuring ruler and a wooden sample board. No text or lettering anywhere in the image.",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I05",
+   "prompt": "tidy builder's office with a desk covered in blueprints, price quotes and material samples, medium shot: Pig Three checks a paper with a pencil, skeptical but polite, while the contractor across the desk flashes an over-confident grin. Characters: a young anthropomorphic cartoon pig named Pig Three, soft light pink skin, compact balanced body, teal-blue practical shirt, small crossbody tool bag, holding a notebook and pencil, calm intelligent look. an overconfident building contractor, round head, very wide confident grin, yellow hard hat, orange work vest, holding a thin sloppy folder of papers. No text or lettering anywhere in the image.",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I06",
+   "prompt": "forest clearing, wide shot of three houses side by side: on the left a small uneven straw house, in the middle a pretty but thin wooden cottage with an oversized balcony and a small blank sign, on the right a sturdy brick cottage with a chimney, no characters, soft daylight. No text or lettering anywhere in the image.",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I07",
+   "prompt": "cosy wolf's den interior, medium shot: the wolf stands in front of a mirror adjusting his scarf with a smug sly grin, holding a small hand-drawn map showing three little houses. Characters: a fairytale wolf named the Wolf, blue-gray fur, tall lean but not frightening body, long expressive muzzle, pointed ears, dark red neck scarf and simple charcoal vest, clever overconfident look. No text or lettering anywhere in the image.",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I08",
+   "prompt": "forest clearing in front of a small straw house, medium shot: the wolf stands at the door with a fake polite smile, while Pig One peeks nervously through a crack in the door. Characters: a fairytale wolf named the Wolf, blue-gray fur, tall lean but not frightening body, long expressive muzzle, pointed ears, dark red neck scarf and simple charcoal vest, clever overconfident look. a young anthropomorphic cartoon pig named Pig One, light pink skin, slightly round compact body, short simple green vest, small mustard scarf, eager impatient look, simple readable hands and feet. No text or lettering anywhere in the image.",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I09",
+   "prompt": "dramatic forest clearing, wide shot: the wolf with puffed-up cheeks blows a huge gust of wind, straw flies everywhere in the air where the straw house was, Pig One runs away screaming with his arms up. Characters: a fairytale wolf named the Wolf, blue-gray fur, tall lean but not frightening body, long expressive muzzle, pointed ears, dark red neck scarf and simple charcoal vest, clever overconfident look. a young anthropomorphic cartoon pig named Pig One, light pink skin, slightly round compact body, short simple green vest, small mustard scarf, eager impatient look, simple readable hands and feet. No text or lettering anywhere in the image.",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I10",
+   "prompt": "wooden cottage interior shaking, medium shot: Pig Two clutches his head in shock while a small decorative sign falls on him, Pig One hides in fear behind him, dust and splinters in the air. Characters: a young anthropomorphic cartoon pig named Pig Two, peach-pink skin, slightly slimmer compact body, orange-gold short jacket with a small decorative neck bow, vain stylish look, often posing proudly. a young anthropomorphic cartoon pig named Pig One, light pink skin, slightly round compact body, short simple green vest, small mustard scarf, eager impatient look, simple readable hands and feet. No text or lettering anywhere in the image.",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I11",
+   "prompt": "forest clearing, wide shot: the thin wooden cottage has collapsed into a pile of planks and a bent balcony, the wolf stands puffing proudly, Pig One and Pig Two run toward a brick cottage in the background. Characters: a fairytale wolf named the Wolf, blue-gray fur, tall lean but not frightening body, long expressive muzzle, pointed ears, dark red neck scarf and simple charcoal vest, clever overconfident look. a young anthropomorphic cartoon pig named Pig One, light pink skin, slightly round compact body, short simple green vest, small mustard scarf, eager impatient look, simple readable hands and feet. a young anthropomorphic cartoon pig named Pig Two, peach-pink skin, slightly slimmer compact body, orange-gold short jacket with a small decorative neck bow, vain stylish look, often posing proudly. No text or lettering anywhere in the image.",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I12",
+   "prompt": "warm sturdy brick cottage kitchen with a wooden table, shelves and a fireplace, medium shot: Pig Three stands calm and steady at a window, Pig One and Pig Two stand beside him looking worried. Characters: a young anthropomorphic cartoon pig named Pig Three, soft light pink skin, compact balanced body, teal-blue practical shirt, small crossbody tool bag, holding a notebook and pencil, calm intelligent look. a young anthropomorphic cartoon pig named Pig One, light pink skin, slightly round compact body, short simple green vest, small mustard scarf, eager impatient look, simple readable hands and feet. a young anthropomorphic cartoon pig named Pig Two, peach-pink skin, slightly slimmer compact body, orange-gold short jacket with a small decorative neck bow, vain stylish look, often posing proudly. No text or lettering anywhere in the image.",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I13",
+   "prompt": "outside a sturdy brick cottage, medium shot: the wolf is out of breath, hands on knees, cheeks sagging, having failed to blow the brick wall down, Pig Three looks calmly out of a window. Characters: a fairytale wolf named the Wolf, blue-gray fur, tall lean but not frightening body, long expressive muzzle, pointed ears, dark red neck scarf and simple charcoal vest, clever overconfident look. a young anthropomorphic cartoon pig named Pig Three, soft light pink skin, compact balanced body, teal-blue practical shirt, small crossbody tool bag, holding a notebook and pencil, calm intelligent look. No text or lettering anywhere in the image.",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I14",
+   "prompt": "exterior view of a brick cottage roof with a chimney, woodland background, close shot: the wolf is stuck in the chimney with only his tail and legs sticking out, soot puffing up, comedic and harmless. Characters: a fairytale wolf named the Wolf, blue-gray fur, tall lean but not frightening body, long expressive muzzle, pointed ears, dark red neck scarf and simple charcoal vest, clever overconfident look. No text or lettering anywhere in the image.",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I15",
+   "prompt": "in front of the brick cottage, daylight, medium shot: the calm forest ranger gently lectures the sulking wolf, who is covered in soot, while Pig Three watches from the doorway with a small smile. Characters: a calm fair forest ranger, round head, simple olive-green uniform with a flat ranger hat, steady calm look. a fairytale wolf named the Wolf, blue-gray fur, tall lean but not frightening body, long expressive muzzle, pointed ears, dark red neck scarf and simple charcoal vest, clever overconfident look. a young anthropomorphic cartoon pig named Pig Three, soft light pink skin, compact balanced body, teal-blue practical shirt, small crossbody tool bag, holding a notebook and pencil, calm intelligent look. No text or lettering anywhere in the image.",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I16",
+   "prompt": "sunny forest clearing, medium shot: the pale shocked wolf holds an absurdly long paper receipt that drags on the ground, Pig One and Pig Two stand beside him teasing him, a rebuilt house in the background. Characters: a fairytale wolf named the Wolf, blue-gray fur, tall lean but not frightening body, long expressive muzzle, pointed ears, dark red neck scarf and simple charcoal vest, clever overconfident look. a young anthropomorphic cartoon pig named Pig One, light pink skin, slightly round compact body, short simple green vest, small mustard scarf, eager impatient look, simple readable hands and feet. a young anthropomorphic cartoon pig named Pig Two, peach-pink skin, slightly slimmer compact body, orange-gold short jacket with a small decorative neck bow, vain stylish look, often posing proudly. No text or lettering anywhere in the image.",
+   "w": 1344,
+   "h": 768
+  }
+ ],
+ "shots": [
+  {
+   "lines": [
+    "001",
+    "002"
+   ],
+   "image": "I01",
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "lines": [
+    "003",
+    "004"
+   ],
+   "image": "I01",
+   "motion": "still",
+   "focus": [
+    0.3,
+    0.45
+   ]
+  },
+  {
+   "lines": [
+    "005",
+    "006",
+    "007"
+   ],
+   "image": "I02",
+   "motion": "pan_right",
+   "focus": [
+    0.25,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "008",
+    "009"
+   ],
+   "image": "I01",
+   "motion": "pan_left",
+   "focus": [
+    0.7,
+    0.45
+   ]
+  },
+  {
+   "lines": [
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015"
+   ],
+   "image": "I02",
+   "motion": "zoom_in",
+   "focus": [
+    0.75,
+    0.4
+   ]
+  },
+  {
+   "lines": [
+    "016",
+    "017",
+    "018",
+    "019"
+   ],
+   "image": "I03",
+   "motion": "pan_right",
+   "focus": [
+    0.4,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "020",
+    "021",
+    "022",
+    "023",
+    "024"
+   ],
+   "image": "I03",
+   "motion": "zoom_in",
+   "focus": [
+    0.75,
+    0.4
+   ]
+  },
+  {
+   "lines": [
+    "025",
+    "026"
+   ],
+   "image": "I03",
+   "motion": "still",
+   "focus": [
+    0.3,
+    0.5
+   ],
+   "sfx": [
+    {
+     "name": "ting",
+     "at": "end"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "027",
+    "028",
+    "029"
+   ],
+   "image": "I04",
+   "motion": "pan_left",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "030",
+    "031",
+    "032",
+    "033",
+    "034"
+   ],
+   "image": "I04",
+   "motion": "zoom_in",
+   "focus": [
+    0.7,
+    0.4
+   ],
+   "sfx": [
+    {
+     "name": "magic",
+     "at": "start"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "035",
+    "036"
+   ],
+   "image": "I04",
+   "motion": "still",
+   "focus": [
+    0.3,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "037",
+    "038",
+    "039"
+   ],
+   "image": "I05",
+   "motion": "pan_right",
+   "focus": [
+    0.3,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "040",
+    "041",
+    "042",
+    "043",
+    "044",
+    "045",
+    "046"
+   ],
+   "image": "I05",
+   "motion": "zoom_in",
+   "focus": [
+    0.7,
+    0.4
+   ]
+  },
+  {
+   "lines": [
+    "047",
+    "048",
+    "049"
+   ],
+   "image": "I05",
+   "motion": "still",
+   "focus": [
+    0.3,
+    0.5
+   ],
+   "sfx": [
+    {
+     "name": "stamp",
+     "at": "end"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "050",
+    "051",
+    "052"
+   ],
+   "image": "I06",
+   "motion": "pan_right",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "053",
+    "054",
+    "055"
+   ],
+   "image": "I06",
+   "motion": "zoom_out",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "056",
+    "057",
+    "058",
+    "059",
+    "060",
+    "061"
+   ],
+   "image": "I12",
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "lines": [
+    "062",
+    "063",
+    "064"
+   ],
+   "image": "I07",
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "lines": [
+    "065",
+    "066",
+    "067",
+    "068",
+    "069",
+    "070",
+    "071"
+   ],
+   "image": "I08",
+   "motion": "pan_left",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "sfx": [
+    {
+     "name": "knock",
+     "at": "start"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "072",
+    "073"
+   ],
+   "image": "I08",
+   "motion": "zoom_in",
+   "focus": [
+    0.3,
+    0.4
+   ]
+  },
+  {
+   "lines": [
+    "074",
+    "075"
+   ],
+   "image": "I09",
+   "motion": "shake",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": "start"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "076",
+    "077",
+    "078",
+    "079"
+   ],
+   "image": "I10",
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "080",
+    "081",
+    "082",
+    "083"
+   ],
+   "image": "I10",
+   "motion": "still",
+   "focus": [
+    0.7,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "084",
+    "085",
+    "086",
+    "087",
+    "088",
+    "089"
+   ],
+   "image": "I11",
+   "motion": "pan_right",
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "sfx": [
+    {
+     "name": "knock",
+     "at": "start"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "090",
+    "091",
+    "092",
+    "093"
+   ],
+   "image": "I10",
+   "motion": "shake",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "sfx": [
+    {
+     "name": "thud",
+     "at": "end"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "094",
+    "095",
+    "096",
+    "097",
+    "098"
+   ],
+   "image": "I11",
+   "motion": "zoom_out",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "099",
+    "100",
+    "101",
+    "102",
+    "103"
+   ],
+   "image": "I12",
+   "motion": "pan_left",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "sfx": [
+    {
+     "name": "door",
+     "at": "start"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "104",
+    "105",
+    "106",
+    "107",
+    "108",
+    "109"
+   ],
+   "image": "I13",
+   "motion": "still",
+   "focus": [
+    0.3,
+    0.5
+   ],
+   "sfx": [
+    {
+     "name": "knock",
+     "at": "start"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "110",
+    "111",
+    "112",
+    "113"
+   ],
+   "image": "I13",
+   "motion": "zoom_in",
+   "focus": [
+    0.3,
+    0.45
+   ],
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": "start"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "114",
+    "115",
+    "116",
+    "117",
+    "118",
+    "119"
+   ],
+   "image": "I13",
+   "motion": "still",
+   "focus": [
+    0.3,
+    0.55
+   ]
+  },
+  {
+   "lines": [
+    "120",
+    "121",
+    "122"
+   ],
+   "image": "I13",
+   "motion": "shake",
+   "focus": [
+    0.3,
+    0.45
+   ],
+   "sfx": [
+    {
+     "name": "trombone",
+     "at": "end"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "123",
+    "124"
+   ],
+   "image": "I14",
+   "motion": "pan_left",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "sfx": [
+    {
+     "name": "steps",
+     "at": "start"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "125",
+    "126",
+    "127",
+    "128"
+   ],
+   "image": "I12",
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "lines": [
+    "129",
+    "130",
+    "131",
+    "132"
+   ],
+   "image": "I14",
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "sfx": [
+    {
+     "name": "pop",
+     "at": "start"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "133",
+    "134",
+    "135"
+   ],
+   "image": "I14",
+   "motion": "still",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "136",
+    "137",
+    "138",
+    "139",
+    "140",
+    "141"
+   ],
+   "image": "I14",
+   "motion": "shake",
+   "focus": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "lines": [
+    "142",
+    "143",
+    "144",
+    "145"
+   ],
+   "image": "I15",
+   "motion": "pan_right",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "sfx": [
+    {
+     "name": "steps",
+     "at": "start"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "146",
+    "147",
+    "148"
+   ],
+   "image": "I12",
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "lines": [
+    "149",
+    "150",
+    "151"
+   ],
+   "image": "I12",
+   "motion": "still",
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "lines": [
+    "152",
+    "153",
+    "154"
+   ],
+   "image": "I16",
+   "motion": "pan_left",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sfx": [
+    {
+     "name": "scratch",
+     "at": "start"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "155",
+    "156",
+    "157",
+    "158"
+   ],
+   "image": "I16",
+   "motion": "zoom_in",
+   "focus": [
+    0.3,
+    0.4
+   ]
+  },
+  {
+   "lines": [
+    "159",
+    "160",
+    "161"
+   ],
+   "image": "I16",
+   "motion": "zoom_in",
+   "focus": [
+    0.3,
+    0.5
+   ],
+   "sfx": [
+    {
+     "name": "bell",
+     "at": "end"
+    }
+   ]
+  }
+ ]
+}

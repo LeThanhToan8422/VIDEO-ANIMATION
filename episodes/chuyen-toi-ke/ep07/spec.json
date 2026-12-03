@@ -1,0 +1,1609 @@
+{
+ "ep": 7,
+ "title": "Aladdin – Cây đèn thần và vị thần đèn muốn nghỉ việc",
+ "music": "vui",
+ "characters": [
+  {
+   "id": "ke",
+   "name": "Người kể",
+   "voice_kind": "narrator",
+   "desc_en": ""
+  },
+  {
+   "id": "aladdin",
+   "name": "Aladdin",
+   "voice_kind": "young_man",
+   "desc_en": "a cartoon clever young street-smart man named Aladdin, round head, short black hair, simple cream cloth head wrap, friendly expressive face, red-brown sleeveless vest, light loose trousers, soft shoes"
+  },
+  {
+   "id": "genie",
+   "name": "Thần đèn",
+   "voice_kind": "deep_man",
+   "desc_en": "a cartoon large friendly blue genie, blue skin, round head, stylized braided topknot, expressive eyebrows, gold earrings, gold bracelets, short purple vest, lower body is a swirling blue smoke tail instead of legs"
+  },
+  {
+   "id": "samira",
+   "name": "Công chúa Samira",
+   "voice_kind": "young_woman",
+   "desc_en": "a cartoon intelligent young princess named Samira, round head, long dark hair, calm confident face, teal and pale gold outfit, simple gold jewelry, upright posture"
+  },
+  {
+   "id": "vizier",
+   "name": "Quan đại thần",
+   "voice_kind": "man",
+   "desc_en": "a cartoon serious middle-aged royal vizier, round head, small moustache, neat turban, dark blue robe, carrying a large ledger and papers, stiff formal posture"
+  },
+  {
+   "id": "seller",
+   "name": "Người bán đồ cổ",
+   "voice_kind": "old_man",
+   "desc_en": "a cartoon mysterious elderly antique seller, small old man, brown robe, simple head wrap, round glasses, holding a small old brass oil lamp, slightly sly but kind expression"
+  },
+  {
+   "id": "boy",
+   "name": "Cậu bé",
+   "voice_kind": "boy",
+   "desc_en": "a cartoon curious little boy, round head, short hair, simple light tunic, wide curious eyes"
+  }
+ ],
+ "lines": [
+  {
+   "id": "001",
+   "who": "ke",
+   "text": "Ngày xửa ngày xưa, ở một thành phố nhộn nhịp, có chàng trai tên Aladdin.",
+   "tone": "warm, storybook",
+   "pause_after": 0.3
+  },
+  {
+   "id": "002",
+   "who": "ke",
+   "text": "Cậu không giàu, không có cung điện, cũng chẳng có đội ngũ trợ lý.",
+   "tone": "dry deadpan",
+   "pause_after": 0.3
+  },
+  {
+   "id": "003",
+   "who": "ke",
+   "text": "Cậu chỉ có một kỹ năng: nhìn món đồ cũ và hy vọng nó có giá trị hơn vẻ ngoài.",
+   "tone": "dry, wry",
+   "pause_after": 0.5
+  },
+  {
+   "id": "004",
+   "who": "seller",
+   "text": "Chàng trai, có muốn mua chiếc đèn cổ này không?",
+   "tone": "hoarse, slow",
+   "pause_after": 0.3
+  },
+  {
+   "id": "005",
+   "who": "aladdin",
+   "text": "Đèn này còn dùng được chứ?",
+   "tone": "curious, quick",
+   "pause_after": 0.3
+  },
+  {
+   "id": "006",
+   "who": "seller",
+   "text": "Dùng được. Nhưng ta khuyên cậu đừng chà nó quá mạnh.",
+   "tone": "hoarse, mysterious",
+   "pause_after": 0.3
+  },
+  {
+   "id": "007",
+   "who": "aladdin",
+   "text": "Tại sao?",
+   "tone": "curious",
+   "pause_after": 0.3
+  },
+  {
+   "id": "008",
+   "who": "seller",
+   "text": "Bụi bẩn đôi khi là thứ duy nhất giữ một số chuyện ở yên chỗ cũ.",
+   "tone": "slow, cryptic",
+   "pause_after": 0.4
+  },
+  {
+   "id": "009",
+   "who": "aladdin",
+   "text": "Ông nói nghe như chiếc đèn này có vấn đề.",
+   "tone": "suspicious, wary",
+   "pause_after": 0.3
+  },
+  {
+   "id": "010",
+   "who": "seller",
+   "text": "Ta nói nó có lịch sử.",
+   "tone": "sly, calm",
+   "pause_after": 0.3
+  },
+  {
+   "id": "011",
+   "who": "aladdin",
+   "text": "Lịch sử có giảm giá không?",
+   "tone": "cheeky, hopeful",
+   "pause_after": 0.4
+  },
+  {
+   "id": "012",
+   "who": "seller",
+   "text": "Có. Vì ta muốn nó rời khỏi quầy.",
+   "tone": "dry, sly",
+   "pause_after": 0.8
+  },
+  {
+   "id": "013",
+   "who": "ke",
+   "text": "Aladdin mua chiếc đèn với giá rẻ, rồi lấy khăn chà bụi.",
+   "tone": "dry, brisk",
+   "pause_after": 0.5
+  },
+  {
+   "id": "014",
+   "who": "aladdin",
+   "text": "Ơ, hình như mình vừa làm gì đó.",
+   "tone": "startled, uneasy",
+   "pause_after": 0.6
+  },
+  {
+   "id": "015",
+   "who": "genie",
+   "text": "Ai đã đánh thức ta sau bao nhiêu năm thế này!",
+   "tone": "booming, theatrical",
+   "pause_after": 0.5
+  },
+  {
+   "id": "016",
+   "who": "ke",
+   "text": "Thần đèn nhìn quanh, ngáp một cái, rồi lấy ra một chiếc đồng hồ cát nhỏ.",
+   "tone": "dry, deadpan",
+   "pause_after": 0.4
+  },
+  {
+   "id": "017",
+   "who": "genie",
+   "text": "Xin lỗi. Ta quên mất hôm nay là thứ mấy.",
+   "tone": "tired, flat",
+   "pause_after": 0.5
+  },
+  {
+   "id": "018",
+   "who": "aladdin",
+   "text": "Ông là ai?",
+   "tone": "stunned, small",
+   "pause_after": 0.3
+  },
+  {
+   "id": "019",
+   "who": "genie",
+   "text": "Ta là thần đèn vĩ đại! Người ban điều ước! Chủ nhân của phép thuật! Kẻ có thể biến điều không thể thành có thể!",
+   "tone": "grand, booming",
+   "pause_after": 0.4
+  },
+  {
+   "id": "020",
+   "who": "aladdin",
+   "text": "Vậy ông có thể giúp tôi giàu có không?",
+   "tone": "eager, fast",
+   "pause_after": 0.4
+  },
+  {
+   "id": "021",
+   "who": "genie",
+   "text": "Khoan. Cậu đã đọc điều khoản sử dụng chưa?",
+   "tone": "dry, bureaucratic",
+   "pause_after": 0.3
+  },
+  {
+   "id": "022",
+   "who": "aladdin",
+   "text": "Điều khoản gì?",
+   "tone": "baffled",
+   "pause_after": 0.4
+  },
+  {
+   "id": "023",
+   "who": "genie",
+   "text": "Ba điều ước, không bao gồm việc hồi sinh người đã mất, tạo ra tình cảm thật, hoặc yêu cầu ta làm thay công việc mà cậu hoàn toàn có thể tự làm.",
+   "tone": "monotone, rattling fast",
+   "pause_after": 0.5
+  },
+  {
+   "id": "024",
+   "who": "aladdin",
+   "text": "Còn điều ước giàu có?",
+   "tone": "hopeful",
+   "pause_after": 0.3
+  },
+  {
+   "id": "025",
+   "who": "genie",
+   "text": "Có thể. Nhưng ta cần biết cậu muốn giàu theo định nghĩa nào.",
+   "tone": "dry, businesslike",
+   "pause_after": 0.4
+  },
+  {
+   "id": "026",
+   "who": "aladdin",
+   "text": "Giàu là có thật nhiều tiền!",
+   "tone": "proud, naive",
+   "pause_after": 0.3
+  },
+  {
+   "id": "027",
+   "who": "genie",
+   "text": "Định nghĩa thiếu chiều sâu. Nhưng ta đã nghe tệ hơn.",
+   "tone": "dry deadpan",
+   "pause_after": 0.8
+  },
+  {
+   "id": "028",
+   "who": "ke",
+   "text": "Aladdin tưởng mình vừa gặp vận may lớn nhất đời.",
+   "tone": "wry, light",
+   "pause_after": 0.3
+  },
+  {
+   "id": "029",
+   "who": "ke",
+   "text": "Cậu chưa biết rằng vị thần quyền năng trước mặt đang ở giai đoạn muốn gửi đơn xin nghỉ việc.",
+   "tone": "dry, sly",
+   "pause_after": 0.8
+  },
+  {
+   "id": "030",
+   "who": "genie",
+   "text": "Trước khi bắt đầu, ta cần xác định kỳ vọng. Cậu muốn ta là người ban phép, cố vấn tài chính, kiến trúc sư, chuyên gia tình cảm hay đội sửa chữa?",
+   "tone": "dry, formal",
+   "pause_after": 0.4
+  },
+  {
+   "id": "031",
+   "who": "aladdin",
+   "text": "Tôi tưởng ông làm được mọi thứ.",
+   "tone": "puzzled",
+   "pause_after": 0.3
+  },
+  {
+   "id": "032",
+   "who": "genie",
+   "text": "Ta có thể. Nhưng có thể không đồng nghĩa với nên làm.",
+   "tone": "tired, firm",
+   "pause_after": 0.3
+  },
+  {
+   "id": "033",
+   "who": "genie",
+   "text": "Lần trước có người ước ta dọn nhà. Ta mất ba ngày chỉ để tìm ra nhà của ông ta.",
+   "tone": "dry, weary",
+   "pause_after": 0.8
+  },
+  {
+   "id": "034",
+   "who": "aladdin",
+   "text": "Vậy tôi chỉ cần ba điều ước.",
+   "tone": "impatient, quick",
+   "pause_after": 0.3
+  },
+  {
+   "id": "035",
+   "who": "genie",
+   "text": "Được. Nhưng mỗi điều ước cần mô tả rõ, tiêu chí hoàn thành và xác nhận của người yêu cầu.",
+   "tone": "flat, bureaucratic",
+   "pause_after": 0.4
+  },
+  {
+   "id": "036",
+   "who": "aladdin",
+   "text": "Ông là thần đèn hay nhân viên văn phòng?",
+   "tone": "incredulous",
+   "pause_after": 0.3
+  },
+  {
+   "id": "037",
+   "who": "genie",
+   "text": "Sau bốn nghìn năm, ranh giới ấy đã mờ đi.",
+   "tone": "weary, wry",
+   "pause_after": 0.7
+  },
+  {
+   "id": "038",
+   "who": "aladdin",
+   "text": "Ông không thích công việc này à?",
+   "tone": "gentle, curious",
+   "pause_after": 0.5
+  },
+  {
+   "id": "039",
+   "who": "genie",
+   "text": "Ta thích giúp người. Ta không thích bị gọi dậy lúc nửa đêm để tìm đôi dép thất lạc.",
+   "tone": "dry, tired",
+   "pause_after": 0.4
+  },
+  {
+   "id": "040",
+   "who": "aladdin",
+   "text": "Có người ước điều đó thật sao?",
+   "tone": "amazed",
+   "pause_after": 0.3
+  },
+  {
+   "id": "041",
+   "who": "genie",
+   "text": "Có. Và đôi dép còn ở chân ông ta.",
+   "tone": "deadpan, flat",
+   "pause_after": 1.0
+  },
+  {
+   "id": "042",
+   "who": "aladdin",
+   "text": "Điều ước thứ nhất: Tôi muốn có thật nhiều tiền để không phải lo lắng về cuộc sống nữa!",
+   "tone": "excited, fast",
+   "pause_after": 0.4
+  },
+  {
+   "id": "043",
+   "who": "genie",
+   "text": "Yêu cầu đã ghi nhận. Ta xin hỏi: tiền mặt, vàng, tài sản hay nguồn thu bền vững?",
+   "tone": "dry, procedural",
+   "pause_after": 0.3
+  },
+  {
+   "id": "044",
+   "who": "aladdin",
+   "text": "Vàng! Vàng cho dễ nhìn!",
+   "tone": "gleeful",
+   "pause_after": 0.3
+  },
+  {
+   "id": "045",
+   "who": "genie",
+   "text": "Đã rõ.",
+   "tone": "flat",
+   "pause_after": 0.4
+  },
+  {
+   "id": "046",
+   "who": "aladdin",
+   "text": "Ôi! Tôi giàu rồi!",
+   "tone": "ecstatic",
+   "pause_after": 0.4
+  },
+  {
+   "id": "047",
+   "who": "ke",
+   "text": "Một rương bật nắp, vàng tràn ra như thác. Aladdin phải nhảy né.",
+   "tone": "dry, quick",
+   "pause_after": 0.3
+  },
+  {
+   "id": "048",
+   "who": "aladdin",
+   "text": "Khoan! Sao nhiều thế?",
+   "tone": "panicked, fast",
+   "pause_after": 0.3
+  },
+  {
+   "id": "049",
+   "who": "genie",
+   "text": "Cậu nói thật nhiều. Ta đã tối ưu theo yêu cầu.",
+   "tone": "dry, smug",
+   "pause_after": 0.3
+  },
+  {
+   "id": "050",
+   "who": "aladdin",
+   "text": "Tôi không có chỗ cất!",
+   "tone": "panicked",
+   "pause_after": 0.3
+  },
+  {
+   "id": "051",
+   "who": "genie",
+   "text": "Đó là vấn đề hậu cần, không phải phép thuật.",
+   "tone": "deadpan, calm",
+   "pause_after": 0.5
+  },
+  {
+   "id": "052",
+   "who": "aladdin",
+   "text": "Vậy ông có thể làm một căn nhà lớn không?",
+   "tone": "hopeful",
+   "pause_after": 0.3
+  },
+  {
+   "id": "053",
+   "who": "genie",
+   "text": "Đó là điều ước thứ hai. Ta khuyên cậu nên nghĩ kỹ về diện tích, vị trí, bảo trì và thuế.",
+   "tone": "dry, advising",
+   "pause_after": 0.3
+  },
+  {
+   "id": "054",
+   "who": "aladdin",
+   "text": "Có cả thuế sao?",
+   "tone": "aghast",
+   "pause_after": 0.3
+  },
+  {
+   "id": "055",
+   "who": "genie",
+   "text": "Vàng không tự động miễn thuế.",
+   "tone": "flat deadpan",
+   "pause_after": 0.4
+  },
+  {
+   "id": "056",
+   "who": "ke",
+   "text": "Aladdin ôm đầu giữa đống vàng.",
+   "tone": "dry",
+   "pause_after": 1.0
+  },
+  {
+   "id": "057",
+   "who": "aladdin",
+   "text": "Điều ước thứ hai: Tôi muốn có một cung điện thật đẹp, để mọi người không còn xem thường tôi.",
+   "tone": "eager, earnest",
+   "pause_after": 0.4
+  },
+  {
+   "id": "058",
+   "who": "genie",
+   "text": "Đã rõ. Cậu muốn cung điện có bao nhiêu phòng?",
+   "tone": "dry, patient",
+   "pause_after": 0.3
+  },
+  {
+   "id": "059",
+   "who": "aladdin",
+   "text": "Cứ thật nhiều!",
+   "tone": "excited",
+   "pause_after": 0.3
+  },
+  {
+   "id": "060",
+   "who": "genie",
+   "text": "Ta bắt đầu thấy một mô típ.",
+   "tone": "deadpan",
+   "pause_after": 0.8
+  },
+  {
+   "id": "061",
+   "who": "vizier",
+   "text": "Thưa ngài! Cung điện mới xuất hiện nhưng chưa có hồ sơ xây dựng, chưa có nhân sự, chưa có kế hoạch bảo trì!",
+   "tone": "formal, flustered",
+   "pause_after": 0.3
+  },
+  {
+   "id": "062",
+   "who": "aladdin",
+   "text": "Nhưng nó đẹp mà!",
+   "tone": "defensive",
+   "pause_after": 0.3
+  },
+  {
+   "id": "063",
+   "who": "vizier",
+   "text": "Đẹp không phải giấy phép.",
+   "tone": "stiff, dry",
+   "pause_after": 0.7
+  },
+  {
+   "id": "064",
+   "who": "samira",
+   "text": "Và một cung điện không khiến người khác tự động tin tưởng ngài.",
+   "tone": "calm, sharp",
+   "pause_after": 0.3
+  },
+  {
+   "id": "065",
+   "who": "aladdin",
+   "text": "Cô không thấy nó tuyệt sao?",
+   "tone": "sheepish",
+   "pause_after": 0.3
+  },
+  {
+   "id": "066",
+   "who": "samira",
+   "text": "Nó rất đẹp. Nhưng ngài đã nghĩ ai sẽ sống trong đó, ai sẽ dọn dẹp, và người dân quanh đây cần gì chưa?",
+   "tone": "calm, pointed",
+   "pause_after": 0.5
+  },
+  {
+   "id": "067",
+   "who": "genie",
+   "text": "Ta đã định hỏi câu đó, nhưng cậu đang bận nhìn trần nhà.",
+   "tone": "whispering, dry",
+   "pause_after": 0.5
+  },
+  {
+   "id": "068",
+   "who": "aladdin",
+   "text": "Vậy tôi còn một điều ước. Tôi có thể ước mọi người đều quý mến tôi không?",
+   "tone": "hopeful, small",
+   "pause_after": 0.3
+  },
+  {
+   "id": "069",
+   "who": "genie",
+   "text": "Không. Tình cảm thật không thể được tạo ra bằng phép thuật.",
+   "tone": "firm, gentle",
+   "pause_after": 0.4
+  },
+  {
+   "id": "070",
+   "who": "aladdin",
+   "text": "Ông có thể tạo cung điện mà không thể tạo sự quý mến?",
+   "tone": "indignant",
+   "pause_after": 0.3
+  },
+  {
+   "id": "071",
+   "who": "genie",
+   "text": "Ta có thể tạo một bức tượng của cậu được mọi người ngắm nhìn. Nhưng đó không phải tình bạn.",
+   "tone": "dry, kind",
+   "pause_after": 0.5
+  },
+  {
+   "id": "072",
+   "who": "samira",
+   "text": "Cuối cùng cũng có một người nói đúng.",
+   "tone": "dry, amused",
+   "pause_after": 1.0
+  },
+  {
+   "id": "073",
+   "who": "aladdin",
+   "text": "Ông đã phục vụ bao nhiêu người rồi?",
+   "tone": "soft, curious",
+   "pause_after": 0.5
+  },
+  {
+   "id": "074",
+   "who": "genie",
+   "text": "Ta không nhớ nữa. Có người tốt, có người tham lam, có người chỉ muốn ta làm những chuyện rất kỳ quặc.",
+   "tone": "low, tired",
+   "pause_after": 0.6
+  },
+  {
+   "id": "075",
+   "who": "aladdin",
+   "text": "Ông có bao giờ được nghỉ không?",
+   "tone": "gentle",
+   "pause_after": 0.5
+  },
+  {
+   "id": "076",
+   "who": "genie",
+   "text": "Ta từng xin nghỉ một ngày. Chủ nhân trước ước rằng ngày đó kéo dài mãi mãi để khỏi phải đi làm.",
+   "tone": "low, wry",
+   "pause_after": 0.4
+  },
+  {
+   "id": "077",
+   "who": "aladdin",
+   "text": "Vậy ông bị mắc kẹt trong ngày nghỉ?",
+   "tone": "puzzled",
+   "pause_after": 0.4
+  },
+  {
+   "id": "078",
+   "who": "genie",
+   "text": "Không. Ta bị mắc kẹt trong công việc. Còn ông ta thì ngủ trưa.",
+   "tone": "flat, weary",
+   "pause_after": 1.0
+  },
+  {
+   "id": "079",
+   "who": "aladdin",
+   "text": "Ông muốn gì?",
+   "tone": "quiet, sincere",
+   "pause_after": 0.7
+  },
+  {
+   "id": "080",
+   "who": "genie",
+   "text": "Cậu hỏi ta?",
+   "tone": "surprised, soft",
+   "pause_after": 0.6
+  },
+  {
+   "id": "081",
+   "who": "aladdin",
+   "text": "Ừ. Từ nãy đến giờ tôi chỉ nghĩ mình muốn gì. Chưa ai hỏi ông.",
+   "tone": "sincere, slow",
+   "pause_after": 0.8
+  },
+  {
+   "id": "082",
+   "who": "genie",
+   "text": "Ta muốn được tự do. Được đi đâu đó mà không phải chờ người khác chà đèn.",
+   "tone": "soft, heartfelt",
+   "pause_after": 0.5
+  },
+  {
+   "id": "083",
+   "who": "genie",
+   "text": "Được giúp ai đó vì ta muốn, chứ không phải vì một mệnh lệnh.",
+   "tone": "soft, heartfelt",
+   "pause_after": 0.8
+  },
+  {
+   "id": "084",
+   "who": "aladdin",
+   "text": "Vậy điều ước cuối cùng.",
+   "tone": "slow, thoughtful",
+   "pause_after": 0.5
+  },
+  {
+   "id": "085",
+   "who": "genie",
+   "text": "Cậu không cần phải dùng nó cho ta.",
+   "tone": "gentle, low",
+   "pause_after": 0.5
+  },
+  {
+   "id": "086",
+   "who": "aladdin",
+   "text": "Tôi biết. Nhưng tôi muốn.",
+   "tone": "sincere, warm",
+   "pause_after": 1.0
+  },
+  {
+   "id": "087",
+   "who": "genie",
+   "text": "Trước khi cậu nói, ta cần nhắc rằng điều ước thứ ba.",
+   "tone": "formal, hurried",
+   "pause_after": 0.2
+  },
+  {
+   "id": "088",
+   "who": "aladdin",
+   "text": "Tôi ước ông được tự do. Không còn phải phục vụ bất kỳ ai chỉ vì họ sở hữu cây đèn.",
+   "tone": "clear, sincere",
+   "pause_after": 1.0
+  },
+  {
+   "id": "089",
+   "who": "ke",
+   "text": "Thần đèn im lặng. Cuộn hợp đồng trên tay ông tự cuộn lại, và ánh sáng xanh bao quanh cây đèn.",
+   "tone": "soft, warm",
+   "pause_after": 0.8
+  },
+  {
+   "id": "090",
+   "who": "genie",
+   "text": "Cậu dùng điều ước cuối cùng để giải phóng ta?",
+   "tone": "choked, soft",
+   "pause_after": 0.6
+  },
+  {
+   "id": "091",
+   "who": "aladdin",
+   "text": "Ông đã giúp tôi có cơ hội thay đổi cuộc đời. Tôi nghĩ ông cũng xứng đáng có cuộc đời của riêng mình.",
+   "tone": "warm, sincere",
+   "pause_after": 0.8
+  },
+  {
+   "id": "092",
+   "who": "genie",
+   "text": "Ta đã chuẩn bị một bài phát biểu dài bốn trang cho ngày này.",
+   "tone": "teary, wry",
+   "pause_after": 0.4
+  },
+  {
+   "id": "093",
+   "who": "aladdin",
+   "text": "Ông có thể đọc.",
+   "tone": "gentle, amused",
+   "pause_after": 0.4
+  },
+  {
+   "id": "094",
+   "who": "genie",
+   "text": "Không. Ta vừa được tự do. Ta sẽ không tự nguyện đọc bốn trang nữa.",
+   "tone": "dry, relieved",
+   "pause_after": 0.7
+  },
+  {
+   "id": "095",
+   "who": "samira",
+   "text": "Đó là quyết định đầu tiên rất đúng đắn của ngài hôm nay.",
+   "tone": "warm, amused",
+   "pause_after": 0.5
+  },
+  {
+   "id": "096",
+   "who": "ke",
+   "text": "Cây đèn nứt ra ánh sáng, rồi biến thành một vật trang trí nhỏ, không còn giam giữ được ai. Thần đèn vẫn ở đó, tự do.",
+   "tone": "soft, gentle",
+   "pause_after": 1.0
+  },
+  {
+   "id": "097",
+   "who": "ke",
+   "text": "Aladdin không còn ba điều ước. Cậu vẫn có một cung điện quá lớn, một đống vàng cần quản lý và rất nhiều việc phải tự làm.",
+   "tone": "warm, wry",
+   "pause_after": 0.3
+  },
+  {
+   "id": "098",
+   "who": "ke",
+   "text": "Nhưng lần đầu tiên, cậu hiểu rằng có phép màu không có nghĩa là mọi vấn đề đều biến mất.",
+   "tone": "warm, wry",
+   "pause_after": 0.6
+  },
+  {
+   "id": "099",
+   "who": "aladdin",
+   "text": "Tôi đang nghĩ sẽ dùng một phần vàng để sửa khu chợ và giúp người dân.",
+   "tone": "earnest, bright",
+   "pause_after": 0.3
+  },
+  {
+   "id": "100",
+   "who": "vizier",
+   "text": "Cần lập kế hoạch, dự toán và xin phê duyệt.",
+   "tone": "formal, stiff",
+   "pause_after": 0.3
+  },
+  {
+   "id": "101",
+   "who": "aladdin",
+   "text": "Được. Lần này tôi sẽ làm đúng quy trình.",
+   "tone": "cheerful, resolved",
+   "pause_after": 0.4
+  },
+  {
+   "id": "102",
+   "who": "genie",
+   "text": "Ta có thể giúp cậu lập kế hoạch.",
+   "tone": "warm, easy",
+   "pause_after": 0.3
+  },
+  {
+   "id": "103",
+   "who": "aladdin",
+   "text": "Ông không cần làm đâu. Ông vừa được tự do.",
+   "tone": "gentle",
+   "pause_after": 0.3
+  },
+  {
+   "id": "104",
+   "who": "genie",
+   "text": "Ta biết. Nhưng ta muốn giúp. Có khác biệt đấy.",
+   "tone": "warm, firm",
+   "pause_after": 0.5
+  },
+  {
+   "id": "105",
+   "who": "samira",
+   "text": "Vậy ngài có thể bắt đầu bằng việc giúp chúng tôi sửa mái chợ.",
+   "tone": "calm, amused",
+   "pause_after": 0.3
+  },
+  {
+   "id": "106",
+   "who": "genie",
+   "text": "Được. Nhưng ta sẽ không nhận việc sau giờ nghỉ.",
+   "tone": "dry, firm",
+   "pause_after": 0.3
+  },
+  {
+   "id": "107",
+   "who": "aladdin",
+   "text": "Ông có giờ nghỉ rồi à?",
+   "tone": "teasing",
+   "pause_after": 0.3
+  },
+  {
+   "id": "108",
+   "who": "genie",
+   "text": "Ta đang định lập lịch.",
+   "tone": "deadpan",
+   "pause_after": 0.9
+  },
+  {
+   "id": "109",
+   "who": "ke",
+   "text": "Cây đèn cũ giờ nằm trong một tủ kính ở khu chợ, như một kỷ vật. Một cậu bé tò mò tiến lại, giơ tay định chà.",
+   "tone": "warm, light",
+   "pause_after": 0.4
+  },
+  {
+   "id": "110",
+   "who": "boy",
+   "text": "Cháu chà chiếc đèn này thì có thần đèn xuất hiện không?",
+   "tone": "curious, bright",
+   "pause_after": 0.3
+  },
+  {
+   "id": "111",
+   "who": "aladdin",
+   "text": "Có thể. Nhưng cháu nên hỏi trước xem người ta có đang nghỉ không.",
+   "tone": "kind, playful",
+   "pause_after": 0.4
+  },
+  {
+   "id": "112",
+   "who": "boy",
+   "text": "Thần đèn cũng cần nghỉ ạ?",
+   "tone": "innocent, bright",
+   "pause_after": 0.3
+  },
+  {
+   "id": "113",
+   "who": "genie",
+   "text": "Đặc biệt là thần đèn.",
+   "tone": "deadpan, flat",
+   "pause_after": 0.6
+  },
+  {
+   "id": "114",
+   "who": "boy",
+   "text": "Vậy cháu ước có một cái bánh!",
+   "tone": "excited",
+   "pause_after": 0.3
+  },
+  {
+   "id": "115",
+   "who": "genie",
+   "text": "Cháu có thể mua ở quầy bên kia. Không cần gọi cả bộ phận phép thuật.",
+   "tone": "stern, dry",
+   "pause_after": 0.6
+  },
+  {
+   "id": "116",
+   "who": "seller",
+   "text": "Quầy bánh hôm nay có giảm giá!",
+   "tone": "cheerful, loud",
+   "pause_after": 0.4
+  },
+  {
+   "id": "117",
+   "who": "genie",
+   "text": "Thấy chưa? Đôi khi phép màu tên là khuyến mãi.",
+   "tone": "dry, smug",
+   "pause_after": 1.0
+  },
+  {
+   "id": "118",
+   "who": "ke",
+   "text": "Và đó là chuyện của Aladdin, vị thần đèn muốn nghỉ việc, và bài học nhỏ: đừng chà đèn bừa bãi.",
+   "tone": "warm, wry",
+   "pause_after": 0.5
+  },
+  {
+   "id": "119",
+   "who": "ke",
+   "text": "Nếu bạn có ba điều ước, bạn sẽ dùng một điều để xin gì? Và nếu thần đèn được quyền từ chối, bạn có còn dám gọi ông ấy lúc nửa đêm không? Kể cho mình nghe ở phần bình luận nhé!",
+   "tone": "warm, playful",
+   "pause_after": 0.5
+  }
+ ],
+ "images": [
+  {
+   "id": "I01",
+   "prompt": "Wide shot of a bustling fairytale Middle Eastern old market street in warm late afternoon sun, small colorful stalls and fabric awnings. a cartoon clever young street-smart man named Aladdin, round head, short black hair, simple cream cloth head wrap, friendly expressive face, red-brown sleeveless vest, light loose trousers, soft shoes. a cartoon mysterious elderly antique seller, small old man, brown robe, simple head wrap, round glasses, holding a small old brass oil lamp, slightly sly but kind expression. The seller stands behind a cluttered stall holding out a dusty brass lamp, Aladdin leans in curiously, both small in the wide frame.",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I02",
+   "prompt": "Close-up of Aladdin in the old market rubbing a dusty brass oil lamp with a cloth, startled surprised face, faint blue magic sparkles and a wisp of smoke rising from the lamp, warm sunlight. a cartoon clever young street-smart man named Aladdin, round head, short black hair, simple cream cloth head wrap, friendly expressive face, red-brown sleeveless vest, light loose trousers, soft shoes.",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I03",
+   "prompt": "Quiet stone courtyard behind a market, a huge blue smoke column bursting from a brass lamp on the ground, the genie rising tall striking a grand theatrical pose with arms spread, Aladdin stumbling backward with wide eyes. a cartoon large friendly blue genie, blue skin, round head, stylized braided topknot, expressive eyebrows, gold earrings, gold bracelets, short purple vest, lower body is a swirling blue smoke tail instead of legs. a cartoon clever young street-smart man named Aladdin, round head, short black hair, simple cream cloth head wrap, friendly expressive face, red-brown sleeveless vest, light loose trousers, soft shoes.",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I04",
+   "prompt": "Medium shot of the genie floating in the courtyard, mid-yawn with eyes half closed, holding a tiny hourglass in one hand and looking at it, tired and unimpressed, smoke tail curling low. a cartoon large friendly blue genie, blue skin, round head, stylized braided topknot, expressive eyebrows, gold earrings, gold bracelets, short purple vest, lower body is a swirling blue smoke tail instead of legs.",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I05",
+   "prompt": "Small courtyard, the genie floating beside a wooden desk and a whiteboard, holding up an absurdly long paper scroll that unrolls to the floor, looking serious; Aladdin sits on a stool opposite, confused. a cartoon large friendly blue genie, blue skin, round head, stylized braided topknot, expressive eyebrows, gold earrings, gold bracelets, short purple vest, lower body is a swirling blue smoke tail instead of legs. a cartoon clever young street-smart man named Aladdin, round head, short black hair, simple cream cloth head wrap, friendly expressive face, red-brown sleeveless vest, light loose trousers, soft shoes.",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I06",
+   "prompt": "Courtyard overflowing with open treasure chests and piles of gold coins and bags of money, Aladdin dodging a falling bag of gold with panicked excited face, the genie calmly floating beside holding a pen and clipboard. a cartoon clever young street-smart man named Aladdin, round head, short black hair, simple cream cloth head wrap, friendly expressive face, red-brown sleeveless vest, light loose trousers, soft shoes. a cartoon large friendly blue genie, blue skin, round head, stylized braided topknot, expressive eyebrows, gold earrings, gold bracelets, short purple vest, lower body is a swirling blue smoke tail instead of legs.",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I07",
+   "prompt": "Wide shot of a grand friendly fairytale palace hall with tall arches, gold and teal decor, Aladdin standing small in the middle with mouth open in awe, the genie floating beside him with a dry knowing look. a cartoon clever young street-smart man named Aladdin, round head, short black hair, simple cream cloth head wrap, friendly expressive face, red-brown sleeveless vest, light loose trousers, soft shoes. a cartoon large friendly blue genie, blue skin, round head, stylized braided topknot, expressive eyebrows, gold earrings, gold bracelets, short purple vest, lower body is a swirling blue smoke tail instead of legs.",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I08",
+   "prompt": "Grand palace hall, the worried vizier hurrying in hugging his ledger on the left, the calm princess standing at right with a skeptical thoughtful look, Aladdin in the middle looking sheepish. a cartoon serious middle-aged royal vizier, round head, small moustache, neat turban, dark blue robe, carrying a large ledger and papers, stiff formal posture. a cartoon intelligent young princess named Samira, round head, long dark hair, calm confident face, teal and pale gold outfit, simple gold jewelry, upright posture. a cartoon clever young street-smart man named Aladdin, round head, short black hair, simple cream cloth head wrap, friendly expressive face, red-brown sleeveless vest, light loose trousers, soft shoes.",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I09",
+   "prompt": "Palace balcony at night overlooking a glowing ancient city with warm lantern lights and deep blue sky, the genie floating at the rail holding the old lamp and looking at it sadly, Aladdin standing beside him looking at him gently. a cartoon large friendly blue genie, blue skin, round head, stylized braided topknot, expressive eyebrows, gold earrings, gold bracelets, short purple vest, lower body is a swirling blue smoke tail instead of legs. a cartoon clever young street-smart man named Aladdin, round head, short black hair, simple cream cloth head wrap, friendly expressive face, red-brown sleeveless vest, light loose trousers, soft shoes.",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I10",
+   "prompt": "Close-up of the genie's tired thoughtful face at night with soft blue light, eyes a little glistening, calm and vulnerable, a hand holding the old brass lamp. a cartoon large friendly blue genie, blue skin, round head, stylized braided topknot, expressive eyebrows, gold earrings, gold bracelets, short purple vest, lower body is a swirling blue smoke tail instead of legs.",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I11",
+   "prompt": "Palace hall with soft magical light, Aladdin standing in front of the genie with a sincere face and one hand raised to stop him, the genie holding a long contract scroll, the old brass lamp between them glowing warm blue. a cartoon clever young street-smart man named Aladdin, round head, short black hair, simple cream cloth head wrap, friendly expressive face, red-brown sleeveless vest, light loose trousers, soft shoes. a cartoon large friendly blue genie, blue skin, round head, stylized braided topknot, expressive eyebrows, gold earrings, gold bracelets, short purple vest, lower body is a swirling blue smoke tail instead of legs.",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I12",
+   "prompt": "Palace hall filled with warm blue magical glow, the genie free and floating with misty teary eyes and a relieved smile, the old brass lamp cracked on the floor beside, the princess nearby smiling gently. a cartoon large friendly blue genie, blue skin, round head, stylized braided topknot, expressive eyebrows, gold earrings, gold bracelets, short purple vest, lower body is a swirling blue smoke tail instead of legs. a cartoon intelligent young princess named Samira, round head, long dark hair, calm confident face, teal and pale gold outfit, simple gold jewelry, upright posture.",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I13",
+   "prompt": "Bright morning palace courtyard, Aladdin holding a rolled plan with an earnest smile, the vizier writing in his ledger beside him, the free genie floating at the right helpfully, workers and repair materials faintly in the background. a cartoon clever young street-smart man named Aladdin, round head, short black hair, simple cream cloth head wrap, friendly expressive face, red-brown sleeveless vest, light loose trousers, soft shoes. a cartoon serious middle-aged royal vizier, round head, small moustache, neat turban, dark blue robe, carrying a large ledger and papers, stiff formal posture. a cartoon large friendly blue genie, blue skin, round head, stylized braided topknot, expressive eyebrows, gold earrings, gold bracelets, short purple vest, lower body is a swirling blue smoke tail instead of legs.",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I14",
+   "prompt": "Busy old market in the afternoon, a glass display case holding the old brass lamp, a small boy reaching a hand toward it, Aladdin gently stopping him, the genie hovering behind them with a deadpan face. a cartoon curious little boy, round head, short hair, simple light tunic, wide curious eyes. a cartoon clever young street-smart man named Aladdin, round head, short black hair, simple cream cloth head wrap, friendly expressive face, red-brown sleeveless vest, light loose trousers, soft shoes. a cartoon large friendly blue genie, blue skin, round head, stylized braided topknot, expressive eyebrows, gold earrings, gold bracelets, short purple vest, lower body is a swirling blue smoke tail instead of legs.",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I15",
+   "prompt": "Final cheerful shot in the market, the free genie floating at center with a big happy grin, Aladdin and the princess side by side at the side glancing at each other with warm smiles, warm sunset light. a cartoon large friendly blue genie, blue skin, round head, stylized braided topknot, expressive eyebrows, gold earrings, gold bracelets, short purple vest, lower body is a swirling blue smoke tail instead of legs. a cartoon clever young street-smart man named Aladdin, round head, short black hair, simple cream cloth head wrap, friendly expressive face, red-brown sleeveless vest, light loose trousers, soft shoes. a cartoon intelligent young princess named Samira, round head, long dark hair, calm confident face, teal and pale gold outfit, simple gold jewelry, upright posture.",
+   "w": 1344,
+   "h": 768
+  }
+ ],
+ "shots": [
+  {
+   "lines": [
+    "001",
+    "002",
+    "003"
+   ],
+   "image": "I01",
+   "motion": "pan_right",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "004",
+    "005",
+    "006"
+   ],
+   "image": "I01",
+   "motion": "zoom_in",
+   "focus": [
+    0.65,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "007",
+    "008",
+    "009"
+   ],
+   "image": "I01",
+   "motion": "still",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "010",
+    "011",
+    "012"
+   ],
+   "image": "I01",
+   "motion": "zoom_in",
+   "focus": [
+    0.65,
+    0.45
+   ]
+  },
+  {
+   "lines": [
+    "013",
+    "014"
+   ],
+   "image": "I02",
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sfx": [
+    {
+     "name": "magic",
+     "at": "end"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "015"
+   ],
+   "image": "I03",
+   "motion": "shake",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": "start"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "016",
+    "017"
+   ],
+   "image": "I04",
+   "motion": "still",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "sfx": [
+    {
+     "name": "pop",
+     "at": "start"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "018",
+    "019",
+    "020"
+   ],
+   "image": "I03",
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "lines": [
+    "021",
+    "022"
+   ],
+   "image": "I04",
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "sfx": [
+    {
+     "name": "scratch",
+     "at": "start"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "023",
+    "024",
+    "025"
+   ],
+   "image": "I05",
+   "motion": "pan_left",
+   "focus": [
+    0.45,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "026",
+    "027"
+   ],
+   "image": "I04",
+   "motion": "still",
+   "focus": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "lines": [
+    "028",
+    "029"
+   ],
+   "image": "I03",
+   "motion": "zoom_out",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "030",
+    "031"
+   ],
+   "image": "I05",
+   "motion": "pan_right",
+   "focus": [
+    0.4,
+    0.45
+   ],
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": "start"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "032",
+    "033"
+   ],
+   "image": "I05",
+   "motion": "zoom_in",
+   "focus": [
+    0.4,
+    0.4
+   ]
+  },
+  {
+   "lines": [
+    "034",
+    "035",
+    "036",
+    "037"
+   ],
+   "image": "I05",
+   "motion": "still",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sfx": [
+    {
+     "name": "stamp",
+     "at": "end"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "038",
+    "039",
+    "040",
+    "041"
+   ],
+   "image": "I04",
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.35
+   ]
+  },
+  {
+   "lines": [
+    "042",
+    "043",
+    "044",
+    "045"
+   ],
+   "image": "I06",
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "046",
+    "047",
+    "048"
+   ],
+   "image": "I06",
+   "motion": "shake",
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "sfx": [
+    {
+     "name": "magic",
+     "at": "start"
+    },
+    {
+     "name": "thud",
+     "at": "end"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "049",
+    "050",
+    "051"
+   ],
+   "image": "I06",
+   "motion": "still",
+   "focus": [
+    0.6,
+    0.45
+   ]
+  },
+  {
+   "lines": [
+    "052",
+    "053",
+    "054",
+    "055",
+    "056"
+   ],
+   "image": "I06",
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "057",
+    "058",
+    "059",
+    "060"
+   ],
+   "image": "I07",
+   "motion": "zoom_out",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": "start"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "061",
+    "062",
+    "063"
+   ],
+   "image": "I08",
+   "motion": "shake",
+   "focus": [
+    0.2,
+    0.45
+   ]
+  },
+  {
+   "lines": [
+    "064",
+    "065",
+    "066"
+   ],
+   "image": "I08",
+   "motion": "zoom_in",
+   "focus": [
+    0.8,
+    0.45
+   ]
+  },
+  {
+   "lines": [
+    "067",
+    "068",
+    "069"
+   ],
+   "image": "I07",
+   "motion": "still",
+   "focus": [
+    0.6,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "070",
+    "071",
+    "072"
+   ],
+   "image": "I08",
+   "motion": "zoom_in",
+   "focus": [
+    0.8,
+    0.45
+   ],
+   "sfx": [
+    {
+     "name": "ting",
+     "at": "end"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "073",
+    "074",
+    "075"
+   ],
+   "image": "I09",
+   "motion": "still",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "076",
+    "077",
+    "078"
+   ],
+   "image": "I09",
+   "motion": "zoom_in",
+   "focus": [
+    0.4,
+    0.4
+   ]
+  },
+  {
+   "lines": [
+    "079",
+    "080",
+    "081"
+   ],
+   "image": "I10",
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "lines": [
+    "082",
+    "083"
+   ],
+   "image": "I10",
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "084",
+    "085",
+    "086"
+   ],
+   "image": "I09",
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "087",
+    "088"
+   ],
+   "image": "I11",
+   "motion": "still",
+   "focus": [
+    0.4,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "089",
+    "090"
+   ],
+   "image": "I12",
+   "motion": "zoom_in",
+   "focus": [
+    0.35,
+    0.4
+   ],
+   "sfx": [
+    {
+     "name": "magic",
+     "at": "start"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "091"
+   ],
+   "image": "I11",
+   "motion": "zoom_in",
+   "focus": [
+    0.65,
+    0.4
+   ]
+  },
+  {
+   "lines": [
+    "092",
+    "093",
+    "094"
+   ],
+   "image": "I12",
+   "motion": "still",
+   "focus": [
+    0.35,
+    0.4
+   ]
+  },
+  {
+   "lines": [
+    "095",
+    "096"
+   ],
+   "image": "I12",
+   "motion": "zoom_out",
+   "focus": [
+    0.7,
+    0.5
+   ],
+   "sfx": [
+    {
+     "name": "ting",
+     "at": "end"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "097",
+    "098"
+   ],
+   "image": "I13",
+   "motion": "pan_left",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "099",
+    "100",
+    "101"
+   ],
+   "image": "I13",
+   "motion": "zoom_in",
+   "focus": [
+    0.3,
+    0.45
+   ]
+  },
+  {
+   "lines": [
+    "102",
+    "103",
+    "104"
+   ],
+   "image": "I13",
+   "motion": "still",
+   "focus": [
+    0.75,
+    0.45
+   ]
+  },
+  {
+   "lines": [
+    "105",
+    "106",
+    "107",
+    "108"
+   ],
+   "image": "I15",
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "109",
+    "110",
+    "111"
+   ],
+   "image": "I14",
+   "motion": "pan_right",
+   "focus": [
+    0.4,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "112",
+    "113",
+    "114",
+    "115"
+   ],
+   "image": "I14",
+   "motion": "zoom_in",
+   "focus": [
+    0.75,
+    0.4
+   ]
+  },
+  {
+   "lines": [
+    "116",
+    "117"
+   ],
+   "image": "I14",
+   "motion": "still",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sfx": [
+    {
+     "name": "bell",
+     "at": "start"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "118",
+    "119"
+   ],
+   "image": "I15",
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "sfx": [
+    {
+     "name": "ting",
+     "at": "end"
+    }
+   ]
+  }
+ ]
+}

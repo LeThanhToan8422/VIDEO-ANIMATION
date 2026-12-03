@@ -15,9 +15,11 @@ Cách làm bắt buộc mỗi lần đưa job lên Kaggle (FLUX, giọng, LoRA):
 
 Chi tiết và lý do: `QUY-TRINH-LAM-TAP.md` mục 1b.
 
-## 2. DỰ ÁN HIỆN TẠI: CHUYỆN TỐI KỂ (nhánh `chuyen-toi-ke`, mở 3/12/2026)
-Nội dung hoàn toàn mới, chưa bắt đầu. Nhánh này đã dọn sạch mọi dự án cũ (WEIRD TOWN, film-submarine, cao bồi…): chỉ còn phần lõi (khung `src/`, công cụ giọng/LoRA/Kaggle/xuất video, thư viện SFX, `tools/blender/sbl.py`, các sổ quy trình). Dự án WEIRD TOWN còn nguyên ở nhánh `master`.
-Các mục 4, 5 dưới đây là quy tắc/ghi chú của dự án cũ: giữ làm tham khảo, bỏ phần nào không hợp với nội dung mới. Khi chốt hướng làm, ghi hồ sơ dự án mới vào đây.
+## 2. DỰ ÁN HIỆN TẠI: CHUYỆN TÔI KỂ (nhánh `chuyen-toi-ke`, chốt hướng 3/12/2026)
+**Nội dung:** kênh kể chuyện HÀI HƯỚC dựa trên truyện có sẵn (cổ tích…): lấy cốt truyện gốc rồi biến tấu, chỉnh kịch bản theo hướng hài. Viết kịch bản theo `CACH-VIET-HAI.md`; mỗi câu chốt hài có khung hình gag riêng.
+**Hình thức:** video từ ẢNH TĨNH (minh hoạ), KHÔNG làm 3D chuyển động nữa. Cùng lắm thêm chuyển động biểu cảm nhẹ cho hài (rung, phóng, nghiêng, đổi mặt, hiệu ứng) bằng code. Ảnh tạo bằng FLUX/Gemini (`tools/tao-tranh.py`, `tools/tranh-kaggle.py`), ghép bằng code; giọng/SFX dùng công cụ sẵn có.
+**Dọn nhánh:** đã xoá mọi dự án cũ (WEIRD TOWN, film-submarine, cao bồi…), chỉ giữ lõi. WEIRD TOWN còn nguyên ở nhánh `master`.
+**Mục 4 và 5 bên dưới là quy tắc của hướng 3D cũ (rig, Blender, khẩu hình xương…): KHÔNG áp dụng, chỉ tham khảo phần chung (trung thực, chuẩn render 7a/7b, giọng Việt, render một lần).** Chưa chốt: câu chuyện đầu tiên, phong cách ảnh, độ dài tập.
 
 ## 3. Trung thực khi báo cáo
 Chưa xem được video chuyển động (chỉ xem ảnh chụp khung) và chưa nghe được âm thanh — nói rõ điều này. Ước lượng phần trăm phải kèm lý do, không phóng đại. Khi kiểm giọng: chỉ có bản chép chữ của Gemini, không phải nghe bằng tai.

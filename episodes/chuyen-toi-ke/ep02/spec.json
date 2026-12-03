@@ -1,0 +1,2023 @@
+{
+ "ep": 2,
+ "title": "Công chúa Lọ Lem – Đi dự tiệc hay đi phỏng vấn?",
+ "music": "vui",
+ "characters": [
+  {
+   "id": "ke",
+   "name": "Người kể",
+   "voice_kind": "narrator",
+   "desc_en": ""
+  },
+  {
+   "id": "lolem",
+   "name": "Lọ Lem",
+   "voice_kind": "young_woman",
+   "desc_en": "a cartoon young woman named Cinderella, large round head, medium brown hair tied in a simple low bun, large expressive eyes, practical kind face, simple blue-gray work dress with a light-colored apron, plain shoes"
+  },
+  {
+   "id": "hoangtu",
+   "name": "Hoàng tử",
+   "voice_kind": "young_man",
+   "desc_en": "a cartoon young prince, neatly combed light brown hair, small simple gold crown, slightly tired but kind eyes with faint dark circles, deep royal blue jacket with restrained gold trim, dark trousers"
+  },
+  {
+   "id": "batien",
+   "name": "Bà tiên",
+   "voice_kind": "old_woman",
+   "desc_en": "a cartoon petite elderly fairy godmother, soft silver-lavender hair, friendly round face, purple-blue robe, small glowing wand, a thick little rulebook tucked under one arm"
+  },
+  {
+   "id": "mekes",
+   "name": "Mẹ kế",
+   "voice_kind": "woman",
+   "desc_en": "a cartoon middle-aged stepmother, tall rigid posture, tight high hair bun, sharp eyebrows, dark purple dress with a high collar, holding a long chore checklist"
+  },
+  {
+   "id": "chica",
+   "name": "Chị cả",
+   "voice_kind": "girl",
+   "desc_en": "a cartoon vain young woman, the older stepsister, elaborate styled hair, rose pink dress, chest puffed out proudly, holding a small hand mirror"
+  },
+  {
+   "id": "chihai",
+   "name": "Chị hai",
+   "voice_kind": "girl",
+   "desc_en": "a cartoon young woman, the younger stepsister, curly hair tied with a big ribbon, warm orange-gold dress, naive self-confident look"
+  },
+  {
+   "id": "duathu",
+   "name": "Người đưa thư",
+   "voice_kind": "man",
+   "desc_en": "a cartoon serious royal messenger man in a neat royal uniform, holding a card sealed with red wax"
+  },
+  {
+   "id": "nhanvien",
+   "name": "Nhân viên hoàng gia",
+   "voice_kind": "deep_man",
+   "desc_en": "a cartoon royal clerk in a neat tidy uniform, holding forms and a clipboard, polite deadpan face"
+  },
+  {
+   "id": "canthan",
+   "name": "Cận thần",
+   "voice_kind": "old_man",
+   "desc_en": "a cartoon royal courtier in a polite formal outfit, calm apologetic expression"
+  },
+  {
+   "id": "daubep",
+   "name": "Đầu bếp",
+   "voice_kind": "creature_gruff",
+   "desc_en": "a cartoon palace chef in an apron and a chef hat, panicked look"
+  }
+ ],
+ "lines": [
+  {
+   "id": "001",
+   "who": "ke",
+   "text": "Ngày xửa ngày xưa, ở một vương quốc nọ, có cô gái tên là Lọ Lem. Cô sống cùng mẹ kế và hai người chị kế. Theo lời đồn, họ là một gia đình rất yêu thương nhau.",
+   "tone": "dry, deadpan",
+   "pause_after": 0.5
+  },
+  {
+   "id": "002",
+   "who": "ke",
+   "text": "Yêu thương đến mức… mọi việc trong nhà đều giao cho Lọ Lem.",
+   "tone": "dry, deadpan",
+   "pause_after": 0.7
+  },
+  {
+   "id": "003",
+   "who": "chica",
+   "text": "Lọ Lem! Váy của chị đâu?",
+   "tone": "shrill, bossy",
+   "pause_after": 0.2
+  },
+  {
+   "id": "004",
+   "who": "lolem",
+   "text": "Em vừa giặt xong, đang phơi ngoài sân ạ!",
+   "tone": "polite, tired",
+   "pause_after": 0.2
+  },
+  {
+   "id": "005",
+   "who": "chica",
+   "text": "Thế lấy vào! Sao em không nghĩ trước?",
+   "tone": "shrill, bossy",
+   "pause_after": 0.3
+  },
+  {
+   "id": "006",
+   "who": "lolem",
+   "text": "Dạ, em sẽ cố gắng nghĩ trước cả thời tiết.",
+   "tone": "dry, sarcastic",
+   "pause_after": 0.7
+  },
+  {
+   "id": "007",
+   "who": "chihai",
+   "text": "Lọ Lem! Đôi giày này chật. Em đi nới ra giúp chị.",
+   "tone": "fast, naive",
+   "pause_after": 0.2
+  },
+  {
+   "id": "008",
+   "who": "lolem",
+   "text": "Em có phải thợ đóng giày đâu ạ.",
+   "tone": "flat, tired",
+   "pause_after": 0.2
+  },
+  {
+   "id": "009",
+   "who": "chihai",
+   "text": "Thì em cứ làm bằng tình yêu thương gia đình.",
+   "tone": "earnest, naive",
+   "pause_after": 0.4
+  },
+  {
+   "id": "010",
+   "who": "lolem",
+   "text": "Tình yêu thương nhà này có vẻ dùng được thay cho mọi loại máy móc.",
+   "tone": "dry deadpan, to camera",
+   "pause_after": 0.8
+  },
+  {
+   "id": "011",
+   "who": "mekes",
+   "text": "Lọ Lem, hôm nay con phải lau nhà, giặt đồ, nấu ăn, đánh bóng cầu thang, dọn kho, sửa rèm, chăm vườn và chuẩn bị bữa tối.",
+   "tone": "sharp, commanding",
+   "pause_after": 0.3
+  },
+  {
+   "id": "012",
+   "who": "lolem",
+   "text": "Dạ. Còn việc gì nữa không mẹ?",
+   "tone": "tired, polite",
+   "pause_after": 0.2
+  },
+  {
+   "id": "013",
+   "who": "mekes",
+   "text": "Có. Con phải vui vẻ lên. Mặt con làm cả căn nhà mất năng lượng.",
+   "tone": "haughty, sharp",
+   "pause_after": 0.3
+  },
+  {
+   "id": "014",
+   "who": "lolem",
+   "text": "Dạ, vậy con xin phép vui vẻ sau khi hoàn thành… tám phòng ban.",
+   "tone": "dry, deadpan",
+   "pause_after": 0.8
+  },
+  {
+   "id": "015",
+   "who": "ke",
+   "text": "Lọ Lem không sợ làm việc. Cô chỉ nghi ngờ mình là nhân viên duy nhất của một công ty không lương, không ngày nghỉ, và đặc biệt… không có bộ phận nhân sự.",
+   "tone": "dry, deadpan",
+   "pause_after": 0.5
+  },
+  {
+   "id": "016",
+   "who": "lolem",
+   "text": "Nếu có kiếp sau, mình xin làm cái chổi. Ít nhất cái chổi còn được cầm lên khi người ta cần.",
+   "tone": "muttering, wry",
+   "pause_after": 0.8
+  },
+  {
+   "id": "017",
+   "who": "ke",
+   "text": "Đúng lúc ấy, một người đưa thư hoàng gia đến, mang theo tấm thiệp có dấu sáp đỏ.",
+   "tone": "dry, deadpan",
+   "pause_after": 0.3
+  },
+  {
+   "id": "018",
+   "who": "duathu",
+   "text": "Thưa quý cô, hoàng cung kính mời toàn thể thiếu nữ đến dự Dạ hội Tuyển chọn Hoàng gia!",
+   "tone": "formal, grand",
+   "pause_after": 0.3
+  },
+  {
+   "id": "019",
+   "who": "chihai",
+   "text": "Chắc chắn là tuyển vợ cho hoàng tử!",
+   "tone": "excited, fast",
+   "pause_after": 0.3
+  },
+  {
+   "id": "020",
+   "who": "duathu",
+   "text": "Trong thiệp không ghi rõ. Tôi chỉ là người giao thư, không được trả thêm tiền để giải thích nội dung.",
+   "tone": "flat, deadpan",
+   "pause_after": 0.7
+  },
+  {
+   "id": "021",
+   "who": "mekes",
+   "text": "Đưa đây! Nhà ta phải tham dự. Hai con gái của ta nhất định sẽ được hoàng tử để mắt.",
+   "tone": "haughty, sharp",
+   "pause_after": 0.3
+  },
+  {
+   "id": "022",
+   "who": "lolem",
+   "text": "Con cũng có thể đi chứ ạ?",
+   "tone": "hopeful, timid",
+   "pause_after": 0.3
+  },
+  {
+   "id": "023",
+   "who": "mekes",
+   "text": "Con?",
+   "tone": "icy, sharp",
+   "pause_after": 0.8
+  },
+  {
+   "id": "024",
+   "who": "chica",
+   "text": "Ai sẽ làm tóc cho chị nếu em đi?",
+   "tone": "vain, whiny",
+   "pause_after": 0.2
+  },
+  {
+   "id": "025",
+   "who": "lolem",
+   "text": "Hai chị có tay mà.",
+   "tone": "flat, dry",
+   "pause_after": 0.3
+  },
+  {
+   "id": "026",
+   "who": "chica",
+   "text": "Có, nhưng tay chị dùng để tạo dáng.",
+   "tone": "vain, proud",
+   "pause_after": 0.8
+  },
+  {
+   "id": "027",
+   "who": "mekes",
+   "text": "Con ở nhà. Dọn sạch căn nhà trước khi chúng ta trở về. Nếu làm tốt, ta sẽ cân nhắc cho con… nhìn tấm thiệp lần nữa.",
+   "tone": "cold, commanding",
+   "pause_after": 0.8
+  },
+  {
+   "id": "028",
+   "who": "ke",
+   "text": "Và thế là hai chị đi dự hội. Còn Lọ Lem ở nhà, với một núi việc và một tấm thiệp bị bỏ quên.",
+   "tone": "dry, deadpan",
+   "pause_after": 0.3
+  },
+  {
+   "id": "029",
+   "who": "lolem",
+   "text": "Dạ hội Tuyển chọn Hoàng gia. Ứng viên vui lòng có mặt đúng giờ, chuẩn bị tinh thần và…",
+   "tone": "reading slowly, quiet",
+   "pause_after": 0.5
+  },
+  {
+   "id": "030",
+   "who": "lolem",
+   "text": "Ưu tiên người có khả năng xử lý tình huống, quản lý ngân sách, điều phối nhân sự. Ủa? Tuyển vợ hay tuyển… quản lý vận hành?",
+   "tone": "puzzled, dry",
+   "pause_after": 0.9
+  },
+  {
+   "id": "031",
+   "who": "ke",
+   "text": "Lọ Lem ngồi thở dài bên bếp. Bỗng một luồng sáng lóe lên, và một bà tiên lấp lánh xuất hiện.",
+   "tone": "dry, deadpan",
+   "pause_after": 0.3
+  },
+  {
+   "id": "032",
+   "who": "batien",
+   "text": "Con gái của ta! Vì con có trái tim tốt bụng, ta sẽ ban cho con một điều ước!",
+   "tone": "warm, grand",
+   "pause_after": 0.3
+  },
+  {
+   "id": "033",
+   "who": "lolem",
+   "text": "Con muốn được đi dự dạ hội.",
+   "tone": "simple, hopeful",
+   "pause_after": 0.2
+  },
+  {
+   "id": "034",
+   "who": "batien",
+   "text": "Được! Ta sẽ biến quả bí ngô thành cỗ xe, chuột thành ngựa, quần áo cũ thành váy dạ hội lộng lẫy!",
+   "tone": "warm, grand",
+   "pause_after": 0.3
+  },
+  {
+   "id": "035",
+   "who": "lolem",
+   "text": "Vậy bà biến mẹ kế thành người biết phân công công việc hợp lý được không?",
+   "tone": "innocent, cheeky",
+   "pause_after": 0.3
+  },
+  {
+   "id": "036",
+   "who": "batien",
+   "text": "Con đang yêu cầu phép thuật cấp thần thánh đấy.",
+   "tone": "flustered, dry",
+   "pause_after": 0.7
+  },
+  {
+   "id": "037",
+   "who": "batien",
+   "text": "Trước khi bắt đầu, con vui lòng đọc điều khoản sử dụng phép màu.",
+   "tone": "official, brisk",
+   "pause_after": 0.3
+  },
+  {
+   "id": "038",
+   "who": "batien",
+   "text": "Tất nhiên. Xe phép thuật có thời hạn đến mười hai giờ đêm. Váy sẽ trở lại như cũ.",
+   "tone": "fast legal reading",
+   "pause_after": 0.2
+  },
+  {
+   "id": "039",
+   "who": "batien",
+   "text": "Giày thủy tinh được bảo hành một lần, không bảo hành khi dùng để đá người.",
+   "tone": "fast legal reading",
+   "pause_after": 0.4
+  },
+  {
+   "id": "040",
+   "who": "lolem",
+   "text": "Bà là tiên hay nhân viên pháp chế vậy?",
+   "tone": "deadpan, sarcastic",
+   "pause_after": 0.3
+  },
+  {
+   "id": "041",
+   "who": "batien",
+   "text": "Ta từng biến một người thành ếch mà không ghi thời hạn. Mất ba trăm năm xử lý khiếu nại.",
+   "tone": "weary, matter-of-fact",
+   "pause_after": 0.9
+  },
+  {
+   "id": "042",
+   "who": "batien",
+   "text": "Thì phép thuật hết hạn lúc mười hai giờ. Ta không chịu trách nhiệm nếu con đang ở giữa cầu thang.",
+   "tone": "official, breezy",
+   "pause_after": 0.5
+  },
+  {
+   "id": "043",
+   "who": "lolem",
+   "text": "Nghe có vẻ rất an toàn cho người bán phép thuật.",
+   "tone": "dry, sarcastic",
+   "pause_after": 0.8
+  },
+  {
+   "id": "044",
+   "who": "ke",
+   "text": "Bà tiên vung đũa, và mọi thứ biến hình đúng như hứa, kể cả đôi giày thủy tinh.",
+   "tone": "dry, deadpan",
+   "pause_after": 0.3
+  },
+  {
+   "id": "045",
+   "who": "ke",
+   "text": "Tại hoàng cung, dạ hội đã bắt đầu. Cạnh sàn nhảy là một chiếc bàn dài đầy hồ sơ, và một tấm biển: vòng một, phỏng vấn sơ bộ.",
+   "tone": "dry, deadpan",
+   "pause_after": 0.4
+  },
+  {
+   "id": "046",
+   "who": "chica",
+   "text": "Phỏng vấn sơ bộ? Chắc là hỏi xem có biết khiêu vũ không.",
+   "tone": "vain, confident",
+   "pause_after": 0.2
+  },
+  {
+   "id": "047",
+   "who": "chihai",
+   "text": "Em nghĩ là hỏi số đo ba vòng.",
+   "tone": "naive, serious",
+   "pause_after": 0.3
+  },
+  {
+   "id": "048",
+   "who": "nhanvien",
+   "text": "Xin mời các ứng viên xếp hàng và chuẩn bị hồ sơ.",
+   "tone": "polite, formal",
+   "pause_after": 0.3
+  },
+  {
+   "id": "049",
+   "who": "chica",
+   "text": "Hồ sơ gì? Tôi có gương đây rồi.",
+   "tone": "vain, smug",
+   "pause_after": 0.2
+  },
+  {
+   "id": "050",
+   "who": "nhanvien",
+   "text": "Gương không thay thế được hồ sơ năng lực, thưa cô.",
+   "tone": "polite, flat",
+   "pause_after": 0.3
+  },
+  {
+   "id": "051",
+   "who": "chihai",
+   "text": "Tôi có thể ghi “xinh đẹp, duyên dáng, biết chọn góc chụp” không?",
+   "tone": "earnest, naive",
+   "pause_after": 0.3
+  },
+  {
+   "id": "052",
+   "who": "nhanvien",
+   "text": "Cô có thể ghi. Nhưng hội đồng có quyền… không hiểu.",
+   "tone": "dry, deadpan",
+   "pause_after": 0.9
+  },
+  {
+   "id": "053",
+   "who": "ke",
+   "text": "Hoàng tử đứng ở cuối phòng, ôm tập hồ sơ dày, trông mệt mỏi hơn là háo hức.",
+   "tone": "dry, deadpan",
+   "pause_after": 0.3
+  },
+  {
+   "id": "054",
+   "who": "hoangtu",
+   "text": "Đã có ai nộp bản kế hoạch vận hành chưa?",
+   "tone": "tired, hushed",
+   "pause_after": 0.3
+  },
+  {
+   "id": "055",
+   "who": "canthan",
+   "text": "Thưa điện hạ, các ứng viên đang hỏi xem hoàng tử thích màu váy nào.",
+   "tone": "polite, strained",
+   "pause_after": 0.3
+  },
+  {
+   "id": "056",
+   "who": "hoangtu",
+   "text": "Ta hỏi kế hoạch vận hành cung điện!",
+   "tone": "exasperated, tired",
+   "pause_after": 0.3
+  },
+  {
+   "id": "057",
+   "who": "canthan",
+   "text": "Vâng. Nhưng họ nghĩ đó là tên một điệu nhảy.",
+   "tone": "polite, deadpan",
+   "pause_after": 0.4
+  },
+  {
+   "id": "058",
+   "who": "hoangtu",
+   "text": "Ta bắt đầu hiểu vì sao cha ta giao việc này cho ta.",
+   "tone": "weary, resigned",
+   "pause_after": 0.8
+  },
+  {
+   "id": "059",
+   "who": "ke",
+   "text": "Lọ Lem bước vào. Cả phòng im lặng, không phải vì cô quá đẹp, mà vì cô là người duy nhất mang theo một chiếc túi đựng giấy tờ.",
+   "tone": "dry, deadpan",
+   "pause_after": 0.4
+  },
+  {
+   "id": "060",
+   "who": "nhanvien",
+   "text": "Thưa cô, cô mang theo gì vậy?",
+   "tone": "polite, puzzled",
+   "pause_after": 0.3
+  },
+  {
+   "id": "061",
+   "who": "lolem",
+   "text": "Danh sách những việc cần làm, vài ghi chú về quản lý nhân sự và một bản đề xuất tiết kiệm chi phí.",
+   "tone": "calm, practical",
+   "pause_after": 0.3
+  },
+  {
+   "id": "062",
+   "who": "nhanvien",
+   "text": "Cô đến nhầm sự kiện rồi chăng?",
+   "tone": "polite, baffled",
+   "pause_after": 0.3
+  },
+  {
+   "id": "063",
+   "who": "lolem",
+   "text": "Tôi cũng đang bắt đầu nghi ngờ điều đó.",
+   "tone": "dry, wry",
+   "pause_after": 0.9
+  },
+  {
+   "id": "064",
+   "who": "nhanvien",
+   "text": "Nếu hoàng cung bị mất điện trong buổi tiệc lớn, cô sẽ xử lý thế nào?",
+   "tone": "polite, formal",
+   "pause_after": 0.3
+  },
+  {
+   "id": "065",
+   "who": "chica",
+   "text": "Tôi sẽ đứng cạnh cửa sổ để ánh trăng chiếu vào mặt. Như vậy mọi người vẫn thấy tôi.",
+   "tone": "vain, dreamy",
+   "pause_after": 0.3
+  },
+  {
+   "id": "066",
+   "who": "chica",
+   "text": "Họ có thể đứng cạnh tôi.",
+   "tone": "vain, serene",
+   "pause_after": 0.4
+  },
+  {
+   "id": "067",
+   "who": "nhanvien",
+   "text": "Cảm ơn. Câu trả lời rất… tập trung vào bản thân.",
+   "tone": "dry, deadpan",
+   "pause_after": 0.8
+  },
+  {
+   "id": "068",
+   "who": "nhanvien",
+   "text": "Nếu kho thực phẩm bị giao thiếu một nửa, cô sẽ làm gì?",
+   "tone": "polite, formal",
+   "pause_after": 0.3
+  },
+  {
+   "id": "069",
+   "who": "chihai",
+   "text": "Tôi sẽ đăng thông báo rằng bữa tiệc hôm nay theo phong cách tối giản.",
+   "tone": "proud, naive",
+   "pause_after": 0.3
+  },
+  {
+   "id": "070",
+   "who": "chihai",
+   "text": "Vậy ta gọi đó là trải nghiệm ẩm thực tương tác. Khách tự tưởng tượng món ăn.",
+   "tone": "proud, earnest",
+   "pause_after": 0.4
+  },
+  {
+   "id": "071",
+   "who": "nhanvien",
+   "text": "Cảm ơn. Chúng tôi sẽ… ghi nhận sự sáng tạo.",
+   "tone": "dry, strained",
+   "pause_after": 0.8
+  },
+  {
+   "id": "072",
+   "who": "lolem",
+   "text": "Trước tiên, tôi kiểm tra mất điện toàn bộ hay một khu vực, rồi phân công kiểm tra cầu dao và chuẩn bị đèn dự phòng. Không ai được tự ý cầm nến đi khắp nơi, kẻo biến sự cố điện thành sự cố cháy.",
+   "tone": "calm, brisk",
+   "pause_after": 0.3
+  },
+  {
+   "id": "073",
+   "who": "lolem",
+   "text": "Nhà tôi từng mất điện đúng lúc đang nấu ăn. Tôi phải giữ cho nồi súp không cháy, hai chị không hoảng loạn và mẹ kế không đổ lỗi cho… mặt trăng.",
+   "tone": "dry, sarcastic",
+   "pause_after": 0.8
+  },
+  {
+   "id": "074",
+   "who": "hoangtu",
+   "text": "Còn nếu kho thực phẩm bị giao thiếu một nửa?",
+   "tone": "interested, tired",
+   "pause_after": 0.3
+  },
+  {
+   "id": "075",
+   "who": "lolem",
+   "text": "Tôi kiểm kê lại, xác định thiếu do nhà cung cấp hay do kho, ưu tiên món chính, và nhất định phải có biên bản giao nhận.",
+   "tone": "calm, brisk",
+   "pause_after": 0.3
+  },
+  {
+   "id": "076",
+   "who": "lolem",
+   "text": "Không có giấy tờ, lần sau họ lại bảo đã giao đủ.",
+   "tone": "dry, knowing",
+   "pause_after": 0.4
+  },
+  {
+   "id": "077",
+   "who": "hoangtu",
+   "text": "Cô có biết lập ngân sách và quản lý nhân sự không?",
+   "tone": "hopeful, curious",
+   "pause_after": 0.3
+  },
+  {
+   "id": "078",
+   "who": "lolem",
+   "text": "Ngân sách: tôi từng nấu bữa tối cho sáu người với nguyên liệu đủ cho ba, trong khi hai người còn lại chỉ biết phàn nàn.",
+   "tone": "dry, matter-of-fact",
+   "pause_after": 0.6
+  },
+  {
+   "id": "079",
+   "who": "lolem",
+   "text": "Nhân sự: tôi điều phối hai người lớn và một người có quyền lực, nhưng không ai chịu làm việc. Tôi có kinh nghiệm thực tế.",
+   "tone": "dry, wry",
+   "pause_after": 0.4
+  },
+  {
+   "id": "080",
+   "who": "hoangtu",
+   "text": "Cuối cùng cũng có người nói ngôn ngữ của ta.",
+   "tone": "whispered, relieved",
+   "pause_after": 0.7
+  },
+  {
+   "id": "081",
+   "who": "lolem",
+   "text": "Thưa điện hạ, cho tôi hỏi một câu được không?",
+   "tone": "polite, steady",
+   "pause_after": 0.3
+  },
+  {
+   "id": "082",
+   "who": "hoangtu",
+   "text": "Xin mời.",
+   "tone": "polite, curious",
+   "pause_after": 0.3
+  },
+  {
+   "id": "083",
+   "who": "lolem",
+   "text": "Vị trí này có lương, ngày nghỉ và mô tả công việc rõ ràng không?",
+   "tone": "calm, direct",
+   "pause_after": 1.0
+  },
+  {
+   "id": "084",
+   "who": "lolem",
+   "text": "Tôi làm việc không lương đủ lâu rồi. Tôi không muốn đổi căn bếp lấy cung điện mà vẫn không lương.",
+   "tone": "firm, calm",
+   "pause_after": 0.5
+  },
+  {
+   "id": "085",
+   "who": "hoangtu",
+   "text": "Một câu hỏi hợp lý. Ta cũng đang cố đưa điều đó vào quy chế hoàng gia.",
+   "tone": "warm, wry",
+   "pause_after": 0.9
+  },
+  {
+   "id": "086",
+   "who": "ke",
+   "text": "Bỗng có tiếng động lớn từ nhà bếp. Rầm! Xoảng!",
+   "tone": "dry, sudden",
+   "pause_after": 0.3
+  },
+  {
+   "id": "087",
+   "who": "daubep",
+   "text": "Điện hạ! Kho lạnh bị hỏng! Thực phẩm cho bữa tiệc đang có nguy cơ hư hết!",
+   "tone": "panicked, fast",
+   "pause_after": 0.2
+  },
+  {
+   "id": "088",
+   "who": "hoangtu",
+   "text": "Bình tĩnh! Gọi đội kỹ thuật, chuyển thực phẩm sang khu dự phòng!",
+   "tone": "urgent, flustered",
+   "pause_after": 0.3
+  },
+  {
+   "id": "089",
+   "who": "daubep",
+   "text": "Thưa điện hạ, khu dự phòng đang chứa… một nghìn chiếc bánh kem thử nghiệm.",
+   "tone": "panicked, sheepish",
+   "pause_after": 0.4
+  },
+  {
+   "id": "090",
+   "who": "hoangtu",
+   "text": "Tại sao lại có một nghìn chiếc bánh kem?",
+   "tone": "incredulous, tired",
+   "pause_after": 0.3
+  },
+  {
+   "id": "091",
+   "who": "canthan",
+   "text": "Bộ phận nghi lễ đặt để chọn mẫu cho lễ hội năm sau.",
+   "tone": "polite, deadpan",
+   "pause_after": 0.7
+  },
+  {
+   "id": "092",
+   "who": "lolem",
+   "text": "Xin mọi người dừng lại. Đầu bếp, cho tôi danh sách thực phẩm. Phục vụ chia hai nhóm: chuyển thực phẩm và kiểm kê. Đội kỹ thuật xử lý nguồn điện. Còn bánh kem…",
+   "tone": "firm, brisk",
+   "pause_after": 0.3
+  },
+  {
+   "id": "093",
+   "who": "lolem",
+   "text": "Nếu còn dùng được, chuyển sang phòng tiệc phụ. Nếu không, ta có một nghìn lý do để tổ chức… một buổi họp rút kinh nghiệm rất ngọt ngào.",
+   "tone": "dry, deadpan",
+   "pause_after": 1.0
+  },
+  {
+   "id": "094",
+   "who": "lolem",
+   "text": "Không ai tự ý vứt đồ. Ghi rõ số lượng và người phụ trách. Mọi người nghe chỉ đạo, không tranh cãi lúc xử lý sự cố.",
+   "tone": "firm, decisive",
+   "pause_after": 0.3
+  },
+  {
+   "id": "095",
+   "who": "daubep",
+   "text": "Rõ!",
+   "tone": "crisp, obedient",
+   "pause_after": 0.4
+  },
+  {
+   "id": "096",
+   "who": "canthan",
+   "text": "Rõ!",
+   "tone": "crisp, obedient",
+   "pause_after": 0.4
+  },
+  {
+   "id": "097",
+   "who": "hoangtu",
+   "text": "Sao mọi người nghe cô ấy nhanh hơn nghe ta vậy?",
+   "tone": "baffled, tired",
+   "pause_after": 0.3
+  },
+  {
+   "id": "098",
+   "who": "canthan",
+   "text": "Có thể vì cô ấy vừa đưa ra kế hoạch, vừa nói rõ ai phải làm gì, thưa điện hạ.",
+   "tone": "polite, deadpan",
+   "pause_after": 0.6
+  },
+  {
+   "id": "099",
+   "who": "ke",
+   "text": "Chỉ vài phút sau, nhà bếp ổn định, còn một nghìn chiếc bánh kem được đưa vào diện… cần giám sát đặc biệt.",
+   "tone": "dry, deadpan",
+   "pause_after": 0.4
+  },
+  {
+   "id": "100",
+   "who": "hoangtu",
+   "text": "Cô đã cứu buổi tiệc.",
+   "tone": "sincere, quiet",
+   "pause_after": 0.3
+  },
+  {
+   "id": "101",
+   "who": "lolem",
+   "text": "Không hẳn. Tôi chỉ chia việc cho đúng người. Một người không thể vừa nấu súp, giặt rèm và giải quyết khủng hoảng cùng lúc.",
+   "tone": "modest, steady",
+   "pause_after": 0.7
+  },
+  {
+   "id": "102",
+   "who": "hoangtu",
+   "text": "Ta nghĩ… hoàng cung cần cô.",
+   "tone": "thoughtful, sincere",
+   "pause_after": 0.9
+  },
+  {
+   "id": "103",
+   "who": "ke",
+   "text": "Nhạc dạ hội vang lên. Hoàng tử bước lên bục, cầm tờ giấy công bố kết quả.",
+   "tone": "dry, deadpan",
+   "pause_after": 0.3
+  },
+  {
+   "id": "104",
+   "who": "hoangtu",
+   "text": "Thưa quý vị, ta xin công bố người phù hợp nhất với vị trí hoàng cung đang tìm kiếm.",
+   "tone": "formal, grand",
+   "pause_after": 0.3
+  },
+  {
+   "id": "105",
+   "who": "hoangtu",
+   "text": "Người đó là… cô Lọ Lem!",
+   "tone": "grand, triumphant",
+   "pause_after": 0.9
+  },
+  {
+   "id": "106",
+   "who": "chica",
+   "text": "Khoan đã! Vậy cô ấy sẽ trở thành công chúa?",
+   "tone": "shocked, shrill",
+   "pause_after": 0.8
+  },
+  {
+   "id": "107",
+   "who": "hoangtu",
+   "text": "Không.",
+   "tone": "calm, firm",
+   "pause_after": 1.0
+  },
+  {
+   "id": "108",
+   "who": "hoangtu",
+   "text": "Cô ấy sẽ trở thành Cố vấn Quản lý Hoàng cung.",
+   "tone": "proud, clear",
+   "pause_after": 0.9
+  },
+  {
+   "id": "109",
+   "who": "chihai",
+   "text": "Cái gì cơ?",
+   "tone": "stunned, small",
+   "pause_after": 0.4
+  },
+  {
+   "id": "110",
+   "who": "hoangtu",
+   "text": "Ta không tổ chức buổi tuyển vợ. Ta tổ chức tuyển người giúp hoàng cung vận hành tốt hơn.",
+   "tone": "earnest, clear",
+   "pause_after": 0.3
+  },
+  {
+   "id": "111",
+   "who": "hoangtu",
+   "text": "Hoàng gia đã có đủ người biết khiêu vũ. Thứ chúng ta thiếu là người biết làm cho mọi việc chạy đúng giờ.",
+   "tone": "earnest, wry",
+   "pause_after": 0.6
+  },
+  {
+   "id": "112",
+   "who": "lolem",
+   "text": "Vậy tôi không cần kết hôn với hoàng tử để nhận công việc?",
+   "tone": "surprised, careful",
+   "pause_after": 0.3
+  },
+  {
+   "id": "113",
+   "who": "hoangtu",
+   "text": "Tất nhiên là không. Ta không muốn tuyển một người phải cưới ta mới được trả lương.",
+   "tone": "warm, wry",
+   "pause_after": 0.5
+  },
+  {
+   "id": "114",
+   "who": "hoangtu",
+   "text": "Từ ngày mai, mọi nhân viên hoàng cung đều có hợp đồng, lương và ngày nghỉ.",
+   "tone": "decisive, warm",
+   "pause_after": 0.5
+  },
+  {
+   "id": "115",
+   "who": "lolem",
+   "text": "Tôi muốn có quyền tuyển thêm nhân viên. Không thể để một người gánh hết mọi việc.",
+   "tone": "firm, calm",
+   "pause_after": 0.3
+  },
+  {
+   "id": "116",
+   "who": "hoangtu",
+   "text": "Được chấp thuận.",
+   "tone": "quick, warm",
+   "pause_after": 0.5
+  },
+  {
+   "id": "117",
+   "who": "chica",
+   "text": "Vậy… chúng tôi có thể xin việc không?",
+   "tone": "awkward, hesitant",
+   "pause_after": 0.3
+  },
+  {
+   "id": "118",
+   "who": "lolem",
+   "text": "Được chứ. Nhưng phải qua phỏng vấn. Chị cả, chị có thể làm việc nhóm không?",
+   "tone": "calm, businesslike",
+   "pause_after": 0.3
+  },
+  {
+   "id": "119",
+   "who": "chica",
+   "text": "Có. Miễn là mọi người làm theo ý chị.",
+   "tone": "vain, proud",
+   "pause_after": 0.3
+  },
+  {
+   "id": "120",
+   "who": "lolem",
+   "text": "Chưa đạt. Còn chị hai, chị có kỹ năng gì?",
+   "tone": "flat, businesslike",
+   "pause_after": 0.3
+  },
+  {
+   "id": "121",
+   "who": "chihai",
+   "text": "Em có thể tự tưởng tượng ra món ăn rất ngon.",
+   "tone": "proud, naive",
+   "pause_after": 0.3
+  },
+  {
+   "id": "122",
+   "who": "lolem",
+   "text": "Vậy chị phù hợp với vị trí… kiểm thử trí tưởng tượng.",
+   "tone": "dry, deadpan",
+   "pause_after": 0.3
+  },
+  {
+   "id": "123",
+   "who": "chihai",
+   "text": "Có lương không?",
+   "tone": "hopeful, quick",
+   "pause_after": 0.2
+  },
+  {
+   "id": "124",
+   "who": "lolem",
+   "text": "Có. Nhưng phải làm thật.",
+   "tone": "dry, firm",
+   "pause_after": 0.5
+  },
+  {
+   "id": "125",
+   "who": "chihai",
+   "text": "Thế thôi, em xin rút hồ sơ.",
+   "tone": "deflated, quick",
+   "pause_after": 1.0
+  },
+  {
+   "id": "126",
+   "who": "ke",
+   "text": "Đêm ấy, Lọ Lem rời hoàng cung trước mười hai giờ. Cô không đánh mất giày vì chạy vội, mà chỉ tháo một chiếc ra, đặt ngay ngắn trên bậc thềm.",
+   "tone": "warm, dry",
+   "pause_after": 0.3
+  },
+  {
+   "id": "127",
+   "who": "lolem",
+   "text": "Để lại một chiếc làm kỷ niệm. Với lại, đi giày thủy tinh cả tối đau chân thật.",
+   "tone": "wry, relieved",
+   "pause_after": 0.7
+  },
+  {
+   "id": "128",
+   "who": "ke",
+   "text": "Sáng hôm sau, hoàng tử đến nhà Lọ Lem. Lần này, chàng không hỏi ai có vừa giày hay không.",
+   "tone": "dry, deadpan",
+   "pause_after": 0.3
+  },
+  {
+   "id": "129",
+   "who": "hoangtu",
+   "text": "Ta mang đến hợp đồng lao động. Cô có thể xem kỹ điều khoản trước khi ký.",
+   "tone": "polite, warm",
+   "pause_after": 0.3
+  },
+  {
+   "id": "130",
+   "who": "lolem",
+   "text": "Vậy tôi ký. Nhưng tôi có một điều kiện: không ai được gọi tôi là “người may mắn được hoàng tử chọn”.",
+   "tone": "firm, wry",
+   "pause_after": 0.3
+  },
+  {
+   "id": "131",
+   "who": "lolem",
+   "text": "Người đã vượt qua phỏng vấn.",
+   "tone": "proud, calm",
+   "pause_after": 0.9
+  },
+  {
+   "id": "132",
+   "who": "ke",
+   "text": "Và thế là Lọ Lem có một công việc tử tế, một mức lương xứng đáng và một cuộc sống do chính mình chọn. Còn hoàng tử…",
+   "tone": "warm, dry",
+   "pause_after": 0.4
+  },
+  {
+   "id": "133",
+   "who": "hoangtu",
+   "text": "Cố vấn ơi! Ta có cuộc họp ngân sách lúc tám giờ!",
+   "tone": "flustered, whiny",
+   "pause_after": 0.3
+  },
+  {
+   "id": "134",
+   "who": "lolem",
+   "text": "Điện hạ, ngài là người chủ trì. Ngài phải đến trước tám giờ.",
+   "tone": "calm, firm",
+   "pause_after": 0.3
+  },
+  {
+   "id": "135",
+   "who": "hoangtu",
+   "text": "Ta là hoàng tử mà!",
+   "tone": "indignant, whiny",
+   "pause_after": 0.3
+  },
+  {
+   "id": "136",
+   "who": "lolem",
+   "text": "Vậy càng phải làm gương.",
+   "tone": "dry, deadpan",
+   "pause_after": 0.9
+  },
+  {
+   "id": "137",
+   "who": "ke",
+   "text": "Hoàng cung từ đó hoạt động hiệu quả hơn. Còn hai chị kế mở một lớp dạy tạo dáng trước gương. Học viên đầu tiên là… chiếc gương.",
+   "tone": "dry, deadpan",
+   "pause_after": 1.0
+  },
+  {
+   "id": "138",
+   "who": "ke",
+   "text": "Cổ tích dạy rằng đôi giày vừa chân có thể tìm được hoàng tử. Nhưng ngoài đời, một bản hợp đồng rõ ràng có khi đáng giá hơn cả giày thủy tinh.",
+   "tone": "warm, deadpan",
+   "pause_after": 0.7
+  },
+  {
+   "id": "139",
+   "who": "ke",
+   "text": "Nếu chọn một người trong truyện để quản lý công việc của bạn, bạn chọn Lọ Lem, bà tiên, hay tuyệt đối không chọn hai cô chị? Bình luận cho mình biết nhé.",
+   "tone": "warm, playful",
+   "pause_after": 0.5
+  }
+ ],
+ "images": [
+  {
+   "id": "I01",
+   "prompt": "Inside a cozy old fairytale cottage with a staircase and laundry baskets, warm morning light, wide shot. Cinderella scrubs the floor with a broom beside a laundry basket looking tired but composed, while the older stepsister leans over the stair railing above bossily shouting. a cartoon young woman named Cinderella, large round head, medium brown hair tied in a simple low bun, large expressive eyes, practical kind face, simple blue-gray work dress with a light-colored apron, plain shoes. a cartoon vain young woman, the older stepsister, elaborate styled hair, rose pink dress, chest puffed out proudly, holding a small hand mirror.",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I02",
+   "prompt": "Same cozy cottage interior, medium wide shot. The stepmother in the center proudly unrolls a very long checklist, the younger stepsister on the left holds out a tight shoe, and Cinderella on the right stands with arms full of laundry, giving a dry sideways look to the viewer. a cartoon middle-aged stepmother, tall rigid posture, tight high hair bun, sharp eyebrows, dark purple dress with a high collar, holding a long chore checklist. a cartoon young woman, the younger stepsister, curly hair tied with a big ribbon, warm orange-gold dress, naive self-confident look. a cartoon young woman named Cinderella, large round head, medium brown hair tied in a simple low bun, large expressive eyes, practical kind face, simple blue-gray work dress with a light-colored apron, plain shoes.",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I03",
+   "prompt": "Front yard of a modest fairytale cottage with a wooden door and garden path, daytime, medium wide shot. The messenger stands holding out the sealed card while the two stepsisters lean in excitedly, posing and dreaming of being princesses. a cartoon serious royal messenger man in a neat royal uniform, holding a card sealed with red wax. a cartoon vain young woman, the older stepsister, elaborate styled hair, rose pink dress, chest puffed out proudly, holding a small hand mirror. a cartoon young woman, the younger stepsister, curly hair tied with a big ribbon, warm orange-gold dress, naive self-confident look.",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I04",
+   "prompt": "Same cottage front yard, daytime, medium shot. The stepmother snatches the card with a haughty sneer while Cinderella in her work dress asks hopefully with hands clasped. a cartoon middle-aged stepmother, tall rigid posture, tight high hair bun, sharp eyebrows, dark purple dress with a high collar, holding a long chore checklist. a cartoon young woman named Cinderella, large round head, medium brown hair tied in a simple low bun, large expressive eyes, practical kind face, simple blue-gray work dress with a light-colored apron, plain shoes.",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I05",
+   "prompt": "Small fairytale cottage kitchen at dusk, warm hearth glow, wooden table, one pumpkin near the door, wide shot. Cinderella sits by the hearth with a card in her hands while a small bright flash of light reveals the fairy godmother, who pulls out a long sheet of terms and conditions with a stern official face. a cartoon young woman named Cinderella, large round head, medium brown hair tied in a simple low bun, large expressive eyes, practical kind face, simple blue-gray work dress with a light-colored apron, plain shoes. a cartoon petite elderly fairy godmother, soft silver-lavender hair, friendly round face, purple-blue robe, small glowing wand, a thick little rulebook tucked under one arm.",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I06",
+   "prompt": "Same dusky cottage kitchen, medium shot. Cinderella stands admiring herself, a pumpkin carriage and two horses sparkling outside the door behind them, the fairy godmother beside her shrugging with a sheepish smile. a cartoon young woman named Cinderella, large round head, medium brown hair tied in a simple low bun, large expressive eyes, practical kind face, simple blue-gray work dress with a light-colored apron, plain shoes. a cartoon petite elderly fairy godmother, soft silver-lavender hair, friendly round face, purple-blue robe, small glowing wand, a thick little rulebook tucked under one arm. She is now wearing an elegant light blue ball gown with a simple flowing skirt and understated glass slippers instead of the work dress and apron.",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I07",
+   "prompt": "Grand fairytale palace ballroom with chandeliers, polished floor, elegant banquet tables, and a formal registration desk with papers at one side, wide shot. The two stepsisters stand in line posing proudly while the clerk behind the desk looks patiently confused. a cartoon vain young woman, the older stepsister, elaborate styled hair, rose pink dress, chest puffed out proudly, holding a small hand mirror. a cartoon young woman, the younger stepsister, curly hair tied with a big ribbon, warm orange-gold dress, naive self-confident look. a cartoon royal clerk in a neat tidy uniform, holding forms and a clipboard, polite deadpan face.",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I08",
+   "prompt": "Far end of a grand fairytale palace ballroom, medium shot. The prince holds a very thick stack of paperwork looking exhausted and unimpressed while the courtier beside him explains something with a polite strained smile. a cartoon young prince, neatly combed light brown hair, small simple gold crown, slightly tired but kind eyes with faint dark circles, deep royal blue jacket with restrained gold trim, dark trousers. a cartoon royal courtier in a polite formal outfit, calm apologetic expression.",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I09",
+   "prompt": "Grand fairytale palace ballroom beside a registration desk, medium shot. Cinderella stands confidently holding a document satchel, speaking directly and calmly to the clerk, while the prince steps closer in the background listening with growing interest. a cartoon young woman named Cinderella, large round head, medium brown hair tied in a simple low bun, large expressive eyes, practical kind face, simple blue-gray work dress with a light-colored apron, plain shoes. a cartoon royal clerk in a neat tidy uniform, holding forms and a clipboard, polite deadpan face. a cartoon young prince, neatly combed light brown hair, small simple gold crown, slightly tired but kind eyes with faint dark circles, deep royal blue jacket with restrained gold trim, dark trousers. She is now wearing an elegant light blue ball gown with a simple flowing skirt and understated glass slippers instead of the work dress and apron.",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I10",
+   "prompt": "Grand fairytale palace ballroom interview desk, close medium shot. The clerk, trying to keep a straight face, listens while the older stepsister poses in moonlight by a window with chin raised and the younger stepsister dreamily gestures at an imaginary plate of food. a cartoon vain young woman, the older stepsister, elaborate styled hair, rose pink dress, chest puffed out proudly, holding a small hand mirror. a cartoon young woman, the younger stepsister, curly hair tied with a big ribbon, warm orange-gold dress, naive self-confident look. a cartoon royal clerk in a neat tidy uniform, holding forms and a clipboard, polite deadpan face.",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I11",
+   "prompt": "Busy royal palace kitchen with large cooking pots, shelves of ingredients, a cold storage door, and trays of cakes, wide shot. The panicked chef bursts in waving his arms, the courtier looks flustered and the prince looks horrified, chaos all around. a cartoon palace chef in an apron and a chef hat, panicked look. a cartoon royal courtier in a polite formal outfit, calm apologetic expression. a cartoon young prince, neatly combed light brown hair, small simple gold crown, slightly tired but kind eyes with faint dark circles, deep royal blue jacket with restrained gold trim, dark trousers.",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I12",
+   "prompt": "Same busy royal palace kitchen, medium shot, calm clear composition. Cinderella in the center raises one hand to take charge and points firmly while giving orders, the chef nods obediently and the prince watches impressed, trays of cakes behind them. a cartoon young woman named Cinderella, large round head, medium brown hair tied in a simple low bun, large expressive eyes, practical kind face, simple blue-gray work dress with a light-colored apron, plain shoes. a cartoon palace chef in an apron and a chef hat, panicked look. a cartoon young prince, neatly combed light brown hair, small simple gold crown, slightly tired but kind eyes with faint dark circles, deep royal blue jacket with restrained gold trim, dark trousers. She is now wearing an elegant light blue ball gown with a simple flowing skirt and understated glass slippers instead of the work dress and apron.",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I13",
+   "prompt": "Grand ballroom stage, medium wide shot. The prince stands on a small podium holding a sheet of paper, announcing a result with a decisive serious look, while the two stepsisters in the foreground stare frozen with mouths open in total shock. a cartoon young prince, neatly combed light brown hair, small simple gold crown, slightly tired but kind eyes with faint dark circles, deep royal blue jacket with restrained gold trim, dark trousers. a cartoon vain young woman, the older stepsister, elaborate styled hair, rose pink dress, chest puffed out proudly, holding a small hand mirror. a cartoon young woman, the younger stepsister, curly hair tied with a big ribbon, warm orange-gold dress, naive self-confident look.",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I14",
+   "prompt": "Quiet fairytale palace entrance at night, broad stone steps, moonlight, elegant doorway, wide shot. Cinderella has carefully placed one glass slipper neatly on the top step and walks away with a content, relieved smile. a cartoon young woman named Cinderella, large round head, medium brown hair tied in a simple low bun, large expressive eyes, practical kind face, simple blue-gray work dress with a light-colored apron, plain shoes. She is now wearing an elegant light blue ball gown with a simple flowing skirt and understated glass slippers instead of the work dress and apron.",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I15",
+   "prompt": "Doorway of a modest fairytale cottage in warm bright morning light, medium shot. The prince, carrying a sealed contract and a huge stack of files, stands before Cinderella who takes the pen with a confident calm smile. a cartoon young woman named Cinderella, large round head, medium brown hair tied in a simple low bun, large expressive eyes, practical kind face, simple blue-gray work dress with a light-colored apron, plain shoes. a cartoon young prince, neatly combed light brown hair, small simple gold crown, slightly tired but kind eyes with faint dark circles, deep royal blue jacket with restrained gold trim, dark trousers.",
+   "w": 1344,
+   "h": 768
+  }
+ ],
+ "shots": [
+  {
+   "lines": [
+    "001",
+    "002"
+   ],
+   "image": "I01",
+   "motion": "zoom_in",
+   "focus": [
+    0.4,
+    0.6
+   ]
+  },
+  {
+   "lines": [
+    "003",
+    "004",
+    "005"
+   ],
+   "image": "I01",
+   "motion": "still",
+   "focus": [
+    0.7,
+    0.2
+   ],
+   "sfx": [
+    {
+     "name": "ting",
+     "at": "start"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "006"
+   ],
+   "image": "I01",
+   "motion": "zoom_in",
+   "focus": [
+    0.35,
+    0.65
+   ]
+  },
+  {
+   "lines": [
+    "007",
+    "008",
+    "009"
+   ],
+   "image": "I02",
+   "motion": "zoom_in",
+   "focus": [
+    0.2,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "010"
+   ],
+   "image": "I02",
+   "motion": "zoom_in",
+   "focus": [
+    0.8,
+    0.55
+   ]
+  },
+  {
+   "lines": [
+    "011",
+    "012",
+    "013"
+   ],
+   "image": "I02",
+   "motion": "still",
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "lines": [
+    "014"
+   ],
+   "image": "I02",
+   "motion": "zoom_in",
+   "focus": [
+    0.8,
+    0.55
+   ]
+  },
+  {
+   "lines": [
+    "015",
+    "016"
+   ],
+   "image": "I01",
+   "motion": "zoom_out",
+   "focus": [
+    0.4,
+    0.6
+   ]
+  },
+  {
+   "lines": [
+    "017",
+    "018"
+   ],
+   "image": "I03",
+   "motion": "pan_right",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "019"
+   ],
+   "image": "I03",
+   "motion": "zoom_in",
+   "focus": [
+    0.75,
+    0.45
+   ]
+  },
+  {
+   "lines": [
+    "020"
+   ],
+   "image": "I03",
+   "motion": "still",
+   "focus": [
+    0.2,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "021",
+    "022",
+    "023"
+   ],
+   "image": "I04",
+   "motion": "zoom_in",
+   "focus": [
+    0.3,
+    0.4
+   ]
+  },
+  {
+   "lines": [
+    "024",
+    "025",
+    "026"
+   ],
+   "image": "I03",
+   "motion": "pan_left",
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "lines": [
+    "027"
+   ],
+   "image": "I04",
+   "motion": "zoom_in",
+   "focus": [
+    0.3,
+    0.4
+   ]
+  },
+  {
+   "lines": [
+    "028",
+    "029",
+    "030"
+   ],
+   "image": "I05",
+   "motion": "still",
+   "focus": [
+    0.3,
+    0.55
+   ]
+  },
+  {
+   "lines": [
+    "031",
+    "032"
+   ],
+   "image": "I05",
+   "motion": "zoom_in",
+   "focus": [
+    0.3,
+    0.55
+   ],
+   "sfx": [
+    {
+     "name": "magic",
+     "at": "start"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "033",
+    "034"
+   ],
+   "image": "I05",
+   "motion": "still",
+   "focus": [
+    0.35,
+    0.55
+   ]
+  },
+  {
+   "lines": [
+    "035",
+    "036"
+   ],
+   "image": "I05",
+   "motion": "zoom_in",
+   "focus": [
+    0.3,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "037",
+    "038",
+    "039"
+   ],
+   "image": "I05",
+   "motion": "zoom_in",
+   "focus": [
+    0.65,
+    0.5
+   ],
+   "sfx": [
+    {
+     "name": "stamp",
+     "at": "start"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "040",
+    "041",
+    "042"
+   ],
+   "image": "I05",
+   "motion": "still",
+   "focus": [
+    0.3,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "043"
+   ],
+   "image": "I05",
+   "motion": "zoom_in",
+   "focus": [
+    0.3,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "044"
+   ],
+   "image": "I06",
+   "motion": "zoom_in",
+   "focus": [
+    0.3,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "045"
+   ],
+   "image": "I07",
+   "motion": "pan_left",
+   "focus": [
+    0.5,
+    0.3
+   ]
+  },
+  {
+   "lines": [
+    "046",
+    "047",
+    "048"
+   ],
+   "image": "I07",
+   "motion": "zoom_in",
+   "focus": [
+    0.3,
+    0.55
+   ]
+  },
+  {
+   "lines": [
+    "049",
+    "050",
+    "051",
+    "052"
+   ],
+   "image": "I07",
+   "motion": "still",
+   "focus": [
+    0.7,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "053",
+    "054",
+    "055"
+   ],
+   "image": "I08",
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "lines": [
+    "056",
+    "057",
+    "058"
+   ],
+   "image": "I08",
+   "motion": "shake",
+   "focus": [
+    0.3,
+    0.4
+   ]
+  },
+  {
+   "lines": [
+    "059",
+    "060",
+    "061"
+   ],
+   "image": "I09",
+   "motion": "zoom_in",
+   "focus": [
+    0.3,
+    0.4
+   ]
+  },
+  {
+   "lines": [
+    "062",
+    "063"
+   ],
+   "image": "I09",
+   "motion": "still",
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "lines": [
+    "064",
+    "065"
+   ],
+   "image": "I10",
+   "motion": "zoom_in",
+   "focus": [
+    0.2,
+    0.5
+   ],
+   "sfx": [
+    {
+     "name": "ting",
+     "at": "start"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "066",
+    "067"
+   ],
+   "image": "I10",
+   "motion": "still",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "068",
+    "069",
+    "070",
+    "071"
+   ],
+   "image": "I10",
+   "motion": "zoom_in",
+   "focus": [
+    0.8,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "072"
+   ],
+   "image": "I09",
+   "motion": "zoom_in",
+   "focus": [
+    0.3,
+    0.4
+   ]
+  },
+  {
+   "lines": [
+    "073"
+   ],
+   "image": "I09",
+   "motion": "still",
+   "focus": [
+    0.3,
+    0.45
+   ]
+  },
+  {
+   "lines": [
+    "074",
+    "075",
+    "076",
+    "077"
+   ],
+   "image": "I09",
+   "motion": "zoom_in",
+   "focus": [
+    0.8,
+    0.4
+   ]
+  },
+  {
+   "lines": [
+    "078",
+    "079"
+   ],
+   "image": "I09",
+   "motion": "still",
+   "focus": [
+    0.3,
+    0.45
+   ]
+  },
+  {
+   "lines": [
+    "080",
+    "081",
+    "082"
+   ],
+   "image": "I09",
+   "motion": "zoom_in",
+   "focus": [
+    0.8,
+    0.4
+   ]
+  },
+  {
+   "lines": [
+    "083",
+    "084"
+   ],
+   "image": "I09",
+   "motion": "still",
+   "focus": [
+    0.3,
+    0.4
+   ],
+   "sfx": [
+    {
+     "name": "scratch",
+     "at": "start"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "085"
+   ],
+   "image": "I09",
+   "motion": "zoom_in",
+   "focus": [
+    0.8,
+    0.4
+   ]
+  },
+  {
+   "lines": [
+    "086",
+    "087"
+   ],
+   "image": "I11",
+   "motion": "shake",
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "sfx": [
+    {
+     "name": "thud",
+     "at": "start"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "088",
+    "089",
+    "090"
+   ],
+   "image": "I11",
+   "motion": "zoom_in",
+   "focus": [
+    0.8,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "091"
+   ],
+   "image": "I11",
+   "motion": "still",
+   "focus": [
+    0.4,
+    0.55
+   ]
+  },
+  {
+   "lines": [
+    "092"
+   ],
+   "image": "I12",
+   "motion": "zoom_in",
+   "focus": [
+    0.4,
+    0.45
+   ]
+  },
+  {
+   "lines": [
+    "093"
+   ],
+   "image": "I12",
+   "motion": "still",
+   "focus": [
+    0.4,
+    0.45
+   ]
+  },
+  {
+   "lines": [
+    "094",
+    "095",
+    "096"
+   ],
+   "image": "I12",
+   "motion": "zoom_in",
+   "focus": [
+    0.4,
+    0.4
+   ]
+  },
+  {
+   "lines": [
+    "097",
+    "098"
+   ],
+   "image": "I12",
+   "motion": "still",
+   "focus": [
+    0.8,
+    0.45
+   ]
+  },
+  {
+   "lines": [
+    "099"
+   ],
+   "image": "I12",
+   "motion": "zoom_out",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sfx": [
+    {
+     "name": "ting",
+     "at": "end"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "100",
+    "101",
+    "102"
+   ],
+   "image": "I12",
+   "motion": "zoom_in",
+   "focus": [
+    0.8,
+    0.45
+   ]
+  },
+  {
+   "lines": [
+    "103",
+    "104"
+   ],
+   "image": "I13",
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "sfx": [
+    {
+     "name": "magic",
+     "at": "end"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "105"
+   ],
+   "image": "I13",
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.3
+   ]
+  },
+  {
+   "lines": [
+    "106"
+   ],
+   "image": "I13",
+   "motion": "shake",
+   "focus": [
+    0.5,
+    0.75
+   ],
+   "sfx": [
+    {
+     "name": "trombone",
+     "at": "start"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "107",
+    "108"
+   ],
+   "image": "I13",
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.3
+   ]
+  },
+  {
+   "lines": [
+    "109"
+   ],
+   "image": "I13",
+   "motion": "shake",
+   "focus": [
+    0.5,
+    0.75
+   ]
+  },
+  {
+   "lines": [
+    "110",
+    "111"
+   ],
+   "image": "I13",
+   "motion": "still",
+   "focus": [
+    0.5,
+    0.3
+   ]
+  },
+  {
+   "lines": [
+    "112",
+    "113"
+   ],
+   "image": "I09",
+   "motion": "zoom_in",
+   "focus": [
+    0.3,
+    0.4
+   ]
+  },
+  {
+   "lines": [
+    "114"
+   ],
+   "image": "I09",
+   "motion": "still",
+   "focus": [
+    0.8,
+    0.4
+   ]
+  },
+  {
+   "lines": [
+    "115",
+    "116"
+   ],
+   "image": "I09",
+   "motion": "zoom_in",
+   "focus": [
+    0.3,
+    0.4
+   ],
+   "sfx": [
+    {
+     "name": "stamp",
+     "at": "start"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "117",
+    "118",
+    "119",
+    "120"
+   ],
+   "image": "I10",
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "121",
+    "122",
+    "123",
+    "124"
+   ],
+   "image": "I10",
+   "motion": "still",
+   "focus": [
+    0.8,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "125"
+   ],
+   "image": "I10",
+   "motion": "zoom_in",
+   "focus": [
+    0.8,
+    0.5
+   ],
+   "sfx": [
+    {
+     "name": "trombone",
+     "at": "start"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "126",
+    "127"
+   ],
+   "image": "I14",
+   "motion": "zoom_out",
+   "focus": [
+    0.5,
+    0.6
+   ]
+  },
+  {
+   "lines": [
+    "128",
+    "129"
+   ],
+   "image": "I15",
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "lines": [
+    "130",
+    "131"
+   ],
+   "image": "I15",
+   "motion": "still",
+   "focus": [
+    0.3,
+    0.4
+   ]
+  },
+  {
+   "lines": [
+    "132",
+    "133"
+   ],
+   "image": "I15",
+   "motion": "zoom_in",
+   "focus": [
+    0.7,
+    0.35
+   ]
+  },
+  {
+   "lines": [
+    "134",
+    "135",
+    "136"
+   ],
+   "image": "I15",
+   "motion": "still",
+   "focus": [
+    0.3,
+    0.4
+   ]
+  },
+  {
+   "lines": [
+    "137"
+   ],
+   "image": "I10",
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "138",
+    "139"
+   ],
+   "image": "I15",
+   "motion": "zoom_out",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "sfx": [
+    {
+     "name": "scratch",
+     "at": "end"
+    }
+   ]
+  }
+ ]
+}

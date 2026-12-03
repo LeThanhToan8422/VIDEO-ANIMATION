@@ -8,9 +8,9 @@
 SLUG=$1; DIR=$2; cd "$(dirname "$0")/.."
 for n in $(seq 1 80); do
   s=""
-  for j in 1 2 3; do sleep 3; s=$(kaggle kernels status minchill/$SLUG 2>&1 | grep -o 'KernelWorkerStatus\.[A-Z]*'); case "$s" in *RUNNING*|*ERROR*|*COMPLETE*) break;; esac; done
+  for j in 1 2 3; do sleep 3; s=$(kaggle kernels status ${KAGGLE_USERNAME:-minchill}/$SLUG 2>&1 | grep -o 'KernelWorkerStatus\.[A-Z]*'); case "$s" in *RUNNING*|*ERROR*|*COMPLETE*) break;; esac; done
   echo "lần $n: $s"
   case "$s" in *RUNNING*) echo "ĐANG CHẠY"; exit 0;; *ERROR*) echo "lỗi"; exit 1;; esac
-  kaggle kernels delete minchill/$SLUG -y >/dev/null 2>&1
+  kaggle kernels delete ${KAGGLE_USERNAME:-minchill}/$SLUG -y >/dev/null 2>&1
   PYTHONIOENCODING=utf-8 kaggle kernels push -p "$DIR" 2>&1 | tail -1
 done

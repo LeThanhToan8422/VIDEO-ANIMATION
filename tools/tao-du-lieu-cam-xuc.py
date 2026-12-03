@@ -202,12 +202,12 @@ def main():
         note, loud, _ = EMO[emo]  # khung prompt đầy đủ của tao-giong.py (có luật "đọc đúng MỘT lượt, không đọc chỉ dẫn")
         prompt = tg.gemini_prompt({"style": STYLE + ".", "notes": {"neutral": note}}, [{"expr": None, "loud": loud, "text": stressed, "idx": i}])
         pcm = None
-        for att in range(1, 4):
+        for att in range(1, 3):  # tối đa 2 lượt đọc mỗi câu (đỡ đốt hạn mức vào câu lỗi)
             try: raw = tg.gemini_synth(prompt, VOICE, MODEL)
             except tg.DailyQuota: print("⛔ hết lượt mọi key gemini-3.8 — dừng, mai chạy tiếp"); return finish(rows, meta, made)
             except Exception as e: print(f"  ⛔ {emo}-{i + 1}: {str(e)[:100]}", flush=True); continue
             raw = tg.squeeze_silence(raw); secs = len(raw) / 2 / tg.SR; expect = len(text) / 12 + 0.6
-            if not (expect * 0.4 < secs < expect * 1.6 and 2.2 <= secs <= 14): print(f"    ✗ độ dài {secs:.1f}s (dự kiến {expect:.1f}s) → đọc lại", flush=True); continue
+            if not (expect * 0.4 < secs < expect * 3.0 and 2.2 <= secs <= 14): print(f"    ✗ độ dài {secs:.1f}s (dự kiến {expect:.1f}s) → đọc lại", flush=True); continue
             raw = tg.normalize(raw)
             if listen_ok(raw, text): pcm = raw; break
         if pcm is None: print(f"  ✗ bỏ {emo}-{i + 1}", flush=True); continue

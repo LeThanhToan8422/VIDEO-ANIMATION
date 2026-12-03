@@ -1,0 +1,1381 @@
+{
+ "ep": 5,
+ "title": "Pinocchio – Cậu bé nói dối và cái mũi không biết giữ bí mật",
+ "music": "vui",
+ "characters": [
+  {
+   "id": "ke",
+   "name": "Người kể",
+   "voice_kind": "narrator",
+   "desc_en": ""
+  },
+  {
+   "id": "pino",
+   "name": "Pinocchio",
+   "voice_kind": "boy",
+   "desc_en": "a cartoon wooden puppet boy named Pinocchio, round wooden face, short black hair, small yellow hat, yellow shirt, red shorts, brown shoes, visible simple wooden joints at elbows and knees, a long flexible wooden nose"
+  },
+  {
+   "id": "gep",
+   "name": "Geppetto",
+   "voice_kind": "old_man",
+   "desc_en": "a cartoon kind elderly woodcarver named Geppetto, white hair and white moustache, warm friendly face, blue shirt, brown work apron, simple trousers and shoes, slightly stooped posture"
+  },
+  {
+   "id": "jim",
+   "name": "Jiminy",
+   "voice_kind": "creature_squeaky",
+   "desc_en": "a tiny cartoon green cricket named Jiminy Cricket, small green body, expressive eyes, short green jacket and tiny hat, upright confident posture, much smaller than a human"
+  },
+  {
+   "id": "fairy",
+   "name": "Bà Tiên",
+   "voice_kind": "woman",
+   "desc_en": "a cartoon kind but firm fairy, mature friendly face, light-colored hair, light blue simple dress, softly glowing magic wand, elegant simple silhouette"
+  },
+  {
+   "id": "baker",
+   "name": "Người bán bánh",
+   "voice_kind": "old_woman",
+   "desc_en": "a cartoon cheerful middle-aged village baker, simple white apron, friendly round face"
+  },
+  {
+   "id": "mail",
+   "name": "Người đưa thư",
+   "voice_kind": "deep_man",
+   "desc_en": "a cartoon thin village mail carrier, simple cap, carrying a large mail bag, serious polite face"
+  }
+ ],
+ "lines": [
+  {
+   "id": "001",
+   "who": "ke",
+   "text": "Ngày xửa ngày xưa, ở một ngôi làng yên bình, có ông thợ mộc Geppetto sống cùng cậu con trai bằng gỗ Pinocchio.",
+   "tone": "warm, storybook",
+   "pause_after": 0.3
+  },
+  {
+   "id": "002",
+   "who": "ke",
+   "text": "Cậu bé rất ngoan, rất đáng yêu, và có một tài năng đặc biệt: biến những việc đơn giản thành chuyện phức tạp.",
+   "tone": "dry, playful",
+   "pause_after": 0.5
+  },
+  {
+   "id": "003",
+   "who": "gep",
+   "text": "Pinocchio, con giúp cha mang chiếc ghế này ra ngoài nhé. Nhớ cẩn thận, chân ghế mới sửa xong, đừng làm gãy nữa.",
+   "tone": "warm, patient",
+   "pause_after": 0.3
+  },
+  {
+   "id": "004",
+   "who": "pino",
+   "text": "Cha cứ yên tâm! Con cẩn thận số một!",
+   "tone": "confident, cheerful",
+   "pause_after": 0.3
+  },
+  {
+   "id": "005",
+   "who": "jim",
+   "text": "Câu nói đó thường xuất hiện ngay trước khi có chuyện.",
+   "tone": "dry deadpan",
+   "pause_after": 0.5
+  },
+  {
+   "id": "006",
+   "who": "pino",
+   "text": "À, chiếc ghế tự ngã.",
+   "tone": "frozen, awkward",
+   "pause_after": 0.4
+  },
+  {
+   "id": "007",
+   "who": "gep",
+   "text": "Cha chưa hỏi gì mà.",
+   "tone": "calm, flat",
+   "pause_after": 0.4
+  },
+  {
+   "id": "008",
+   "who": "pino",
+   "text": "Con chỉ muốn cung cấp thông tin trước.",
+   "tone": "nervous, quick",
+   "pause_after": 0.4
+  },
+  {
+   "id": "009",
+   "who": "jim",
+   "text": "Thông tin đầu tiên trong ngày. Và nó đã không đáng tin.",
+   "tone": "dry deadpan",
+   "pause_after": 0.9
+  },
+  {
+   "id": "010",
+   "who": "gep",
+   "text": "Con có làm rơi ghế không?",
+   "tone": "gentle, curious",
+   "pause_after": 0.3
+  },
+  {
+   "id": "011",
+   "who": "pino",
+   "text": "Không ạ! Con chỉ đặt ghế xuống hơi mạnh.",
+   "tone": "too bright, fake",
+   "pause_after": 0.3
+  },
+  {
+   "id": "012",
+   "who": "gep",
+   "text": "Vậy sao chân ghế lại gãy?",
+   "tone": "puzzled, calm",
+   "pause_after": 0.3
+  },
+  {
+   "id": "013",
+   "who": "pino",
+   "text": "Có thể nó nhớ lại một chấn thương cũ.",
+   "tone": "straight-faced, quick",
+   "pause_after": 0.4
+  },
+  {
+   "id": "014",
+   "who": "jim",
+   "text": "Cái ghế vừa được sửa. Nó chưa có thời gian để nhớ.",
+   "tone": "dry deadpan",
+   "pause_after": 0.8
+  },
+  {
+   "id": "015",
+   "who": "pino",
+   "text": "Ơ! Mũi con!",
+   "tone": "panicked, high",
+   "pause_after": 0.3
+  },
+  {
+   "id": "016",
+   "who": "gep",
+   "text": "Lại dài rồi.",
+   "tone": "calm, tired",
+   "pause_after": 0.4
+  },
+  {
+   "id": "017",
+   "who": "pino",
+   "text": "Chắc tại hôm qua con ngủ sai tư thế.",
+   "tone": "flustered, fast",
+   "pause_after": 0.3
+  },
+  {
+   "id": "018",
+   "who": "jim",
+   "text": "Cậu vừa nói dối về lời nói dối. Đây là kiểu tăng trưởng kép.",
+   "tone": "dry deadpan",
+   "pause_after": 0.8
+  },
+  {
+   "id": "019",
+   "who": "ke",
+   "text": "Pinocchio có một bí mật: mỗi khi cậu nói dối, chiếc mũi gỗ sẽ dài ra.",
+   "tone": "warm, storybook",
+   "pause_after": 0.3
+  },
+  {
+   "id": "020",
+   "who": "ke",
+   "text": "Điều đáng tiếc là cậu biết rất rõ chuyện đó, nhưng vẫn nghĩ mình có thể xử lý bằng cách nói dối khéo hơn.",
+   "tone": "dry, amused",
+   "pause_after": 0.6
+  },
+  {
+   "id": "021",
+   "who": "pino",
+   "text": "Không sao. Chỉ cần không ai nhìn thấy là được.",
+   "tone": "determined, hushed",
+   "pause_after": 0.3
+  },
+  {
+   "id": "022",
+   "who": "jim",
+   "text": "Cậu đang định giải quyết vấn đề bằng cách che phần dễ nhìn thấy nhất của vấn đề?",
+   "tone": "dry deadpan",
+   "pause_after": 0.4
+  },
+  {
+   "id": "023",
+   "who": "pino",
+   "text": "Chính xác. Đó gọi là chiến lược.",
+   "tone": "proud, quick",
+   "pause_after": 0.5
+  },
+  {
+   "id": "024",
+   "who": "pino",
+   "text": "Khăn này chất lượng kém.",
+   "tone": "annoyed, flustered",
+   "pause_after": 0.3
+  },
+  {
+   "id": "025",
+   "who": "jim",
+   "text": "Khăn không được thiết kế để bọc một cái cột.",
+   "tone": "dry deadpan",
+   "pause_after": 0.8
+  },
+  {
+   "id": "026",
+   "who": "pino",
+   "text": "Vậy dùng mũ!",
+   "tone": "excited, hurried",
+   "pause_after": 0.4
+  },
+  {
+   "id": "027",
+   "who": "jim",
+   "text": "Chúc mừng. Bây giờ cậu có thêm một tầng mái.",
+   "tone": "dry deadpan",
+   "pause_after": 0.7
+  },
+  {
+   "id": "028",
+   "who": "pino",
+   "text": "Cha không được biết chuyện này.",
+   "tone": "whispering, anxious",
+   "pause_after": 0.3
+  },
+  {
+   "id": "029",
+   "who": "jim",
+   "text": "Cha cậu đang đứng cách đây ba bước.",
+   "tone": "dry deadpan",
+   "pause_after": 0.5
+  },
+  {
+   "id": "030",
+   "who": "gep",
+   "text": "Cha nghe hết rồi.",
+   "tone": "calm, flat",
+   "pause_after": 1.0
+  },
+  {
+   "id": "031",
+   "who": "ke",
+   "text": "Geppetto bảo Pinocchio mang một ổ bánh về nhà. Đây vốn là nhiệm vụ đơn giản.",
+   "tone": "warm, storybook",
+   "pause_after": 0.3
+  },
+  {
+   "id": "032",
+   "who": "ke",
+   "text": "Nhưng Pinocchio quyết định ra ngoài với một cái mũi dài và một kế hoạch còn dài hơn.",
+   "tone": "dry, amused",
+   "pause_after": 0.5
+  },
+  {
+   "id": "033",
+   "who": "baker",
+   "text": "Chào Pinocchio! Hôm nay cháu cần mua gì?",
+   "tone": "cheerful, friendly",
+   "pause_after": 0.3
+  },
+  {
+   "id": "034",
+   "who": "pino",
+   "text": "Cháu chỉ ghé qua thôi. Mũi cháu, à, khăn cháu bị gió thổi phồng.",
+   "tone": "nervous, fast",
+   "pause_after": 0.3
+  },
+  {
+   "id": "035",
+   "who": "baker",
+   "text": "Khăn của cháu có hình dáng hơi giống cái mũi.",
+   "tone": "puzzled, frank",
+   "pause_after": 0.3
+  },
+  {
+   "id": "036",
+   "who": "pino",
+   "text": "Đó là kiểu khăn mới. Thời trang ở thành phố.",
+   "tone": "fake confident",
+   "pause_after": 0.3
+  },
+  {
+   "id": "037",
+   "who": "baker",
+   "text": "Thành phố nào bán khăn có thể làm rơi bánh từ xa vậy?",
+   "tone": "dry, suspicious",
+   "pause_after": 0.3
+  },
+  {
+   "id": "038",
+   "who": "pino",
+   "text": "Cháu không làm rơi! Ổ bánh tự nhảy!",
+   "tone": "flustered, rushed",
+   "pause_after": 0.3
+  },
+  {
+   "id": "039",
+   "who": "jim",
+   "text": "Ổ bánh này có tham vọng lớn đấy.",
+   "tone": "whispered, dry",
+   "pause_after": 0.8
+  },
+  {
+   "id": "040",
+   "who": "ke",
+   "text": "Pinocchio cúi xuống nhặt bánh. Mũi dài vướng vào quầy, kéo theo cả tấm khăn trải bàn, và vài chiếc bánh lăn xuống đất.",
+   "tone": "fast, comic",
+   "pause_after": 0.5
+  },
+  {
+   "id": "041",
+   "who": "baker",
+   "text": "Cháu có muốn nói thật không?",
+   "tone": "flat, patient",
+   "pause_after": 0.4
+  },
+  {
+   "id": "042",
+   "who": "pino",
+   "text": "Cháu đang cân nhắc.",
+   "tone": "sighing, small",
+   "pause_after": 0.4
+  },
+  {
+   "id": "043",
+   "who": "jim",
+   "text": "Cân nhắc nhanh lên. Quầy bánh không có bảo hiểm cho mũi.",
+   "tone": "dry deadpan",
+   "pause_after": 0.9
+  },
+  {
+   "id": "044",
+   "who": "ke",
+   "text": "Chẳng mấy chốc, chiếc mũi không còn là chuyện riêng của Pinocchio. Nó đã trở thành một hạng mục hạ tầng.",
+   "tone": "dry, amused",
+   "pause_after": 0.5
+  },
+  {
+   "id": "045",
+   "who": "pino",
+   "text": "Chỉ cần về nhà. Không ai nhìn thấy thì mọi chuyện sẽ ổn.",
+   "tone": "hopeful, hurried",
+   "pause_after": 0.4
+  },
+  {
+   "id": "046",
+   "who": "pino",
+   "text": "Cửa nhà này xây hơi thấp.",
+   "tone": "straining, fake casual",
+   "pause_after": 0.3
+  },
+  {
+   "id": "047",
+   "who": "jim",
+   "text": "Cửa vẫn cao như hôm qua.",
+   "tone": "dry deadpan",
+   "pause_after": 0.3
+  },
+  {
+   "id": "048",
+   "who": "pino",
+   "text": "Có thể nhà đang lún.",
+   "tone": "desperate, quick",
+   "pause_after": 0.3
+  },
+  {
+   "id": "049",
+   "who": "jim",
+   "text": "Nhà không lún. Mũi cậu đang phát triển.",
+   "tone": "dry deadpan",
+   "pause_after": 0.8
+  },
+  {
+   "id": "050",
+   "who": "mail",
+   "text": "Xin lỗi, cháu có thể thu cái vật thể này lại một chút không?",
+   "tone": "formal, polite",
+   "pause_after": 0.3
+  },
+  {
+   "id": "051",
+   "who": "pino",
+   "text": "Đây là mũi cháu.",
+   "tone": "small, embarrassed",
+   "pause_after": 0.3
+  },
+  {
+   "id": "052",
+   "who": "mail",
+   "text": "À. Vậy cháu có thể thu mũi lại một chút không?",
+   "tone": "formal, robotic",
+   "pause_after": 0.3
+  },
+  {
+   "id": "053",
+   "who": "pino",
+   "text": "Cháu đang cố.",
+   "tone": "strained, quick",
+   "pause_after": 0.3
+  },
+  {
+   "id": "054",
+   "who": "mail",
+   "text": "Cháu cố nhanh nhé. Tôi đang giao thư, không phải điều khiển máy bay tránh cột điện.",
+   "tone": "formal, dry",
+   "pause_after": 0.4
+  },
+  {
+   "id": "055",
+   "who": "jim",
+   "text": "Tin tốt: cậu đã được công nhận là vật cản giao thông.",
+   "tone": "dry deadpan",
+   "pause_after": 1.0
+  },
+  {
+   "id": "056",
+   "who": "pino",
+   "text": "Bà Tiên! Bà giúp cháu với! Mũi cháu dài quá rồi!",
+   "tone": "pleading, loud",
+   "pause_after": 0.3
+  },
+  {
+   "id": "057",
+   "who": "fairy",
+   "text": "Ta thấy rồi.",
+   "tone": "calm, firm",
+   "pause_after": 0.4
+  },
+  {
+   "id": "058",
+   "who": "pino",
+   "text": "Bà có thể làm nó ngắn lại không?",
+   "tone": "hopeful, quick",
+   "pause_after": 0.3
+  },
+  {
+   "id": "059",
+   "who": "fairy",
+   "text": "Ta có thể. Nhưng trước hết, con cần nói thật chuyện đã xảy ra.",
+   "tone": "gentle, firm",
+   "pause_after": 0.3
+  },
+  {
+   "id": "060",
+   "who": "pino",
+   "text": "Cháu đã nói thật rồi ạ.",
+   "tone": "too innocent",
+   "pause_after": 0.3
+  },
+  {
+   "id": "061",
+   "who": "fairy",
+   "text": "Phép màu vừa trả lời thay ta.",
+   "tone": "dry, calm",
+   "pause_after": 0.5
+  },
+  {
+   "id": "062",
+   "who": "jim",
+   "text": "Ít nhất lần này có bằng chứng vật lý.",
+   "tone": "dry deadpan",
+   "pause_after": 0.6
+  },
+  {
+   "id": "063",
+   "who": "pino",
+   "text": "Cháu chỉ làm gãy chân ghế, làm rơi vài cái bánh, mắc mũi vào cửa, cản đường người đưa thư, và nói dối một chút.",
+   "tone": "fast, sheepish",
+   "pause_after": 0.4
+  },
+  {
+   "id": "064",
+   "who": "fairy",
+   "text": "Một chút của con có vẻ cần bản đồ.",
+   "tone": "dry, gentle",
+   "pause_after": 0.8
+  },
+  {
+   "id": "065",
+   "who": "pino",
+   "text": "Bà làm ngắn mũi trước được không? Rồi cháu sẽ kể.",
+   "tone": "pleading, small",
+   "pause_after": 0.3
+  },
+  {
+   "id": "066",
+   "who": "fairy",
+   "text": "Không. Ta không thể dùng phép màu để xóa hậu quả trong khi con vẫn chưa chịu nhận trách nhiệm.",
+   "tone": "gentle, authoritative",
+   "pause_after": 0.4
+  },
+  {
+   "id": "067",
+   "who": "jim",
+   "text": "Điều khoản này hợp lý. Ta đề nghị đọc kỹ trước khi bấm đồng ý.",
+   "tone": "dry deadpan",
+   "pause_after": 0.7
+  },
+  {
+   "id": "068",
+   "who": "fairy",
+   "text": "Khi con nói thật, chiếc mũi sẽ ngừng dài ra. Nhưng con vẫn phải sửa những gì mình đã gây ra.",
+   "tone": "calm, clear",
+   "pause_after": 0.4
+  },
+  {
+   "id": "069",
+   "who": "pino",
+   "text": "Vậy cháu phải tự sửa ạ?",
+   "tone": "small, downcast",
+   "pause_after": 0.4
+  },
+  {
+   "id": "070",
+   "who": "fairy",
+   "text": "Đúng. Phép màu không phải đội sửa chữa lưu động.",
+   "tone": "dry, gentle",
+   "pause_after": 1.0
+  },
+  {
+   "id": "071",
+   "who": "pino",
+   "text": "Cha ơi, con làm gãy chân ghế. Con sợ cha buồn nên con nói dối.",
+   "tone": "slow, quiet, sincere",
+   "pause_after": 0.5
+  },
+  {
+   "id": "072",
+   "who": "pino",
+   "text": "Rồi con nói dối tiếp để che lời nói dối trước. Con làm rơi bánh, làm rối quầy hàng, mắc mũi vào cửa và cản đường người đưa thư.",
+   "tone": "slow, quiet, sincere",
+   "pause_after": 0.7
+  },
+  {
+   "id": "073",
+   "who": "gep",
+   "text": "Con có biết điều gì làm cha buồn nhất không?",
+   "tone": "warm, gentle",
+   "pause_after": 0.5
+  },
+  {
+   "id": "074",
+   "who": "pino",
+   "text": "Vì con làm hỏng ghế ạ?",
+   "tone": "small, ashamed",
+   "pause_after": 0.5
+  },
+  {
+   "id": "075",
+   "who": "gep",
+   "text": "Không. Vì con nghĩ rằng con không thể nói thật với cha.",
+   "tone": "warm, soft",
+   "pause_after": 0.8
+  },
+  {
+   "id": "076",
+   "who": "pino",
+   "text": "Con xin lỗi.",
+   "tone": "tearful, quiet",
+   "pause_after": 0.7
+  },
+  {
+   "id": "077",
+   "who": "gep",
+   "text": "Cha có thể sửa một chiếc ghế. Cha cũng có thể cùng con dọn quầy bánh và xin lỗi người đưa thư.",
+   "tone": "warm, kind",
+   "pause_after": 0.4
+  },
+  {
+   "id": "078",
+   "who": "gep",
+   "text": "Nhưng cha không thể giúp con nếu con cứ giấu mọi chuyện.",
+   "tone": "warm, soft",
+   "pause_after": 0.8
+  },
+  {
+   "id": "079",
+   "who": "jim",
+   "text": "Đấy. Lần đầu tiên hôm nay, cậu không cần nghĩ thêm câu tiếp theo.",
+   "tone": "gentle, soft",
+   "pause_after": 0.6
+  },
+  {
+   "id": "080",
+   "who": "pino",
+   "text": "Con sẽ sửa lại chiếc ghế. Và con sẽ xin lỗi mọi người.",
+   "tone": "determined, sincere",
+   "pause_after": 0.5
+  },
+  {
+   "id": "081",
+   "who": "gep",
+   "text": "Được. Nhưng trước hết, con có thể đứng nghiêng một chút không? Cha không nhìn thấy cái bàn.",
+   "tone": "warm, dry",
+   "pause_after": 1.0
+  },
+  {
+   "id": "082",
+   "who": "ke",
+   "text": "Pinocchio đã làm điều khó hơn nói dối: cậu quay lại từng nơi, nhận lỗi và sửa chữa.",
+   "tone": "warm, upbeat",
+   "pause_after": 0.3
+  },
+  {
+   "id": "083",
+   "who": "ke",
+   "text": "Không có phép màu nào khiến mọi người quên ngay lập tức, nhưng ai cũng ghi nhận việc cậu đã chịu trách nhiệm.",
+   "tone": "warm, upbeat",
+   "pause_after": 0.5
+  },
+  {
+   "id": "084",
+   "who": "pino",
+   "text": "Cháu xin lỗi vì đã làm rơi bánh và nói dối. Cháu sẽ giúp cô dọn lại.",
+   "tone": "sincere, earnest",
+   "pause_after": 0.3
+  },
+  {
+   "id": "085",
+   "who": "baker",
+   "text": "Được. Nhưng lần sau nếu mũi cháu dài, nhớ đứng ngoài quầy.",
+   "tone": "friendly, practical",
+   "pause_after": 0.3
+  },
+  {
+   "id": "086",
+   "who": "pino",
+   "text": "Cháu sẽ cố.",
+   "tone": "small, hopeful",
+   "pause_after": 0.3
+  },
+  {
+   "id": "087",
+   "who": "jim",
+   "text": "Câu trả lời an toàn nhất hôm nay.",
+   "tone": "dry deadpan",
+   "pause_after": 0.7
+  },
+  {
+   "id": "088",
+   "who": "pino",
+   "text": "Cháu xin lỗi vì đã chắn đường.",
+   "tone": "sincere, earnest",
+   "pause_after": 0.3
+  },
+  {
+   "id": "089",
+   "who": "mail",
+   "text": "Không sao. Tôi đã ghi chú tuyến đường này là khu vực có mũi nhô ra.",
+   "tone": "formal, dry",
+   "pause_after": 0.4
+  },
+  {
+   "id": "090",
+   "who": "pino",
+   "text": "Cháu xin lỗi lần nữa.",
+   "tone": "earnest, quick",
+   "pause_after": 0.3
+  },
+  {
+   "id": "091",
+   "who": "mail",
+   "text": "Đừng xin lỗi nữa, cháu đang chắn đường lần hai.",
+   "tone": "formal, deadpan",
+   "pause_after": 1.0
+  },
+  {
+   "id": "092",
+   "who": "ke",
+   "text": "Pinocchio đã học được bài học của mình. Cậu hiểu rằng sự thật có thể khiến ta ngượng ngùng, nhưng nói dối chỉ khiến mọi chuyện dài ra, đôi khi theo đúng nghĩa đen.",
+   "tone": "warm, reflective",
+   "pause_after": 0.5
+  },
+  {
+   "id": "093",
+   "who": "gep",
+   "text": "Ngày mai cha sẽ tìm cách giúp mũi con trở lại bình thường.",
+   "tone": "warm, gentle",
+   "pause_after": 0.4
+  },
+  {
+   "id": "094",
+   "who": "pino",
+   "text": "Cảm ơn cha. Con hứa từ nay sẽ không nói dối nữa.",
+   "tone": "sincere, warm",
+   "pause_after": 1.0
+  },
+  {
+   "id": "095",
+   "who": "jim",
+   "text": "Lần này có vẻ là thật.",
+   "tone": "soft, dry",
+   "pause_after": 0.5
+  },
+  {
+   "id": "096",
+   "who": "pino",
+   "text": "Con cũng mong vậy.",
+   "tone": "light, smiling",
+   "pause_after": 0.8
+  },
+  {
+   "id": "097",
+   "who": "gep",
+   "text": "Ít nhất cái mũi cũng biết phục vụ bữa tối.",
+   "tone": "calm, deadpan",
+   "pause_after": 1.0
+  },
+  {
+   "id": "098",
+   "who": "jim",
+   "text": "Và đó là câu chuyện về một cậu bé học được cách nói thật, nhưng chưa học được cách đỗ xe cái mũi.",
+   "tone": "dry deadpan",
+   "pause_after": 1.0
+  },
+  {
+   "id": "099",
+   "who": "ke",
+   "text": "Nếu bạn có một cái mũi dài ra mỗi lần nói dối, bạn sẽ chọn nói thật ngay từ đầu, hay tìm cách đội một cái mũ lớn hơn? Hãy bình luận cho mình biết nhé, và đừng quên đăng ký kênh Chuyện Tôi Kể.",
+   "tone": "warm, playful",
+   "pause_after": 0.5
+  }
+ ],
+ "images": [
+  {
+   "id": "I01",
+   "prompt": "Cozy fairytale woodcarver workshop, wooden workbench, tools, wood shavings, warm sunlight through a window. Geppetto kneels repairing a small wooden chair, Pinocchio stands beside him smiling confidently. Wide shot, full bodies visible, characters small in the room. a cartoon kind elderly woodcarver named Geppetto, white hair and white moustache, warm friendly face, blue shirt, brown work apron, simple trousers and shoes, slightly stooped posture a cartoon wooden puppet boy named Pinocchio, round wooden face, short black hair, small yellow hat, yellow shirt, red shorts, brown shoes, visible simple wooden joints at elbows and knees, a long flexible wooden nose",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I02",
+   "prompt": "Inside the workshop, a small wooden chair lies broken on the floor with one leg snapped off. Pinocchio stands frozen with an awkward forced grin, Geppetto looks at the chair then at him with a mild expression. Medium shot. a cartoon wooden puppet boy named Pinocchio, round wooden face, short black hair, small yellow hat, yellow shirt, red shorts, brown shoes, visible simple wooden joints at elbows and knees, a long flexible wooden nose a cartoon kind elderly woodcarver named Geppetto, white hair and white moustache, warm friendly face, blue shirt, brown work apron, simple trousers and shoes, slightly stooped posture",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I03",
+   "prompt": "Workshop. Geppetto bends down inspecting the broken chair leg. Pinocchio stands with hands hidden behind his back and a falsely bright smile, his nose has grown a little longer. Tiny Jiminy stands on the workbench looking at the nose with a raised eyebrow. Medium shot. a cartoon kind elderly woodcarver named Geppetto, white hair and white moustache, warm friendly face, blue shirt, brown work apron, simple trousers and shoes, slightly stooped posture a cartoon wooden puppet boy named Pinocchio, round wooden face, short black hair, small yellow hat, yellow shirt, red shorts, brown shoes, visible simple wooden joints at elbows and knees, a long flexible wooden nose a tiny cartoon green cricket named Jiminy Cricket, small green body, expressive eyes, short green jacket and tiny hat, upright confident posture, much smaller than a human",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I04",
+   "prompt": "Workshop. Pinocchio looks down in panic at his much longer wooden nose, eyes wide. Geppetto stands calm with a tired patient expression. Tiny Jiminy on the bench with arms crossed. Medium shot. a cartoon wooden puppet boy named Pinocchio, round wooden face, short black hair, small yellow hat, yellow shirt, red shorts, brown shoes, visible simple wooden joints at elbows and knees, a long flexible wooden nose a cartoon kind elderly woodcarver named Geppetto, white hair and white moustache, warm friendly face, blue shirt, brown work apron, simple trousers and shoes, slightly stooped posture a tiny cartoon green cricket named Jiminy Cricket, small green body, expressive eyes, short green jacket and tiny hat, upright confident posture, much smaller than a human",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I05",
+   "prompt": "Workshop. Pinocchio wraps a cloth scarf around his very long nose, but the nose pokes straight through the scarf like a stake, he looks flustered. Tiny Jiminy stands nearby with arms crossed, skeptical. Medium shot. a cartoon wooden puppet boy named Pinocchio, round wooden face, short black hair, small yellow hat, yellow shirt, red shorts, brown shoes, visible simple wooden joints at elbows and knees, a long flexible wooden nose a tiny cartoon green cricket named Jiminy Cricket, small green body, expressive eyes, short green jacket and tiny hat, upright confident posture, much smaller than a human",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I06",
+   "prompt": "Workshop. Pinocchio wears a big wide hat that is pushed up high off his head by his long nose like a horn, panicked face. Tiny Jiminy stands beside him deadpan. Geppetto is partly visible at the edge of the frame, arms folded, watching. Side angle, medium shot. a cartoon wooden puppet boy named Pinocchio, round wooden face, short black hair, small yellow hat, yellow shirt, red shorts, brown shoes, visible simple wooden joints at elbows and knees, a long flexible wooden nose a tiny cartoon green cricket named Jiminy Cricket, small green body, expressive eyes, short green jacket and tiny hat, upright confident posture, much smaller than a human a cartoon kind elderly woodcarver named Geppetto, white hair and white moustache, warm friendly face, blue shirt, brown work apron, simple trousers and shoes, slightly stooped posture",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I07",
+   "prompt": "Charming village bakery stall outdoors with golden bread loaves, striped awning. Pinocchio, with a long scarf wrapped over his nose, stands awkwardly smiling at the counter; his nose has poked through the scarf and knocked a loaf off, falling to the ground. The baker looks puzzled. Tiny Jiminy sits on Pinocchio shoulder. Medium wide shot. a cartoon wooden puppet boy named Pinocchio, round wooden face, short black hair, small yellow hat, yellow shirt, red shorts, brown shoes, visible simple wooden joints at elbows and knees, a long flexible wooden nose a cartoon cheerful middle-aged village baker, simple white apron, friendly round face a tiny cartoon green cricket named Jiminy Cricket, small green body, expressive eyes, short green jacket and tiny hat, upright confident posture, much smaller than a human",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I08",
+   "prompt": "Bakery stall. Pinocchio bends down to pick up bread, his very long nose has caught the tablecloth and bread loaves are tumbling off the counter everywhere. The baker watches with a raised eyebrow and folded arms. Medium wide shot. a cartoon wooden puppet boy named Pinocchio, round wooden face, short black hair, small yellow hat, yellow shirt, red shorts, brown shoes, visible simple wooden joints at elbows and knees, a long flexible wooden nose a cartoon cheerful middle-aged village baker, simple white apron, friendly round face",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I09",
+   "prompt": "Narrow fairytale village street with a low doorway and a hanging shop sign. Pinocchio, a very long nose sticking far ahead of him, has the nose stuck in the low doorframe. Tiny Jiminy stands on his shoulder looking at the viewer. The thin mail carrier leans sideways to dodge the nose, looking bewildered. Wide shot. a cartoon wooden puppet boy named Pinocchio, round wooden face, short black hair, small yellow hat, yellow shirt, red shorts, brown shoes, visible simple wooden joints at elbows and knees, a long flexible wooden nose a tiny cartoon green cricket named Jiminy Cricket, small green body, expressive eyes, short green jacket and tiny hat, upright confident posture, much smaller than a human a cartoon thin village mail carrier, simple cap, carrying a large mail bag, serious polite face",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I10",
+   "prompt": "Small quiet courtyard beside a wooden workshop with potted plants, soft magical glow. The fairy appears in gentle light holding her wand and looks at Pinocchio extremely long nose with a firm calm expression. Pinocchio bows eagerly while his nose knocks over a flower pot. Tiny Jiminy stands nearby with arms crossed. Medium wide shot. a cartoon kind but firm fairy, mature friendly face, light-colored hair, light blue simple dress, softly glowing magic wand, elegant simple silhouette a cartoon wooden puppet boy named Pinocchio, round wooden face, short black hair, small yellow hat, yellow shirt, red shorts, brown shoes, visible simple wooden joints at elbows and knees, a long flexible wooden nose a tiny cartoon green cricket named Jiminy Cricket, small green body, expressive eyes, short green jacket and tiny hat, upright confident posture, much smaller than a human",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I11",
+   "prompt": "Courtyard with soft magical glow. Close shot of the fairy, kind but firm, shaking her head gently. Pinocchio looks down guiltily, his very long nose drooping. a cartoon kind but firm fairy, mature friendly face, light-colored hair, light blue simple dress, softly glowing magic wand, elegant simple silhouette a cartoon wooden puppet boy named Pinocchio, round wooden face, short black hair, small yellow hat, yellow shirt, red shorts, brown shoes, visible simple wooden joints at elbows and knees, a long flexible wooden nose",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I12",
+   "prompt": "Workshop, evening light. Geppetto sits next to the broken chair waiting. Pinocchio stands at the door, his very long nose has to bend around the doorframe to fit inside, he looks ashamed with head lowered. Tiny Jiminy stands quietly, serious. Wide shot. a cartoon kind elderly woodcarver named Geppetto, white hair and white moustache, warm friendly face, blue shirt, brown work apron, simple trousers and shoes, slightly stooped posture a cartoon wooden puppet boy named Pinocchio, round wooden face, short black hair, small yellow hat, yellow shirt, red shorts, brown shoes, visible simple wooden joints at elbows and knees, a long flexible wooden nose a tiny cartoon green cricket named Jiminy Cricket, small green body, expressive eyes, short green jacket and tiny hat, upright confident posture, much smaller than a human",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I13",
+   "prompt": "Workshop. Geppetto kneels to his son eye level and gently holds his shoulders, warm loving face. Pinocchio, head bowed, tears in his eyes, long nose pointing down. Close medium shot, tender mood. a cartoon kind elderly woodcarver named Geppetto, white hair and white moustache, warm friendly face, blue shirt, brown work apron, simple trousers and shoes, slightly stooped posture a cartoon wooden puppet boy named Pinocchio, round wooden face, short black hair, small yellow hat, yellow shirt, red shorts, brown shoes, visible simple wooden joints at elbows and knees, a long flexible wooden nose",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I14",
+   "prompt": "Workshop. Pinocchio and Geppetto together repair the chair, Pinocchio holding the leg while Geppetto hammers. Tiny Jiminy stands on the bench ticking items off on a small paper checklist. Cheerful, medium shot. a cartoon wooden puppet boy named Pinocchio, round wooden face, short black hair, small yellow hat, yellow shirt, red shorts, brown shoes, visible simple wooden joints at elbows and knees, a long flexible wooden nose a cartoon kind elderly woodcarver named Geppetto, white hair and white moustache, warm friendly face, blue shirt, brown work apron, simple trousers and shoes, slightly stooped posture a tiny cartoon green cricket named Jiminy Cricket, small green body, expressive eyes, short green jacket and tiny hat, upright confident posture, much smaller than a human",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I15",
+   "prompt": "Village street near the bakery. Pinocchio apologizes sincerely with a hand on his chest, standing to the side so his long nose points away from the road. The baker smiles slightly with folded arms, the thin mail carrier stands with his bag looking formal. Wide shot. a cartoon wooden puppet boy named Pinocchio, round wooden face, short black hair, small yellow hat, yellow shirt, red shorts, brown shoes, visible simple wooden joints at elbows and knees, a long flexible wooden nose a cartoon cheerful middle-aged village baker, simple white apron, friendly round face a cartoon thin village mail carrier, simple cap, carrying a large mail bag, serious polite face",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I16",
+   "prompt": "Warm workshop in the evening, family dinner at a small wooden table, a repaired chair. Pinocchio sits sideways because of his long nose, his nose has swept across the table and flicked a bread roll into the air towards Geppetto plate. Geppetto looks at the bread on his plate, amused. Tiny Jiminy on the table looks at the viewer. Medium wide shot. a cartoon kind elderly woodcarver named Geppetto, white hair and white moustache, warm friendly face, blue shirt, brown work apron, simple trousers and shoes, slightly stooped posture a cartoon wooden puppet boy named Pinocchio, round wooden face, short black hair, small yellow hat, yellow shirt, red shorts, brown shoes, visible simple wooden joints at elbows and knees, a long flexible wooden nose a tiny cartoon green cricket named Jiminy Cricket, small green body, expressive eyes, short green jacket and tiny hat, upright confident posture, much smaller than a human",
+   "w": 1344,
+   "h": 768
+  }
+ ],
+ "shots": [
+  {
+   "lines": [
+    "001",
+    "002"
+   ],
+   "image": "I01",
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "003",
+    "004"
+   ],
+   "image": "I01",
+   "motion": "pan_right",
+   "focus": [
+    0.4,
+    0.55
+   ]
+  },
+  {
+   "lines": [
+    "005"
+   ],
+   "image": "I03",
+   "motion": "still",
+   "focus": [
+    0.75,
+    0.8
+   ]
+  },
+  {
+   "lines": [
+    "006",
+    "007",
+    "008",
+    "009"
+   ],
+   "image": "I02",
+   "motion": "shake",
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "sfx": [
+    {
+     "name": "thud",
+     "at": "start"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "010",
+    "011"
+   ],
+   "image": "I03",
+   "motion": "zoom_in",
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "sfx": [
+    {
+     "name": "ting",
+     "at": "end"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "012",
+    "013",
+    "014"
+   ],
+   "image": "I03",
+   "motion": "still",
+   "focus": [
+    0.4,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "015",
+    "016",
+    "017"
+   ],
+   "image": "I04",
+   "motion": "shake",
+   "focus": [
+    0.3,
+    0.45
+   ],
+   "sfx": [
+    {
+     "name": "ting",
+     "at": "end"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "018",
+    "019",
+    "020"
+   ],
+   "image": "I04",
+   "motion": "zoom_in",
+   "focus": [
+    0.8,
+    0.7
+   ]
+  },
+  {
+   "lines": [
+    "021",
+    "022",
+    "023"
+   ],
+   "image": "I05",
+   "motion": "zoom_in",
+   "focus": [
+    0.3,
+    0.45
+   ]
+  },
+  {
+   "lines": [
+    "024",
+    "025"
+   ],
+   "image": "I05",
+   "motion": "still",
+   "focus": [
+    0.35,
+    0.45
+   ]
+  },
+  {
+   "lines": [
+    "026"
+   ],
+   "image": "I06",
+   "motion": "shake",
+   "focus": [
+    0.4,
+    0.35
+   ],
+   "sfx": [
+    {
+     "name": "pop",
+     "at": "end"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "027",
+    "028",
+    "029",
+    "030"
+   ],
+   "image": "I06",
+   "motion": "zoom_in",
+   "focus": [
+    0.8,
+    0.7
+   ]
+  },
+  {
+   "lines": [
+    "031",
+    "032"
+   ],
+   "image": "I07",
+   "motion": "zoom_in",
+   "focus": [
+    0.4,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "033",
+    "034",
+    "035",
+    "036"
+   ],
+   "image": "I07",
+   "motion": "still",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "sfx": [
+    {
+     "name": "ting",
+     "at": "end"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "037",
+    "038",
+    "039"
+   ],
+   "image": "I07",
+   "motion": "zoom_in",
+   "focus": [
+    0.55,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "040"
+   ],
+   "image": "I08",
+   "motion": "shake",
+   "focus": [
+    0.45,
+    0.55
+   ],
+   "sfx": [
+    {
+     "name": "thud",
+     "at": "end"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "041",
+    "042",
+    "043"
+   ],
+   "image": "I08",
+   "motion": "still",
+   "focus": [
+    0.6,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "044",
+    "045"
+   ],
+   "image": "I09",
+   "motion": "pan_left",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "046",
+    "047",
+    "048",
+    "049"
+   ],
+   "image": "I09",
+   "motion": "shake",
+   "focus": [
+    0.4,
+    0.45
+   ],
+   "sfx": [
+    {
+     "name": "knock",
+     "at": "start"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "050",
+    "051",
+    "052",
+    "053"
+   ],
+   "image": "I09",
+   "motion": "zoom_in",
+   "focus": [
+    0.75,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "054",
+    "055"
+   ],
+   "image": "I09",
+   "motion": "still",
+   "focus": [
+    0.75,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "056",
+    "057",
+    "058",
+    "059",
+    "060"
+   ],
+   "image": "I10",
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "sfx": [
+    {
+     "name": "magic",
+     "at": "start"
+    },
+    {
+     "name": "ting",
+     "at": "end"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "061",
+    "062"
+   ],
+   "image": "I11",
+   "motion": "still",
+   "focus": [
+    0.35,
+    0.45
+   ]
+  },
+  {
+   "lines": [
+    "063",
+    "064"
+   ],
+   "image": "I10",
+   "motion": "still",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "065",
+    "066",
+    "067"
+   ],
+   "image": "I11",
+   "motion": "zoom_in",
+   "focus": [
+    0.35,
+    0.45
+   ]
+  },
+  {
+   "lines": [
+    "068",
+    "069",
+    "070"
+   ],
+   "image": "I11",
+   "motion": "still",
+   "focus": [
+    0.35,
+    0.45
+   ]
+  },
+  {
+   "lines": [
+    "071",
+    "072"
+   ],
+   "image": "I12",
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "073",
+    "074",
+    "075",
+    "076"
+   ],
+   "image": "I13",
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "lines": [
+    "077",
+    "078"
+   ],
+   "image": "I13",
+   "motion": "still",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "sfx": [
+    {
+     "name": "ting",
+     "at": "end"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "079",
+    "080",
+    "081"
+   ],
+   "image": "I12",
+   "motion": "still",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "082",
+    "083"
+   ],
+   "image": "I14",
+   "motion": "zoom_out",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "084",
+    "085",
+    "086",
+    "087"
+   ],
+   "image": "I15",
+   "motion": "pan_right",
+   "focus": [
+    0.4,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "088",
+    "089",
+    "090",
+    "091"
+   ],
+   "image": "I15",
+   "motion": "zoom_in",
+   "focus": [
+    0.75,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "092"
+   ],
+   "image": "I16",
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "093",
+    "094",
+    "095",
+    "096"
+   ],
+   "image": "I16",
+   "motion": "still",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "097"
+   ],
+   "image": "I16",
+   "motion": "shake",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": "start"
+    },
+    {
+     "name": "thud",
+     "at": "end"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "098",
+    "099"
+   ],
+   "image": "I16",
+   "motion": "zoom_in",
+   "focus": [
+    0.8,
+    0.7
+   ]
+  }
+ ]
+}

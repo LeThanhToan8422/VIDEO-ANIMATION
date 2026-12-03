@@ -1,0 +1,1437 @@
+{
+ "ep": 1,
+ "title": "Chú bé quàng khăn đỏ – Khi Sói gặp nhầm đối thủ",
+ "music": "vui",
+ "characters": [
+  {
+   "id": "ke",
+   "name": "Người kể",
+   "voice_kind": "narrator",
+   "desc_en": ""
+  },
+  {
+   "id": "ti",
+   "name": "Tí",
+   "voice_kind": "boy",
+   "desc_en": "a cartoon boy named Ti, about 10-12 years old, big round head, messy spiky dark brown hair fringe, big brown eyes, brick-red hooded cape with the hood down, cream beige shirt with a small black bow at the collar, charcoal gray shorts, brown shoes"
+  },
+  {
+   "id": "soi",
+   "name": "Sói",
+   "voice_kind": "deep_man",
+   "desc_en": "a cartoon tall thin slightly hunched gray wolf, pointed ears with pink insides, long snout with black nose, pale yellow eyes, thick dark eyebrows, a tuft of fur on top of the head, light gray chest, no clothes"
+  },
+  {
+   "id": "ba",
+   "name": "Bà",
+   "voice_kind": "old_woman",
+   "desc_en": "a cartoon short slightly plump elderly grandmother, silver hair in a neat bun, small round black glasses, rosy cheeks, plum purple dress, light pink apron, house slippers, holding a wooden cane"
+  },
+  {
+   "id": "me",
+   "name": "Mẹ",
+   "voice_kind": "woman",
+   "desc_en": "a cartoon adult woman, dark brown hair in a low bun, small earrings, jade-green buttoned blouse, orange-brown skirt, black shoes"
+  }
+ ],
+ "lines": [
+  {
+   "id": "001",
+   "who": "ke",
+   "text": "Đây là Sói. Mười năm làm kẻ đáng sợ nhất khu rừng.",
+   "tone": "movie trailer, pompous",
+   "pause_after": 0.4
+  },
+  {
+   "id": "002",
+   "who": "ke",
+   "text": "Và đây là Sói vào năm giờ chiều hôm nay. Đeo tạp dề. Cầm chổi. Không lương.",
+   "tone": "deadpan, dry",
+   "pause_after": 0.5
+  },
+  {
+   "id": "003",
+   "who": "soi",
+   "text": "Ta muốn chuyển nghề…",
+   "tone": "tired, distant",
+   "pause_after": 0.8
+  },
+  {
+   "id": "004",
+   "who": "ke",
+   "text": "Để hiểu chuyện gì đã xảy ra, ta phải quay về buổi sáng hôm ấy. Khi một giỏ bánh bắt đầu hành trình của nó.",
+   "tone": "warm, storytelling",
+   "pause_after": 0.6
+  },
+  {
+   "id": "005",
+   "who": "ke",
+   "text": "Ngày xửa ngày xưa, có một chú bé tên Tí được mẹ giao một nhiệm vụ nghe vô cùng đơn giản: mang bánh sang nhà bà ngoại.",
+   "tone": "dry, storytelling",
+   "pause_after": 0.3
+  },
+  {
+   "id": "006",
+   "who": "me",
+   "text": "Con mang giỏ bánh này sang cho bà nhé. Đi thẳng đến nhà bà, không la cà, không nói chuyện với người lạ. Nhớ chưa?",
+   "tone": "warm but stern",
+   "pause_after": 0.3
+  },
+  {
+   "id": "007",
+   "who": "ti",
+   "text": "Mẹ cứ yên tâm. Con là người giao hàng chuyên nghiệp. Giao đúng địa chỉ, đúng thời gian, không phát sinh chi phí!",
+   "tone": "overconfident, proud",
+   "pause_after": 0.5
+  },
+  {
+   "id": "008",
+   "who": "me",
+   "text": "Mẹ chỉ cần con đừng gây chuyện là được.",
+   "tone": "doubtful, slow",
+   "pause_after": 0.3
+  },
+  {
+   "id": "009",
+   "who": "ti",
+   "text": "Mẹ cứ tin con!",
+   "tone": "firm, confident",
+   "pause_after": 0.4
+  },
+  {
+   "id": "010",
+   "who": "ke",
+   "text": "Mẹ nhìn con trai. Con trai nhìn mẹ. Cả hai đều biết người có khả năng gây chuyện cao nhất trong nhà vừa nhận nhiệm vụ.",
+   "tone": "dry deadpan",
+   "pause_after": 0.8
+  },
+  {
+   "id": "011",
+   "who": "ke",
+   "text": "Thế là Tí lên đường. Cậu đi rất nhanh, rất thẳng, và hoàn toàn không có ý định làm bất cứ chuyện gì ngoài nhiệm vụ.",
+   "tone": "dry, narrating",
+   "pause_after": 0.3
+  },
+  {
+   "id": "012",
+   "who": "ti",
+   "text": "Giao bánh đúng giờ. Không phát sinh chi phí. Không nhận đơn ngoài. Không…",
+   "tone": "muttering, self-checking",
+   "pause_after": 0.5
+  },
+  {
+   "id": "013",
+   "who": "ke",
+   "text": "Cậu vừa nói tới đó thì nhìn thấy một bông hoa rất đẹp.",
+   "tone": "dry, interrupting",
+   "pause_after": 0.3
+  },
+  {
+   "id": "014",
+   "who": "ti",
+   "text": "Ồ! Hoa đẹp thế này mà không hái tặng bà thì phí quá!",
+   "tone": "excited, bright",
+   "pause_after": 0.3
+  },
+  {
+   "id": "015",
+   "who": "ke",
+   "text": "Năm phút sau, cậu có thêm ba bông hoa, hai chiếc lá đẹp, một viên đá hình thù kỳ lạ… và vẫn chưa đi được bao xa.",
+   "tone": "dry deadpan",
+   "pause_after": 0.4
+  },
+  {
+   "id": "016",
+   "who": "ti",
+   "text": "Cái này chắc đáng giá lắm.",
+   "tone": "whispering, admiring",
+   "pause_after": 0.8
+  },
+  {
+   "id": "017",
+   "who": "ke",
+   "text": "Đúng lúc ấy, trong bụi cây gần đó, một sinh vật nguy hiểm đang rình rập. Đôi mắt sắc lạnh. Hàm răng nhọn hoắt. Bộ lông xám đáng sợ. Đó chính là… Sói!",
+   "tone": "low, mock mysterious",
+   "pause_after": 0.6
+  },
+  {
+   "id": "018",
+   "who": "soi",
+   "text": "He he he… hôm nay vận may cuối cùng cũng mỉm cười với ta!",
+   "tone": "deep, menacing, trying",
+   "pause_after": 0.5
+  },
+  {
+   "id": "019",
+   "who": "ke",
+   "text": "Thực ra nó đã nấp ở đó gần hai tiếng, sau một cái cây nhỏ hơn nó khá nhiều. Chỉ là từ sáng đến giờ chưa có ai đi ngang để nó thể hiện.",
+   "tone": "deadpan, matter-of-fact",
+   "pause_after": 0.5
+  },
+  {
+   "id": "020",
+   "who": "soi",
+   "text": "Đứng tê cả chân. Làm phản diện mà không có khách hàng tiềm năng thì cũng khó sống thật.",
+   "tone": "grumbling, annoyed",
+   "pause_after": 0.4
+  },
+  {
+   "id": "021",
+   "who": "ke",
+   "text": "Nó đã luyện cho khoảnh khắc này suốt cả tuần. Trước gương.",
+   "tone": "dry deadpan",
+   "pause_after": 0.8
+  },
+  {
+   "id": "022",
+   "who": "soi",
+   "text": "Chào cháu bé! Cháu đi đâu mà xách giỏ bánh đáng yêu thế?",
+   "tone": "unnaturally sweet",
+   "pause_after": 0.3
+  },
+  {
+   "id": "023",
+   "who": "ti",
+   "text": "Đi giao hàng ạ.",
+   "tone": "calm, flat",
+   "pause_after": 0.3
+  },
+  {
+   "id": "024",
+   "who": "soi",
+   "text": "À… giao cho ai vậy?",
+   "tone": "sly, casual",
+   "pause_after": 0.3
+  },
+  {
+   "id": "025",
+   "who": "ti",
+   "text": "Khách hàng ạ.",
+   "tone": "calm, flat",
+   "pause_after": 0.4
+  },
+  {
+   "id": "026",
+   "who": "soi",
+   "text": "Ta biết rồi. Ý ta là… khách hàng tên gì?",
+   "tone": "startled, forced casual",
+   "pause_after": 0.3
+  },
+  {
+   "id": "027",
+   "who": "ti",
+   "text": "Chú hỏi để làm gì? Chú định gọi điện xác nhận đơn à?",
+   "tone": "squinting, suspicious",
+   "pause_after": 0.8
+  },
+  {
+   "id": "028",
+   "who": "soi",
+   "text": "Không, không! Ta chỉ quan tâm thôi mà. Ta sống ở cái hang dưới gốc sồi già, quanh đây ta rành lắm, nên mới thấy cần quan tâm hàng xóm chứ!",
+   "tone": "nervous laugh, fast",
+   "pause_after": 0.5
+  },
+  {
+   "id": "029",
+   "who": "ke",
+   "text": "Sói bắt đầu nhận ra cuộc trò chuyện này không giống những gì nó đã tập trước gương.",
+   "tone": "dry deadpan",
+   "pause_after": 0.7
+  },
+  {
+   "id": "030",
+   "who": "ti",
+   "text": "À, chú muốn đến thăm bà cháu?",
+   "tone": "innocent, curious",
+   "pause_after": 0.3
+  },
+  {
+   "id": "031",
+   "who": "soi",
+   "text": "Đúng! Ta rất quý người lớn tuổi!",
+   "tone": "secretly pleased, fake polite",
+   "pause_after": 0.3
+  },
+  {
+   "id": "032",
+   "who": "ti",
+   "text": "Chú có vẻ không giống người đi thăm hỏi. Chú giống người đi đòi nợ hơn.",
+   "tone": "deadpan, sizing up",
+   "pause_after": 0.4
+  },
+  {
+   "id": "033",
+   "who": "soi",
+   "text": "Này! Ta có lòng tốt mà!",
+   "tone": "offended",
+   "pause_after": 0.3
+  },
+  {
+   "id": "034",
+   "who": "ti",
+   "text": "Lòng tốt thì được. Nhưng muốn biết địa chỉ thì phải có xác nhận.",
+   "tone": "calm, bureaucratic",
+   "pause_after": 0.3
+  },
+  {
+   "id": "035",
+   "who": "soi",
+   "text": "Xác nhận gì?",
+   "tone": "confused",
+   "pause_after": 0.3
+  },
+  {
+   "id": "036",
+   "who": "ti",
+   "text": "Xác nhận chú không ăn người.",
+   "tone": "dead serious",
+   "pause_after": 0.7
+  },
+  {
+   "id": "037",
+   "who": "ke",
+   "text": "Sói im lặng. Lần đầu tiên trong đời, nó bị yêu cầu xuất trình giấy tờ chứng minh mình là người tử tế.",
+   "tone": "dry deadpan",
+   "pause_after": 0.9
+  },
+  {
+   "id": "038",
+   "who": "soi",
+   "text": "Thôi được rồi. Cháu cứ đi đường này nhé. Ta biết một con đường tắt đến nhà bà cháu.",
+   "tone": "forced calm",
+   "pause_after": 0.3
+  },
+  {
+   "id": "039",
+   "who": "ti",
+   "text": "Sao chú biết nhà bà cháu ở đâu?",
+   "tone": "suspicious",
+   "pause_after": 0.3
+  },
+  {
+   "id": "040",
+   "who": "soi",
+   "text": "Ờ… ta… có… bản đồ!",
+   "tone": "stammering",
+   "pause_after": 0.3
+  },
+  {
+   "id": "041",
+   "who": "ti",
+   "text": "Chú có bản đồ nhà bà cháu mà không biết bà cháu là ai?",
+   "tone": "skeptical, flat",
+   "pause_after": 0.3
+  },
+  {
+   "id": "042",
+   "who": "soi",
+   "text": "Ta… thích nghiên cứu địa lý!",
+   "tone": "flustered",
+   "pause_after": 0.4
+  },
+  {
+   "id": "043",
+   "who": "ke",
+   "text": "Một lời nói dối rất tệ. Nhưng Sói quyết định không sửa, vì nó đã lỡ nói rồi.",
+   "tone": "dry deadpan",
+   "pause_after": 0.4
+  },
+  {
+   "id": "044",
+   "who": "soi",
+   "text": "Không sao. Ta sẽ đến trước, giả làm cháu của bà, rồi chờ thằng nhóc đến. Kế hoạch hoàn hảo!",
+   "tone": "determined, muttering",
+   "pause_after": 0.5
+  },
+  {
+   "id": "045",
+   "who": "ke",
+   "text": "Kế hoạch nghe có vẻ ổn. Trừ một chi tiết nhỏ: Sói chưa từng gặp bà ngoại.",
+   "tone": "dry, pausing",
+   "pause_after": 0.9
+  },
+  {
+   "id": "046",
+   "who": "ke",
+   "text": "Sói chạy đường tắt, thở hổn hển, đến nhà bà ngoại trước. Nó chỉnh lại lông, hít một hơi thật sâu rồi gõ cửa ba tiếng.",
+   "tone": "narrating, brisk",
+   "pause_after": 0.4
+  },
+  {
+   "id": "047",
+   "who": "soi",
+   "text": "Bà ơi! Cháu của bà đến thăm đây!",
+   "tone": "fake sweet voice",
+   "pause_after": 0.3
+  },
+  {
+   "id": "048",
+   "who": "ba",
+   "text": "Cháu nào?",
+   "tone": "calm, unhurried",
+   "pause_after": 0.4
+  },
+  {
+   "id": "049",
+   "who": "soi",
+   "text": "Dạ… cháu… cháu Khăn Đỏ!",
+   "tone": "startled, improvising",
+   "pause_after": 0.4
+  },
+  {
+   "id": "050",
+   "who": "ba",
+   "text": "Ta không có đứa cháu nào tên Khăn Đỏ. Cháu ta chỉ quàng khăn đỏ thôi, còn tên nó là Tí.",
+   "tone": "calm, steady",
+   "pause_after": 0.8
+  },
+  {
+   "id": "051",
+   "who": "ke",
+   "text": "Sói bắt đầu hiểu rằng khâu chuẩn bị của mình có vài lỗ hổng. Còn bà thì vừa đi chợ về, đang cất túi đồ, và chẳng vội vàng gì.",
+   "tone": "dry deadpan",
+   "pause_after": 0.5
+  },
+  {
+   "id": "052",
+   "who": "ba",
+   "text": "Cháu đội mũ gì mà tai nhọn thế?",
+   "tone": "calm, scrutinizing",
+   "pause_after": 0.3
+  },
+  {
+   "id": "053",
+   "who": "soi",
+   "text": "Dạ… mốt mới ạ.",
+   "tone": "flustered",
+   "pause_after": 0.3
+  },
+  {
+   "id": "054",
+   "who": "ba",
+   "text": "Còn cái mõm?",
+   "tone": "calm, scrutinizing",
+   "pause_after": 0.3
+  },
+  {
+   "id": "055",
+   "who": "soi",
+   "text": "Dạ… cháu dùng để ngửi hoa.",
+   "tone": "flustered, weak",
+   "pause_after": 0.3
+  },
+  {
+   "id": "056",
+   "who": "ba",
+   "text": "Thế răng?",
+   "tone": "calm, scrutinizing",
+   "pause_after": 0.3
+  },
+  {
+   "id": "057",
+   "who": "soi",
+   "text": "Dạ… để cười cho duyên.",
+   "tone": "forced laugh, fading",
+   "pause_after": 0.5
+  },
+  {
+   "id": "058",
+   "who": "ba",
+   "text": "Vào nhà đi. Ta muốn xem cháu còn định bịa được bao nhiêu câu nữa.",
+   "tone": "polite, dangerous calm",
+   "pause_after": 0.6
+  },
+  {
+   "id": "059",
+   "who": "ke",
+   "text": "Sói bước vào nhà. Nó bắt đầu nghi ngờ rằng mình không phải thợ săn, mà là người vừa tự nguyện bước vào một buổi phỏng vấn tuyển dụng rất kỳ lạ.",
+   "tone": "sarcastic, dry",
+   "pause_after": 0.6
+  },
+  {
+   "id": "060",
+   "who": "ke",
+   "text": "Một lúc sau, Tí cũng đến nơi. Cậu gõ cửa và gọi lớn.",
+   "tone": "dry, narrating",
+   "pause_after": 0.3
+  },
+  {
+   "id": "061",
+   "who": "ti",
+   "text": "Bà ơi! Cháu mang bánh đến đây!",
+   "tone": "cheerful, loud",
+   "pause_after": 0.3
+  },
+  {
+   "id": "062",
+   "who": "ba",
+   "text": "Vào đi cháu. Hôm nay bà có một vị khách rất đặc biệt.",
+   "tone": "gentle, knowing",
+   "pause_after": 0.4
+  },
+  {
+   "id": "063",
+   "who": "ti",
+   "text": "Ủa? Chú giao hàng lúc nãy cũng ở đây à?",
+   "tone": "mildly surprised",
+   "pause_after": 0.3
+  },
+  {
+   "id": "064",
+   "who": "soi",
+   "text": "Hai người quen nhau?",
+   "tone": "startled",
+   "pause_after": 0.3
+  },
+  {
+   "id": "065",
+   "who": "ti",
+   "text": "Không ạ. Cháu chỉ gặp chú ấy ngoài đường. Chú ấy hỏi địa chỉ nhà bà, còn đòi xem giấy xác nhận nữa.",
+   "tone": "innocent, matter-of-fact",
+   "pause_after": 0.4
+  },
+  {
+   "id": "066",
+   "who": "soi",
+   "text": "Ta không có đòi! Ta chỉ hỏi thăm thôi!",
+   "tone": "panicked, fast",
+   "pause_after": 0.4
+  },
+  {
+   "id": "067",
+   "who": "ba",
+   "text": "Không sao. Ta nghĩ cả ba chúng ta sắp có một buổi nói chuyện rất thú vị.",
+   "tone": "soft, ominous sweet",
+   "pause_after": 0.8
+  },
+  {
+   "id": "068",
+   "who": "soi",
+   "text": "Được rồi! Ta không diễn nữa! Ta là Sói! Ta sẽ ăn cả hai người!",
+   "tone": "loud, menacing",
+   "pause_after": 0.4
+  },
+  {
+   "id": "069",
+   "who": "ti",
+   "text": "Bà ơi, hình như khách của bà đói rồi.",
+   "tone": "calm, unbothered",
+   "pause_after": 0.3
+  },
+  {
+   "id": "070",
+   "who": "ba",
+   "text": "Vậy à? Thế ăn xong thì ai rửa bát?",
+   "tone": "calm, practical",
+   "pause_after": 0.4
+  },
+  {
+   "id": "071",
+   "who": "soi",
+   "text": "Hả?",
+   "tone": "frozen, confused",
+   "pause_after": 0.4
+  },
+  {
+   "id": "072",
+   "who": "ba",
+   "text": "Nhà ta có quy định. Ai gây chuyện thì phải dọn dẹp. Đây, chổi ở góc kia. Bát đĩa trên bàn.",
+   "tone": "firm, calm",
+   "pause_after": 0.5
+  },
+  {
+   "id": "073",
+   "who": "soi",
+   "text": "Nhưng… ta là Sói!",
+   "tone": "protesting weakly",
+   "pause_after": 0.3
+  },
+  {
+   "id": "074",
+   "who": "ti",
+   "text": "Chú có giấy xác nhận chưa?",
+   "tone": "deadpan, innocent",
+   "pause_after": 0.3
+  },
+  {
+   "id": "075",
+   "who": "soi",
+   "text": "Ta là Sói! Ta không cần giấy xác nhận!",
+   "tone": "irritated, loud",
+   "pause_after": 0.3
+  },
+  {
+   "id": "076",
+   "who": "ba",
+   "text": "Thì sao? Sói cũng phải biết giữ vệ sinh.",
+   "tone": "gentle but firm",
+   "pause_after": 0.4
+  },
+  {
+   "id": "077",
+   "who": "ti",
+   "text": "Đúng rồi. Văn minh lên chú.",
+   "tone": "nodding, approving",
+   "pause_after": 0.4
+  },
+  {
+   "id": "078",
+   "who": "ke",
+   "text": "Và thế là, thay vì một bữa tiệc thịt người, Sói có một ca làm việc không lương.",
+   "tone": "dry deadpan",
+   "pause_after": 1.0
+  },
+  {
+   "id": "079",
+   "who": "ti",
+   "text": "Bà ơi, lần sau bà nhớ thuê người giao hàng khác nhé. Chú này thái độ phục vụ kém quá.",
+   "tone": "chewing, casual",
+   "pause_after": 0.4
+  },
+  {
+   "id": "080",
+   "who": "soi",
+   "text": "Này! Ta có phải nhân viên giao hàng đâu!",
+   "tone": "indignant, spinning around",
+   "pause_after": 0.3
+  },
+  {
+   "id": "081",
+   "who": "ba",
+   "text": "Không sao. Nó sẽ còn quay lại. Nhà ta đang cần người quét sân.",
+   "tone": "smiling, sweet",
+   "pause_after": 0.5
+  },
+  {
+   "id": "082",
+   "who": "soi",
+   "text": "Ta không bao giờ quay lại đây nữa.",
+   "tone": "hollow, defeated",
+   "pause_after": 0.6
+  },
+  {
+   "id": "083",
+   "who": "ba",
+   "text": "Hang dưới gốc sồi già, đúng không?",
+   "tone": "slow, reading aloud",
+   "pause_after": 1.0
+  },
+  {
+   "id": "084",
+   "who": "soi",
+   "text": "…Mai mấy giờ ạ?",
+   "tone": "small voice, defeated",
+   "pause_after": 1.0
+  },
+  {
+   "id": "085",
+   "who": "ke",
+   "text": "Từ hôm đó, khu rừng có một con sói rất chăm chỉ. Không phải vì nó đã hoàn lương… mà vì bà ngoại biết địa chỉ nhà nó.",
+   "tone": "slow, emphasized",
+   "pause_after": 1.0
+  },
+  {
+   "id": "086",
+   "who": "ke",
+   "text": "Câu chuyện hôm nay đến đây là hết. Nếu thấy Sói đáng thương, hãy để lại một lời động viên. Còn nếu thấy bà ngoại đáng sợ… thì cứ im lặng. Bà đang đọc bình luận đấy.",
+   "tone": "light, playful",
+   "pause_after": 0.8
+  },
+  {
+   "id": "087",
+   "who": "me",
+   "text": "Hôm nay đi giao bánh có chuyện gì không con?",
+   "tone": "suspicious, warm",
+   "pause_after": 0.3
+  },
+  {
+   "id": "088",
+   "who": "ti",
+   "text": "Dạ không. Chỉ có một chú sói qua nhà bà rửa bát thôi.",
+   "tone": "casual, deadpan",
+   "pause_after": 0.6
+  },
+  {
+   "id": "089",
+   "who": "me",
+   "text": "…Con có nói chuyện với người lạ không?",
+   "tone": "slow, doubtful",
+   "pause_after": 0.4
+  },
+  {
+   "id": "090",
+   "who": "ti",
+   "text": "Không ạ. Chú ấy tự nói.",
+   "tone": "innocent, flat",
+   "pause_after": 0.8
+  },
+  {
+   "id": "091",
+   "who": "ke",
+   "text": "Mẹ nhìn con trai. Con trai nhìn mẹ. Lần này, cả hai cùng thở dài.",
+   "tone": "dry deadpan",
+   "pause_after": 0.5
+  }
+ ],
+ "images": [
+  {
+   "id": "I01",
+   "prompt": "Wide shot at dusk in a forest clearing: a cartoon tall thin slightly hunched gray wolf, pointed ears with pink insides, long snout with black nose, pale yellow eyes, thick dark eyebrows, a tuft of fur on top of the head, light gray chest, wearing a white kitchen apron, standing slumped and exhausted holding a broom, tired droopy eyes, sweeping fallen leaves in front of a small wooden cottage, warm orange evening light.",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I02",
+   "prompt": "Medium-wide shot of a cozy cartoon kitchen in the morning: a cartoon adult woman, dark brown hair in a low bun, small earrings, jade-green buttoned blouse, orange-brown skirt, black shoes stands on the left holding out a wicker basket of baked goods, stern but warm expression, eyebrow raised; a cartoon boy named Ti, about 10-12 years old, big round head, messy spiky dark brown hair fringe, big brown eyes, brick-red hooded cape with the hood down, cream beige shirt with a small black bow at the collar, charcoal gray shorts, brown shoes stands on the right facing her, chin up, confident proud grin, hand on his chest. Wooden table and shelves behind them.",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I03",
+   "prompt": "Medium shot in a cozy kitchen: a cartoon boy named Ti, about 10-12 years old, big round head, messy spiky dark brown hair fringe, big brown eyes, brick-red hooded cape with the hood down, cream beige shirt with a small black bow at the collar, charcoal gray shorts, brown shoes, holding a wicker basket in one hand and giving a proud thumbs-up with the other, eyes closed in a smug confident smile. Warm morning light.",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I04",
+   "prompt": "Wide shot of a sunny forest path with tall trees and dappled light: a cartoon boy named Ti, about 10-12 years old, big round head, messy spiky dark brown hair fringe, big brown eyes, brick-red hooded cape with the hood down, cream beige shirt with a small black bow at the collar, charcoal gray shorts, brown shoes, small in the frame, walking briskly along the path carrying a wicker basket, determined face looking straight ahead.",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I05",
+   "prompt": "Medium shot on a forest path: a cartoon boy named Ti, about 10-12 years old, big round head, messy spiky dark brown hair fringe, big brown eyes, brick-red hooded cape with the hood down, cream beige shirt with a small black bow at the collar, charcoal gray shorts, brown shoes, arms full hugging a big pile of wildflowers, two colorful leaves and a strange rounded gray stone, basket hanging on his elbow, gazing admiringly at the stone, bright cheerful forest background.",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I06",
+   "prompt": "Wide shot in a dense forest: a cartoon tall thin slightly hunched gray wolf, pointed ears with pink insides, long snout with black nose, pale yellow eyes, thick dark eyebrows, a tuft of fur on top of the head, light gray chest, no clothes, tall hunched body trying to hide behind a very small skinny tree that is much smaller than him, peeking out with a sly grin, green bushes, shadows and sunbeams.",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I07",
+   "prompt": "Interior of a dim wolf's cave den: a cartoon tall thin slightly hunched gray wolf, pointed ears with pink insides, long snout with black nose, pale yellow eyes, thick dark eyebrows, a tuft of fur on top of the head, light gray chest, no clothes, standing in front of a rough hand-mirror on a rock, practicing a wide sinister toothy grin, one eyebrow raised, pleased with himself, warm lantern light.",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I08",
+   "prompt": "Medium-wide shot on a forest path: a cartoon boy named Ti, about 10-12 years old, big round head, messy spiky dark brown hair fringe, big brown eyes, brick-red hooded cape with the hood down, cream beige shirt with a small black bow at the collar, charcoal gray shorts, brown shoes on the left holding a wicker basket and looking up calmly; a cartoon tall thin slightly hunched gray wolf, pointed ears with pink insides, long snout with black nose, pale yellow eyes, thick dark eyebrows, a tuft of fur on top of the head, light gray chest, no clothes on the right leaning down toward him with an unnaturally sweet fake smile. They face each other. Sunny forest background.",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I09",
+   "prompt": "Close two-shot on a forest path: a cartoon tall thin slightly hunched gray wolf, pointed ears with pink insides, long snout with black nose, pale yellow eyes, thick dark eyebrows, a tuft of fur on top of the head, light gray chest, no clothes frozen in place with wide shocked eyes and stiff face, one sweat drop; a cartoon boy named Ti, about 10-12 years old, big round head, messy spiky dark brown hair fringe, big brown eyes, brick-red hooded cape with the hood down, cream beige shirt with a small black bow at the collar, charcoal gray shorts, brown shoes in front of him, arms folded, looking up with a dead serious stare. Forest background.",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I10",
+   "prompt": "Wide action shot in a forest: a cartoon tall thin slightly hunched gray wolf, pointed ears with pink insides, long snout with black nose, pale yellow eyes, thick dark eyebrows, a tuft of fur on top of the head, light gray chest, no clothes, running fast with a determined grin, one foot slipping on a banana peel in mid-air, a spider web stuck over his face and ears, leaves flying, dynamic motion.",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I11",
+   "prompt": "Wide exterior shot of a cute grandmother's cottage in the woods with a wooden front door, flowers and a small garden fence; a cartoon tall thin slightly hunched gray wolf, pointed ears with pink insides, long snout with black nose, pale yellow eyes, thick dark eyebrows, a tuft of fur on top of the head, light gray chest, no clothes stands at the door with fur smoothed down, trying to look innocent, one paw raised knocking at the door, sunny day.",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I12",
+   "prompt": "Medium shot at a half-open wooden front door: a cartoon short slightly plump elderly grandmother, silver hair in a neat bun, small round black glasses, rosy cheeks, plum purple dress, light pink apron, house slippers, holding a wooden cane peeking out through the gap, looking the visitor up and down with a calm sharp gaze; a cartoon tall thin slightly hunched gray wolf, pointed ears with pink insides, long snout with black nose, pale yellow eyes, thick dark eyebrows, a tuft of fur on top of the head, light gray chest, no clothes stands outside, awkward forced smile, sweating. Cozy cottage doorway.",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I13",
+   "prompt": "Medium-wide shot of a warm cottage living room with armchair, rug and small table: a cartoon short slightly plump elderly grandmother, silver hair in a neat bun, small round black glasses, rosy cheeks, plum purple dress, light pink apron, house slippers, holding a wooden cane standing on the left with her cane, gentle smile; a cartoon boy named Ti, about 10-12 years old, big round head, messy spiky dark brown hair fringe, big brown eyes, brick-red hooded cape with the hood down, cream beige shirt with a small black bow at the collar, charcoal gray shorts, brown shoes in the middle holding a basket, looking mildly surprised; a cartoon tall thin slightly hunched gray wolf, pointed ears with pink insides, long snout with black nose, pale yellow eyes, thick dark eyebrows, a tuft of fur on top of the head, light gray chest, no clothes on the right startled and stiff.",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I14",
+   "prompt": "Medium-wide shot of a cottage living room: a cartoon tall thin slightly hunched gray wolf, pointed ears with pink insides, long snout with black nose, pale yellow eyes, thick dark eyebrows, a tuft of fur on top of the head, light gray chest, wearing a white kitchen apron, holding a broom and scowling resentfully in the foreground; a cartoon short slightly plump elderly grandmother, silver hair in a neat bun, small round black glasses, rosy cheeks, plum purple dress, light pink apron, house slippers, holding a wooden cane sits in an armchair pointing with her cane toward a table of dirty dishes, calm firm face; a cartoon boy named Ti, about 10-12 years old, big round head, messy spiky dark brown hair fringe, big brown eyes, brick-red hooded cape with the hood down, cream beige shirt with a small black bow at the collar, charcoal gray shorts, brown shoes sits at the table happily eating a cake, nodding.",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I15",
+   "prompt": "Close-up inside a cottage: a cartoon short slightly plump elderly grandmother, silver hair in a neat bun, small round black glasses, rosy cheeks, plum purple dress, light pink apron, house slippers, holding a wooden cane, holding open a little notebook and reading it slowly with a sweet knowing smile, the page covered in squiggly scribbles; behind her out of focus is a cartoon tall thin slightly hunched gray wolf, pointed ears with pink insides, long snout with black nose, pale yellow eyes, thick dark eyebrows, a tuft of fur on top of the head, light gray chest, wearing a white kitchen apron, wide-eyed, mouth open in dread.",
+   "w": 1344,
+   "h": 768
+  },
+  {
+   "id": "I16",
+   "prompt": "Wide sunset shot in the garden of a cottage: a cartoon tall thin slightly hunched gray wolf, pointed ears with pink insides, long snout with black nose, pale yellow eyes, thick dark eyebrows, a tuft of fur on top of the head, light gray chest, wearing a white kitchen apron, tired but diligent, sweeping the yard with a broom; a cartoon short slightly plump elderly grandmother, silver hair in a neat bun, small round black glasses, rosy cheeks, plum purple dress, light pink apron, house slippers, holding a wooden cane stands behind him on the porch smiling; golden evening light, drifting leaves.",
+   "w": 1344,
+   "h": 768
+  }
+ ],
+ "shots": [
+  {
+   "lines": [
+    "001"
+   ],
+   "image": "I01",
+   "motion": "zoom_out",
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "lines": [
+    "002",
+    "003"
+   ],
+   "image": "I01",
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.35
+   ]
+  },
+  {
+   "lines": [
+    "004",
+    "005"
+   ],
+   "image": "I02",
+   "motion": "still",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "006"
+   ],
+   "image": "I02",
+   "motion": "zoom_in",
+   "focus": [
+    0.3,
+    0.4
+   ]
+  },
+  {
+   "lines": [
+    "007"
+   ],
+   "image": "I03",
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "sfx": [
+    {
+     "name": "ting",
+     "at": "end"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "008",
+    "009"
+   ],
+   "image": "I02",
+   "motion": "pan_right",
+   "focus": [
+    0.35,
+    0.4
+   ]
+  },
+  {
+   "lines": [
+    "010"
+   ],
+   "image": "I02",
+   "motion": "zoom_out",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "011"
+   ],
+   "image": "I04",
+   "motion": "pan_right",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "012",
+    "013"
+   ],
+   "image": "I04",
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.55
+   ]
+  },
+  {
+   "lines": [
+    "014"
+   ],
+   "image": "I04",
+   "motion": "shake",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sfx": [
+    {
+     "name": "boing",
+     "at": "start"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "015",
+    "016"
+   ],
+   "image": "I05",
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "lines": [
+    "017"
+   ],
+   "image": "I06",
+   "motion": "zoom_in",
+   "focus": [
+    0.45,
+    0.4
+   ]
+  },
+  {
+   "lines": [
+    "018"
+   ],
+   "image": "I06",
+   "motion": "still",
+   "focus": [
+    0.5,
+    0.35
+   ]
+  },
+  {
+   "lines": [
+    "019"
+   ],
+   "image": "I06",
+   "motion": "zoom_out",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "020",
+    "021"
+   ],
+   "image": "I07",
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "lines": [
+    "022"
+   ],
+   "image": "I08",
+   "motion": "zoom_in",
+   "focus": [
+    0.7,
+    0.35
+   ]
+  },
+  {
+   "lines": [
+    "023",
+    "024",
+    "025"
+   ],
+   "image": "I08",
+   "motion": "pan_left",
+   "focus": [
+    0.3,
+    0.4
+   ]
+  },
+  {
+   "lines": [
+    "026"
+   ],
+   "image": "I08",
+   "motion": "still",
+   "focus": [
+    0.7,
+    0.35
+   ]
+  },
+  {
+   "lines": [
+    "027"
+   ],
+   "image": "I09",
+   "motion": "zoom_in",
+   "focus": [
+    0.65,
+    0.5
+   ],
+   "sfx": [
+    {
+     "name": "scratch",
+     "at": "end"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "028",
+    "029"
+   ],
+   "image": "I08",
+   "motion": "shake",
+   "focus": [
+    0.7,
+    0.4
+   ]
+  },
+  {
+   "lines": [
+    "030",
+    "031"
+   ],
+   "image": "I08",
+   "motion": "still",
+   "focus": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "lines": [
+    "032",
+    "033"
+   ],
+   "image": "I09",
+   "motion": "zoom_in",
+   "focus": [
+    0.65,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "034",
+    "035",
+    "036"
+   ],
+   "image": "I09",
+   "motion": "still",
+   "focus": [
+    0.3,
+    0.45
+   ]
+  },
+  {
+   "lines": [
+    "037"
+   ],
+   "image": "I09",
+   "motion": "zoom_in",
+   "focus": [
+    0.3,
+    0.35
+   ],
+   "sfx": [
+    {
+     "name": "stamp",
+     "at": "start"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "038",
+    "039",
+    "040"
+   ],
+   "image": "I08",
+   "motion": "pan_right",
+   "focus": [
+    0.6,
+    0.4
+   ]
+  },
+  {
+   "lines": [
+    "041",
+    "042",
+    "043"
+   ],
+   "image": "I08",
+   "motion": "zoom_in",
+   "focus": [
+    0.35,
+    0.4
+   ]
+  },
+  {
+   "lines": [
+    "044"
+   ],
+   "image": "I10",
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sfx": [
+    {
+     "name": "steps",
+     "at": "start"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "045"
+   ],
+   "image": "I10",
+   "motion": "zoom_out",
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "lines": [
+    "046"
+   ],
+   "image": "I11",
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "sfx": [
+    {
+     "name": "knock",
+     "at": "end"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "047",
+    "048",
+    "049"
+   ],
+   "image": "I11",
+   "motion": "still",
+   "focus": [
+    0.55,
+    0.55
+   ]
+  },
+  {
+   "lines": [
+    "050",
+    "051"
+   ],
+   "image": "I12",
+   "motion": "zoom_in",
+   "focus": [
+    0.35,
+    0.35
+   ]
+  },
+  {
+   "lines": [
+    "052",
+    "053"
+   ],
+   "image": "I12",
+   "motion": "still",
+   "focus": [
+    0.35,
+    0.4
+   ],
+   "sfx": [
+    {
+     "name": "pop",
+     "at": "start"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "054",
+    "055",
+    "056",
+    "057"
+   ],
+   "image": "I12",
+   "motion": "pan_right",
+   "focus": [
+    0.65,
+    0.45
+   ],
+   "sfx": [
+    {
+     "name": "pop",
+     "at": "start"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "058",
+    "059"
+   ],
+   "image": "I12",
+   "motion": "zoom_in",
+   "focus": [
+    0.35,
+    0.4
+   ]
+  },
+  {
+   "lines": [
+    "060",
+    "061"
+   ],
+   "image": "I11",
+   "motion": "zoom_out",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "sfx": [
+    {
+     "name": "knock",
+     "at": "start"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "062",
+    "063"
+   ],
+   "image": "I13",
+   "motion": "zoom_in",
+   "focus": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "lines": [
+    "064",
+    "065",
+    "066"
+   ],
+   "image": "I13",
+   "motion": "pan_right",
+   "focus": [
+    0.7,
+    0.45
+   ]
+  },
+  {
+   "lines": [
+    "067"
+   ],
+   "image": "I13",
+   "motion": "zoom_in",
+   "focus": [
+    0.2,
+    0.4
+   ]
+  },
+  {
+   "lines": [
+    "068"
+   ],
+   "image": "I13",
+   "motion": "shake",
+   "focus": [
+    0.75,
+    0.4
+   ]
+  },
+  {
+   "lines": [
+    "069",
+    "070",
+    "071"
+   ],
+   "image": "I13",
+   "motion": "still",
+   "focus": [
+    0.4,
+    0.45
+   ]
+  },
+  {
+   "lines": [
+    "072",
+    "073"
+   ],
+   "image": "I14",
+   "motion": "zoom_in",
+   "focus": [
+    0.35,
+    0.4
+   ]
+  },
+  {
+   "lines": [
+    "074",
+    "075",
+    "076",
+    "077"
+   ],
+   "image": "I14",
+   "motion": "pan_right",
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "lines": [
+    "078"
+   ],
+   "image": "I14",
+   "motion": "zoom_out",
+   "focus": [
+    0.3,
+    0.5
+   ],
+   "sfx": [
+    {
+     "name": "trombone",
+     "at": "start"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "079",
+    "080",
+    "081",
+    "082"
+   ],
+   "image": "I14",
+   "motion": "still",
+   "focus": [
+    0.6,
+    0.45
+   ]
+  },
+  {
+   "lines": [
+    "083"
+   ],
+   "image": "I15",
+   "motion": "zoom_in",
+   "focus": [
+    0.4,
+    0.45
+   ]
+  },
+  {
+   "lines": [
+    "084"
+   ],
+   "image": "I15",
+   "motion": "still",
+   "focus": [
+    0.75,
+    0.4
+   ]
+  },
+  {
+   "lines": [
+    "085"
+   ],
+   "image": "I16",
+   "motion": "zoom_in",
+   "focus": [
+    0.35,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "086"
+   ],
+   "image": "I16",
+   "motion": "still",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "lines": [
+    "087",
+    "088"
+   ],
+   "image": "I02",
+   "motion": "still",
+   "focus": [
+    0.6,
+    0.45
+   ]
+  },
+  {
+   "lines": [
+    "089",
+    "090"
+   ],
+   "image": "I02",
+   "motion": "zoom_in",
+   "focus": [
+    0.35,
+    0.4
+   ]
+  },
+  {
+   "lines": [
+    "091"
+   ],
+   "image": "I02",
+   "motion": "zoom_out",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  }
+ ]
+}
