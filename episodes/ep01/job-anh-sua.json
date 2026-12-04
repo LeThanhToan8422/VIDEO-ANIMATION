@@ -1,0 +1,86 @@
+{
+ "slug": "toon-ep01-sua",
+ "refs_dir": "nhan-vat-moi/chuan",
+ "items": {
+  "s6a": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the adult woman with reddish-brown hair in two messy double buns, a blue scrunchie and a yellow X hair clip, wearing an oversized yellow puffer jacket over a white t-shirt with a black bunny print and a black knee-length skirt, reference 2 is the cartoon boy with a smooth glossy black round ball head, big white eyes and red blush, wearing a bright green hoodie and black baggy cargo pants. Scene: a cosy messy small apartment living room with a sofa, coffee table, window, wooden floor in the afternoon. the character from reference 1 is the one who bursts in through the open front door with both arms wide, shouting cheerfully, big grin. the character from reference 2 is seated on the sofa, raising a finger to his lips in panic, shushing her.",
+   "refs": [
+    "bestie",
+    "main"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "s8f": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the adult woman with reddish-brown hair in two messy double buns, a blue scrunchie and a yellow X hair clip, wearing an oversized yellow puffer jacket over a white t-shirt with a black bunny print and a black knee-length skirt, reference 2 is the cartoon boy with a smooth glossy black round ball head, big white eyes and red blush, wearing a bright green hoodie and black baggy cargo pants, reference 3 is the adult woman with very long wavy dark burgundy-brown hair, full bangs and a pink hair bow, wearing a pink-and-white colour-block hoodie, a black knee-length pleated skirt and black tights. Scene: An apartment dining area in the morning. the character from reference 1 stands in the open doorway laughing and pointing at the two seated people. the character from reference 2 and the character from reference 3 are sitting at the dining table facing each other, both startled; the character from reference 3 keeps her own pink-and-white hoodie and long wavy burgundy hair.",
+   "refs": [
+    "bestie",
+    "main",
+    "crush"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "s1d": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the cartoon boy with a smooth glossy black round ball head, big white eyes and red blush, wearing a bright green hoodie and black baggy cargo pants, reference 2 is the same boy's terrified panicked face from this reference (wide round eyes, open mouth, hands raised). Scene: a cosy messy small apartment living room with a sofa, coffee table, window, wooden floor. the character from reference 1 stands clutching his chest with both hands, the same terrified panicked face as reference 2, a huge pounding red heart drawn beside him with impact lines, a fast download progress bar glowing above.",
+   "refs": [
+    "main",
+    "main-panic"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "s2d": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the cartoon boy with a smooth glossy black round ball head, big white eyes and red blush, wearing a bright green hoodie and black baggy cargo pants, reference 2 is the adult woman with very long wavy dark burgundy-brown hair, full bangs and a pink hair bow, wearing a pink-and-white colour-block hoodie, a black knee-length pleated skirt and black tights, reference 3 is the same boy's frozen shocked face from this reference (wide round white eyes, small open mouth, sweat drops). Scene: Apartment front door seen from inside. the character from reference 1 has opened the door and stands frozen with the same wide shocked face as reference 3. the character from reference 2 stands in the doorway with two big suitcases, smiling brightly and waving.",
+   "refs": [
+    "main",
+    "crush",
+    "main-shocked"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "s2f": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the cartoon boy with a smooth glossy black round ball head, big white eyes and red blush, wearing a bright green hoodie and black baggy cargo pants, reference 2 is the adult woman with very long wavy dark burgundy-brown hair, full bangs and a pink hair bow, wearing a pink-and-white colour-block hoodie, a black knee-length pleated skirt and black tights, reference 3 is the same boy's deeply embarrassed face from this reference (heavy red blush, flustered). Scene: Apartment doorway. the character from reference 1 stands stiff as a statue with the same deeply blushing embarrassed face as reference 3. the character from reference 2 stands in front of him tilting her head with a smile, her suitcases beside her.",
+   "refs": [
+    "main",
+    "crush",
+    "main-embarrassed"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    1,
+    2,
+    3,
+    4
+   ]
+  }
+ },
+ "steps": 4,
+ "guidance": 1.0
+}

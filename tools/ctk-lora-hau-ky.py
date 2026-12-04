@@ -8,6 +8,7 @@ sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 ROOT = Path(__file__).resolve().parent.parent
 ts = importlib.util.module_from_spec(importlib.util.spec_from_file_location("ts", ROOT / "tools" / "tang-toc.py")); ts.__spec__.loader.exec_module(ts)
 SHIFT = {"ke": 0.0, "ti": 4.0, "soi": -1.5, "ba": 3.0, "me": 5.0}   # nửa cung, giữ nguyên thời lượng
+if sys.argv[1] == "ep03": SHIFT = {"ke": 0.0, "mehe": 6.0, "heoca": 3.5, "heohai": 5.0, "heout": 2.0, "soi": -3.0, "banrom": -5.0, "banxo": -0.5, "nhathau": 1.0, "kiemlam": -1.5}
 D = ROOT / "episodes" / "chuyen-toi-ke" / sys.argv[1]; RAWD = sys.argv[2] if len(sys.argv) > 2 else "voice_lora_raw"; OUTD = sys.argv[3] if len(sys.argv) > 3 else "voice_lora"; (D / OUTD).mkdir(exist_ok=True)   # tham số tuỳ chọn: thư mục thô, thư mục ra
 spec = json.loads((D / "spec.json").read_text(encoding="utf-8"))
 from faster_whisper import WhisperModel
@@ -23,7 +24,8 @@ for l in spec["lines"]:
     if sr != 24000: x = resample_poly(x, 24000, sr).astype("float32"); sr = 24000
     y = shift(x, SHIFT[l["who"]]).astype("float32"); pk = float(np.abs(y).max()); y = y / pk * 0.9 if pk > 0 else y
     sf.write(D / OUTD / f"{l['id']}.wav", y, sr, subtype="PCM_16")
-    g, gsr = sf.read(D / "voice" / f"{l['id']}.wav", dtype="float32")
+    gp = D / "voice" / f"{l['id']}.wav"
+    g, gsr = sf.read(gp, dtype="float32") if gp.exists() else (np.zeros(24000, dtype="float32"), 24000)   # chưa có giọng Gemini cho câu này (hạn mức) -> bỏ so sánh
     t = l["text"].replace("*", ""); hy = asr(y, sr); hg = asr(g, gsr)
     r = difflib.SequenceMatcher(None, n(t), n(hy)).ratio(); rg = difflib.SequenceMatcher(None, n(t), n(hg)).ratio()
     extra = max(0, len(n(hy)) - len(n(t)))

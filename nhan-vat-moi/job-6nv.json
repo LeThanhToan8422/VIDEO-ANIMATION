@@ -1,0 +1,170 @@
+{
+ "slug": "toon-ve-6nv",
+ "refs_dir": "nhan-vat-moi",
+ "items": {
+  "main-toanthan": {
+   "p": "Same character and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline with a thin white sticker-style border, soft cel shading, plain light pastel background matching the character colour. Full body standing pose, head to shoes, whole figure visible. Modest everyday outfit: knee-length or longer skirt/trousers, no bare midriff, no bare thighs, relaxed normal pose. No text, no letters. A stylised cartoon boy whose whole head is a smooth solid glossy black round ball with big white sleepy eyes and red blush marks, bright green hoodie with white drawstrings, black baggy cargo pants with white side stripe, black-and-white sneakers, hands in pockets. Background: soft bright green pastel.",
+   "refs": [
+    "r6-main-mat",
+    "r6-main-than"
+   ],
+   "w": 864,
+   "h": 1152,
+   "seeds": [
+    1,
+    2,
+    3
+   ]
+  },
+  "main-matcan": {
+   "p": "Close-up portrait, head and shoulders, same character and exactly the same art style as the reference pictures, bold outline with thin white sticker border, soft cel shading, plain soft bright green pastel background, no text. A stylised cartoon boy whose whole head is a smooth solid glossy black round ball with big white sleepy eyes and red blush marks, bright green hoodie with white drawstrings, black baggy cargo pants with white side stripe, black-and-white sneakers, hands in pockets.",
+   "refs": [
+    "r6-main-mat",
+    "r6-main-than"
+   ],
+   "w": 768,
+   "h": 1024,
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "crush-toanthan": {
+   "p": "Same character and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline with a thin white sticker-style border, soft cel shading, plain light pastel background matching the character colour. Full body standing pose, head to shoes, whole figure visible. Modest everyday outfit: knee-length or longer skirt/trousers, no bare midriff, no bare thighs, relaxed normal pose. No text, no letters. An adult woman about 22 with very long wavy dark burgundy-brown hair with full bangs and a pink hair bow, red-pink eyes, shy cute expression, pink-and-white colour-block hoodie with drawstrings, black pleated skirt reaching below the knees, black opaque tights, white-and-pink chunky sneakers. Background: soft pink pastel.",
+   "refs": [
+    "r6-crush-mat",
+    "r6-crush-than"
+   ],
+   "w": 864,
+   "h": 1152,
+   "seeds": [
+    1,
+    2,
+    3
+   ]
+  },
+  "crush-matcan": {
+   "p": "Close-up portrait, head and shoulders, same character and exactly the same art style as the reference pictures, bold outline with thin white sticker border, soft cel shading, plain soft pink pastel background, no text. An adult woman about 22 with very long wavy dark burgundy-brown hair with full bangs and a pink hair bow, red-pink eyes, shy cute expression, pink-and-white colour-block hoodie with drawstrings, black pleated skirt reaching below the knees, black opaque tights, white-and-pink chunky sneakers.",
+   "refs": [
+    "r6-crush-mat",
+    "r6-crush-than"
+   ],
+   "w": 768,
+   "h": 1024,
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "bestie-toanthan": {
+   "p": "Same character and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline with a thin white sticker-style border, soft cel shading, plain light pastel background matching the character colour. Full body standing pose, head to shoes, whole figure visible. Modest everyday outfit: knee-length or longer skirt/trousers, no bare midriff, no bare thighs, relaxed normal pose. No text, no letters. An adult woman about 22 with reddish-brown hair in two messy double buns with a blue scrunchie and a yellow X hair clip, a few loose strands, cheerful open-mouth smile, orange-brown eyes, oversized yellow puffer jacket over a long white t-shirt with a black bunny print covering the waist, black skirt reaching below the knees, white socks, yellow-white sneakers. Background: soft warm yellow pastel.",
+   "refs": [
+    "r6-bestie-mat",
+    "r6-bestie-than"
+   ],
+   "w": 864,
+   "h": 1152,
+   "seeds": [
+    1,
+    2,
+    3
+   ]
+  },
+  "bestie-matcan": {
+   "p": "Close-up portrait, head and shoulders, same character and exactly the same art style as the reference pictures, bold outline with thin white sticker border, soft cel shading, plain soft warm yellow pastel background, no text. An adult woman about 22 with reddish-brown hair in two messy double buns with a blue scrunchie and a yellow X hair clip, a few loose strands, cheerful open-mouth smile, orange-brown eyes, oversized yellow puffer jacket over a long white t-shirt with a black bunny print covering the waist, black skirt reaching below the knees, white socks, yellow-white sneakers.",
+   "refs": [
+    "r6-bestie-mat",
+    "r6-bestie-than"
+   ],
+   "w": 768,
+   "h": 1024,
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "rival-toanthan": {
+   "p": "Same character and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline with a thin white sticker-style border, soft cel shading, plain light pastel background matching the character colour. Full body standing pose, head to shoes, whole figure visible. Modest everyday outfit: knee-length or longer skirt/trousers, no bare midriff, no bare thighs, relaxed normal pose. No text, no letters. An adult woman about 22 with very long wavy dark purple hair with full bangs and a purple X hair clip, violet eyes, cold aloof expression, arms crossed, oversized black hoodie with purple drawstrings, black pleated skirt reaching below the knees, black socks, black-white-purple sneakers. Background: soft lavender pastel.",
+   "refs": [
+    "r6-rival-mat",
+    "r6-rival-than"
+   ],
+   "w": 864,
+   "h": 1152,
+   "seeds": [
+    1,
+    2,
+    3
+   ]
+  },
+  "rival-matcan": {
+   "p": "Close-up portrait, head and shoulders, same character and exactly the same art style as the reference pictures, bold outline with thin white sticker border, soft cel shading, plain soft lavender pastel background, no text. An adult woman about 22 with very long wavy dark purple hair with full bangs and a purple X hair clip, violet eyes, cold aloof expression, arms crossed, oversized black hoodie with purple drawstrings, black pleated skirt reaching below the knees, black socks, black-white-purple sneakers.",
+   "refs": [
+    "r6-rival-mat",
+    "r6-rival-than"
+   ],
+   "w": 768,
+   "h": 1024,
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "side-toanthan": {
+   "p": "Same character and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline with a thin white sticker-style border, soft cel shading, plain light pastel background matching the character colour. Full body standing pose, head to shoes, whole figure visible. Modest everyday outfit: knee-length or longer skirt/trousers, no bare midriff, no bare thighs, relaxed normal pose. No text, no letters. An adult woman about 22 with very long wavy orange-copper hair, a white bunny hair clip, big round black-framed glasses, brown eyes, curious surprised expression, beige cream cardigan over a white shirt with a red bow tie, navy pleated skirt reaching below the knees, white socks, beige sneakers. Background: soft cream orange pastel.",
+   "refs": [
+    "r6-side-mat",
+    "r6-side-than"
+   ],
+   "w": 864,
+   "h": 1152,
+   "seeds": [
+    1,
+    2,
+    3
+   ]
+  },
+  "side-matcan": {
+   "p": "Close-up portrait, head and shoulders, same character and exactly the same art style as the reference pictures, bold outline with thin white sticker border, soft cel shading, plain soft cream orange pastel background, no text. An adult woman about 22 with very long wavy orange-copper hair, a white bunny hair clip, big round black-framed glasses, brown eyes, curious surprised expression, beige cream cardigan over a white shirt with a red bow tie, navy pleated skirt reaching below the knees, white socks, beige sneakers.",
+   "refs": [
+    "r6-side-mat",
+    "r6-side-than"
+   ],
+   "w": 768,
+   "h": 1024,
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "gamer-toanthan": {
+   "p": "Same character and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline with a thin white sticker-style border, soft cel shading, plain light pastel background matching the character colour. Full body standing pose, head to shoes, whole figure visible. Modest everyday outfit: knee-length or longer skirt/trousers, no bare midriff, no bare thighs, relaxed normal pose. No text, no letters. An adult woman about 22 with short wavy silver-lavender hair, magenta eyes, black cat-ear gaming headset with pink paw print, black choker, playful grin with a small fang, oversized black-and-purple hooded jacket worn open over a long black t-shirt with a white cat face covering the waist, black knee-length shorts, striped black-purple socks, black-purple sneakers. Background: soft lavender purple pastel.",
+   "refs": [
+    "r6-gamer-mat",
+    "r6-gamer-than"
+   ],
+   "w": 864,
+   "h": 1152,
+   "seeds": [
+    1,
+    2,
+    3
+   ]
+  },
+  "gamer-matcan": {
+   "p": "Close-up portrait, head and shoulders, same character and exactly the same art style as the reference pictures, bold outline with thin white sticker border, soft cel shading, plain soft lavender purple pastel background, no text. An adult woman about 22 with short wavy silver-lavender hair, magenta eyes, black cat-ear gaming headset with pink paw print, black choker, playful grin with a small fang, oversized black-and-purple hooded jacket worn open over a long black t-shirt with a white cat face covering the waist, black knee-length shorts, striped black-purple socks, black-purple sneakers.",
+   "refs": [
+    "r6-gamer-mat",
+    "r6-gamer-than"
+   ],
+   "w": 768,
+   "h": 1024,
+   "seeds": [
+    1,
+    2
+   ]
+  }
+ },
+ "steps": 4,
+ "guidance": 1.0
+}

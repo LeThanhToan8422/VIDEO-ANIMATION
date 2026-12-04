@@ -1,0 +1,182 @@
+[
+ {
+  "nhom": "soc",
+  "muc": 3,
+  "text": "Hả?! Cái gì cơ?! Cậu vừa nói là cái nhà này bán mất rồi á?!"
+ },
+ {
+  "nhom": "soc",
+  "muc": 2,
+  "text": "Ồ. Ra thế. Cả làng biết hết rồi, chỉ mỗi mình tôi là không biết."
+ },
+ {
+  "nhom": "soc",
+  "muc": 3,
+  "text": "Không thể nào! Không thể nào! Tôi vừa mới để nó ở đây có một phút thôi mà!"
+ },
+ {
+  "nhom": "ngo",
+  "muc": 1,
+  "text": "Ơ khoan đã, vậy là ai trả tiền bữa này cơ?"
+ },
+ {
+  "nhom": "ngo",
+  "muc": 2,
+  "text": "Tôi đứng đây mười phút rồi mà vẫn chưa hiểu mình bước vào đây để làm gì."
+ },
+ {
+  "nhom": "ngo",
+  "muc": 2,
+  "text": "Nghe thì có vẻ hợp lý, nhưng tôi có cảm giác mình vừa bị lừa một cách rất lịch sự."
+ },
+ {
+  "nhom": "gian",
+  "muc": 3,
+  "text": "Ai! Ai đã ăn mất cái bánh cuối cùng của tôi?! Khai ra ngay!"
+ },
+ {
+  "nhom": "gian",
+  "muc": 3,
+  "text": "Tôi rất bình tĩnh. Tôi cực kỳ bình tĩnh. Chỉ là tôi sắp đập cái bàn này thôi."
+ },
+ {
+  "nhom": "gian",
+  "muc": 2,
+  "text": "Cậu làm hỏng cả buổi sáng của tôi chỉ trong ba mươi giây, thật là một tài năng."
+ },
+ {
+  "nhom": "so",
+  "muc": 3,
+  "text": "Đừng lại gần, tôi chưa muốn chết hôm nay đâu, làm ơn đi chỗ khác."
+ },
+ {
+  "nhom": "so",
+  "muc": 3,
+  "text": "Chạy đi! Chạy mau lên! Nó đuổi theo kịp rồi kìa, chạy đi!"
+ },
+ {
+  "nhom": "so",
+  "muc": 2,
+  "text": "Tim tôi đập nhanh quá, chắc cả xóm nghe thấy, mà thứ đó vẫn đứng ngay sau cánh cửa."
+ },
+ {
+  "nhom": "khoc",
+  "muc": 3,
+  "text": "Huhu, sao đời tôi khổ thế này, vừa mua cái bánh đã rơi xuống đất rồi."
+ },
+ {
+  "nhom": "khoc",
+  "muc": 2,
+  "text": "Mẹ ơi con xin lỗi, con không cố ý làm vỡ cái bát đâu, hu hu."
+ },
+ {
+  "nhom": "khoc",
+  "muc": 1,
+  "text": "Thôi, tôi không sao đâu. Tôi chỉ hơi buồn một chút thôi. Một chút xíu thôi."
+ },
+ {
+  "nhom": "khinh",
+  "muc": 2,
+  "text": "Thấy chưa? Tôi đã nói rồi mà. Tôi luôn luôn đúng, chuyện này ai cũng biết."
+ },
+ {
+  "nhom": "khinh",
+  "muc": 2,
+  "text": "Ồ, ý tưởng hay đấy. Tiếc là dở hơn cả cái dở mà tôi từng nghe."
+ },
+ {
+  "nhom": "khinh",
+  "muc": 2,
+  "text": "Cậu cứ thoải mái cười đi. Đến lúc tôi thắng thì cậu đừng có khóc nhé."
+ },
+ {
+  "nhom": "ghe",
+  "muc": 3,
+  "text": "Eo ơi, cái gì thế này, sao nó lại nhầy nhụa thế kia? Mang đi chỗ khác ngay!"
+ },
+ {
+  "nhom": "ghe",
+  "muc": 2,
+  "text": "Trời ạ, nhìn cậu ấy tự tin hát mà tôi xấu hổ thay đến mức muốn chui xuống đất."
+ },
+ {
+  "nhom": "ghe",
+  "muc": 1,
+  "text": "Tôi chưa từng thấy món nào vừa đẹp vừa đáng sợ như món này."
+ },
+ {
+  "nhom": "cuoi",
+  "muc": 3,
+  "text": "Ha ha ha, thôi đừng kể nữa, tôi cười đau cả bụng rồi đây này!"
+ },
+ {
+  "nhom": "cuoi",
+  "muc": 3,
+  "text": "Tuyệt vời! Hôm nay là ngày đẹp nhất đời tôi, cả nhà được nghỉ, lại còn có bánh nữa!"
+ },
+ {
+  "nhom": "cuoi",
+  "muc": 2,
+  "text": "Hí hí, tôi vừa nghĩ ra một chuyện còn buồn cười hơn nữa, các bạn có muốn nghe không?"
+ },
+ {
+  "nhom": "ngu",
+  "muc": 2,
+  "text": "Ưm, mấy giờ rồi, cho tôi ngủ thêm năm phút nữa thôi mà."
+ },
+ {
+  "nhom": "ngu",
+  "muc": 2,
+  "text": "Tôi mệt. Tôi chán. Tôi chỉ muốn về nhà và nằm im như một cái bánh bao."
+ },
+ {
+  "nhom": "ngu",
+  "muc": 1,
+  "text": "Lại một cuộc họp nữa à. Chắc kiếp trước tôi nợ cái bàn họp này một món nợ lớn."
+ },
+ {
+  "nhom": "tham",
+  "muc": 2,
+  "text": "Ôi trời ơi thơm quá, tôi chỉ ngửi thôi cũng sắp chảy nước miếng ra rồi!"
+ },
+ {
+  "nhom": "tham",
+  "muc": 3,
+  "text": "Đây là miếng cuối cùng. Ai động vào, người đó sẽ phải trả giá rất đắt."
+ },
+ {
+  "nhom": "tham",
+  "muc": 2,
+  "text": "Tôi không tham đâu, tôi chỉ muốn lấy hết phần của cả nhà thôi mà."
+ },
+ {
+  "nhom": "ngai",
+  "muc": 1,
+  "text": "À thì thật ra tôi chỉ định hỏi một chút thôi, hì hì, nếu cậu không phiền."
+ },
+ {
+  "nhom": "ngai",
+  "muc": 2,
+  "text": "Chào anh. Em là người hâm mộ số một của anh. Ơ, mà anh là ai ạ?"
+ },
+ {
+  "nhom": "ngai",
+  "muc": 1,
+  "text": "Xin lỗi, tôi gọi nhầm tên cậu cả buổi rồi, mà cậu lịch sự quá nên không nói."
+ },
+ {
+  "nhom": "phi",
+  "muc": 3,
+  "text": "Tôi vừa nhìn thấy con mèo của mình đi bằng hai chân và nói tiếng người. Nó đòi lương."
+ },
+ {
+  "nhom": "phi",
+  "muc": 2,
+  "text": "Cậu có biết là theo tính toán của tôi, mặt trăng được làm từ phô mai không?"
+ },
+ {
+  "nhom": "phi",
+  "muc": 3,
+  "text": "Một con vịt đi vào ngân hàng xin vay tiền, nhân viên chỉ nhẹ nhàng hỏi nó thế chấp bằng gì."
+ }
+]

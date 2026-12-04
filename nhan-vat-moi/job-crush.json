@@ -1,0 +1,35 @@
+{
+ "slug": "toon-ve-crush",
+ "refs_dir": "nhan-vat-moi",
+ "items": {
+  "crush-toanthan": {
+   "p": "A 2D anime-style character reference, same face, same hairstyle and same colouring as the reference pictures: a young adult woman (about 22 years old) with very long wavy dark chestnut-brown hair with side bangs, an ahoge tuft, and a big pink ribbon bow in the hair, big sparkling reddish-pink eyes, soft blush, a cheerful open-mouth smile. Clean bold outline with a thin white sticker-style border, soft cel shading, glossy hair highlights, anime-meets-webtoon style, plain light pastel pink background. No text, no letters, no watermark. She wears a modest everyday outfit: a cream knitted sweater with a small pink ribbon bow at the collar, a pink plaid skirt that reaches below the knees, black opaque tights and brown ankle boots. Fully covered, conservative clothing. Standing full body, relaxed natural pose, one hand lightly raised in a small wave, whole body visible from head to boots, correct anatomy with exactly two arms, two legs and two hands with five fingers each.",
+   "refs": [
+    "ref-crush-mat",
+    "ref-crush-toc"
+   ],
+   "w": 864,
+   "h": 1152,
+   "seeds": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "crush-mat": {
+   "p": "A 2D anime-style character reference, same face, same hairstyle and same colouring as the reference pictures: a young adult woman (about 22 years old) with very long wavy dark chestnut-brown hair with side bangs, an ahoge tuft, and a big pink ribbon bow in the hair, big sparkling reddish-pink eyes, soft blush, a cheerful open-mouth smile. Clean bold outline with a thin white sticker-style border, soft cel shading, glossy hair highlights, anime-meets-webtoon style, plain light pastel pink background. No text, no letters, no watermark. Close-up portrait of head and shoulders wearing a cream knitted sweater with a pink ribbon bow at the collar, happy smile, one hand near the cheek, floating small pink hearts.",
+   "refs": [
+    "ref-crush-mat",
+    "ref-crush-toc"
+   ],
+   "w": 768,
+   "h": 768,
+   "seeds": [
+    1,
+    2
+   ]
+  }
+ },
+ "steps": 4
+}

@@ -1,0 +1,315 @@
+{
+ "slug": "toon-ep01-a",
+ "refs_dir": "nhan-vat-moi/chuan",
+ "items": {
+  "s0a": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. Scene: Establishing shot: a small modern apartment building exterior on a sunny morning, a window on the second floor, warm light, cute anime city street, no people.",
+   "refs": [],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "s1a": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the cartoon boy with a smooth glossy black round ball head, big white eyes and red blush, wearing a bright green hoodie and black baggy cargo pants. Scene: a cosy messy small apartment living room with a sofa, coffee table, window, wooden floor in the morning, mess everywhere: clothes thrown on the floor and snack wrappers. the character from reference 1 lies sprawled lazily on the sofa holding a phone, bored half-lidded eyes.",
+   "refs": [
+    "main"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "s1b": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the cartoon boy with a smooth glossy black round ball head, big white eyes and red blush, wearing a bright green hoodie and black baggy cargo pants. Scene: a cosy messy small apartment living room with a sofa, coffee table, window, wooden floor. Over-the-shoulder close view of the character from reference 1 on the sofa holding a phone that glows with chat bubbles (no readable text), the phone is vibrating with small shake lines.",
+   "refs": [
+    "main"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "s1c": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the cartoon boy with a smooth glossy black round ball head, big white eyes and red blush, wearing a bright green hoodie and black baggy cargo pants. Scene: a cosy messy small apartment living room with a sofa, coffee table, window, wooden floor. the character from reference 1 leaps up off the sofa in shock, arms flung up, his phone flying through the air straight toward his face, motion lines, wide eyes, comedic.",
+   "refs": [
+    "main"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "s1d": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the cartoon boy with a smooth glossy black round ball head, big white eyes and red blush, wearing a bright green hoodie and black baggy cargo pants. Scene: a cosy messy small apartment living room with a sofa, coffee table, window, wooden floor. the character from reference 1 clutching his chest with both hands, huge pounding red heart drawn beside him with impact lines, a bar like a fast download progress bar glowing above, comedic panic.",
+   "refs": [
+    "main"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "s2a": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the cartoon boy with a smooth glossy black round ball head, big white eyes and red blush, wearing a bright green hoodie and black baggy cargo pants. Scene: An apartment entrance hall with a front door and a wall mirror. the character from reference 1 stands looking at himself in the mirror in alarm, the messy living room visible behind him.",
+   "refs": [
+    "main"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "s2b": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the cartoon boy with a smooth glossy black round ball head, big white eyes and red blush, wearing a bright green hoodie and black baggy cargo pants. Scene: a cosy messy small apartment living room with a sofa, coffee table, window, wooden floor. the character from reference 1 sprints around cleaning at super speed, blurred speed lines, objects and clothes flying into a basket, dust cloud, comedic.",
+   "refs": [
+    "main"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "s2c": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the cartoon boy with a smooth glossy black round ball head, big white eyes and red blush, wearing a bright green hoodie and black baggy cargo pants. Scene: a clean tidy small apartment living room with a sofa, coffee table, window, wooden floor. the character from reference 1 sits on the sofa upright in a very gentlemanly pose, legs crossed, hands folded, chin raised proudly, sparkles around, spotless room.",
+   "refs": [
+    "main"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "s2d": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the cartoon boy with a smooth glossy black round ball head, big white eyes and red blush, wearing a bright green hoodie and black baggy cargo pants, reference 2 is the adult woman with very long wavy dark burgundy-brown hair, full bangs and a pink hair bow, wearing a pink-and-white colour-block hoodie, a black knee-length pleated skirt and black tights. Scene: Apartment front door seen from inside. the character from reference 1 opened the door and stands frozen, mouth open. the character from reference 2 stands in the doorway with two big suitcases, smiling brightly and waving.",
+   "refs": [
+    "main",
+    "crush"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "s2e": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the adult woman with very long wavy dark burgundy-brown hair, full bangs and a pink hair bow, wearing a pink-and-white colour-block hoodie, a black knee-length pleated skirt and black tights. Scene: A bright apartment hallway. the character from reference 1 stands at the door holding the handles of two large suitcases, radiant cheerful smile, one hand waving, hearts and sparkles.",
+   "refs": [
+    "crush"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "s2f": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the cartoon boy with a smooth glossy black round ball head, big white eyes and red blush, wearing a bright green hoodie and black baggy cargo pants, reference 2 is the adult woman with very long wavy dark burgundy-brown hair, full bangs and a pink hair bow, wearing a pink-and-white colour-block hoodie, a black knee-length pleated skirt and black tights. Scene: Apartment doorway. the character from reference 1 stands stiff as a statue with a deep blush, the character from reference 2 stands in front of him tilting her head with a smile and her suitcases beside her.",
+   "refs": [
+    "main",
+    "crush"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "s2g": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the cartoon boy with a smooth glossy black round ball head, big white eyes and red blush, wearing a bright green hoodie and black baggy cargo pants. Scene: a clean tidy small apartment living room with a sofa, coffee table, window, wooden floor. the character from reference 1 with a big thought bubble above his head showing a tiny wedding scene of a bride and groom with flowers (no text), dreamy blushing expression.",
+   "refs": [
+    "main"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "s2h": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the cartoon boy with a smooth glossy black round ball head, big white eyes and red blush, wearing a bright green hoodie and black baggy cargo pants, reference 2 is the adult woman with very long wavy dark burgundy-brown hair, full bangs and a pink hair bow, wearing a pink-and-white colour-block hoodie, a black knee-length pleated skirt and black tights. Scene: a clean tidy small apartment living room with a sofa, coffee table, window, wooden floor. the character from reference 2 rolls two suitcases into the living room looking around happily, the character from reference 1 follows behind awkwardly with stiff arms and a nervous smile.",
+   "refs": [
+    "main",
+    "crush"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "s3a": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the cartoon boy with a smooth glossy black round ball head, big white eyes and red blush, wearing a bright green hoodie and black baggy cargo pants, reference 2 is the adult woman with very long wavy dark burgundy-brown hair, full bangs and a pink hair bow, wearing a pink-and-white colour-block hoodie, a black knee-length pleated skirt and black tights. Scene: A dining table in an apartment. the character from reference 2 sits holding up a sheet of paper with a bulleted list (no readable text), the character from reference 1 sits opposite her leaning forward eagerly.",
+   "refs": [
+    "main",
+    "crush"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "s3b": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the cartoon boy with a smooth glossy black round ball head, big white eyes and red blush, wearing a bright green hoodie and black baggy cargo pants, reference 2 is the adult woman with very long wavy dark burgundy-brown hair, full bangs and a pink hair bow, wearing a pink-and-white colour-block hoodie, a black knee-length pleated skirt and black tights. Scene: Dining table, two-shot. the character from reference 2 reads from her paper with a gentle smile; the character from reference 1 nods very enthusiastically with a thumbs up.",
+   "refs": [
+    "main",
+    "crush"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "s3c": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the cartoon boy with a smooth glossy black round ball head, big white eyes and red blush, wearing a bright green hoodie and black baggy cargo pants, reference 2 is the adult woman with very long wavy dark burgundy-brown hair, full bangs and a pink hair bow, wearing a pink-and-white colour-block hoodie, a black knee-length pleated skirt and black tights. Scene: Dining table. the character from reference 1 has jumped to his feet shouting with fists clenched, the character from reference 2 seated and startled with wide eyes and her paper in her hands.",
+   "refs": [
+    "main",
+    "crush"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "s3d": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the cartoon boy with a smooth glossy black round ball head, big white eyes and red blush, wearing a bright green hoodie and black baggy cargo pants, reference 2 is the adult woman with very long wavy dark burgundy-brown hair, full bangs and a pink hair bow, wearing a pink-and-white colour-block hoodie, a black knee-length pleated skirt and black tights. Scene: Apartment kitchen and living area. the character from reference 1 is busy doing chores: washing a mountain of dishes, a mop, a full laundry basket, sparkles on clean surfaces, exhausted but smiling. the character from reference 2 in the background relaxing happily with a cup.",
+   "refs": [
+    "main",
+    "crush"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "s4a": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the cartoon boy with a smooth glossy black round ball head, big white eyes and red blush, wearing a bright green hoodie and black baggy cargo pants. Scene: A cosy apartment kitchen in the evening. the character from reference 1 wears a white apron and a tall chef hat, stirring a pot with steam rising, proud confident pose.",
+   "refs": [
+    "main"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "s4b": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the adult woman with very long wavy dark burgundy-brown hair, full bangs and a pink hair bow, wearing a pink-and-white colour-block hoodie, a black knee-length pleated skirt and black tights. Scene: A cosy apartment kitchen in the evening. the character from reference 1 walks in sniffing the air with a curious pleased smile, a hand near her nose, soft evening light.",
+   "refs": [
+    "crush"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "s4c": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the cartoon boy with a smooth glossy black round ball head, big white eyes and red blush, wearing a bright green hoodie and black baggy cargo pants, reference 2 is the adult woman with very long wavy dark burgundy-brown hair, full bangs and a pink hair bow, wearing a pink-and-white colour-block hoodie, a black knee-length pleated skirt and black tights. Scene: Dining table in the evening. the character from reference 1 in apron and chef hat proudly presents a plate of strange dark green-grey mush with a flourish. the character from reference 2 sits holding a fork, looking at the plate.",
+   "refs": [
+    "main",
+    "crush"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "s4d": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the cartoon boy with a smooth glossy black round ball head, big white eyes and red blush, wearing a bright green hoodie and black baggy cargo pants, reference 2 is the adult woman with very long wavy dark burgundy-brown hair, full bangs and a pink hair bow, wearing a pink-and-white colour-block hoodie, a black knee-length pleated skirt and black tights. Scene: Dining table in the evening. the character from reference 2 has just tasted a bite and grimaces with a wrinkled nose and teary eyes. the character from reference 1 watches nervously with sweat drops.",
+   "refs": [
+    "main",
+    "crush"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "s4e": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the cartoon boy with a smooth glossy black round ball head, big white eyes and red blush, wearing a bright green hoodie and black baggy cargo pants. Scene: A cosy kitchen at night. the character from reference 1 slumps staring at the plate of dark mush in despair, a gloomy cloud above his head, faint green smoke rising from the plate.",
+   "refs": [
+    "main"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "s5a": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the cartoon boy with a smooth glossy black round ball head, big white eyes and red blush, wearing a bright green hoodie and black baggy cargo pants. Scene: An apartment hallway in the morning with a closed bathroom door. the character from reference 1 is brushing his teeth with foam around his mouth and a toothbrush, turning his head towards the door with a worried look.",
+   "refs": [
+    "main"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "s5b": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the cartoon boy with a smooth glossy black round ball head, big white eyes and red blush, wearing a bright green hoodie and black baggy cargo pants. Scene: An apartment hallway. A closed bathroom door with steam leaking out under it. the character from reference 1 stands right outside the door, hands raised helpfully, listening.",
+   "refs": [
+    "main"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "s5c": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the cartoon boy with a smooth glossy black round ball head, big white eyes and red blush, wearing a bright green hoodie and black baggy cargo pants. Scene: An apartment hallway beside the bathroom wall. the character from reference 1 crouches next to exposed water pipes with a valve, gripping the valve wheel to turn it, concentrating.",
+   "refs": [
+    "main"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    1,
+    2
+   ]
+  }
+ },
+ "steps": 4,
+ "guidance": 1.0
+}

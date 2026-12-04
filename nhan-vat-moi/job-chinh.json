@@ -1,0 +1,103 @@
+{
+ "slug": "toon-ve-nv",
+ "refs_dir": "nhan-vat-moi",
+ "items": {
+  "chinh-toanthan": {
+   "p": "Same character and exactly the same art style as the reference pictures: a stylised cartoon boy whose whole head is a smooth solid glossy black round ball, with big white expressive eyes with small black pupils and red blush marks on the cheeks, wearing an oversized bright green hoodie with white drawstrings. Bold clean outline with a thin white sticker-style border, soft cel shading, anime-meets-webtoon style, plain light pastel background. No text, no letters, no watermark. Character reference sheet pose: standing full body, hands in the hoodie pocket, bored sideways glance, three-quarter front view, the whole body visible from head to shoes, wearing loose black baggy pants with white side stripes and chunky white-and-black sneakers with green accents.",
+   "refs": [
+    "ref-chinh-toanthan"
+   ],
+   "w": 864,
+   "h": 1152,
+   "seeds": [
+    1,
+    2,
+    3
+   ]
+  },
+  "bc-bored": {
+   "p": "Same character and exactly the same art style as the reference pictures: a stylised cartoon boy whose whole head is a smooth solid glossy black round ball, with big white expressive eyes with small black pupils and red blush marks on the cheeks, wearing an oversized bright green hoodie with white drawstrings. Bold clean outline with a thin white sticker-style border, soft cel shading, anime-meets-webtoon style, plain light pastel background. No text, no letters, no watermark. Bust shot, head and shoulders. Expression: bored and annoyed, half-closed eyes looking sideways, small frown, one tiny sweat drop, slight blush.",
+   "refs": [
+    "ref-chinh-toanthan",
+    "ref-chinh-bieucam1",
+    "ref-chinh-bieucam2"
+   ],
+   "w": 768,
+   "h": 768,
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "bc-shocked": {
+   "p": "Same character and exactly the same art style as the reference pictures: a stylised cartoon boy whose whole head is a smooth solid glossy black round ball, with big white expressive eyes with small black pupils and red blush marks on the cheeks, wearing an oversized bright green hoodie with white drawstrings. Bold clean outline with a thin white sticker-style border, soft cel shading, anime-meets-webtoon style, plain light pastel background. No text, no letters, no watermark. Bust shot, head and shoulders. Expression: shocked, huge round white eyes with tiny pupils, mouth wide open, several blue sweat drops, little exclamation-mark effect lines.",
+   "refs": [
+    "ref-chinh-toanthan",
+    "ref-chinh-bieucam1",
+    "ref-chinh-bieucam2"
+   ],
+   "w": 768,
+   "h": 768,
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "bc-love": {
+   "p": "Same character and exactly the same art style as the reference pictures: a stylised cartoon boy whose whole head is a smooth solid glossy black round ball, with big white expressive eyes with small black pupils and red blush marks on the cheeks, wearing an oversized bright green hoodie with white drawstrings. Bold clean outline with a thin white sticker-style border, soft cel shading, anime-meets-webtoon style, plain light pastel background. No text, no letters, no watermark. Bust shot, head and shoulders. Expression: in love, big pink heart-shaped eyes, happy open smile, both hands on the cheeks, small floating pink hearts.",
+   "refs": [
+    "ref-chinh-toanthan",
+    "ref-chinh-bieucam1",
+    "ref-chinh-bieucam2"
+   ],
+   "w": 768,
+   "h": 768,
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "bc-angry": {
+   "p": "Same character and exactly the same art style as the reference pictures: a stylised cartoon boy whose whole head is a smooth solid glossy black round ball, with big white expressive eyes with small black pupils and red blush marks on the cheeks, wearing an oversized bright green hoodie with white drawstrings. Bold clean outline with a thin white sticker-style border, soft cel shading, anime-meets-webtoon style, plain light pastel background. No text, no letters, no watermark. Bust shot, head and shoulders. Expression: furious, red anger-vein mark on the head, narrowed white eyes, shouting mouth with sharp teeth, steam puffs.",
+   "refs": [
+    "ref-chinh-toanthan",
+    "ref-chinh-bieucam1",
+    "ref-chinh-bieucam2"
+   ],
+   "w": 768,
+   "h": 768,
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "bc-cry": {
+   "p": "Same character and exactly the same art style as the reference pictures: a stylised cartoon boy whose whole head is a smooth solid glossy black round ball, with big white expressive eyes with small black pupils and red blush marks on the cheeks, wearing an oversized bright green hoodie with white drawstrings. Bold clean outline with a thin white sticker-style border, soft cel shading, anime-meets-webtoon style, plain light pastel background. No text, no letters, no watermark. Bust shot, head and shoulders. Expression: embarrassed and teary, wobbly eyes with tears, deep blush, both hands covering the lower face, sweat drops.",
+   "refs": [
+    "ref-chinh-toanthan",
+    "ref-chinh-bieucam1",
+    "ref-chinh-bieucam2"
+   ],
+   "w": 768,
+   "h": 768,
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "bc-dizzy": {
+   "p": "Same character and exactly the same art style as the reference pictures: a stylised cartoon boy whose whole head is a smooth solid glossy black round ball, with big white expressive eyes with small black pupils and red blush marks on the cheeks, wearing an oversized bright green hoodie with white drawstrings. Bold clean outline with a thin white sticker-style border, soft cel shading, anime-meets-webtoon style, plain light pastel background. No text, no letters, no watermark. Bust shot, head and shoulders. Expression: dizzy and confused, white spiral swirl eyes, wobbly mouth, swirl marks above the head.",
+   "refs": [
+    "ref-chinh-toanthan",
+    "ref-chinh-bieucam1",
+    "ref-chinh-bieucam2"
+   ],
+   "w": 768,
+   "h": 768,
+   "seeds": [
+    1,
+    2
+   ]
+  }
+ }
+}

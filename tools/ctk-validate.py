@@ -28,7 +28,7 @@ for l in s.get("lines", []):
     syl += len(t.split())
 if len(set(ids)) != len(ids): err.append("id dòng trùng")
 imgs = {i.get("id"): i for i in s.get("images", [])}
-if not 3 <= len(imgs) <= 90: err.append(f"số ảnh {len(imgs)} ngoài 3..90")
+if not 3 <= len(imgs) <= 130: err.append(f"số ảnh {len(imgs)} ngoài 3..130")
 for i in imgs.values():
     if len(i.get("prompt", "")) < 60: err.append(f"prompt ảnh {i.get('id')} quá ngắn")
     if re.search(r"[àáảãạăâđêôơưèéìíòóùú]", i.get("prompt", "")): err.append(f"prompt ảnh {i.get('id')} có chữ Việt")

@@ -1,0 +1,132 @@
+# id|vai|lời (vai: dan, main, crush, bestie). Lời ĐỌC: chữ in hoa viết thường, tiếng kêu viết thành chữ. Bỏ các câu "..." (im lặng).
+s1_01|dan|Nếu một ngày bạn thức dậy và phát hiện cô gái mình thầm thương suốt hai năm sẽ chuyển đến sống chung nhà với mình… bạn sẽ phản ứng thế nào?
+s1_02|dan|Vui sướng? Hạnh phúc? Hay lập tức nghĩ đến đám cưới?
+s1_03|dan|Chà… nhân vật chính của chúng ta đã chọn phương án thứ ba.
+s1_04|main|Hai năm rồi… Hai năm trời mình vẫn chưa đủ can đảm để nói với cô ấy rằng mình thích cô ấy.
+s1_05|bestie|Ê! Có tin cực kỳ quan trọng! Tối nay nhà mày sẽ có người chuyển đến ở chung!
+s1_06|main|Ở chung? Ai? Tao không đăng ký dịch vụ tìm bạn cùng phòng mà!
+s1_07|bestie|Chuẩn bị tinh thần đi. Người đó chính là…
+s1_08|bestie|Crush của mày!
+s1_09|main|Cái gì?!
+s1_10|dan|Đúng vậy. Trong khoảnh khắc đó, trái tim cậu đập nhanh hơn cả tốc độ Internet khi tải phim vào ngày cuối tháng.
+s2_01|main|Không thể để cô ấy thấy mình như thế này!
+s2_02|main|Bình tĩnh. Mình là một người đàn ông trưởng thành. Mình có phong thái. Mình có khí chất.
+s2_03|crush|Hi! Surprise!
+s2_04|crush|Sao vậy? Cậu không định cho mình vào à?
+s2_05|main|À… không! Ý mình là… chào mừng! Chào mừng đến với… căn nhà khiêm tốn của mình!
+s2_06|crush|Cậu dễ thương thật đấy!
+s2_07|dan|Chỉ một câu nói đơn giản. Và bộ não của cậu đã bắt đầu xây dựng kế hoạch tổ chức đám cưới.
+s2_08|crush|Mình có thể để vali ở đâu?
+s2_09|main|Ở đâu cũng được! Trừ việc rời khỏi đây!
+s2_10|crush|Hả?
+s2_11|main|Ý mình là… cứ tự nhiên!
+s3_01|crush|Mình nghĩ chúng ta nên có vài quy tắc khi sống chung.
+s3_02|main|Quy tắc? Được thôi! Mình cực kỳ thích những quy tắc!
+s3_03|crush|Thứ nhất, không vào phòng nhau khi chưa được phép.
+s3_04|main|Đương nhiên!
+s3_05|crush|Thứ hai, không tự ý sử dụng đồ cá nhân.
+s3_06|main|Hoàn toàn đồng ý!
+s3_07|crush|Thứ ba, không nhìn trộm khi người kia đang thay đồ.
+s3_08|main|Tất nhiên! Mình không phải loại người như vậy!
+s3_09|crush|Cậu không cần hét lên đâu…
+s3_10|main|Xin lỗi.
+s3_11|crush|Và cuối cùng… chúng ta phải chia nhau việc nhà.
+s3_12|main|Mình có thể làm tất cả!
+s3_13|crush|Thật sao? Cậu tốt bụng quá!
+s3_14|dan|Cậu vừa tự nguyện nhận toàn bộ việc nhà chỉ vì một nụ cười.
+s3_15|dan|Đây không phải tình yêu.
+s3_16|dan|Đây là một hình thức lao động tự nguyện không lương.
+s4_01|main|Tối nay mình sẽ cho cô ấy thấy mình là một người đàn ông hoàn hảo.
+s4_02|crush|Mùi thơm quá! Cậu đang nấu gì vậy?
+s4_03|main|Món đặc biệt của mình. Một công thức gia truyền!
+s4_04|crush|Wow! Mình rất mong được thử!
+s4_05|main|Sao vậy? Ngon không?
+s4_06|crush|Cậu có chắc đây là món ăn không?
+s4_07|main|Tại sao cậu lại hỏi vậy?!
+s4_08|crush|Nó có vị giống… một chiếc tất vừa được giặt bằng nước biển.
+s4_09|main|Đó là hương vị đặc trưng!
+s4_10|crush|Vậy à? Mình nghĩ nó có thể trở thành vũ khí hóa học.
+s4_11|dan|Đêm đầu tiên, cậu đã thất bại trong nhiệm vụ gây ấn tượng với crush.
+s4_12|dan|Nhưng ít nhất… cô ấy vẫn còn sống.
+s5_01|crush|Này! Cậu có thể giúp mình một chút không?
+s5_02|main|Có chuyện gì vậy?!
+s5_03|crush|Mình không mở được vòi nước nóng!
+s5_04|main|Đợi một chút!
+s5_05|crush|Cậu có thể xem giúp mình được không? Nhưng đừng vào nhé, mình đang ở trong này!
+s5_06|main|Mình biết! Mình biết!
+s5_07|main|Có vẻ van nước bị khóa. Để mình thử xoay nó.
+s5_08|main|Á á á á á!
+s5_09|crush|Cậu ổn không?!
+s5_10|main|Mình ổn! Chỉ là… mình vừa trải nghiệm cảm giác được đại dương ôm trọn!
+s5_11|crush|Cậu đúng là một người kỳ lạ!
+s5_12|dan|Cậu đã tưởng tượng ra hàng trăm khoảnh khắc lãng mạn khi sống chung với crush.
+s5_13|dan|Nhưng chưa bao giờ cậu nghĩ khoảnh khắc đầu tiên lại là bị vòi nước đánh bại.
+s6_01|bestie|Hellooo! Tao đến kiểm tra tình hình đây!
+s6_02|main|Nói nhỏ thôi!
+s6_03|bestie|Sao? Sợ vợ tương lai nghe thấy à?
+s6_04|main|Im đi!
+s6_05|crush|Ồ! Cậu đến chơi à?
+s6_06|bestie|Đúng rồi! Tôi đến xem hai người sống chung có vui không!
+s6_07|crush|Rất vui! Cậu ấy tốt bụng lắm. Sáng nay còn giúp tôi sửa vòi nước nữa.
+s6_08|bestie|Ồ! Cậu ấy còn giúp sửa vòi nước cơ à?
+s6_09|bestie|Mày tiến triển nhanh thế!
+s6_10|main|Tao sẽ giết mày!
+s6_11|crush|Hai người đang nói gì vậy?
+s6_12|bestie|Không có gì đâu! Chỉ là cậu ấy rất quan tâm đến những vấn đề… trong phòng tắm!
+s6_13|main|Đừng có nói nữa!
+s6_14|crush|Hai người thật hài hước.
+s6_15|dan|Bestie đã xuất hiện chưa đầy năm phút.
+s6_16|dan|Và cô ấy đã phá hủy tám mươi phần trăm danh tiếng của nhân vật chính.
+s7_01|main|Mình đang sống chung với cô ấy thật sao?
+s7_02|main|Có lẽ mình nên nói ra tình cảm của mình.
+s7_03|crush|Cậu chưa ngủ à?
+s7_04|main|À… mình chưa buồn ngủ.
+s7_05|crush|Mình cũng vậy. Có thể ngồi đây một chút không?
+s7_06|main|Tất nhiên!
+s7_07|crush|Thật ra, mình rất vui vì được chuyển đến đây.
+s7_08|main|Thật sao?
+s7_09|crush|Ừ. Mình cảm thấy thoải mái khi ở cạnh cậu.
+s7_10|crush|Cậu biết không… có một điều mình muốn nói với cậu từ lâu rồi.
+s7_11|crush|Mình…
+s7_12|main|Cậu…?
+s7_13|crush|Mình muốn hỏi…
+s7_14|main|Gì cơ?
+s7_15|crush|Cậu có thể cho mình mượn sạc điện thoại không?
+s7_16|main|Tại sao cuộc đời mình lại như thế này?!
+s7_17|crush|Cậu dễ đỏ mặt thật đấy!
+s8_01|bestie|Ê! Tao có chuyện này muốn hỏi.
+s8_02|main|Gì nữa?
+s8_03|bestie|Mày có biết tại sao The Crush lại chọn chuyển đến nhà mày không?
+s8_04|main|Vì căn hộ của cô ấy đang sửa chữa?
+s8_05|bestie|Đúng. Nhưng mày có biết cô ấy đã từ chối ba căn hộ khác trước đó không?
+s8_06|main|Cái gì?!
+s8_07|bestie|Và còn một chuyện nữa. Tao nghĩ mày nên hỏi thẳng cô ấy.
+s8_08|crush|Cậu đang nói chuyện với ai vậy?
+s8_09|main|À… Bestie.
+s8_10|crush|Ồ. Cậu ấy có nói gì về mình không?
+s8_11|main|Không… không có gì!
+s8_12|crush|Thật ra mình có chuyện muốn thú nhận.
+s8_13|crush|Mình đã biết cậu thích mình từ lâu rồi.
+s8_14|main|Cậu… biết rồi sao?!
+s8_15|crush|Ừ. Cậu nghĩ mình không nhận ra sao? Mỗi lần mình đến gần, cậu lại đỏ mặt. Mỗi lần mình nói chuyện, cậu lại nhìn đi chỗ khác.
+s8_16|main|Mình… mình…
+s8_17|crush|Và mình chuyển đến đây không chỉ vì căn hộ đang sửa chữa.
+s8_18|crush|Mình muốn có cơ hội hiểu cậu hơn.
+s8_19|main|Vậy… cậu có thích mình không?
+s8_20|crush|Có lẽ cậu nên tự tìm hiểu điều đó.
+s8_21|bestie|Ha ha ha ha! Tao biết ngay mà!
+s8_22|main|Sao mày lại ở đây?!
+s8_23|bestie|Tao đến để xem đám cưới tương lai của chúng mày!
+s8_24|crush|Đám cưới?!
+s8_25|main|Tao sẽ đuổi mày ra khỏi nhà!
+s9_01|main|Có lẽ đây là khởi đầu cho một câu chuyện tình yêu tuyệt đẹp…
+s9_02|crush|Ngày mai mình có một người bạn đến ở cùng nhé!
+s9_03|main|Một người bạn?
+s9_04|crush|Bạn ấy là con gái. Và rất thích trêu chọc con trai!
+s9_05|crush|À, quên nói với cậu. Cô ấy cũng là bạn thân của mình!
+s9_06|main|Mình có thể chuyển nhà ngay bây giờ không?
+o_01|dan|Vậy là chỉ trong hai ngày, cuộc sống độc thân yên bình của anh chàng hoodie xanh đã hoàn toàn biến mất.
+o_02|dan|Nhưng câu chuyện này mới chỉ bắt đầu…
+o_03|dan|Nếu bạn là cậu ấy, bạn sẽ tiếp tục sống chung với crush hay bỏ chạy ngay lập tức?
+o_04|dan|Hãy để lại bình luận bên dưới nhé!
+o_05|dan|Và đừng quên đăng ký kênh để không bỏ lỡ những câu chuyện điên rồ tiếp theo!

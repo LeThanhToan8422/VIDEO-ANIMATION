@@ -22,3 +22,7 @@ episodes/cao-boi/mat/ghep/
 .tools/
 
 .kaggle-keys/
+
+# video dựng (quá lớn cho git)
+episodes/*/dung/*.mp4
+brand/work/

@@ -16,10 +16,22 @@ ease = lambda p: p * p * (3 - 2 * p)
 def load(ep):
     d = ROOT / "episodes" / "chuyen-toi-ke" / ep; spec = json.loads((d / "spec.json").read_text(encoding="utf-8")); return d, spec
 
+VOICE = "voice"  # --voice <thư mục>: giọng thay thế (vd voice_lora_tn); câu LoRA đọc sai (bao-cao.json) tự lùi về voice/
+LORA_VAI = None  # --lora-vai ke,..: chỉ các vai này dùng giọng thay thế, vai khác giữ Gemini
+def voice_path(d, lid, who=None):
+    if VOICE != "voice" and (LORA_VAI is None or who in LORA_VAI):
+        br = d / VOICE / "bao-cao.json"
+        bad = set()
+        if br.exists():
+            bad = {x["id"] for x in json.loads(br.read_text(encoding="utf-8")) if x.get("khop_lora", 1) <= 0.6 or x.get("thua_chu", 0) > 0}
+        if lid not in bad and (d / VOICE / f"{lid}.wav").exists(): return d / VOICE / f"{lid}.wav"
+        print(f"  câu {lid}: dùng Gemini dự phòng", flush=True)
+    return d / "voice" / f"{lid}.wav"
+
 def timeline(d, spec):
     t = LEAD; L = {}
     for l in spec["lines"]:
-        a, sr = sf.read(str(d / "voice" / f"{l['id']}.wav"), dtype="float32"); dur = len(a) / sr
+        a, sr = sf.read(str(voice_path(d, l["id"], l["who"])), dtype="float32"); dur = len(a) / sr
         L[l["id"]] = {"start": t, "end": t + dur, "audio": a, "sr": sr, "text": l["text"], "who": l["who"]}
         t += dur + max(0.15, float(l.get("pause_after", 0.3)))
     shots = []
@@ -106,7 +118,11 @@ def audio(spec, L, shots, total):
     m = voice + mus + fx; m = np.tanh(m * 1.1) * 0.93; return m.astype(np.float32)
 
 def main():
-    a = sys.argv[1:]; preview = "--preview" in a; ep = [x for x in a if not x.startswith("--")][0]
+    global VOICE, LORA_VAI
+    a = sys.argv[1:]; preview = "--preview" in a
+    if "--voice" in a: VOICE = a[a.index("--voice") + 1]
+    if "--lora-vai" in a: LORA_VAI = set(a[a.index("--lora-vai") + 1].split(","))
+    ep = [x for x in a if not x.startswith("--") and x != VOICE and x != (a[a.index("--lora-vai") + 1] if "--lora-vai" in a else None)][0]
     d, spec = load(ep); L, shots, total = timeline(d, spec); nfr = int(math.ceil(total * FPS)); cd = card(spec)
     (d / "timeline.json").write_text(json.dumps({"total": total, "shots": [{k: v for k, v in s.items() if k != "sfx"} for s in shots]}, ensure_ascii=False, indent=1), encoding="utf-8")
     lines_at = sorted(L.items(), key=lambda kv: kv[1]["start"])

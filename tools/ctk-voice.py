@@ -37,6 +37,9 @@ def keys():
 def assign(chars):
     used, res = set(), {}
     for c in chars:
+        if c.get("voice"): res[c["id"]] = c["voice"]; used.add(c["voice"])
+    for c in chars:
+        if c["id"] in res: continue
         for v in PREF[c["voice_kind"]] + ALL:
             if v not in used: res[c["id"]] = v; used.add(v); break
     return res
@@ -79,6 +82,7 @@ class Pool:
                 print(f"  lỗi {e}", flush=True); time.sleep(3)
         raise RuntimeError("hết thời gian chờ hạn mức")
 
+VDESC = {}
 REFS = ROOT / "episodes" / "chuyen-toi-ke" / "_voices"
 REF_TEXT = "Ngày xửa ngày xưa, có một chú bé được mẹ giao nhiệm vụ mang bánh đến nhà bà ngoại, và mọi chuyện bắt đầu từ đó."
 
@@ -133,6 +137,7 @@ def main():
         for w in out.glob("*.wav"): w.unlink()
         print(f"đổi engine {cur} -> {engine}: xoá giọng cũ", flush=True)
     mk.write_text(engine)
+    VDESC.update({c["id"]: c["voice_desc"] for c in spec["characters"] if c.get("voice_desc")})
     vm = assign(spec["characters"]); (out / "voices.json").write_text(json.dumps(vm, ensure_ascii=False, indent=1), encoding="utf-8")
     print("giọng:", vm, flush=True)
     if engine == "vieneu": vieneu_run(d, spec, out, vm); return
@@ -142,7 +147,10 @@ def main():
         if f.exists() and not force: continue
         tone = re.sub(r"[^A-Za-z ,'-]", "", l.get("tone", "") or "natural").strip() or "natural"
         for attempt in range(3):
-            prompt = f"Read this Vietnamese line aloud in a {tone} tone, with natural comedic timing: {l['text']}"
+            if l.get("dir"):  # chỉ dẫn diễn giàu cảm xúc + chất giọng cố định của nhân vật (Gemini 3.1 nghe được)
+                prompt = f"Say in {VDESC.get(l['who'], 'a natural Vietnamese voice')}, {l['dir']}: {l['text']}"
+            else:
+                prompt = f"Read this Vietnamese line aloud in a {tone} tone, with natural comedic timing: {l['text']}"
             pcm, m = pool.synth(prompt, vm[l["who"]]); pcm = trim(pcm); dur = len(pcm) / 2 / SR
             syl = len(l["text"].split())
             if 0.12 * syl <= dur <= 0.75 * syl + 1.5: break
