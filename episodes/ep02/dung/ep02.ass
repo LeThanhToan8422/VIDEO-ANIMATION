@@ -1,0 +1,178 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: dan,Arial,58,&H00FFFFFF,&H000000FF,&H00000000,&H64000000,-1,1,0,0,100,100,0,0,1,5,1,2,170,170,62,1
+Style: main,Arial,58,&H0096FF96,&H000000FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,5,1,2,170,170,62,1
+Style: crush,Arial,58,&H00D2AAFF,&H000000FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,5,1,2,170,170,62,1
+Style: bestie,Arial,58,&H006EE1FF,&H000000FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,5,1,2,170,170,62,1
+Style: rival,Arial,58,&H00FFA0C8,&H000000FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,5,1,2,170,170,62,1
+Style: side,Arial,58,&H0078B4FF,&H000000FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,5,1,2,170,170,62,1
+Style: gamer,Arial,58,&H00FFE696,&H000000FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,5,1,2,170,170,62,1
+Style: tn-main,Arial,56,&H0096FF96,&H000000FF,&H00000000,&H64000000,-1,-1,0,0,100,100,0,0,1,5,1,2,170,170,62,1
+Style: tn-crush,Arial,56,&H00D2AAFF,&H000000FF,&H00000000,&H64000000,-1,-1,0,0,100,100,0,0,1,5,1,2,170,170,62,1
+Style: tn-bestie,Arial,56,&H006EE1FF,&H000000FF,&H00000000,&H64000000,-1,-1,0,0,100,100,0,0,1,5,1,2,170,170,62,1
+Style: tn-rival,Arial,56,&H00FFA0C8,&H000000FF,&H00000000,&H64000000,-1,-1,0,0,100,100,0,0,1,5,1,2,170,170,62,1
+Style: tn-side,Arial,56,&H0078B4FF,&H000000FF,&H00000000,&H64000000,-1,-1,0,0,100,100,0,0,1,5,1,2,170,170,62,1
+Style: tn-gamer,Arial,56,&H00FFE696,&H000000FF,&H00000000,&H64000000,-1,-1,0,0,100,100,0,0,1,5,1,2,170,170,62,1
+Style: title,Arial,104,&H0000E6FF,&H000000FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,8,2,5,150,150,60,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.00,0:00:03.17,main,,0,0,0,,Sống chung với crush đúng là một trải nghiệm tuyệt vời...
+Dialogue: 0,0:00:03.52,0:00:08.61,main,,0,0,0,,Mỗi sáng thức dậy đều được nhìn thấy người mình thích. Cuộc sống còn gì tuyệt vời hơn?
+Dialogue: 0,0:00:08.96,0:00:10.34,crush,,0,0,0,,Này! Cậu có muốn ăn trứng không?
+Dialogue: 0,0:00:10.69,0:00:14.99,main,,0,0,0,,Có chứ! Trứng do cậu làm thì dù có cháy thành than tớ cũng ăn!
+Dialogue: 0,0:00:15.34,0:00:17.24,crush,,0,0,0,,Tớ chỉ hỏi cậu có muốn ăn trứng không thôi.
+Dialogue: 0,0:00:18.09,0:00:21.79,tn-crush,,0,0,0,,Trời ơi, cậu ấy lại nói mấy câu kỳ quặc rồi. Nhưng mà... cũng dễ thương.
+Dialogue: 0,0:00:22.14,0:00:22.52,main,,0,0,0,,Hả?!
+Dialogue: 0,0:00:22.87,0:00:23.52,crush,,0,0,0,,Sao thế?
+Dialogue: 0,0:00:23.87,0:00:25.28,main,,0,0,0,,Cậu... vừa nói gì à?
+Dialogue: 0,0:00:25.63,0:00:26.56,crush,,0,0,0,,Tớ chưa nói gì cả.
+Dialogue: 0,0:00:26.91,0:00:30.19,main,,0,0,0,,Khoan đã... Mình vừa nghe thấy suy nghĩ của cô ấy sao?
+Dialogue: 0,0:00:30.54,0:00:31.82,main,,0,0,0,,Đừng nói với tôi là...
+Dialogue: 0,0:00:32.37,0:00:35.27,title,,0,0,0,,TÔI CÓ THỂ ĐỌC ĐƯỢC SUY NGHĨ CỦA CON GÁI?!
+Dialogue: 0,0:00:35.37,0:00:36.61,bestie,,0,0,0,,Chào buổi sáng, đôi chim cu!
+Dialogue: 0,0:00:36.96,0:00:38.49,main,,0,0,0,,Đừng gọi bọn tớ như thế!
+Dialogue: 0,0:00:38.84,0:00:41.40,bestie,,0,0,0,,Ồ? Sao mặt cậu đỏ thế? Đêm qua có chuyện gì à?
+Dialogue: 0,0:00:41.75,0:00:42.74,main,,0,0,0,,Không có gì hết!
+Dialogue: 0,0:00:43.09,0:00:47.48,tn-bestie,,0,0,0,,Chắc chắn tối qua không có gì rồi. Nhìn cái mặt ngốc nghếch này là biết chưa làm được gì.
+Dialogue: 0,0:00:47.83,0:00:48.38,main,,0,0,0,,Cái gì?!
+Dialogue: 0,0:00:48.73,0:00:49.54,bestie,,0,0,0,,Tớ đã nói gì đâu?
+Dialogue: 0,0:00:49.89,0:00:52.65,main,,0,0,0,,Không! Ý tớ là... cậu đừng nghĩ linh tinh!
+Dialogue: 0,0:00:53.00,0:00:54.28,bestie,,0,0,0,,Tớ còn chưa nghĩ gì mà?
+Dialogue: 0,0:00:54.63,0:00:58.77,tn-bestie,,0,0,0,,Hay tối nay mình phải tạo cơ hội cho hai đứa nó? Có khi phải khóa cửa phòng khách lại...
+Dialogue: 0,0:00:59.12,0:01:00.07,main,,0,0,0,,Đừng khóa cửa!
+Dialogue: 0,0:01:00.42,0:01:01.30,bestie,,0,0,0,,Cậu bị làm sao vậy?
+Dialogue: 0,0:01:01.65,0:01:05.06,main,,0,0,0,,Chết tiệt. Mình thực sự nghe được suy nghĩ của người khác!
+Dialogue: 0,0:01:05.41,0:01:06.28,bestie,,0,0,0,,Này, nhìn tớ này.
+Dialogue: 0,0:01:06.63,0:01:09.68,tn-bestie,,0,0,0,,Không biết hôm nay ăn gì nhỉ? Pizza? Gà rán? Hay cả hai?
+Dialogue: 0,0:01:10.03,0:01:12.72,main,,0,0,0,,Cậu có thể ngừng nghĩ về đồ ăn được không?!
+Dialogue: 0,0:01:13.07,0:01:14.69,bestie,,0,0,0,,Cậu vừa đọc được suy nghĩ của tớ à?
+Dialogue: 0,0:01:15.04,0:01:16.79,main,,0,0,0,,Không! Tớ chỉ đoán thôi!
+Dialogue: 0,0:01:17.14,0:01:18.48,bestie,,0,0,0,,Vậy đoán xem tớ đang nghĩ gì.
+Dialogue: 0,0:01:18.83,0:01:20.31,main,,0,0,0,,Cậu đang nghĩ đến pizza.
+Dialogue: 0,0:01:20.66,0:01:24.20,bestie,,0,0,0,,Đáng sợ thật đấy. Nhưng nếu đoán được cả mã giảm giá thì tớ sẽ tin.
+Dialogue: 0,0:01:25.35,0:01:26.48,rival,,0,0,0,,Ồ, đông vui nhỉ.
+Dialogue: 0,0:01:26.83,0:01:27.67,main,,0,0,0,,Chào buổi sáng.
+Dialogue: 0,0:01:28.02,0:01:29.36,rival,,0,0,0,,Đừng có nhìn tôi như thế.
+Dialogue: 0,0:01:29.71,0:01:32.83,tn-rival,,0,0,0,,Thằng ngốc này lại ngồi cạnh cô ấy nữa rồi. Thật chướng mắt.
+Dialogue: 0,0:01:33.18,0:01:34.98,main,,0,0,0,,Ồ... Cô ấy đang ghen sao?
+Dialogue: 0,0:01:35.33,0:01:36.33,rival,,0,0,0,,Cậu đang cười cái gì?
+Dialogue: 0,0:01:36.68,0:01:37.61,main,,0,0,0,,Không có gì.
+Dialogue: 0,0:01:37.96,0:01:42.68,tn-rival,,0,0,0,,Hôm nay mình trông có đẹp không nhỉ? Không được! Mình không quan tâm cậu ta nghĩ gì!
+Dialogue: 0,0:01:43.03,0:01:44.05,main,,0,0,0,,Cậu trông đẹp đấy.
+Dialogue: 0,0:01:44.40,0:01:46.48,main,,0,0,0,,Ý tớ là... hôm nay tóc cậu đẹp.
+Dialogue: 0,0:01:46.83,0:01:48.21,rival,,0,0,0,,Đừng có tự tiện nhận xét!
+Dialogue: 0,0:01:48.56,0:01:52.52,tn-rival,,0,0,0,,Đẹp thật à? Hay cậu ta đang trêu mình? Bình tĩnh. Đừng cười. Đừng cười!
+Dialogue: 0,0:01:52.87,0:01:54.18,rival,,0,0,0,,Cậu đang cười tôi đấy à?!
+Dialogue: 0,0:01:54.53,0:01:58.03,main,,0,0,0,,Không, không! Tớ chỉ đang... vui vì hôm nay trời đẹp!
+Dialogue: 0,0:01:58.38,0:01:59.43,rival,,0,0,0,,Ngoài trời đang mưa!
+Dialogue: 0,0:02:00.98,0:02:02.45,main,,0,0,0,,...Thời tiết trong lòng tớ đẹp.
+Dialogue: 0,0:02:02.80,0:02:03.32,rival,,0,0,0,,Đồ điên.
+Dialogue: 0,0:02:03.67,0:02:05.84,side,,0,0,0,,Chào mọi người! Mình có mang bánh đến đây.
+Dialogue: 0,0:02:06.19,0:02:09.26,gamer,,0,0,0,,Ai muốn chơi game không? Tôi vừa tải một trò mới.
+Dialogue: 0,0:02:09.61,0:02:10.46,main,,0,0,0,,Chào hai cậu!
+Dialogue: 0,0:02:10.81,0:02:14.66,tn-side,,0,0,0,,Hy vọng mọi người thích bánh. Mình đã làm hỏng ba mẻ trước đó rồi...
+Dialogue: 0,0:02:15.01,0:02:16.18,main,,0,0,0,,Bánh ngon lắm đấy!
+Dialogue: 0,0:02:16.53,0:02:17.65,side,,0,0,0,,Cậu còn chưa ăn mà?
+Dialogue: 0,0:02:18.00,0:02:19.27,main,,0,0,0,,Tớ... nhìn là biết!
+Dialogue: 0,0:02:19.62,0:02:25.55,tn-gamer,,0,0,0,,Hôm nay mình phải thắng hai mươi trận. Không được để ai biết mình đã thua liên tục từ tối qua.
+Dialogue: 0,0:02:25.90,0:02:27.43,main,,0,0,0,,Cậu chơi game cả đêm à?
+Dialogue: 0,0:02:27.78,0:02:28.68,gamer,,0,0,0,,Sao cậu biết?!
+Dialogue: 0,0:02:29.03,0:02:29.94,main,,0,0,0,,Tớ đoán thôi.
+Dialogue: 0,0:02:30.29,0:02:37.48,tn-gamer,,0,0,0,,Khoan... Có phải cậu ta biết mình thua hai mươi trận không? Không thể nào! Xóa lịch sử! Xóa ngay!
+Dialogue: 0,0:02:37.83,0:02:40.63,main,,0,0,0,,Tớ không quan tâm lịch sử chơi game của cậu đâu!
+Dialogue: 0,0:02:40.98,0:02:43.20,gamer,,0,0,0,,Tôi chưa nói gì về lịch sử chơi game!
+Dialogue: 0,0:02:43.55,0:02:45.93,main,,0,0,0,,À... ừ... tớ đi uống nước đây!
+Dialogue: 0,0:02:46.28,0:02:50.85,dan,,0,0,0,,Ban đầu, Main nghĩ khả năng này sẽ giúp cậu hiểu con gái hơn. Nhưng cậu nhanh chóng nhận ra một vấn đề...
+Dialogue: 0,0:02:51.35,0:02:54.85,tn-bestie,,0,0,0,,Hôm nay phải tìm cách ghép đôi hai đứa nó. Có thể giả vờ mất điện...
+Dialogue: 0,0:02:55.20,0:02:55.66,main,,0,0,0,,Không!
+Dialogue: 0,0:02:56.01,0:02:59.38,tn-rival,,0,0,0,,Lần sau phải mua loại dầu gội mới. Tóc mình hơi khô rồi.
+Dialogue: 0,0:02:59.73,0:03:01.76,main,,0,0,0,,Được rồi, cái này bình thường.
+Dialogue: 0,0:03:02.11,0:03:04.68,tn-gamer,,0,0,0,,Bữa tối ăn mì hay đặt gà rán?
+Dialogue: 0,0:03:05.03,0:03:05.41,main,,0,0,0,,Mì!
+Dialogue: 0,0:03:05.76,0:03:07.19,gamer,,0,0,0,,Tôi còn chưa hỏi cậu!
+Dialogue: 0,0:03:07.54,0:03:10.62,main,,0,0,0,,Làm ơn... im lặng trong đầu một chút được không?!
+Dialogue: 0,0:03:10.97,0:03:12.28,bestie,,0,0,0,,Cậu đang nói chuyện với ai thế?
+Dialogue: 0,0:03:12.63,0:03:13.53,main,,0,0,0,,Với số phận.
+Dialogue: 0,0:03:13.88,0:03:16.28,rival,,0,0,0,,Số phận của cậu chắc cũng mệt mỏi lắm.
+Dialogue: 0,0:03:18.43,0:03:23.00,dan,,0,0,0,,Nhưng vấn đề lớn nhất vẫn chưa xuất hiện. Bởi vì Main sắp nghe được suy nghĩ của người mà cậu quan tâm nhất...
+Dialogue: 0,0:03:23.50,0:03:26.73,crush,,0,0,0,,Cậu có vẻ không khỏe. Từ sáng đến giờ cậu cứ kỳ lạ thế nào ấy.
+Dialogue: 0,0:03:27.08,0:03:27.99,main,,0,0,0,,Tớ ổn mà.
+Dialogue: 0,0:03:28.34,0:03:28.93,crush,,0,0,0,,Thật không?
+Dialogue: 0,0:03:29.28,0:03:34.22,tn-crush,,0,0,0,,Mình có nên hỏi cậu ấy không nhỉ? Dạo này cậu ấy cứ tránh ánh mắt mình. Hay mình đã làm gì sai?
+Dialogue: 0,0:03:34.57,0:03:36.27,main,,0,0,0,,Không phải lỗi của cậu đâu!
+Dialogue: 0,0:03:36.62,0:03:36.85,crush,,0,0,0,,Hả?
+Dialogue: 0,0:03:37.20,0:03:40.10,main,,0,0,0,,À... ý tớ là cậu không làm gì sai cả.
+Dialogue: 0,0:03:40.45,0:03:44.61,tn-crush,,0,0,0,,Hay cậu ấy đã biết mình thích cậu ấy rồi? Không thể nào... Mình chưa từng nói ra mà.
+Dialogue: 0,0:03:44.96,0:03:46.61,main,,0,0,0,,Khoan... Cô ấy thích mình?
+Dialogue: 0,0:03:46.96,0:03:47.93,crush,,0,0,0,,Cậu đang nghĩ gì thế?
+Dialogue: 0,0:03:48.28,0:03:49.09,main,,0,0,0,,Không có gì!
+Dialogue: 0,0:03:49.44,0:03:50.57,crush,,0,0,0,,Vậy nhìn vào mắt tớ này.
+Dialogue: 0,0:03:50.92,0:03:52.90,tn-crush,,0,0,0,,Mình muốn cậu ấy ôm mình một lần thôi...
+Dialogue: 0,0:03:53.25,0:03:54.29,crush,,0,0,0,,Sao cậu đỏ mặt thế?
+Dialogue: 0,0:03:54.64,0:03:55.10,main,,0,0,0,,Nóng!
+Dialogue: 0,0:03:55.45,0:03:56.14,crush,,0,0,0,,Máy lạnh đang bật.
+Dialogue: 0,0:03:56.49,0:03:57.62,main,,0,0,0,,Máy lạnh bị hỏng!
+Dialogue: 0,0:03:57.97,0:03:59.13,crush,,0,0,0,,Nó vừa được sửa hôm qua.
+Dialogue: 0,0:04:00.68,0:04:02.83,main,,0,0,0,,Tớ... cần đi kiểm tra sức khỏe.
+Dialogue: 0,0:04:04.78,0:04:07.19,bestie,,0,0,0,,Được rồi. Thành thật đi. Cậu đang giấu chuyện gì?
+Dialogue: 0,0:04:07.54,0:04:08.58,main,,0,0,0,,Không có gì cả!
+Dialogue: 0,0:04:08.93,0:04:10.33,bestie,,0,0,0,,Cậu biết tớ đang nghĩ gì đúng không?
+Dialogue: 0,0:04:10.68,0:04:11.08,main,,0,0,0,,Không!
+Dialogue: 0,0:04:11.43,0:04:12.43,bestie,,0,0,0,,Vậy tớ đang nghĩ gì?
+Dialogue: 0,0:04:12.78,0:04:15.84,main,,0,0,0,,Cậu đang nghĩ cách ghép đôi tớ với The Crush!
+Dialogue: 0,0:04:16.19,0:04:17.99,bestie,,0,0,0,,Được rồi, cậu thực sự đọc được suy nghĩ!
+Dialogue: 0,0:04:18.34,0:04:19.63,gamer,,0,0,0,,Để tôi kiểm tra.
+Dialogue: 0,0:04:19.98,0:04:21.23,rival,,0,0,0,,Chuyện này nghe thật vô lý.
+Dialogue: 0,0:04:21.58,0:04:23.48,side,,0,0,0,,Có thể cậu ấy đang đoán rất giỏi?
+Dialogue: 0,0:04:23.83,0:04:26.66,bestie,,0,0,0,,Vậy thử xem cậu ấy có thể đoán được suy nghĩ của tất cả chúng ta không!
+Dialogue: 0,0:04:27.01,0:04:27.82,bestie,,0,0,0,,Tớ đang nghĩ gì?
+Dialogue: 0,0:04:28.17,0:04:29.48,main,,0,0,0,,Cậu muốn ăn pizza.
+Dialogue: 0,0:04:29.83,0:04:30.04,bestie,,0,0,0,,Đúng!
+Dialogue: 0,0:04:30.39,0:04:31.08,gamer,,0,0,0,,Còn tôi?
+Dialogue: 0,0:04:31.43,0:04:33.37,main,,0,0,0,,Cậu đang lo trận game tối nay.
+Dialogue: 0,0:04:33.72,0:04:34.23,gamer,,0,0,0,,Đúng!
+Dialogue: 0,0:04:34.58,0:04:35.02,side,,0,0,0,,Còn mình?
+Dialogue: 0,0:04:35.37,0:04:37.46,main,,0,0,0,,Cậu sợ mọi người không thích bánh.
+Dialogue: 0,0:04:37.81,0:04:38.54,side,,0,0,0,,Sao cậu biết?!
+Dialogue: 0,0:04:38.89,0:04:39.54,rival,,0,0,0,,Còn tôi?
+Dialogue: 0,0:04:39.89,0:04:42.80,main,,0,0,0,,Cậu đang cố tỏ ra không quan tâm đến chuyện này.
+Dialogue: 0,0:04:43.95,0:04:44.94,rival,,0,0,0,,Cậu đúng là phiền phức.
+Dialogue: 0,0:04:45.29,0:04:47.34,crush,,0,0,0,,Vậy cậu có thể nghe được suy nghĩ của tớ sao?
+Dialogue: 0,0:04:47.69,0:04:48.79,crush,,0,0,0,,Vậy cậu đã nghe được gì?
+Dialogue: 0,0:04:49.14,0:04:51.20,crush,,0,0,0,,Vậy cậu nghe được tất cả những gì tớ nghĩ à?
+Dialogue: 0,0:04:51.55,0:04:53.32,main,,0,0,0,,Không phải lúc nào cũng vậy...
+Dialogue: 0,0:04:53.67,0:04:54.26,crush,,0,0,0,,Thế thì tốt.
+Dialogue: 0,0:04:56.01,0:05:00.46,tn-crush,,0,0,0,,May quá... Mình vẫn chưa nghĩ đến chuyện hôm qua. Nếu cậu ấy nghe được chuyện đó thì mình chết mất...
+Dialogue: 0,0:05:01.31,0:05:03.43,main,,0,0,0,,Chuyện hôm qua? Còn chuyện gì nữa?!
+Dialogue: 0,0:05:03.78,0:05:04.30,crush,,0,0,0,,Sao thế?
+Dialogue: 0,0:05:04.65,0:05:06.09,main,,0,0,0,,Không... không có gì!
+Dialogue: 0,0:05:06.44,0:05:08.16,crush,,0,0,0,,Thật ra, tớ có một điều muốn nói với cậu.
+Dialogue: 0,0:05:08.51,0:05:08.72,crush,,0,0,0,,Tớ...
+Dialogue: 0,0:05:10.27,0:05:10.82,crush,,0,0,0,,Tớ thích cậu.
+Dialogue: 0,0:05:12.97,0:05:14.21,main,,0,0,0,,Cậu... vừa nói gì?
+Dialogue: 0,0:05:14.56,0:05:15.18,crush,,0,0,0,,Tớ nói là...
+Dialogue: 0,0:05:15.53,0:05:19.48,tn-crush,,0,0,0,,Đừng nói là cậu ấy nghe được rồi nhé?! Trời ơi, xấu hổ quá! Mình muốn biến mất!
+Dialogue: 0,0:05:20.73,0:05:21.72,main,,0,0,0,,Tớ cũng thích cậu.
+Dialogue: 0,0:05:23.47,0:05:24.71,bestie,,0,0,0,,Cuối cùng cũng có tiến triển!
+Dialogue: 0,0:05:25.06,0:05:25.91,rival,,0,0,0,,Ồn ào quá...
+Dialogue: 0,0:05:26.26,0:05:27.96,crush,,0,0,0,,Vậy... cậu có muốn hẹn hò với tớ không?
+Dialogue: 0,0:05:28.31,0:05:28.66,main,,0,0,0,,Có!
+Dialogue: 0,0:05:29.01,0:05:33.84,tn-crush,,0,0,0,,May mà mình chưa để cậu ấy biết mình đã lên kế hoạch chuyển vào nhà này từ trước chỉ để ở gần cậu ấy...
+Dialogue: 0,0:05:34.19,0:05:34.85,main,,0,0,0,,Khoan đã...
+Dialogue: 0,0:05:35.20,0:05:35.67,crush,,0,0,0,,Sao thế?
+Dialogue: 0,0:05:36.02,0:05:38.48,main,,0,0,0,,Cậu chuyển đến đây... là vì tớ sao?
+Dialogue: 0,0:05:38.83,0:05:40.07,crush,,0,0,0,,Cậu nghe được cả chuyện đó à?!
+Dialogue: 0,0:05:40.42,0:05:42.90,main,,0,0,0,,Tôi nghĩ mình cần một siêu năng lực khác...
+Dialogue: 0,0:05:44.85,0:05:46.74,tn-crush,,0,0,0,,Và mình vẫn còn một bí mật nữa...
+Dialogue: 0,0:05:48.59,0:05:50.58,dan,,0,0,0,,Có vẻ như Main vẫn chưa biết hết mọi chuyện...
+Dialogue: 0,0:05:51.08,0:05:55.58,dan,,0,0,0,,Nếu bạn có thể đọc được suy nghĩ của người khác trong một ngày, bạn sẽ muốn đọc suy nghĩ của ai nhất?
+Dialogue: 0,0:05:56.08,0:05:57.75,dan,,0,0,0,,Và bạn có dám nghe sự thật không?
+Dialogue: 0,0:05:58.25,0:05:59.60,dan,,0,0,0,,Hãy để lại bình luận bên dưới nhé!
+Dialogue: 0,0:06:00.10,0:06:04.13,dan,,0,0,0,,Đừng quên đăng ký Stories I Tell để không bỏ lỡ những câu chuyện What If tiếp theo!

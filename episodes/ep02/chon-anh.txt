@@ -1,0 +1,8 @@
+# cảnh:seed đã chọn (nhóm A, đã xem ảnh)
+s1a:1 s1b:1 s1c:1 s1d:1 s1e:2 s1f:1 s2a:1 s2b:1 s2c:2 s2d:1 s2e:1 s2f:1 s2g:1 s2h:2 s2i:1 s2j:2
+s3a:1 s3b:1 s3c:1 s3d:1 s3e:1 s3f:1 s3g:1 s3h:1 s3i:1 s4a:1 s4b:1 s4c:1 s4d:2 s4e:1 s4f:1 s4g:1 s4h:1
+s5a:1 s5b:2 s5c:1 s5d:1 s5e:2 s5f:1
+# nhóm B (đã xem ảnh)
+s5g:1 s5h:2 s6a:1 s6b:2 s6c:1 s6d:1 s6e:2 s6f:2 s6g:2 s6h:2 s6i:1
+s7a:2 s7b:2 s7c:1 s7d:2 s7e:1 s7f:1 s7g:1 s7h:1 s7i:2 s7j:1 s7k:2
+s8a:2 s8b:2 s8c:1 s8d:2 s8e:1 s8f:2 s8g:1 s8h:2 s8i:2 s8j:2 s8k:2 s8l:2 s8m:1 s8n:2 s8o:2 s8p:2 s8q:2 s8r:2

@@ -1,0 +1,153 @@
+# id|vai|lời (vai: dan, main, crush, bestie, rival, side, gamer; "tn-<vai>" = suy nghĩ trong đầu, đọc bằng giọng vai đó rồi xử lý vọng). Lời ĐỌC: chữ in hoa viết thường, số viết thành chữ. Bỏ các câu "..." (im lặng).
+s1_01|main|Sống chung với crush đúng là một trải nghiệm tuyệt vời...
+s1_02|main|Mỗi sáng thức dậy đều được nhìn thấy người mình thích. Cuộc sống còn gì tuyệt vời hơn?
+s1_03|crush|Này! Cậu có muốn ăn trứng không?
+s1_04|main|Có chứ! Trứng do cậu làm thì dù có cháy thành than tớ cũng ăn!
+s1_05|crush|Tớ chỉ hỏi cậu có muốn ăn trứng không thôi.
+s1_06|tn-crush|Trời ơi, cậu ấy lại nói mấy câu kỳ quặc rồi. Nhưng mà... cũng dễ thương.
+s1_07|main|Hả?!
+s1_08|crush|Sao thế?
+s1_09|main|Cậu... vừa nói gì à?
+s1_10|crush|Tớ chưa nói gì cả.
+s1_11|main|Khoan đã... Mình vừa nghe thấy suy nghĩ của cô ấy sao?
+s1_12|main|Đừng nói với tôi là...
+s2_01|bestie|Chào buổi sáng, đôi chim cu!
+s2_02|main|Đừng gọi bọn tớ như thế!
+s2_03|bestie|Ồ? Sao mặt cậu đỏ thế? Đêm qua có chuyện gì à?
+s2_04|main|Không có gì hết!
+s2_05|tn-bestie|Chắc chắn tối qua không có gì rồi. Nhìn cái mặt ngốc nghếch này là biết chưa làm được gì.
+s2_06|main|Cái gì?!
+s2_07|bestie|Tớ đã nói gì đâu?
+s2_08|main|Không! Ý tớ là... cậu đừng nghĩ linh tinh!
+s2_09|bestie|Tớ còn chưa nghĩ gì mà?
+s2_10|tn-bestie|Hay tối nay mình phải tạo cơ hội cho hai đứa nó? Có khi phải khóa cửa phòng khách lại...
+s2_11|main|Đừng khóa cửa!
+s2_12|bestie|Cậu bị làm sao vậy?
+s2_13|main|Chết tiệt. Mình thực sự nghe được suy nghĩ của người khác!
+s2_14|bestie|Này, nhìn tớ này.
+s2_15|tn-bestie|Không biết hôm nay ăn gì nhỉ? Pizza? Gà rán? Hay cả hai?
+s2_16|main|Cậu có thể ngừng nghĩ về đồ ăn được không?!
+s2_17|bestie|Cậu vừa đọc được suy nghĩ của tớ à?
+s2_18|main|Không! Tớ chỉ đoán thôi!
+s2_19|bestie|Vậy đoán xem tớ đang nghĩ gì.
+s2_20|main|Cậu đang nghĩ đến pizza.
+s2_21|bestie|Đáng sợ thật đấy. Nhưng nếu đoán được cả mã giảm giá thì tớ sẽ tin.
+s3_01|rival|Ồ, đông vui nhỉ.
+s3_02|main|Chào buổi sáng.
+s3_03|rival|Đừng có nhìn tôi như thế.
+s3_04|tn-rival|Thằng ngốc này lại ngồi cạnh cô ấy nữa rồi. Thật chướng mắt.
+s3_05|main|Ồ... Cô ấy đang ghen sao?
+s3_06|rival|Cậu đang cười cái gì?
+s3_07|main|Không có gì.
+s3_08|tn-rival|Hôm nay mình trông có đẹp không nhỉ? Không được! Mình không quan tâm cậu ta nghĩ gì!
+s3_09|main|Cậu trông đẹp đấy.
+s3_10|main|Ý tớ là... hôm nay tóc cậu đẹp.
+s3_11|rival|Đừng có tự tiện nhận xét!
+s3_12|tn-rival|Đẹp thật à? Hay cậu ta đang trêu mình? Bình tĩnh. Đừng cười. Đừng cười!
+s3_13|rival|Cậu đang cười tôi đấy à?!
+s3_14|main|Không, không! Tớ chỉ đang... vui vì hôm nay trời đẹp!
+s3_15|rival|Ngoài trời đang mưa!
+s3_16|main|...Thời tiết trong lòng tớ đẹp.
+s3_17|rival|Đồ điên.
+s4_01|side|Chào mọi người! Mình có mang bánh đến đây.
+s4_02|gamer|Ai muốn chơi game không? Tôi vừa tải một trò mới.
+s4_03|main|Chào hai cậu!
+s4_04|tn-side|Hy vọng mọi người thích bánh. Mình đã làm hỏng ba mẻ trước đó rồi...
+s4_05|main|Bánh ngon lắm đấy!
+s4_06|side|Cậu còn chưa ăn mà?
+s4_07|main|Tớ... nhìn là biết!
+s4_08|tn-gamer|Hôm nay mình phải thắng hai mươi trận. Không được để ai biết mình đã thua liên tục từ tối qua.
+s4_09|main|Cậu chơi game cả đêm à?
+s4_10|gamer|Sao cậu biết?!
+s4_11|main|Tớ đoán thôi.
+s4_12|tn-gamer|Khoan... Có phải cậu ta biết mình thua hai mươi trận không? Không thể nào! Xóa lịch sử! Xóa ngay!
+s4_13|main|Tớ không quan tâm lịch sử chơi game của cậu đâu!
+s4_14|gamer|Tôi chưa nói gì về lịch sử chơi game!
+s4_15|main|À... ừ... tớ đi uống nước đây!
+s5_01|dan|Ban đầu, Main nghĩ khả năng này sẽ giúp cậu hiểu con gái hơn. Nhưng cậu nhanh chóng nhận ra một vấn đề...
+s5_02|tn-bestie|Hôm nay phải tìm cách ghép đôi hai đứa nó. Có thể giả vờ mất điện...
+s5_03|main|Không!
+s5_04|tn-rival|Lần sau phải mua loại dầu gội mới. Tóc mình hơi khô rồi.
+s5_05|main|Được rồi, cái này bình thường.
+s5_06|tn-gamer|Bữa tối ăn mì hay đặt gà rán?
+s5_07|main|Mì!
+s5_08|gamer|Tôi còn chưa hỏi cậu!
+s5_09|main|Làm ơn... im lặng trong đầu một chút được không?!
+s5_10|bestie|Cậu đang nói chuyện với ai thế?
+s5_11|main|Với số phận.
+s5_12|rival|Số phận của cậu chắc cũng mệt mỏi lắm.
+s5_13|dan|Nhưng vấn đề lớn nhất vẫn chưa xuất hiện. Bởi vì Main sắp nghe được suy nghĩ của người mà cậu quan tâm nhất...
+s6_01|crush|Cậu có vẻ không khỏe. Từ sáng đến giờ cậu cứ kỳ lạ thế nào ấy.
+s6_02|main|Tớ ổn mà.
+s6_03|crush|Thật không?
+s6_04|tn-crush|Mình có nên hỏi cậu ấy không nhỉ? Dạo này cậu ấy cứ tránh ánh mắt mình. Hay mình đã làm gì sai?
+s6_05|main|Không phải lỗi của cậu đâu!
+s6_06|crush|Hả?
+s6_07|main|À... ý tớ là cậu không làm gì sai cả.
+s6_08|tn-crush|Hay cậu ấy đã biết mình thích cậu ấy rồi? Không thể nào... Mình chưa từng nói ra mà.
+s6_09|main|Khoan... Cô ấy thích mình?
+s6_10|crush|Cậu đang nghĩ gì thế?
+s6_11|main|Không có gì!
+s6_12|crush|Vậy nhìn vào mắt tớ này.
+s6_13|tn-crush|Mình muốn cậu ấy ôm mình một lần thôi...
+s6_14|crush|Sao cậu đỏ mặt thế?
+s6_15|main|Nóng!
+s6_16|crush|Máy lạnh đang bật.
+s6_17|main|Máy lạnh bị hỏng!
+s6_18|crush|Nó vừa được sửa hôm qua.
+s6_19|main|Tớ... cần đi kiểm tra sức khỏe.
+s7_01|bestie|Được rồi. Thành thật đi. Cậu đang giấu chuyện gì?
+s7_02|main|Không có gì cả!
+s7_03|bestie|Cậu biết tớ đang nghĩ gì đúng không?
+s7_04|main|Không!
+s7_05|bestie|Vậy tớ đang nghĩ gì?
+s7_06|main|Cậu đang nghĩ cách ghép đôi tớ với The Crush!
+s7_07|bestie|Được rồi, cậu thực sự đọc được suy nghĩ!
+s7_08|gamer|Để tôi kiểm tra.
+s7_09|rival|Chuyện này nghe thật vô lý.
+s7_10|side|Có thể cậu ấy đang đoán rất giỏi?
+s7_11|bestie|Vậy thử xem cậu ấy có thể đoán được suy nghĩ của tất cả chúng ta không!
+s7_12|bestie|Tớ đang nghĩ gì?
+s7_13|main|Cậu muốn ăn pizza.
+s7_14|bestie|Đúng!
+s7_15|gamer|Còn tôi?
+s7_16|main|Cậu đang lo trận game tối nay.
+s7_17|gamer|Đúng!
+s7_18|side|Còn mình?
+s7_19|main|Cậu sợ mọi người không thích bánh.
+s7_20|side|Sao cậu biết?!
+s7_21|rival|Còn tôi?
+s7_22|main|Cậu đang cố tỏ ra không quan tâm đến chuyện này.
+s7_23|rival|Cậu đúng là phiền phức.
+s7_24|crush|Vậy cậu có thể nghe được suy nghĩ của tớ sao?
+s7_25|crush|Vậy cậu đã nghe được gì?
+s8_01|crush|Vậy cậu nghe được tất cả những gì tớ nghĩ à?
+s8_02|main|Không phải lúc nào cũng vậy...
+s8_03|crush|Thế thì tốt.
+s8_04|tn-crush|May quá... Mình vẫn chưa nghĩ đến chuyện hôm qua. Nếu cậu ấy nghe được chuyện đó thì mình chết mất...
+s8_05|main|Chuyện hôm qua? Còn chuyện gì nữa?!
+s8_06|crush|Sao thế?
+s8_07|main|Không... không có gì!
+s8_08|crush|Thật ra, tớ có một điều muốn nói với cậu.
+s8_09|crush|Tớ...
+s8_10|crush|Tớ thích cậu.
+s8_11|main|Cậu... vừa nói gì?
+s8_12|crush|Tớ nói là...
+s8_13|tn-crush|Đừng nói là cậu ấy nghe được rồi nhé?! Trời ơi, xấu hổ quá! Mình muốn biến mất!
+s8_14|main|Tớ cũng thích cậu.
+s8_15|bestie|Cuối cùng cũng có tiến triển!
+s8_16|rival|Ồn ào quá...
+s8_17|crush|Vậy... cậu có muốn hẹn hò với tớ không?
+s8_18|main|Có!
+s8_19|tn-crush|May mà mình chưa để cậu ấy biết mình đã lên kế hoạch chuyển vào nhà này từ trước chỉ để ở gần cậu ấy...
+s8_20|main|Khoan đã...
+s8_21|crush|Sao thế?
+s8_22|main|Cậu chuyển đến đây... là vì tớ sao?
+s8_23|crush|Cậu nghe được cả chuyện đó à?!
+s8_24|main|Tôi nghĩ mình cần một siêu năng lực khác...
+s8_25|tn-crush|Và mình vẫn còn một bí mật nữa...
+s8_26|dan|Có vẻ như Main vẫn chưa biết hết mọi chuyện...
+o_01|dan|Nếu bạn có thể đọc được suy nghĩ của người khác trong một ngày, bạn sẽ muốn đọc suy nghĩ của ai nhất?
+o_02|dan|Và bạn có dám nghe sự thật không?
+o_03|dan|Hãy để lại bình luận bên dưới nhé!
+o_04|dan|Đừng quên đăng ký Stories I Tell để không bỏ lỡ những câu chuyện What If tiếp theo!
