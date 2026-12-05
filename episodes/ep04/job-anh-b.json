@@ -1,0 +1,827 @@
+{
+ "slug": "toon-ep04-b",
+ "refs_dir": "nhan-vat-moi/chuan",
+ "items": {
+  "s5j": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the cartoon boy with a smooth glossy black round ball head, big white eyes and red blush, wearing a bright green hoodie and black baggy cargo pants. Scene: a clean cosy apartment living room with a sofa, coffee table, big window, wooden floor. the character from reference 1 throws his arms up and shouts about an emergency meeting. Every character's eyes must show a clear solid black pupil inside the white of each eye, both eyes always visible, never blank white eyes and never a missing eye; deadpan eyes are half-lidded but the black pupils stay visible. Draw every person exactly once.",
+   "refs": [
+    "main"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    21,
+    22
+   ]
+  },
+  "s5k": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the adult woman with very long wavy dark burgundy-brown hair, full bangs and a pink hair bow, wearing a pink-and-white colour-block hoodie, a black knee-length pleated skirt and black tights, reference 2 is the adult woman with long wavy dark purple hair, purple eyes and a small purple X hair clip, wearing an oversized black hoodie with the arms crossed, a black knee-length pleated skirt, black socks and sneakers. Scene: a clean cosy apartment living room with a sofa, coffee table, big window, wooden floor. the character from reference 1 nods in agreement with a smile. the character from reference 2 nods in agreement with a cold look. Every character's eyes must show a clear solid black pupil inside the white of each eye, both eyes always visible, never blank white eyes and never a missing eye; deadpan eyes are half-lidded but the black pupils stay visible. Draw every person exactly once.",
+   "refs": [
+    "crush",
+    "rival"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    21,
+    22
+   ]
+  },
+  "s6a": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the cartoon boy with a smooth glossy black round ball head, big white eyes and red blush, wearing a bright green hoodie and black baggy cargo pants, reference 2 is the adult woman with very long wavy dark burgundy-brown hair, full bangs and a pink hair bow, wearing a pink-and-white colour-block hoodie, a black knee-length pleated skirt and black tights, reference 3 is the adult woman with long wavy dark purple hair, purple eyes and a small purple X hair clip, wearing an oversized black hoodie with the arms crossed, a black knee-length pleated skirt, black socks and sneakers. Scene: a colourful sunny amusement park with a carousel, a roller coaster track and game stalls in the background. the character from reference 1 stands at the entrance gate between the character from reference 2 and the character from reference 3, smiling nervously. Every character's eyes must show a clear solid black pupil inside the white of each eye, both eyes always visible, never blank white eyes and never a missing eye; deadpan eyes are half-lidded but the black pupils stay visible. Draw every person exactly once.",
+   "refs": [
+    "main",
+    "crush",
+    "rival"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    21,
+    22
+   ]
+  },
+  "s6b": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the adult woman with very long wavy dark burgundy-brown hair, full bangs and a pink hair bow, wearing a pink-and-white colour-block hoodie, a black knee-length pleated skirt and black tights, reference 2 is the cartoon boy with a smooth glossy black round ball head, big white eyes and red blush, wearing a bright green hoodie and black baggy cargo pants, reference 3 is the adult woman with long wavy dark purple hair, purple eyes and a small purple X hair clip, wearing an oversized black hoodie with the arms crossed, a black knee-length pleated skirt, black socks and sneakers. Scene: a colourful sunny amusement park with a carousel, a roller coaster track and game stalls in the background. the character from reference 1 pulls the character from reference 2's left arm toward a game stall. the character from reference 3 pulls his right arm holding tickets. A tug-of-war. Every character's eyes must show a clear solid black pupil inside the white of each eye, both eyes always visible, never blank white eyes and never a missing eye; deadpan eyes are half-lidded but the black pupils stay visible. Draw every person exactly once.",
+   "refs": [
+    "crush",
+    "main",
+    "rival"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    21,
+    22
+   ]
+  },
+  "s6c": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the cartoon boy with a smooth glossy black round ball head, big white eyes and red blush, wearing a bright green hoodie and black baggy cargo pants. Scene: a colourful sunny amusement park with a carousel, a roller coaster track and game stalls in the background. the character from reference 1 shouts in the middle of the tug-of-war with his arms stretched, comic. Every character's eyes must show a clear solid black pupil inside the white of each eye, both eyes always visible, never blank white eyes and never a missing eye; deadpan eyes are half-lidded but the black pupils stay visible. Draw every person exactly once.",
+   "refs": [
+    "main"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    21,
+    22
+   ]
+  },
+  "s6d": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the cartoon boy with a smooth glossy black round ball head, big white eyes and red blush, wearing a bright green hoodie and black baggy cargo pants. Scene: a colourful sunny amusement park with a carousel, a roller coaster track and game stalls in the background. the character from reference 1 points hopefully at a carousel with seats, an awkward smile. Every character's eyes must show a clear solid black pupil inside the white of each eye, both eyes always visible, never blank white eyes and never a missing eye; deadpan eyes are half-lidded but the black pupils stay visible. Draw every person exactly once.",
+   "refs": [
+    "main"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    21,
+    22
+   ]
+  },
+  "s6e": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the adult woman with very long wavy dark burgundy-brown hair, full bangs and a pink hair bow, wearing a pink-and-white colour-block hoodie, a black knee-length pleated skirt and black tights, reference 2 is the adult woman with long wavy dark purple hair, purple eyes and a small purple X hair clip, wearing an oversized black hoodie with the arms crossed, a black knee-length pleated skirt, black socks and sneakers, reference 3 is the cartoon boy with a smooth glossy black round ball head, big white eyes and red blush, wearing a bright green hoodie and black baggy cargo pants. Scene: a colourful sunny amusement park with a carousel, a roller coaster track and game stalls in the background, at a ring toss stall. the character from reference 1 and the character from reference 2 each hold a stuffed prize, smiling at the character from reference 3 who holds a few rings. Every character's eyes must show a clear solid black pupil inside the white of each eye, both eyes always visible, never blank white eyes and never a missing eye; deadpan eyes are half-lidded but the black pupils stay visible. Draw every person exactly once.",
+   "refs": [
+    "crush",
+    "rival",
+    "main"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    21,
+    22
+   ]
+  },
+  "s6f": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the cartoon boy with a smooth glossy black round ball head, big white eyes and red blush, wearing a bright green hoodie and black baggy cargo pants. Scene: a colourful sunny amusement park with a carousel, a roller coaster track and game stalls in the background. the character from reference 1 holds rings in a confident heroic pose with a smirk. Every character's eyes must show a clear solid black pupil inside the white of each eye, both eyes always visible, never blank white eyes and never a missing eye; deadpan eyes are half-lidded but the black pupils stay visible. Draw every person exactly once.",
+   "refs": [
+    "main"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    21,
+    22
+   ]
+  },
+  "s6g": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the cartoon boy with a smooth glossy black round ball head, big white eyes and red blush, wearing a bright green hoodie and black baggy cargo pants. Scene: a colourful sunny amusement park with a carousel, a roller coaster track and game stalls in the background. the character from reference 1 has thrown his rings in all directions wildly, rings flying through the air, comic. Every character's eyes must show a clear solid black pupil inside the white of each eye, both eyes always visible, never blank white eyes and never a missing eye; deadpan eyes are half-lidded but the black pupils stay visible. Draw every person exactly once.",
+   "refs": [
+    "main"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    21,
+    22
+   ]
+  },
+  "s6h": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the cartoon boy with a smooth glossy black round ball head, big white eyes and red blush, wearing a bright green hoodie and black baggy cargo pants, reference 2 is the adult woman with long wavy dark purple hair, purple eyes and a small purple X hair clip, wearing an oversized black hoodie with the arms crossed, a black knee-length pleated skirt, black socks and sneakers, reference 3 is the adult woman with very long wavy dark burgundy-brown hair, full bangs and a pink hair bow, wearing a pink-and-white colour-block hoodie, a black knee-length pleated skirt and black tights. Scene: a colourful sunny amusement park with a carousel, a roller coaster track and game stalls in the background. the character from reference 1 stands frozen with a nervous smile, rings scattered around. the character from reference 2 and the character from reference 3 stare at him in awkward silence. Every character's eyes must show a clear solid black pupil inside the white of each eye, both eyes always visible, never blank white eyes and never a missing eye; deadpan eyes are half-lidded but the black pupils stay visible. Draw every person exactly once.",
+   "refs": [
+    "main",
+    "rival",
+    "crush"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    21,
+    22
+   ]
+  },
+  "s6i": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the adult woman with long wavy dark purple hair, purple eyes and a small purple X hair clip, wearing an oversized black hoodie with the arms crossed, a black knee-length pleated skirt, black socks and sneakers. Scene: a colourful sunny amusement park with a carousel, a roller coaster track and game stalls in the background. the character from reference 1 looks at the viewer with a deadpan unimpressed face and a smirk. Every character's eyes must show a clear solid black pupil inside the white of each eye, both eyes always visible, never blank white eyes and never a missing eye; deadpan eyes are half-lidded but the black pupils stay visible. Draw every person exactly once.",
+   "refs": [
+    "rival"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    21,
+    22
+   ]
+  },
+  "s6j": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the adult woman with very long wavy dark burgundy-brown hair, full bangs and a pink hair bow, wearing a pink-and-white colour-block hoodie, a black knee-length pleated skirt and black tights. Scene: a colourful sunny amusement park with a carousel, a roller coaster track and game stalls in the background. the character from reference 1 cheers him on with both fists raised and a bright smile. Every character's eyes must show a clear solid black pupil inside the white of each eye, both eyes always visible, never blank white eyes and never a missing eye; deadpan eyes are half-lidded but the black pupils stay visible. Draw every person exactly once.",
+   "refs": [
+    "crush"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    21,
+    22
+   ]
+  },
+  "s6k": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the cartoon boy with a smooth glossy black round ball head, big white eyes and red blush, wearing a bright green hoodie and black baggy cargo pants. Scene: a colourful sunny amusement park with a carousel, a roller coaster track and game stalls in the background. A ring has landed on the head of a big bear mascot in costume, who stands motionless; the character from reference 1 stands in front frozen in horror with his hands over his mouth. Every character's eyes must show a clear solid black pupil inside the white of each eye, both eyes always visible, never blank white eyes and never a missing eye; deadpan eyes are half-lidded but the black pupils stay visible. Draw every person exactly once.",
+   "refs": [
+    "main"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    21,
+    22
+   ]
+  },
+  "s6l": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the cartoon boy with a smooth glossy black round ball head, big white eyes and red blush, wearing a bright green hoodie and black baggy cargo pants. Scene: a colourful sunny amusement park with a carousel, a roller coaster track and game stalls in the background. the character from reference 1 bows deeply apologizing to a big bear mascot in costume, sweat drops. Every character's eyes must show a clear solid black pupil inside the white of each eye, both eyes always visible, never blank white eyes and never a missing eye; deadpan eyes are half-lidded but the black pupils stay visible. Draw every person exactly once.",
+   "refs": [
+    "main"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    21,
+    22
+   ]
+  },
+  "s6m": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the adult woman with very long wavy dark burgundy-brown hair, full bangs and a pink hair bow, wearing a pink-and-white colour-block hoodie, a black knee-length pleated skirt and black tights, reference 2 is the cartoon boy with a smooth glossy black round ball head, big white eyes and red blush, wearing a bright green hoodie and black baggy cargo pants. Scene: a colourful sunny amusement park with a carousel, a roller coaster track and game stalls in the background, in front of a roller coaster. the character from reference 1 smiles and asks. the character from reference 2 stands proudly with his chest puffed out. Every character's eyes must show a clear solid black pupil inside the white of each eye, both eyes always visible, never blank white eyes and never a missing eye; deadpan eyes are half-lidded but the black pupils stay visible. Draw every person exactly once. The speech bubble is completely empty: no text, no letters.",
+   "refs": [
+    "crush",
+    "main"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    21,
+    22
+   ]
+  },
+  "s6n": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the cartoon boy with a smooth glossy black round ball head, big white eyes and red blush, wearing a bright green hoodie and black baggy cargo pants, reference 2 is the adult woman with very long wavy dark burgundy-brown hair, full bangs and a pink hair bow, wearing a pink-and-white colour-block hoodie, a black knee-length pleated skirt and black tights, reference 3 is the adult woman with long wavy dark purple hair, purple eyes and a small purple X hair clip, wearing an oversized black hoodie with the arms crossed, a black knee-length pleated skirt, black socks and sneakers. Scene: a colourful sunny amusement park with a carousel, a roller coaster track and game stalls in the background. the character from reference 1, the character from reference 2 and the character from reference 3 ride a roller coaster cart plunging down a drop. the character from reference 1 screams with a wide-open mouth, the character from reference 2 laughs with raised arms, the character from reference 3 holds on tight with calm face. Every character's eyes must show a clear solid black pupil inside the white of each eye, both eyes always visible, never blank white eyes and never a missing eye; deadpan eyes are half-lidded but the black pupils stay visible. Draw every person exactly once.",
+   "refs": [
+    "main",
+    "crush",
+    "rival"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    21,
+    22
+   ]
+  },
+  "s6o": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the cartoon boy with a smooth glossy black round ball head, big white eyes and red blush, wearing a bright green hoodie and black baggy cargo pants, reference 2 is the adult woman with very long wavy dark burgundy-brown hair, full bangs and a pink hair bow, wearing a pink-and-white colour-block hoodie, a black knee-length pleated skirt and black tights, reference 3 is the adult woman with long wavy dark purple hair, purple eyes and a small purple X hair clip, wearing an oversized black hoodie with the arms crossed, a black knee-length pleated skirt, black socks and sneakers. Scene: a colourful sunny amusement park with a carousel, a roller coaster track and game stalls in the background. the character from reference 1 steps off the ride with wobbling jelly legs, dizzy spirals. the character from reference 2 and the character from reference 3 stand on either side. Every character's eyes must show a clear solid black pupil inside the white of each eye, both eyes always visible, never blank white eyes and never a missing eye; deadpan eyes are half-lidded but the black pupils stay visible. Draw every person exactly once.",
+   "refs": [
+    "main",
+    "crush",
+    "rival"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    21,
+    22
+   ]
+  },
+  "s6p": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the adult woman with very long wavy dark burgundy-brown hair, full bangs and a pink hair bow, wearing a pink-and-white colour-block hoodie, a black knee-length pleated skirt and black tights, reference 2 is the adult woman with long wavy dark purple hair, purple eyes and a small purple X hair clip, wearing an oversized black hoodie with the arms crossed, a black knee-length pleated skirt, black socks and sneakers, reference 3 is the cartoon boy with a smooth glossy black round ball head, big white eyes and red blush, wearing a bright green hoodie and black baggy cargo pants. Scene: a colourful sunny amusement park with a carousel, a roller coaster track and game stalls in the background. the character from reference 1 looks concerned and offers help. the character from reference 2 holds out a bottle of water. the character from reference 3 looks at them with a stunned grateful expression. Every character's eyes must show a clear solid black pupil inside the white of each eye, both eyes always visible, never blank white eyes and never a missing eye; deadpan eyes are half-lidded but the black pupils stay visible. Draw every person exactly once. Exactly three people in total: one boy, one girl in a pink hoodie and one girl in a black hoodie; never a second pink-hoodie girl.",
+   "refs": [
+    "crush",
+    "rival",
+    "main"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    21,
+    22
+   ]
+  },
+  "s6q": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the cartoon boy with a smooth glossy black round ball head, big white eyes and red blush, wearing a bright green hoodie and black baggy cargo pants, reference 2 is the adult woman with very long wavy dark burgundy-brown hair, full bangs and a pink hair bow, wearing a pink-and-white colour-block hoodie, a black knee-length pleated skirt and black tights, reference 3 is the adult woman with long wavy dark purple hair, purple eyes and a small purple X hair clip, wearing an oversized black hoodie with the arms crossed, a black knee-length pleated skirt, black socks and sneakers. Scene: a colourful sunny amusement park with a carousel, a roller coaster track and game stalls in the background, warm sunset light. the character from reference 1 smiles gratefully with a soft expression. the character from reference 2 smiles back warmly. the character from reference 3 looks away with a light blush. Every character's eyes must show a clear solid black pupil inside the white of each eye, both eyes always visible, never blank white eyes and never a missing eye; deadpan eyes are half-lidded but the black pupils stay visible. Draw every person exactly once.",
+   "refs": [
+    "main",
+    "crush",
+    "rival"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    21,
+    22
+   ]
+  },
+  "s7a": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the adult woman with very long wavy dark burgundy-brown hair, full bangs and a pink hair bow, wearing a pink-and-white colour-block hoodie, a black knee-length pleated skirt and black tights. Scene: an apartment balcony at night with a railing, potted plants, string lights and a starry sky. the character from reference 1 leans on the railing looking at the night sky, peaceful. Every character's eyes must show a clear solid black pupil inside the white of each eye, both eyes always visible, never blank white eyes and never a missing eye; deadpan eyes are half-lidded but the black pupils stay visible. Draw every person exactly once.",
+   "refs": [
+    "crush"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    21,
+    22
+   ]
+  },
+  "s7b": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the cartoon boy with a smooth glossy black round ball head, big white eyes and red blush, wearing a bright green hoodie and black baggy cargo pants, reference 2 is the adult woman with very long wavy dark burgundy-brown hair, full bangs and a pink hair bow, wearing a pink-and-white colour-block hoodie, a black knee-length pleated skirt and black tights. Scene: an apartment balcony at night with a railing, potted plants, string lights and a starry sky. the character from reference 1 steps out the balcony door. the character from reference 2 turns her head toward him with a gentle look. Every character's eyes must show a clear solid black pupil inside the white of each eye, both eyes always visible, never blank white eyes and never a missing eye; deadpan eyes are half-lidded but the black pupils stay visible. Draw every person exactly once.",
+   "refs": [
+    "main",
+    "crush"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    21,
+    22
+   ]
+  },
+  "s7c": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the adult woman with very long wavy dark burgundy-brown hair, full bangs and a pink hair bow, wearing a pink-and-white colour-block hoodie, a black knee-length pleated skirt and black tights, reference 2 is the cartoon boy with a smooth glossy black round ball head, big white eyes and red blush, wearing a bright green hoodie and black baggy cargo pants. Scene: an apartment balcony at night with a railing, potted plants, string lights and a starry sky. the character from reference 1 asks seriously. the character from reference 2 looks a little surprised. Every character's eyes must show a clear solid black pupil inside the white of each eye, both eyes always visible, never blank white eyes and never a missing eye; deadpan eyes are half-lidded but the black pupils stay visible. Draw every person exactly once. Her speech bubble is completely empty: no text, no letters, no symbols inside it.",
+   "refs": [
+    "crush",
+    "main"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    21,
+    22
+   ]
+  },
+  "s7d": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the cartoon boy with a smooth glossy black round ball head, big white eyes and red blush, wearing a bright green hoodie and black baggy cargo pants. Scene: an apartment balcony at night with a railing, potted plants, string lights and a starry sky. the character from reference 1 thinks with a thoughtful troubled look, a hand on his chin. Every character's eyes must show a clear solid black pupil inside the white of each eye, both eyes always visible, never blank white eyes and never a missing eye; deadpan eyes are half-lidded but the black pupils stay visible. Draw every person exactly once.",
+   "refs": [
+    "main"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    21,
+    22
+   ]
+  },
+  "s7e": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the adult woman with very long wavy dark burgundy-brown hair, full bangs and a pink hair bow, wearing a pink-and-white colour-block hoodie, a black knee-length pleated skirt and black tights, reference 2 is the cartoon boy with a smooth glossy black round ball head, big white eyes and red blush, wearing a bright green hoodie and black baggy cargo pants. Scene: an apartment balcony at night with a railing, potted plants, string lights and a starry sky. the character from reference 1 looks at him with soft vulnerable eyes. the character from reference 2 stands quietly. Every character's eyes must show a clear solid black pupil inside the white of each eye, both eyes always visible, never blank white eyes and never a missing eye; deadpan eyes are half-lidded but the black pupils stay visible. Draw every person exactly once.",
+   "refs": [
+    "crush",
+    "main"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    21,
+    22
+   ]
+  },
+  "s7f": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the cartoon boy with a smooth glossy black round ball head, big white eyes and red blush, wearing a bright green hoodie and black baggy cargo pants, reference 2 is the adult woman with very long wavy dark burgundy-brown hair, full bangs and a pink hair bow, wearing a pink-and-white colour-block hoodie, a black knee-length pleated skirt and black tights. Scene: an apartment balcony at night with a railing, potted plants, string lights and a starry sky. the character from reference 1 looks at the character from reference 2 sincerely with a gentle smile and a blush. the character from reference 2 listens with a faint blush. Every character's eyes must show a clear solid black pupil inside the white of each eye, both eyes always visible, never blank white eyes and never a missing eye; deadpan eyes are half-lidded but the black pupils stay visible. Draw every person exactly once.",
+   "refs": [
+    "main",
+    "crush"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    21,
+    22
+   ]
+  },
+  "s7g": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the adult woman with very long wavy dark burgundy-brown hair, full bangs and a pink hair bow, wearing a pink-and-white colour-block hoodie, a black knee-length pleated skirt and black tights. Scene: an apartment balcony at night with a railing, potted plants, string lights and a starry sky. the character from reference 1 looks down smiling shyly with a pink blush, a hand at her chest. Every character's eyes must show a clear solid black pupil inside the white of each eye, both eyes always visible, never blank white eyes and never a missing eye; deadpan eyes are half-lidded but the black pupils stay visible. Draw every person exactly once.",
+   "refs": [
+    "crush"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    21,
+    22
+   ]
+  },
+  "s7h": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the adult woman with very long wavy dark burgundy-brown hair, full bangs and a pink hair bow, wearing a pink-and-white colour-block hoodie, a black knee-length pleated skirt and black tights, reference 2 is the cartoon boy with a smooth glossy black round ball head, big white eyes and red blush, wearing a bright green hoodie and black baggy cargo pants. Scene: an apartment balcony at night with a railing, potted plants, string lights and a starry sky. the character from reference 1 looks at him with serious gentle eyes. the character from reference 2 looks down sincerely. Every character's eyes must show a clear solid black pupil inside the white of each eye, both eyes always visible, never blank white eyes and never a missing eye; deadpan eyes are half-lidded but the black pupils stay visible. Draw every person exactly once.",
+   "refs": [
+    "crush",
+    "main"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    21,
+    22
+   ]
+  },
+  "s7i": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the adult woman with very long wavy dark burgundy-brown hair, full bangs and a pink hair bow, wearing a pink-and-white colour-block hoodie, a black knee-length pleated skirt and black tights, reference 2 is the cartoon boy with a smooth glossy black round ball head, big white eyes and red blush, wearing a bright green hoodie and black baggy cargo pants. Scene: an apartment balcony at night with a railing, potted plants, string lights and a starry sky. the character from reference 1 turns away smiling as she heads inside. the character from reference 2 watches her with a happy smile. Every character's eyes must show a clear solid black pupil inside the white of each eye, both eyes always visible, never blank white eyes and never a missing eye; deadpan eyes are half-lidded but the black pupils stay visible. Draw every person exactly once.",
+   "refs": [
+    "crush",
+    "main"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    21,
+    22
+   ]
+  },
+  "s8a": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the cartoon boy with a smooth glossy black round ball head, big white eyes and red blush, wearing a bright green hoodie and black baggy cargo pants, reference 2 is the adult woman with very long wavy dark burgundy-brown hair, full bangs and a pink hair bow, wearing a pink-and-white colour-block hoodie, a black knee-length pleated skirt and black tights, reference 3 is the adult woman with long wavy dark purple hair, purple eyes and a small purple X hair clip, wearing an oversized black hoodie with the arms crossed, a black knee-length pleated skirt, black socks and sneakers. Scene: a clean cosy apartment living room with a sofa, coffee table, big window, wooden floor, morning. the character from reference 1 stands in front of the character from reference 2 and the character from reference 3, who stand side by side waiting. Every character's eyes must show a clear solid black pupil inside the white of each eye, both eyes always visible, never blank white eyes and never a missing eye; deadpan eyes are half-lidded but the black pupils stay visible. Draw every person exactly once.",
+   "refs": [
+    "main",
+    "crush",
+    "rival"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    21,
+    22
+   ]
+  },
+  "s8b": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the adult woman with long wavy dark purple hair, purple eyes and a small purple X hair clip, wearing an oversized black hoodie with the arms crossed, a black knee-length pleated skirt, black socks and sneakers, reference 2 is the adult woman with very long wavy dark burgundy-brown hair, full bangs and a pink hair bow, wearing a pink-and-white colour-block hoodie, a black knee-length pleated skirt and black tights. Scene: a clean cosy apartment living room with a sofa, coffee table, big window, wooden floor. the character from reference 1 looks suspicious with her arms crossed. the character from reference 2 looks curious and a little anxious. Every character's eyes must show a clear solid black pupil inside the white of each eye, both eyes always visible, never blank white eyes and never a missing eye; deadpan eyes are half-lidded but the black pupils stay visible. Draw every person exactly once.",
+   "refs": [
+    "rival",
+    "crush"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    21,
+    22
+   ]
+  },
+  "s8c": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the cartoon boy with a smooth glossy black round ball head, big white eyes and red blush, wearing a bright green hoodie and black baggy cargo pants. Scene: a clean cosy apartment living room with a sofa, coffee table, big window, wooden floor. the character from reference 1 takes a deep breath with his eyes closed, chest swelling. Every character's eyes must show a clear solid black pupil inside the white of each eye, both eyes always visible, never blank white eyes and never a missing eye; deadpan eyes are half-lidded but the black pupils stay visible. Draw every person exactly once.",
+   "refs": [
+    "main"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    21,
+    22
+   ]
+  },
+  "s8d": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the cartoon boy with a smooth glossy black round ball head, big white eyes and red blush, wearing a bright green hoodie and black baggy cargo pants, reference 2 is the adult woman with very long wavy dark burgundy-brown hair, full bangs and a pink hair bow, wearing a pink-and-white colour-block hoodie, a black knee-length pleated skirt and black tights. Scene: a clean cosy apartment living room with a sofa, coffee table, big window, wooden floor. the character from reference 1 confesses sincerely with a hand on his chest. the character from reference 2 stares with wide eyes. Every character's eyes must show a clear solid black pupil inside the white of each eye, both eyes always visible, never blank white eyes and never a missing eye; deadpan eyes are half-lidded but the black pupils stay visible. Draw every person exactly once.",
+   "refs": [
+    "main",
+    "crush"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    21,
+    22
+   ]
+  },
+  "s8e": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the cartoon boy with a smooth glossy black round ball head, big white eyes and red blush, wearing a bright green hoodie and black baggy cargo pants, reference 2 is the adult woman with long wavy dark purple hair, purple eyes and a small purple X hair clip, wearing an oversized black hoodie with the arms crossed, a black knee-length pleated skirt, black socks and sneakers. Scene: a clean cosy apartment living room with a sofa, coffee table, big window, wooden floor. the character from reference 1 turns to the character from reference 2 apologetically with a bowed head. the character from reference 2 listens in silence. Every character's eyes must show a clear solid black pupil inside the white of each eye, both eyes always visible, never blank white eyes and never a missing eye; deadpan eyes are half-lidded but the black pupils stay visible. Draw every person exactly once.",
+   "refs": [
+    "main",
+    "rival"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    21,
+    22
+   ]
+  },
+  "s8f": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the adult woman with long wavy dark purple hair, purple eyes and a small purple X hair clip, wearing an oversized black hoodie with the arms crossed, a black knee-length pleated skirt, black socks and sneakers. Scene: a clean cosy apartment living room with a sofa, coffee table, big window, wooden floor. the character from reference 1 looks down quietly for a moment, hurt but composed. Every character's eyes must show a clear solid black pupil inside the white of each eye, both eyes always visible, never blank white eyes and never a missing eye; deadpan eyes are half-lidded but the black pupils stay visible. Draw every person exactly once.",
+   "refs": [
+    "rival"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    21,
+    22
+   ]
+  },
+  "s8g": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the adult woman with long wavy dark purple hair, purple eyes and a small purple X hair clip, wearing an oversized black hoodie with the arms crossed, a black knee-length pleated skirt, black socks and sneakers, reference 2 is the cartoon boy with a smooth glossy black round ball head, big white eyes and red blush, wearing a bright green hoodie and black baggy cargo pants. Scene: a clean cosy apartment living room with a sofa, coffee table, big window, wooden floor. the character from reference 1 says calmly with her chin up. the character from reference 2 looks surprised. Every character's eyes must show a clear solid black pupil inside the white of each eye, both eyes always visible, never blank white eyes and never a missing eye; deadpan eyes are half-lidded but the black pupils stay visible. Draw every person exactly once.",
+   "refs": [
+    "rival",
+    "main"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    21,
+    22
+   ]
+  },
+  "s8h": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the adult woman with long wavy dark purple hair, purple eyes and a small purple X hair clip, wearing an oversized black hoodie with the arms crossed, a black knee-length pleated skirt, black socks and sneakers, reference 2 is the adult woman with very long wavy dark burgundy-brown hair, full bangs and a pink hair bow, wearing a pink-and-white colour-block hoodie, a black knee-length pleated skirt and black tights. Scene: a clean cosy apartment living room with a sofa, coffee table, big window, wooden floor. the character from reference 1 gives the character from reference 2 a sharp challenging look. the character from reference 2 looks back innocently. Every character's eyes must show a clear solid black pupil inside the white of each eye, both eyes always visible, never blank white eyes and never a missing eye; deadpan eyes are half-lidded but the black pupils stay visible. Draw every person exactly once.",
+   "refs": [
+    "rival",
+    "crush"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    21,
+    22
+   ]
+  },
+  "s8i": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the adult woman with long wavy dark purple hair, purple eyes and a small purple X hair clip, wearing an oversized black hoodie with the arms crossed, a black knee-length pleated skirt, black socks and sneakers, reference 2 is the cartoon boy with a smooth glossy black round ball head, big white eyes and red blush, wearing a bright green hoodie and black baggy cargo pants. Scene: a clean cosy apartment living room with a sofa, coffee table, big window, wooden floor. the character from reference 1 declares with a defiant small smile. the character from reference 2 looks utterly confused. Every character's eyes must show a clear solid black pupil inside the white of each eye, both eyes always visible, never blank white eyes and never a missing eye; deadpan eyes are half-lidded but the black pupils stay visible. Draw every person exactly once.",
+   "refs": [
+    "rival",
+    "main"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    21,
+    22
+   ]
+  },
+  "s8j": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the adult woman with long wavy dark purple hair, purple eyes and a small purple X hair clip, wearing an oversized black hoodie with the arms crossed, a black knee-length pleated skirt, black socks and sneakers. Scene: a clean cosy apartment living room with a sofa, coffee table, big window, wooden floor. the character from reference 1 turns away and walks off with her head high and her hair swaying. Every character's eyes must show a clear solid black pupil inside the white of each eye, both eyes always visible, never blank white eyes and never a missing eye; deadpan eyes are half-lidded but the black pupils stay visible. Draw every person exactly once.",
+   "refs": [
+    "rival"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    21,
+    22
+   ]
+  },
+  "s8k": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the cartoon boy with a smooth glossy black round ball head, big white eyes and red blush, wearing a bright green hoodie and black baggy cargo pants. Scene: a clean cosy apartment living room with a sofa, coffee table, big window, wooden floor. the character from reference 1 stands stunned and speechless, a sweat drop. Every character's eyes must show a clear solid black pupil inside the white of each eye, both eyes always visible, never blank white eyes and never a missing eye; deadpan eyes are half-lidded but the black pupils stay visible. Draw every person exactly once.",
+   "refs": [
+    "main"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    21,
+    22
+   ]
+  },
+  "s8l": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the adult woman with very long wavy dark burgundy-brown hair, full bangs and a pink hair bow, wearing a pink-and-white colour-block hoodie, a black knee-length pleated skirt and black tights, reference 2 is the cartoon boy with a smooth glossy black round ball head, big white eyes and red blush, wearing a bright green hoodie and black baggy cargo pants. Scene: a clean cosy apartment living room with a sofa, coffee table, big window, wooden floor. the character from reference 1 asks shyly with her hands clasped. the character from reference 2 looks at her with a hopeful look. Every character's eyes must show a clear solid black pupil inside the white of each eye, both eyes always visible, never blank white eyes and never a missing eye; deadpan eyes are half-lidded but the black pupils stay visible. Draw every person exactly once.",
+   "refs": [
+    "crush",
+    "main"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    21,
+    22
+   ]
+  },
+  "s8m": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the adult woman with very long wavy dark burgundy-brown hair, full bangs and a pink hair bow, wearing a pink-and-white colour-block hoodie, a black knee-length pleated skirt and black tights, reference 2 is the cartoon boy with a smooth glossy black round ball head, big white eyes and red blush, wearing a bright green hoodie and black baggy cargo pants. Scene: a clean cosy apartment living room with a sofa, coffee table, big window, wooden floor, warm light. the character from reference 1 smiles warmly with a blush. the character from reference 2 holds out his hand shyly. Every character's eyes must show a clear solid black pupil inside the white of each eye, both eyes always visible, never blank white eyes and never a missing eye; deadpan eyes are half-lidded but the black pupils stay visible. Draw every person exactly once.",
+   "refs": [
+    "crush",
+    "main"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    21,
+    22
+   ]
+  },
+  "s8n": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the cartoon boy with a smooth glossy black round ball head, big white eyes and red blush, wearing a bright green hoodie and black baggy cargo pants, reference 2 is the adult woman with very long wavy dark burgundy-brown hair, full bangs and a pink hair bow, wearing a pink-and-white colour-block hoodie, a black knee-length pleated skirt and black tights. Scene: a clean cosy apartment living room with a sofa, coffee table, big window, wooden floor, warm romantic sparkles. the character from reference 1 and the character from reference 2 hold hands, both blushing and smiling, hearts floating. Every character's eyes must show a clear solid black pupil inside the white of each eye, both eyes always visible, never blank white eyes and never a missing eye; deadpan eyes are half-lidded but the black pupils stay visible. Draw every person exactly once.",
+   "refs": [
+    "main",
+    "crush"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    21,
+    22
+   ]
+  },
+  "s9a": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the adult woman with short silvery-lavender hair, pink eyes, black cat-ear headphones, a black choker, wearing an open black-and-purple jacket over a black cat-print t-shirt, black shorts and purple striped socks, reference 2 is the cartoon boy with a smooth glossy black round ball head, big white eyes and red blush, wearing a bright green hoodie and black baggy cargo pants, reference 3 is the adult woman with very long wavy dark burgundy-brown hair, full bangs and a pink hair bow, wearing a pink-and-white colour-block hoodie, a black knee-length pleated skirt and black tights. Scene: a clean cosy apartment living room with a sofa, coffee table, big window, wooden floor. the character from reference 1 steps in holding her phone with a sly grin, interrupting. the character from reference 2 and the character from reference 3 holding hands look at her. Every character's eyes must show a clear solid black pupil inside the white of each eye, both eyes always visible, never blank white eyes and never a missing eye; deadpan eyes are half-lidded but the black pupils stay visible. Draw every person exactly once.",
+   "refs": [
+    "gamer",
+    "main",
+    "crush"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    21,
+    22
+   ]
+  },
+  "s9b": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the cartoon boy with a smooth glossy black round ball head, big white eyes and red blush, wearing a bright green hoodie and black baggy cargo pants, reference 2 is the adult woman with short silvery-lavender hair, pink eyes, black cat-ear headphones, a black choker, wearing an open black-and-purple jacket over a black cat-print t-shirt, black shorts and purple striped socks. Scene: a clean cosy apartment living room with a sofa, coffee table, big window, wooden floor. the character from reference 1 looks wary. the character from reference 2 smirks and holds up her phone with a sly look. Every character's eyes must show a clear solid black pupil inside the white of each eye, both eyes always visible, never blank white eyes and never a missing eye; deadpan eyes are half-lidded but the black pupils stay visible. Draw every person exactly once.",
+   "refs": [
+    "main",
+    "gamer"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    21,
+    22
+   ]
+  },
+  "s9c": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the adult woman with short silvery-lavender hair, pink eyes, black cat-ear headphones, a black choker, wearing an open black-and-purple jacket over a black cat-print t-shirt, black shorts and purple striped socks, reference 2 is the adult woman with very long wavy dark burgundy-brown hair, full bangs and a pink hair bow, wearing a pink-and-white colour-block hoodie, a black knee-length pleated skirt and black tights. Scene: a clean cosy apartment living room with a sofa, coffee table, big window, wooden floor. the character from reference 1 shows a phone screen toward the viewer (screen blurry, no text). the character from reference 2 looks curious beside her. Every character's eyes must show a clear solid black pupil inside the white of each eye, both eyes always visible, never blank white eyes and never a missing eye; deadpan eyes are half-lidded but the black pupils stay visible. Draw every person exactly once.",
+   "refs": [
+    "gamer",
+    "crush"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    21,
+    22
+   ]
+  },
+  "s9d": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the cartoon boy with a smooth glossy black round ball head, big white eyes and red blush, wearing a bright green hoodie and black baggy cargo pants. Scene: A bedroom with a mirror. the character from reference 1 rehearses a confession in front of the mirror with a hand on his chest, nervous earnest face (a video on a phone screen look). Every character's eyes must show a clear solid black pupil inside the white of each eye, both eyes always visible, never blank white eyes and never a missing eye; deadpan eyes are half-lidded but the black pupils stay visible. Draw every person exactly once.",
+   "refs": [
+    "main"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    21,
+    22
+   ]
+  },
+  "s9e": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the cartoon boy with a smooth glossy black round ball head, big white eyes and red blush, wearing a bright green hoodie and black baggy cargo pants. Scene: A bedroom with a mirror. the character from reference 1 trips over his own feet and falls backwards out of the frame, arms flailing, comic. Every character's eyes must show a clear solid black pupil inside the white of each eye, both eyes always visible, never blank white eyes and never a missing eye; deadpan eyes are half-lidded but the black pupils stay visible. Draw every person exactly once.",
+   "refs": [
+    "main"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    21,
+    22
+   ]
+  },
+  "s9f": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the adult woman with very long wavy dark burgundy-brown hair, full bangs and a pink hair bow, wearing a pink-and-white colour-block hoodie, a black knee-length pleated skirt and black tights, reference 2 is the cartoon boy with a smooth glossy black round ball head, big white eyes and red blush, wearing a bright green hoodie and black baggy cargo pants. Scene: a clean cosy apartment living room with a sofa, coffee table, big window, wooden floor. the character from reference 1 covers her mouth laughing. the character from reference 2 shouts with his hands up in embarrassment. Every character's eyes must show a clear solid black pupil inside the white of each eye, both eyes always visible, never blank white eyes and never a missing eye; deadpan eyes are half-lidded but the black pupils stay visible. Draw every person exactly once.",
+   "refs": [
+    "crush",
+    "main"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    21,
+    22
+   ]
+  },
+  "s9g": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the cartoon boy with a smooth glossy black round ball head, big white eyes and red blush, wearing a bright green hoodie and black baggy cargo pants, reference 2 is the adult woman with reddish-brown hair in two messy double buns, a blue scrunchie and a yellow X hair clip, wearing an oversized yellow puffer jacket over a white t-shirt with a black bunny print and a black knee-length skirt. Scene: A bedroom with a mirror. the character from reference 1 stands up determined looking at himself in the mirror. the character from reference 2 pops up behind him with a curious look. Every character's eyes must show a clear solid black pupil inside the white of each eye, both eyes always visible, never blank white eyes and never a missing eye; deadpan eyes are half-lidded but the black pupils stay visible. Draw every person exactly once. Exactly two people plus the mirror reflection must match them; no extra person.",
+   "refs": [
+    "main",
+    "bestie"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    21,
+    22
+   ]
+  },
+  "s9h": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the adult woman with very long wavy dark burgundy-brown hair, full bangs and a pink hair bow, wearing a pink-and-white colour-block hoodie, a black knee-length pleated skirt and black tights, reference 2 is the cartoon boy with a smooth glossy black round ball head, big white eyes and red blush, wearing a bright green hoodie and black baggy cargo pants. Scene: a clean cosy apartment living room with a sofa, coffee table, big window, wooden floor. the character from reference 1 looks surprised and touched. the character from reference 2 looks away in deep embarrassment. Every character's eyes must show a clear solid black pupil inside the white of each eye, both eyes always visible, never blank white eyes and never a missing eye; deadpan eyes are half-lidded but the black pupils stay visible. Draw every person exactly once.",
+   "refs": [
+    "crush",
+    "main"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    21,
+    22
+   ]
+  },
+  "s9i": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the adult woman with long wavy dark purple hair, purple eyes and a small purple X hair clip, wearing an oversized black hoodie with the arms crossed, a black knee-length pleated skirt, black socks and sneakers. Scene: a clean cosy apartment living room with a sofa, coffee table, big window, wooden floor. the character from reference 1 leans against the doorframe with her arms crossed and a smirk. Every character's eyes must show a clear solid black pupil inside the white of each eye, both eyes always visible, never blank white eyes and never a missing eye; deadpan eyes are half-lidded but the black pupils stay visible. Draw every person exactly once.",
+   "refs": [
+    "rival"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    21,
+    22
+   ]
+  },
+  "s9j": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the cartoon boy with a smooth glossy black round ball head, big white eyes and red blush, wearing a bright green hoodie and black baggy cargo pants. Scene: a clean cosy apartment living room with a sofa, coffee table, big window, wooden floor. the character from reference 1 screams with his hands on his head, full panic. Every character's eyes must show a clear solid black pupil inside the white of each eye, both eyes always visible, never blank white eyes and never a missing eye; deadpan eyes are half-lidded but the black pupils stay visible. Draw every person exactly once.",
+   "refs": [
+    "main"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    21,
+    22
+   ]
+  },
+  "s9k": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the adult woman with short silvery-lavender hair, pink eyes, black cat-ear headphones, a black choker, wearing an open black-and-purple jacket over a black cat-print t-shirt, black shorts and purple striped socks, reference 2 is the cartoon boy with a smooth glossy black round ball head, big white eyes and red blush, wearing a bright green hoodie and black baggy cargo pants. Scene: a clean cosy apartment living room with a sofa, coffee table, big window, wooden floor. the character from reference 1 gives a proud smug smile with her phone. the character from reference 2 looks horrified. Every character's eyes must show a clear solid black pupil inside the white of each eye, both eyes always visible, never blank white eyes and never a missing eye; deadpan eyes are half-lidded but the black pupils stay visible. Draw every person exactly once.",
+   "refs": [
+    "gamer",
+    "main"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    21,
+    22
+   ]
+  },
+  "s9l": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the cartoon boy with a smooth glossy black round ball head, big white eyes and red blush, wearing a bright green hoodie and black baggy cargo pants. Scene: a clean cosy apartment living room with a sofa, coffee table, big window, wooden floor. Close view of the character from reference 1 holding his vibrating phone with notifications bubbling out of the screen (no text), horrified. Every character's eyes must show a clear solid black pupil inside the white of each eye, both eyes always visible, never blank white eyes and never a missing eye; deadpan eyes are half-lidded but the black pupils stay visible. Draw every person exactly once.",
+   "refs": [
+    "main"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    21,
+    22
+   ]
+  },
+  "s9m": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the adult woman with long wavy orange hair, round glasses, white bunny hair clips, wearing a white shirt with a red bow, a cream cardigan and a navy knee-length pleated skirt. Scene: a clean cosy apartment living room with a sofa, coffee table, big window, wooden floor. the character from reference 1 smiles happily with her hands clasped. Every character's eyes must show a clear solid black pupil inside the white of each eye, both eyes always visible, never blank white eyes and never a missing eye; deadpan eyes are half-lidded but the black pupils stay visible. Draw every person exactly once.",
+   "refs": [
+    "side"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    21,
+    22
+   ]
+  },
+  "s9n": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the cartoon boy with a smooth glossy black round ball head, big white eyes and red blush, wearing a bright green hoodie and black baggy cargo pants, reference 2 is the adult woman with short silvery-lavender hair, pink eyes, black cat-ear headphones, a black choker, wearing an open black-and-purple jacket over a black cat-print t-shirt, black shorts and purple striped socks. Scene: a clean cosy apartment living room with a sofa, coffee table, big window, wooden floor. the character from reference 1 raises his phone threateningly. the character from reference 2 smirks proudly with a crown on her head as the admin. Every character's eyes must show a clear solid black pupil inside the white of each eye, both eyes always visible, never blank white eyes and never a missing eye; deadpan eyes are half-lidded but the black pupils stay visible. Draw every person exactly once.",
+   "refs": [
+    "main",
+    "gamer"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    21,
+    22
+   ]
+  },
+  "s9o": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the cartoon boy with a smooth glossy black round ball head, big white eyes and red blush, wearing a bright green hoodie and black baggy cargo pants. Scene: a clean cosy apartment living room with a sofa, coffee table, big window, wooden floor. the character from reference 1 slumps with a dark cloud and a deadpan blank stare. Every character's eyes must show a clear solid black pupil inside the white of each eye, both eyes always visible, never blank white eyes and never a missing eye; deadpan eyes are half-lidded but the black pupils stay visible. Draw every person exactly once.",
+   "refs": [
+    "main"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    21,
+    22
+   ]
+  },
+  "s9p": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the adult woman with very long wavy dark burgundy-brown hair, full bangs and a pink hair bow, wearing a pink-and-white colour-block hoodie, a black knee-length pleated skirt and black tights, reference 2 is the cartoon boy with a smooth glossy black round ball head, big white eyes and red blush, wearing a bright green hoodie and black baggy cargo pants. Scene: a clean cosy apartment living room with a sofa, coffee table, big window, wooden floor. the character from reference 1 takes the character from reference 2's hand comfortingly with a sweet smile. the character from reference 2 looks relieved. Every character's eyes must show a clear solid black pupil inside the white of each eye, both eyes always visible, never blank white eyes and never a missing eye; deadpan eyes are half-lidded but the black pupils stay visible. Draw every person exactly once.",
+   "refs": [
+    "crush",
+    "main"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    21,
+    22
+   ]
+  },
+  "s9q": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the adult woman with very long wavy dark burgundy-brown hair, full bangs and a pink hair bow, wearing a pink-and-white colour-block hoodie, a black knee-length pleated skirt and black tights, reference 2 is the cartoon boy with a smooth glossy black round ball head, big white eyes and red blush, wearing a bright green hoodie and black baggy cargo pants. Scene: a clean cosy apartment living room with a sofa, coffee table, big window, wooden floor. the character from reference 1 teases gently with one finger raised. the character from reference 2 bows his head sheepishly. Every character's eyes must show a clear solid black pupil inside the white of each eye, both eyes always visible, never blank white eyes and never a missing eye; deadpan eyes are half-lidded but the black pupils stay visible. Draw every person exactly once.",
+   "refs": [
+    "crush",
+    "main"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    21,
+    22
+   ]
+  },
+  "s9r": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the adult woman with long wavy dark purple hair, purple eyes and a small purple X hair clip, wearing an oversized black hoodie with the arms crossed, a black knee-length pleated skirt, black socks and sneakers, reference 2 is the cartoon boy with a smooth glossy black round ball head, big white eyes and red blush, wearing a bright green hoodie and black baggy cargo pants, reference 3 is the adult woman with very long wavy dark burgundy-brown hair, full bangs and a pink hair bow, wearing a pink-and-white colour-block hoodie, a black knee-length pleated skirt and black tights. Scene: a clean cosy apartment living room with a sofa, coffee table, big window, wooden floor. the character from reference 1 stands behind the character from reference 2 and the character from reference 3 with her arms crossed, a menacing villain pose and a dark aura. Every character's eyes must show a clear solid black pupil inside the white of each eye, both eyes always visible, never blank white eyes and never a missing eye; deadpan eyes are half-lidded but the black pupils stay visible. Draw every person exactly once.",
+   "refs": [
+    "rival",
+    "main",
+    "crush"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    21,
+    22
+   ]
+  },
+  "s9s": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the cartoon boy with a smooth glossy black round ball head, big white eyes and red blush, wearing a bright green hoodie and black baggy cargo pants, reference 2 is the adult woman with long wavy dark purple hair, purple eyes and a small purple X hair clip, wearing an oversized black hoodie with the arms crossed, a black knee-length pleated skirt, black socks and sneakers. Scene: a clean cosy apartment living room with a sofa, coffee table, big window, wooden floor. the character from reference 1 shouts exasperatedly. the character from reference 2 stands with her arms crossed and a smug smirk. Every character's eyes must show a clear solid black pupil inside the white of each eye, both eyes always visible, never blank white eyes and never a missing eye; deadpan eyes are half-lidded but the black pupils stay visible. Draw every person exactly once.",
+   "refs": [
+    "main",
+    "rival"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    21,
+    22
+   ]
+  },
+  "s9t": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the adult woman with short silvery-lavender hair, pink eyes, black cat-ear headphones, a black choker, wearing an open black-and-purple jacket over a black cat-print t-shirt, black shorts and purple striped socks. Scene: a clean cosy apartment living room with a sofa, coffee table, big window, wooden floor. the character from reference 1 raises her phone toward the viewer with a mischievous grin. Every character's eyes must show a clear solid black pupil inside the white of each eye, both eyes always visible, never blank white eyes and never a missing eye; deadpan eyes are half-lidded but the black pupils stay visible. Draw every person exactly once.",
+   "refs": [
+    "gamer"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    21,
+    22
+   ]
+  },
+  "s9u": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the cartoon boy with a smooth glossy black round ball head, big white eyes and red blush, wearing a bright green hoodie and black baggy cargo pants, reference 2 is the adult woman with very long wavy dark burgundy-brown hair, full bangs and a pink hair bow, wearing a pink-and-white colour-block hoodie, a black knee-length pleated skirt and black tights, reference 3 is the adult woman with long wavy dark purple hair, purple eyes and a small purple X hair clip, wearing an oversized black hoodie with the arms crossed, a black knee-length pleated skirt, black socks and sneakers. Scene: a clean cosy apartment living room with a sofa, coffee table, big window, wooden floor. the character from reference 1 looks straight at the viewer with a deadpan exhausted stare; the character from reference 2 and the character from reference 3 bicker in the background. Every character's eyes must show a clear solid black pupil inside the white of each eye, both eyes always visible, never blank white eyes and never a missing eye; deadpan eyes are half-lidded but the black pupils stay visible. Draw every person exactly once.",
+   "refs": [
+    "main",
+    "crush",
+    "rival"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    21,
+    22
+   ]
+  },
+  "s9v": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed cosy apartment background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Modest everyday clothes, wholesome comedy mood. References in order: reference 1 is the cartoon boy with a smooth glossy black round ball head, big white eyes and red blush, wearing a bright green hoodie and black baggy cargo pants. Scene: A remote tropical beach with a hammock and palm trees at sunset. the character from reference 1 lies in a hammock relaxing happily, his phone beside him with a crossed-out wifi symbol (no text). Every character's eyes must show a clear solid black pupil inside the white of each eye, both eyes always visible, never blank white eyes and never a missing eye; deadpan eyes are half-lidded but the black pupils stay visible. Draw every person exactly once.",
+   "refs": [
+    "main"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    21,
+    22
+   ]
+  }
+ },
+ "steps": 4,
+ "guidance": 1.0
+}

@@ -1,0 +1,6750 @@
+{
+ "s1_01": {
+  "vai": "rival",
+  "loi": "Tôi nói nghiêm túc. Tôi muốn hẹn hò với cậu.",
+  "chon": 1,
+  "khop": 1.0,
+  "dai": 2.8,
+  "chu": "Tôi nói nghiêm túc. Tôi muốn hẹn hò với cậu.\"",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 2.8,
+    "chu": "Tôi nói nghiêm túc. Tôi muốn hẹn hò với cậu.\""
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 2.96,
+    "chu": "Tôi nói nghiêm túc. Tôi muốn hẹn hò với cậu.\""
+   },
+   {
+    "k": 3,
+    "khop": 0.9,
+    "dai": 2.8,
+    "chu": "Tôi nói nghiêm túc, tôi muốn hẹn ho với cậu.\""
+   }
+  ]
+ },
+ "s1_02": {
+  "vai": "crush",
+  "loi": "Cậu đang đùa đấy à?",
+  "chon": 2,
+  "khop": 1.0,
+  "dai": 1.12,
+  "chu": "Cậu đang đùa đấy à?",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.8,
+    "dai": 1.04,
+    "chu": "Cậu đang đùa đấy ạ!"
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 1.12,
+    "chu": "Cậu đang đùa đấy à?"
+   },
+   {
+    "k": 3,
+    "khop": 0.8,
+    "dai": 1.04,
+    "chu": "Cậu đang bổ đấy à?"
+   }
+  ]
+ },
+ "s1_03": {
+  "vai": "rival",
+  "loi": "Trông tôi giống đang đùa sao?",
+  "chon": 2,
+  "khop": 0.833,
+  "dai": 1.68,
+  "chu": "Chúng tôi giống đang đùa sao?",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.333,
+    "dai": 1.68,
+    "chu": "Trong tôi giống đăng rủ sau."
+   },
+   {
+    "k": 2,
+    "khop": 0.833,
+    "dai": 1.68,
+    "chu": "Chúng tôi giống đang đùa sao?"
+   },
+   {
+    "k": 3,
+    "khop": 0.833,
+    "dai": 1.68,
+    "chu": "Chúng tôi giống đang đùa sao."
+   }
+  ]
+ },
+ "s1_04": {
+  "vai": "main",
+  "loi": "Khoan! Khoan đã! Có ai giải thích chuyện gì đang xảy ra không?!",
+  "chon": 2,
+  "khop": 1.0,
+  "dai": 4.96,
+  "chu": "Khoan. Khoan đã. Có ai giải thích chuyện gì đang xảy ra không?",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 5.12,
+    "chu": "Khoan, Khoan đã, có ai giải thích chuyện gì đang xảy ra không?"
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 4.96,
+    "chu": "Khoan. Khoan đã. Có ai giải thích chuyện gì đang xảy ra không?"
+   },
+   {
+    "k": 3,
+    "khop": 0.846,
+    "dai": 5.12,
+    "chu": "Khoàn, Khoàn đã, có ai giải thích chuyện gì đang xảy ra không?"
+   }
+  ]
+ },
+ "s1_05": {
+  "vai": "rival",
+  "loi": "Tôi thích cậu. Có vấn đề gì à?",
+  "chon": 1,
+  "khop": 1.0,
+  "dai": 2.0,
+  "chu": "Tôi thích cậu, có vấn đề gì à?",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 2.0,
+    "chu": "Tôi thích cậu, có vấn đề gì à?"
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 2.16,
+    "chu": "Tôi thích cậu. Có vấn đề gì à?"
+   },
+   {
+    "k": 3,
+    "khop": 0.625,
+    "dai": 2.16,
+    "chu": "Tôi thích cậu, cậu vẫn đe gì à?\""
+   }
+  ]
+ },
+ "s1_06": {
+  "vai": "main",
+  "loi": "Có! Rất nhiều vấn đề!",
+  "chon": 2,
+  "khop": 1.0,
+  "dai": 2.08,
+  "chu": "có rất nhiều vấn đề.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 2.16,
+    "chu": "có rất nhiều vấn đề."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 2.08,
+    "chu": "có rất nhiều vấn đề."
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 2.16,
+    "chu": "có rất nhiều vấn đề."
+   }
+  ]
+ },
+ "s1_07": {
+  "vai": "crush",
+  "loi": "Vậy còn mình thì sao?",
+  "chon": 3,
+  "khop": 1.0,
+  "dai": 1.12,
+  "chu": "Vậy còn mình thì sao?",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.8,
+    "dai": 1.2,
+    "chu": "Vậy con mình thì sao?"
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 1.2,
+    "chu": "Vậy còn mình thì sao?"
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 1.12,
+    "chu": "Vậy còn mình thì sao?"
+   }
+  ]
+ },
+ "s1_08": {
+  "vai": "main",
+  "loi": "Cậu... cũng muốn hẹn hò với mình à?",
+  "chon": 2,
+  "khop": 1.0,
+  "dai": 2.4,
+  "chu": "Cậu cũng muốn hẹn hò với mình à?",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 2.64,
+    "chu": "Cậu cũng muốn hẹn hò với mình à?"
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 2.4,
+    "chu": "Cậu cũng muốn hẹn hò với mình à?"
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 2.4,
+    "chu": "Cậu cũng muốn hẹn hò với mình à?"
+   }
+  ]
+ },
+ "s1_09": {
+  "vai": "crush",
+  "loi": "Mình chưa nói vậy.",
+  "chon": 2,
+  "khop": 1.0,
+  "dai": 1.04,
+  "chu": "Mình chưa nói vậy.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 1.12,
+    "chu": "Mình chưa nói vậy."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 1.04,
+    "chu": "Mình chưa nói vậy."
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 1.04,
+    "chu": "Mình chưa nói vậy."
+   }
+  ]
+ },
+ "s1_10": {
+  "vai": "main",
+  "loi": "À... đúng rồi.",
+  "chon": 3,
+  "khop": 1.0,
+  "dai": 1.28,
+  "chu": "À, đúng rồi.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 1.36,
+    "chu": "À, đúng rồi."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 1.44,
+    "chu": "À, đúng rồi."
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 1.28,
+    "chu": "À, đúng rồi."
+   }
+  ]
+ },
+ "s1_11": {
+  "vai": "crush",
+  "loi": "Nhưng mình cũng không thích cậu ấy hẹn hò với cậu.",
+  "chon": 1,
+  "khop": 0.857,
+  "dai": 2.16,
+  "chu": "nhưng mình cũng không thích cõi hẹn hò với cậu.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.857,
+    "dai": 2.16,
+    "chu": "nhưng mình cũng không thích cõi hẹn hò với cậu."
+   },
+   {
+    "k": 2,
+    "khop": 0.818,
+    "dai": 2.16,
+    "chu": "nhưng mình cũng không thích cậu ý hẹn hòa với cậu."
+   },
+   {
+    "k": 3,
+    "khop": 0.727,
+    "dai": 2.16,
+    "chu": "nhưng mình cũng không thích cậu ý hẹn hòa về cậu."
+   }
+  ]
+ },
+ "s1_12": {
+  "vai": "main",
+  "loi": "Một giây trước, mình còn là một chàng trai bình thường.",
+  "chon": 2,
+  "khop": 1.0,
+  "dai": 3.68,
+  "chu": "Một giây trước, mình còn là một chàng trai bình thường.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.909,
+    "dai": 3.6,
+    "chu": "Một dây trước, mình còn là một chàng trai bình thường."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 3.68,
+    "chu": "Một giây trước, mình còn là một chàng trai bình thường."
+   },
+   {
+    "k": 3,
+    "khop": 0.909,
+    "dai": 3.6,
+    "chu": "Một dây trước, mình còn là một chàng trai bình thường."
+   }
+  ]
+ },
+ "s1_13": {
+  "vai": "main",
+  "loi": "Một giây sau, mình trở thành giải thưởng trong một cuộc thi mà mình còn chưa đăng ký tham gia.",
+  "chon": 2,
+  "khop": 1.0,
+  "dai": 6.32,
+  "chu": "Một giây sau, mình trở thành giải thưởng trong một cuộc thi mà mình còn chưa đăng ký tham gia.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 6.64,
+    "chu": "Một giây sau, mình trở thành giải thưởng trong một cuộc thi mà mình còn chưa đăng ký tham gia."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 6.32,
+    "chu": "Một giây sau, mình trở thành giải thưởng trong một cuộc thi mà mình còn chưa đăng ký tham gia."
+   },
+   {
+    "k": 3,
+    "khop": 0.95,
+    "dai": 6.8,
+    "chu": "Một dây sau, mình trở thành giải thưởng trong một cuộc thi mà mình còn chưa đăng ký tham gia."
+   }
+  ]
+ },
+ "s1_14": {
+  "vai": "main",
+  "loi": "Có lẽ đây chính là sức hút của mình!",
+  "chon": 1,
+  "khop": 1.0,
+  "dai": 3.04,
+  "chu": "Có lẽ, đây chính là sức hút của mình.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 3.04,
+    "chu": "Có lẽ, đây chính là sức hút của mình."
+   },
+   {
+    "k": 2,
+    "khop": 0.889,
+    "dai": 2.72,
+    "chu": "Có lẽ đây chính là sức khút của mình."
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 3.12,
+    "chu": "Có lẽ, đây chính là sức hút của mình."
+   }
+  ]
+ },
+ "s1_15": {
+  "vai": "bestie",
+  "loi": "Sức hút gì? Cậu còn chưa biết cách mở nắp chai nước mà không làm đổ lên người.",
+  "chon": 1,
+  "khop": 0.889,
+  "dai": 3.52,
+  "chu": "Sức khúc gì? Cậu còn chưa biết cách mở nắp trai nước mà không làm đổ lên người.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.889,
+    "dai": 3.52,
+    "chu": "Sức khúc gì? Cậu còn chưa biết cách mở nắp trai nước mà không làm đổ lên người."
+   },
+   {
+    "k": 2,
+    "khop": 0.722,
+    "dai": 3.92,
+    "chu": "Sứ quốc gì? Hầu còn chưa biết cách mở nắp trai nước mà không làm đủ lên người."
+   },
+   {
+    "k": 3,
+    "khop": 0.833,
+    "dai": 3.92,
+    "chu": "Sức khúc gì? Câu còn chưa biết cách mở nắp trai nước mà không làm đổ lên người?"
+   }
+  ]
+ },
+ "s1_16": {
+  "vai": "main",
+  "loi": "Cậu có thể để tôi tận hưởng khoảnh khắc này không?!",
+  "chon": 3,
+  "khop": 1.0,
+  "dai": 3.28,
+  "chu": "Cậu có thể để tôi tận hưởng khoảnh khắc này không?",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 3.68,
+    "chu": "Cậu có thể để tôi tận hưởng khoảnh khắc này không?"
+   },
+   {
+    "k": 2,
+    "khop": 0.909,
+    "dai": 3.52,
+    "chu": "Cậu có thể để tôi tận hưởng khoảnh khắc nay không?"
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 3.28,
+    "chu": "Cậu có thể để tôi tận hưởng khoảnh khắc này không?"
+   }
+  ]
+ },
+ "s1_17": {
+  "vai": "gamer",
+  "loi": "Tuyệt vời. Drama tình cảm miễn phí. Hôm nay đúng là một ngày đẹp trời.",
+  "chon": 3,
+  "khop": 1.0,
+  "dai": 5.28,
+  "chu": "Tuyệt vời, drama tình cảm miễn phí, hôm nay đúng là một ngày đẹp trời.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 5.36,
+    "chu": "Tuyệt vời, drama tình cảm miễn phí, hôm nay đúng là một ngày đẹp trời."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 5.44,
+    "chu": "Tuyệt vời, drama tình cảm miễn phí. Hôm nay đúng là một ngày đẹp trời."
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 5.28,
+    "chu": "Tuyệt vời, drama tình cảm miễn phí, hôm nay đúng là một ngày đẹp trời."
+   }
+  ]
+ },
+ "s1_18": {
+  "vai": "main",
+  "loi": "Đừng quay nữa!",
+  "chon": 3,
+  "khop": 1.0,
+  "dai": 1.04,
+  "chu": "Đừng quay nữa!",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 1.36,
+    "chu": "Đừng quay nữa!"
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 1.12,
+    "chu": "Đừng quay nữa!"
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 1.04,
+    "chu": "Đừng quay nữa!"
+   }
+  ]
+ },
+ "s1_19": {
+  "vai": "main",
+  "loi": "Và đó là lúc tôi nhận ra... cuộc đời mình sắp trở thành một chương trình truyền hình thực tế.",
+  "chon": 2,
+  "khop": 1.0,
+  "dai": 6.4,
+  "chu": "Và đó là lúc tôi nhận ra cuộc đời mình sắp trở thành một chương trình truyền hình thực tế.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 6.48,
+    "chu": "Và đó là lúc tôi nhận ra cuộc đời mình sắp trở thành một chương trình truyền hình thực tế."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 6.4,
+    "chu": "Và đó là lúc tôi nhận ra cuộc đời mình sắp trở thành một chương trình truyền hình thực tế."
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 6.4,
+    "chu": "Và đó là lúc tôi nhận ra cuộc đời mình sắp trở thành một chương trình truyền hình thực tế."
+   }
+  ]
+ },
+ "s2_01": {
+  "vai": "main",
+  "loi": "Cuối cùng cũng có một buổi sáng bình yên...",
+  "chon": 1,
+  "khop": 1.0,
+  "dai": 2.88,
+  "chu": "cuối cùng cũng có một buổi sáng bình yên.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 2.88,
+    "chu": "cuối cùng cũng có một buổi sáng bình yên."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 3.04,
+    "chu": "cuối cùng cũng có một buổi sáng bình yên."
+   },
+   {
+    "k": 3,
+    "khop": 0.889,
+    "dai": 3.04,
+    "chu": "Cuối cùng cũng có một đuổi sáng bình yên."
+   }
+  ]
+ },
+ "s2_02": {
+  "vai": "crush",
+  "loi": "Chào buổi sáng!",
+  "chon": 2,
+  "khop": 1.0,
+  "dai": 0.88,
+  "chu": "Chào buổi sáng!",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.333,
+    "dai": 0.88,
+    "chu": "Khoa Bộ Sáng"
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 0.88,
+    "chu": "Chào buổi sáng!"
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 0.88,
+    "chu": "Chào buổi sáng!"
+   }
+  ]
+ },
+ "s2_03": {
+  "vai": "main",
+  "loi": "Chào buổi sáng...",
+  "chon": 1,
+  "khop": 1.0,
+  "dai": 1.04,
+  "chu": "Chào buổi sáng!",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 1.04,
+    "chu": "Chào buổi sáng!"
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 1.28,
+    "chu": "Chào buổi sáng!"
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 1.2,
+    "chu": "Chào buổi sáng!"
+   }
+  ]
+ },
+ "s2_04": {
+  "vai": "rival",
+  "loi": "Chào.",
+  "chon": 3,
+  "khop": 1.0,
+  "dai": 0.72,
+  "chu": "Chào!",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 0.8,
+    "chu": "Chào!"
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 0.88,
+    "chu": "Chào!"
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 0.72,
+    "chu": "Chào!"
+   }
+  ]
+ },
+ "s2_05": {
+  "vai": "main",
+  "loi": "À... chào.",
+  "chon": 1,
+  "khop": 1.0,
+  "dai": 1.04,
+  "chu": "À, chào!",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 1.04,
+    "chu": "À, chào!"
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 1.12,
+    "chu": "À, chào!"
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 1.12,
+    "chu": "À, chào!"
+   }
+  ]
+ },
+ "s2_06": {
+  "vai": "crush",
+  "loi": "Cậu muốn ăn gì? Mình lấy cho.",
+  "chon": 3,
+  "khop": 1.0,
+  "dai": 1.52,
+  "chu": "Cậu muốn ăn gì, mình lấy cho",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 1.68,
+    "chu": "Cậu muốn ăn gì? Mình lấy cho."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 1.84,
+    "chu": "Cậu muốn ăn gì? Mình lấy cho"
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 1.52,
+    "chu": "Cậu muốn ăn gì, mình lấy cho"
+   }
+  ]
+ },
+ "s2_07": {
+  "vai": "rival",
+  "loi": "Không cần. Tôi đã chuẩn bị bữa sáng cho cậu ấy.",
+  "chon": 2,
+  "khop": 1.0,
+  "dai": 2.64,
+  "chu": "Không cần tôi đã chuẩn bị bữa sáng cho cậu ấy.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 3.04,
+    "chu": "Không cần, tôi đã chuẩn bị bữa sáng cho cậu ấy."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 2.64,
+    "chu": "Không cần tôi đã chuẩn bị bữa sáng cho cậu ấy."
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 2.96,
+    "chu": "Không cần. Tôi đã chuẩn bị bữa sáng cho cậu ấy."
+   }
+  ]
+ },
+ "s2_08": {
+  "vai": "main",
+  "loi": "Ồ... cảm ơn.",
+  "chon": 2,
+  "khop": 0.667,
+  "dai": 1.36,
+  "chu": "Oh, cảm ơn!",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.667,
+    "dai": 1.52,
+    "chu": "Oh, cảm ơn!"
+   },
+   {
+    "k": 2,
+    "khop": 0.667,
+    "dai": 1.36,
+    "chu": "Oh, cảm ơn!"
+   },
+   {
+    "k": 3,
+    "khop": 0.667,
+    "dai": 1.36,
+    "chu": "Oh, cảm ơn!"
+   }
+  ]
+ },
+ "s2_09": {
+  "vai": "crush",
+  "loi": "Nhưng mình cũng đã chuẩn bị rồi.",
+  "chon": 3,
+  "khop": 1.0,
+  "dai": 1.6,
+  "chu": "nhưng mình cũng đã chuẩn bị rồi.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 1.68,
+    "chu": "nhưng mình cũng đã chuẩn bị rồi."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 1.76,
+    "chu": "nhưng mình cũng đã chuẩn bị rồi."
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 1.6,
+    "chu": "nhưng mình cũng đã chuẩn bị rồi."
+   }
+  ]
+ },
+ "s2_10": {
+  "vai": "main",
+  "loi": "Hai người... đều làm cho mình sao?",
+  "chon": 1,
+  "khop": 1.0,
+  "dai": 2.4,
+  "chu": "2 người, đều làm cho mình sao.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 2.4,
+    "chu": "2 người, đều làm cho mình sao."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 2.56,
+    "chu": "2 người, đều làm cho mình sao?"
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 2.56,
+    "chu": "2 người đều làm cho mình sao."
+   }
+  ]
+ },
+ "s2_11": {
+  "vai": "crush",
+  "loi": "Ừ.",
+  "chon": 2,
+  "khop": 0.0,
+  "dai": 0.48,
+  "chu": "ồ",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.0,
+    "dai": 0.56,
+    "chu": "Ơ"
+   },
+   {
+    "k": 2,
+    "khop": 0.0,
+    "dai": 0.48,
+    "chu": "ồ"
+   },
+   {
+    "k": 3,
+    "khop": 0.0,
+    "dai": 0.48,
+    "chu": "Ư"
+   }
+  ]
+ },
+ "s2_12": {
+  "vai": "rival",
+  "loi": "Có vấn đề gì à?",
+  "chon": 3,
+  "khop": 1.0,
+  "dai": 1.2,
+  "chu": "Có vấn đề gì à?",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 1.28,
+    "chu": "Có vấn đề gì à?"
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 1.28,
+    "chu": "Có vấn đề gì à?"
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 1.2,
+    "chu": "Có vấn đề gì à?"
+   }
+  ]
+ },
+ "s2_13": {
+  "vai": "main",
+  "loi": "Không! Không có vấn đề gì cả!",
+  "chon": 2,
+  "khop": 1.0,
+  "dai": 2.4,
+  "chu": "Không. Không có vấn đề gì cả.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 2.72,
+    "chu": "Không. Không có vấn đề gì cả."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 2.4,
+    "chu": "Không. Không có vấn đề gì cả."
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 2.48,
+    "chu": "Không. Không có vấn đề gì cả."
+   }
+  ]
+ },
+ "s2_14": {
+  "vai": "main",
+  "loi": "Được rồi. Một bên là bữa sáng của Crush. Một bên là bữa sáng của Rival.",
+  "chon": 1,
+  "khop": 1.0,
+  "dai": 5.6,
+  "chu": "Được rồi, một bên là bữa sáng của Crush, một bên là bữa sáng của Rival.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 5.6,
+    "chu": "Được rồi, một bên là bữa sáng của Crush, một bên là bữa sáng của Rival."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 6.08,
+    "chu": "Được rồi, một bên là bữa sáng của Crush, một bên là bữa sáng của Rival."
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 5.92,
+    "chu": "Được rồi. Một bên là bữa sáng của Crush. Một bên là bữa sáng của Rival."
+   }
+  ]
+ },
+ "s2_15": {
+  "vai": "main",
+  "loi": "Chọn bên nào cũng có thể khiến bên còn lại nổi giận.",
+  "chon": 2,
+  "khop": 0.917,
+  "dai": 3.44,
+  "chu": "Chọn bên nào cũng có thể khiến bên còn lại nổi dẫn.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.917,
+    "dai": 3.76,
+    "chu": "Chọn bên nào cũng có thể khiến bên còn lại nổi dận."
+   },
+   {
+    "k": 2,
+    "khop": 0.917,
+    "dai": 3.44,
+    "chu": "Chọn bên nào cũng có thể khiến bên còn lại nổi dẫn."
+   },
+   {
+    "k": 3,
+    "khop": 0.917,
+    "dai": 4.0,
+    "chu": "Chọn bên nào cũng có thể khiến bên còn lại nổi dẫn."
+   }
+  ]
+ },
+ "s2_16": {
+  "vai": "main",
+  "loi": "Ngon! Cả hai đều ngon!",
+  "chon": 2,
+  "khop": 0.8,
+  "dai": 1.92,
+  "chu": "ngon, cả hai điều ngon.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.6,
+    "dai": 2.08,
+    "chu": "Ngòn. Cả hai điều ngon."
+   },
+   {
+    "k": 2,
+    "khop": 0.8,
+    "dai": 1.92,
+    "chu": "ngon, cả hai điều ngon."
+   },
+   {
+    "k": 3,
+    "khop": 0.8,
+    "dai": 1.92,
+    "chu": "ngon, cả hai điều ngon."
+   }
+  ]
+ },
+ "s2_17": {
+  "vai": "bestie",
+  "loi": "Cậu đang cố sống hay đang cố chết vậy?",
+  "chon": 3,
+  "khop": 1.0,
+  "dai": 2.0,
+  "chu": "Cậu đang cố sống hay đang cố chết vậy?",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.889,
+    "dai": 1.92,
+    "chu": "Cậu đang cố sống hay đang cố chất vậy?"
+   },
+   {
+    "k": 2,
+    "khop": 0.889,
+    "dai": 2.0,
+    "chu": "Cậu đang cố sống hay đang cố chết vị?"
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 2.0,
+    "chu": "Cậu đang cố sống hay đang cố chết vậy?"
+   }
+  ]
+ },
+ "s2_18": {
+  "vai": "crush",
+  "loi": "Cậu biết Main thích ăn gì không?",
+  "chon": 1,
+  "khop": 0.857,
+  "dai": 1.52,
+  "chu": "Cậu biết bánh thích ăn gì không?",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.857,
+    "dai": 1.52,
+    "chu": "Cậu biết bánh thích ăn gì không?"
+   },
+   {
+    "k": 2,
+    "khop": 0.857,
+    "dai": 1.52,
+    "chu": "Cậu biết mình thích ăn gì không?"
+   },
+   {
+    "k": 3,
+    "khop": 0.857,
+    "dai": 1.52,
+    "chu": "Cậu biết mình thích ăn gì không?"
+   }
+  ]
+ },
+ "s2_19": {
+  "vai": "rival",
+  "loi": "Tất nhiên. Cậu ấy thích đồ ăn cay.",
+  "chon": 3,
+  "khop": 1.0,
+  "dai": 2.16,
+  "chu": "Tất nhiên, cậu ấy thích đồ ăn cay.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 2.24,
+    "chu": "Tất nhiên, cậu ấy thích đồ ăn cay."
+   },
+   {
+    "k": 2,
+    "khop": 0.875,
+    "dai": 2.08,
+    "chu": "Vất nhiên, cậu ấy thích đồ ăn cay."
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 2.16,
+    "chu": "Tất nhiên, cậu ấy thích đồ ăn cay."
+   }
+  ]
+ },
+ "s2_20": {
+  "vai": "crush",
+  "loi": "Sai rồi. Cậu ấy không ăn được cay.",
+  "chon": 1,
+  "khop": 0.75,
+  "dai": 1.76,
+  "chu": "Xai rồi, cậu ấy không ăn được cây.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.75,
+    "dai": 1.76,
+    "chu": "Xai rồi, cậu ấy không ăn được cây."
+   },
+   {
+    "k": 2,
+    "khop": 0.75,
+    "dai": 2.0,
+    "chu": "Xai rồi, cậu ấy không ăn được cây."
+   },
+   {
+    "k": 3,
+    "khop": 0.75,
+    "dai": 1.92,
+    "chu": "Xai rồi, cậu ấy không ăn được cây."
+   }
+  ]
+ },
+ "s2_21": {
+  "vai": "main",
+  "loi": "Khoan... sao cậu biết?",
+  "chon": 2,
+  "khop": 1.0,
+  "dai": 1.76,
+  "chu": "Khoan, sao cậu biết?",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 1.92,
+    "chu": "Khoan, sao cậu biết?"
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 1.76,
+    "chu": "Khoan, sao cậu biết?"
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 1.92,
+    "chu": "Khoan, sao cậu biết?"
+   }
+  ]
+ },
+ "s2_22": {
+  "vai": "crush",
+  "loi": "Vì lần trước cậu ăn cay xong đã uống hết ba chai nước.",
+  "chon": 2,
+  "khop": 0.923,
+  "dai": 2.56,
+  "chu": "vì lần trước cậu ăn cay xong đã uống hết 3 trai nước.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.846,
+    "dai": 2.56,
+    "chu": "vì lần trước cậu ăn cây xong đã uống hết 3 trai nước."
+   },
+   {
+    "k": 2,
+    "khop": 0.923,
+    "dai": 2.56,
+    "chu": "vì lần trước cậu ăn cay xong đã uống hết 3 trai nước."
+   },
+   {
+    "k": 3,
+    "khop": 0.846,
+    "dai": 2.64,
+    "chu": "vì lần trước cậu ăn cái xong đã uống hết 3 trái nước."
+   }
+  ]
+ },
+ "s2_23": {
+  "vai": "main",
+  "loi": "Mình tưởng cậu không để ý chuyện đó.",
+  "chon": 3,
+  "khop": 1.0,
+  "dai": 2.56,
+  "chu": "Mình tưởng cậu không để ý chuyện đó.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 2.8,
+    "chu": "Mình tưởng cậu không để ý chuyện đó."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 2.64,
+    "chu": "Mình tưởng cậu không để ý chuyện đó."
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 2.56,
+    "chu": "Mình tưởng cậu không để ý chuyện đó."
+   }
+  ]
+ },
+ "s2_24": {
+  "vai": "crush",
+  "loi": "Mình để ý nhiều thứ về cậu hơn cậu nghĩ đấy.",
+  "chon": 1,
+  "khop": 1.0,
+  "dai": 2.16,
+  "chu": "Mình để ý nhiều thứ về cậu hơn cậu nghĩ đấy.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 2.16,
+    "chu": "Mình để ý nhiều thứ về cậu hơn cậu nghĩ đấy."
+   },
+   {
+    "k": 2,
+    "khop": 0.909,
+    "dai": 2.24,
+    "chu": "Mình để ý nhiều thứ về cậu hơn cậu nghĩ đây."
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 2.16,
+    "chu": "Mình để ý nhiều thứ về cậu hơn cậu nghĩ đấy."
+   }
+  ]
+ },
+ "s2_25": {
+  "vai": "rival",
+  "loi": "Chỉ một chuyện nhỏ như vậy thôi sao?",
+  "chon": 3,
+  "khop": 1.0,
+  "dai": 1.84,
+  "chu": "chỉ một chuyện nhỏ như vậy thôi sao?",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 2.24,
+    "chu": "chỉ một chuyện nhỏ như vậy thôi sao?"
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 2.08,
+    "chu": "chỉ một chuyện nhỏ như vậy thôi sao?"
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 1.84,
+    "chu": "chỉ một chuyện nhỏ như vậy thôi sao?"
+   }
+  ]
+ },
+ "s2_26": {
+  "vai": "rival",
+  "loi": "Tôi còn biết cậu ấy thường ngủ muộn, thích chơi game, ghét dọn phòng và thường xuyên giả vờ hiểu những gì người khác nói.",
+  "chon": 1,
+  "khop": 1.0,
+  "dai": 6.64,
+  "chu": "Tôi còn biết cậu ấy thường ngủ muộn, thích chơi game, ghét dọn phòng và thường xuyên giả vờ hiểu những gì người khác nói.\"",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 6.64,
+    "chu": "Tôi còn biết cậu ấy thường ngủ muộn, thích chơi game, ghét dọn phòng và thường xuyên giả vờ hiểu những gì người khác nói.\""
+   },
+   {
+    "k": 2,
+    "khop": 0.92,
+    "dai": 6.56,
+    "chu": "Tôi còn biết cậu ấy thương ngủ muộn, thích chơi game, ghét dọn phòng và thường xuyên giả vở hiểu những gì người khác nói."
+   },
+   {
+    "k": 3,
+    "khop": 0.96,
+    "dai": 6.64,
+    "chu": "Tôi còn biết cậu ấy thường ngủ muộn, thích chơi game, ghét xoạn phòng và thường xuyên giả vờ hiểu những gì người khác nói."
+   }
+  ]
+ },
+ "s2_27": {
+  "vai": "main",
+  "loi": "Này! Hai người đang hẹn hò với tôi hay đang điều tra tôi vậy?!",
+  "chon": 1,
+  "khop": 1.0,
+  "dai": 4.48,
+  "chu": "Này, hai người đang hẹn hò với tôi hay đang điều tra tôi vậy?",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 4.48,
+    "chu": "Này, hai người đang hẹn hò với tôi hay đang điều tra tôi vậy?"
+   },
+   {
+    "k": 2,
+    "khop": 0.857,
+    "dai": 5.12,
+    "chu": "Ngày, hai người đang hẹn họ với tôi, hay đang điều tra tôi vậy?"
+   },
+   {
+    "k": 3,
+    "khop": 0.929,
+    "dai": 4.64,
+    "chu": "Này, hai người đang hẹn họ với tôi hay đang điều tra tôi vậy?"
+   }
+  ]
+ },
+ "s2_28": {
+  "vai": "bestie",
+  "loi": "Với hồ sơ đó, tôi nghĩ cậu nên thuê luật sư.",
+  "chon": 2,
+  "khop": 0.818,
+  "dai": 2.32,
+  "chu": "Với khuôn sơ đá, tôi nghĩ cậu nên thuê luật sư.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.636,
+    "dai": 2.32,
+    "chu": "Với hộ xe đó, tôi nghĩ cậu nên khoe lục sư."
+   },
+   {
+    "k": 2,
+    "khop": 0.818,
+    "dai": 2.32,
+    "chu": "Với khuôn sơ đá, tôi nghĩ cậu nên thuê luật sư."
+   },
+   {
+    "k": 3,
+    "khop": 0.545,
+    "dai": 2.4,
+    "chu": "Vính cổ xa đó, tôi nghĩ cậu nên khơi lục sư."
+   }
+  ]
+ },
+ "s3_01": {
+  "vai": "bestie",
+  "loi": "Tôi có một ý tưởng!",
+  "chon": 2,
+  "khop": 1.0,
+  "dai": 1.04,
+  "chu": "Tôi có một ý tưởng.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 1.12,
+    "chu": "Tôi có một ý tưởng"
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 1.04,
+    "chu": "Tôi có một ý tưởng."
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 1.12,
+    "chu": "Tôi có một ý tưởng."
+   }
+  ]
+ },
+ "s3_02": {
+  "vai": "main",
+  "loi": "Không.",
+  "chon": 1,
+  "khop": 1.0,
+  "dai": 0.72,
+  "chu": "Không.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 0.72,
+    "chu": "Không."
+   },
+   {
+    "k": 2,
+    "khop": 0.0,
+    "dai": 0.72,
+    "chu": "Hôm."
+   },
+   {
+    "k": 3,
+    "khop": 0.0,
+    "dai": 0.72,
+    "chu": "Hôm."
+   }
+  ]
+ },
+ "s3_03": {
+  "vai": "bestie",
+  "loi": "Tôi còn chưa nói gì!",
+  "chon": 2,
+  "khop": 1.0,
+  "dai": 1.04,
+  "chu": "tôi còn chưa nói gì.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 1.2,
+    "chu": "tôi còn chưa nói gì."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 1.04,
+    "chu": "tôi còn chưa nói gì."
+   },
+   {
+    "k": 3,
+    "khop": 0.6,
+    "dai": 1.12,
+    "chu": "Thưa con, chưa nói gì?"
+   }
+  ]
+ },
+ "s3_04": {
+  "vai": "main",
+  "loi": "Tôi đã biết nó sẽ tệ.",
+  "chon": 1,
+  "khop": 1.0,
+  "dai": 2.0,
+  "chu": "Tôi đã biết nó sẽ tệ.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 2.0,
+    "chu": "Tôi đã biết nó sẽ tệ."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 2.0,
+    "chu": "Tôi đã biết nó sẽ tệ."
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 2.0,
+    "chu": "Tôi đã biết nó sẽ tệ."
+   }
+  ]
+ },
+ "s3_05": {
+  "vai": "bestie",
+  "loi": "Hai người đang muốn chứng minh ai hiểu Main hơn, đúng không?",
+  "chon": 2,
+  "khop": 0.917,
+  "dai": 2.48,
+  "chu": "2 người đang muốn chứng minh ai hiểu màn hơn, đúng không?",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.667,
+    "dai": 2.56,
+    "chu": "2 người đã muốn kiến mình ai hiểu man hơn, đúng không?"
+   },
+   {
+    "k": 2,
+    "khop": 0.917,
+    "dai": 2.48,
+    "chu": "2 người đang muốn chứng minh ai hiểu màn hơn, đúng không?"
+   },
+   {
+    "k": 3,
+    "khop": 0.917,
+    "dai": 2.56,
+    "chu": "2 người đang muốn chứng minh, ai hiểu màn hơn, đúng không?"
+   }
+  ]
+ },
+ "s3_06": {
+  "vai": "crush",
+  "loi": "Có thể.",
+  "chon": 2,
+  "khop": 0.0,
+  "dai": 0.72,
+  "chu": "Của Thầy!",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.0,
+    "dai": 0.8,
+    "chu": "Của thay!"
+   },
+   {
+    "k": 2,
+    "khop": 0.0,
+    "dai": 0.72,
+    "chu": "Của Thầy!"
+   },
+   {
+    "k": 3,
+    "khop": 0.0,
+    "dai": 0.72,
+    "chu": "Cảm ơn các bạn."
+   }
+  ]
+ },
+ "s3_07": {
+  "vai": "rival",
+  "loi": "Tôi không cần chứng minh.",
+  "chon": 2,
+  "khop": 1.0,
+  "dai": 1.44,
+  "chu": "Tôi không cần chứng minh.\"",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.6,
+    "dai": 1.52,
+    "chu": "Tôi không cần chúng mình."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 1.44,
+    "chu": "Tôi không cần chứng minh.\""
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 1.6,
+    "chu": "Tôi không cần chứng minh."
+   }
+  ]
+ },
+ "s3_08": {
+  "vai": "bestie",
+  "loi": "Vậy chúng ta chơi một trò chơi!",
+  "chon": 2,
+  "khop": 1.0,
+  "dai": 1.52,
+  "chu": "Vậy chúng ta chơi một trò chơi.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.429,
+    "dai": 1.6,
+    "chu": "Vì chúng ta chưa một trời chơi."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 1.52,
+    "chu": "Vậy chúng ta chơi một trò chơi."
+   },
+   {
+    "k": 3,
+    "khop": 0.857,
+    "dai": 1.52,
+    "chu": "Vậy chúng ta chơi một trà chơi."
+   }
+  ]
+ },
+ "s3_09": {
+  "vai": "bestie",
+  "loi": "Tôi sẽ đặt câu hỏi. Ai trả lời đúng sẽ được một điểm!",
+  "chon": 1,
+  "khop": 1.0,
+  "dai": 2.8,
+  "chu": "Tôi sẽ đặt câu hỏi, ai trả lời đúng sẽ được một điểm.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 2.8,
+    "chu": "Tôi sẽ đặt câu hỏi, ai trả lời đúng sẽ được một điểm."
+   },
+   {
+    "k": 2,
+    "khop": 0.846,
+    "dai": 2.72,
+    "chu": "Cậu sẽ đặt câu hỏi, ai trả lời đúng sẽ được 1 đỉnh."
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 2.8,
+    "chu": "Tôi sẽ đặt câu hỏi, ai trả lời đúng sẽ được 1 điểm."
+   }
+  ]
+ },
+ "s3_10": {
+  "vai": "main",
+  "loi": "Tại sao cuộc đời tôi lại biến thành chương trình đố vui?!",
+  "chon": 2,
+  "khop": 1.0,
+  "dai": 4.08,
+  "chu": "Tại sao cuộc đời tôi lại biến thành chương trình đố vui?",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.917,
+    "dai": 3.68,
+    "chu": "Tại sao cuộc đời tôi lại biến thành chương trình đối vui?"
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 4.08,
+    "chu": "Tại sao cuộc đời tôi lại biến thành chương trình đố vui?"
+   },
+   {
+    "k": 3,
+    "khop": 0.917,
+    "dai": 4.0,
+    "chu": "Tại sao cuộc đời tôi lại biến thành chương trình đối vui?"
+   }
+  ]
+ },
+ "s3_11": {
+  "vai": "bestie",
+  "loi": "Câu hỏi đầu tiên! Main thích làm gì nhất khi ở nhà?",
+  "chon": 1,
+  "khop": 0.833,
+  "dai": 2.56,
+  "chu": "Câu hỏi đầu tiên, may thích làm gì nhất kỷ ở nhà?",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.833,
+    "dai": 2.56,
+    "chu": "Câu hỏi đầu tiên, may thích làm gì nhất kỷ ở nhà?"
+   },
+   {
+    "k": 2,
+    "khop": 0.696,
+    "dai": 2.32,
+    "chu": "Câu hỏi đầu tiên, mà thích làm gì nhất thiểu nha?"
+   },
+   {
+    "k": 3,
+    "khop": 0.833,
+    "dai": 2.64,
+    "chu": "Câu hỏi đầu tiên, mày kích làm gì nhất khi ở nhà?"
+   }
+  ]
+ },
+ "s3_12": {
+  "vai": "crush",
+  "loi": "Xem phim!",
+  "chon": 2,
+  "khop": 1.0,
+  "dai": 0.72,
+  "chu": "Xem phim!",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.5,
+    "dai": 0.8,
+    "chu": "Sên phim!"
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 0.72,
+    "chu": "Xem phim!"
+   },
+   {
+    "k": 3,
+    "khop": 0.5,
+    "dai": 0.72,
+    "chu": "Sêm phim!"
+   }
+  ]
+ },
+ "s3_13": {
+  "vai": "rival",
+  "loi": "Chơi game!",
+  "chon": 2,
+  "khop": 0.4,
+  "dai": 1.04,
+  "chu": "Chào lý game!",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.0,
+    "dai": 0.96,
+    "chu": "Chào tạm biệt!"
+   },
+   {
+    "k": 2,
+    "khop": 0.4,
+    "dai": 1.04,
+    "chu": "Chào lý game!"
+   },
+   {
+    "k": 3,
+    "khop": 0.0,
+    "dai": 0.88,
+    "chu": "Chào tạm biệt!"
+   }
+  ]
+ },
+ "s3_14": {
+  "vai": "bestie",
+  "loi": "Sai cả hai!",
+  "chon": 1,
+  "khop": 0.5,
+  "dai": 0.8,
+  "chu": "Xin chào tất cả hai!",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.5,
+    "dai": 0.8,
+    "chu": "Xin chào tất cả hai!"
+   },
+   {
+    "k": 2,
+    "khop": 0.0,
+    "dai": 0.8,
+    "chu": "Sẽ cahai."
+   },
+   {
+    "k": 3,
+    "khop": 0.4,
+    "dai": 0.72,
+    "chu": "Shaka hai!"
+   }
+  ]
+ },
+ "s3_15": {
+  "vai": "main",
+  "loi": "Khoan, vậy đáp án là gì?",
+  "chon": 1,
+  "khop": 1.0,
+  "dai": 2.16,
+  "chu": "Khoan, vậy đáp án là gì?",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 2.16,
+    "chu": "Khoan, vậy đáp án là gì?"
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 2.4,
+    "chu": "Khoan, vậy đáp án là gì?"
+   },
+   {
+    "k": 3,
+    "khop": 0.833,
+    "dai": 2.48,
+    "chu": "Khoan, vậy đắp án là gì?"
+   }
+  ]
+ },
+ "s3_16": {
+  "vai": "bestie",
+  "loi": "Nằm trên giường và giả vờ bận để không phải làm việc nhà!",
+  "chon": 1,
+  "khop": 0.692,
+  "dai": 2.64,
+  "chu": "làm trên dường và giải phờ bận để không phải làm việc nhà.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.692,
+    "dai": 2.64,
+    "chu": "làm trên dường và giải phờ bận để không phải làm việc nhà."
+   },
+   {
+    "k": 2,
+    "khop": 0.692,
+    "dai": 2.64,
+    "chu": "Nằm trên dường vào giá khôi bận để không phải làm việc nhà."
+   },
+   {
+    "k": 3,
+    "khop": 0.692,
+    "dai": 3.04,
+    "chu": "Nam trên trường và giả vào bằng để không phải làm việc nhà."
+   }
+  ]
+ },
+ "s3_17": {
+  "vai": "main",
+  "loi": "Đó không phải sở thích! Đó là kỹ năng sinh tồn!",
+  "chon": 1,
+  "khop": 1.0,
+  "dai": 3.52,
+  "chu": "Đó không phải sở thích. Đó là kỹ năng sinh tồn.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 3.52,
+    "chu": "Đó không phải sở thích. Đó là kỹ năng sinh tồn."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 3.68,
+    "chu": "Đó không phải sở thích, đó là kỹ năng sinh tồn."
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 4.32,
+    "chu": "Đó không phải sở thích, đó là kỹ năng sinh tồn."
+   }
+  ]
+ },
+ "s3_18": {
+  "vai": "side",
+  "loi": "Mình nghĩ câu tiếp theo nên hỏi về món ăn yêu thích.",
+  "chon": 2,
+  "khop": 1.0,
+  "dai": 3.2,
+  "chu": "Mình nghĩ câu tiếp theo nên hỏi về món ăn yêu thích.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.917,
+    "dai": 3.28,
+    "chu": "Phần nghĩ câu tiếp theo, nên hỏi về món ăn yêu thích."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 3.2,
+    "chu": "Mình nghĩ câu tiếp theo nên hỏi về món ăn yêu thích."
+   },
+   {
+    "k": 3,
+    "khop": 0.917,
+    "dai": 2.96,
+    "chu": "Bình nghĩ Câu tiếp theo nên hỏi về món ăn yêu thích."
+   }
+  ]
+ },
+ "s3_19": {
+  "vai": "bestie",
+  "loi": "Được! Main thích món gì nhất?",
+  "chon": 2,
+  "khop": 0.667,
+  "dai": 1.44,
+  "chu": "được bàn chích món gì nhất.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.667,
+    "dai": 1.6,
+    "chu": "được mạnh thích món chị nhất."
+   },
+   {
+    "k": 2,
+    "khop": 0.667,
+    "dai": 1.44,
+    "chu": "được bàn chích món gì nhất."
+   },
+   {
+    "k": 3,
+    "khop": 0.333,
+    "dai": 1.6,
+    "chu": "được ban kết mỏng chị nhất."
+   }
+  ]
+ },
+ "s3_20": {
+  "vai": "crush",
+  "loi": "Pizza!",
+  "chon": 1,
+  "khop": 1.0,
+  "dai": 0.8,
+  "chu": "PIZZA",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 0.8,
+    "chu": "PIZZA"
+   },
+   {
+    "k": 2,
+    "khop": 0.0,
+    "dai": 0.64,
+    "chu": "Đi xa!"
+   },
+   {
+    "k": 3,
+    "khop": 0.0,
+    "dai": 0.64,
+    "chu": "Vì sao..."
+   }
+  ]
+ },
+ "s3_21": {
+  "vai": "rival",
+  "loi": "Mì!",
+  "chon": 2,
+  "khop": 1.0,
+  "dai": 0.64,
+  "chu": "Mì.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 0.8,
+    "chu": "Mì"
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 0.64,
+    "chu": "Mì."
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 0.64,
+    "chu": "Mì."
+   }
+  ]
+ },
+ "s3_22": {
+  "vai": "main",
+  "loi": "Hamburger!",
+  "chon": 3,
+  "khop": 1.0,
+  "dai": 0.96,
+  "chu": "Hamburger",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 1.04,
+    "chu": "Hamburger"
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 1.04,
+    "chu": "Hamburger"
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 0.96,
+    "chu": "Hamburger"
+   }
+  ]
+ },
+ "s3_23": {
+  "vai": "bestie",
+  "loi": "Sai!",
+  "chon": 1,
+  "khop": 0.0,
+  "dai": 0.56,
+  "chu": "Xài",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.0,
+    "dai": 0.56,
+    "chu": "Xài"
+   },
+   {
+    "k": 2,
+    "khop": 0.0,
+    "dai": 0.56,
+    "chu": "Xin chào và hẹn gặp lại trong video tiếp theo."
+   },
+   {
+    "k": 3,
+    "khop": 0.0,
+    "dai": 0.56,
+    "chu": "Sao vậy?"
+   }
+  ]
+ },
+ "s3_24": {
+  "vai": "main",
+  "loi": "Lại sai?!",
+  "chon": 3,
+  "khop": 1.0,
+  "dai": 1.12,
+  "chu": "Lại sai.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.5,
+    "dai": 0.88,
+    "chu": "Lạy sai."
+   },
+   {
+    "k": 2,
+    "khop": 0.5,
+    "dai": 0.96,
+    "chu": "Lạy sai"
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 1.12,
+    "chu": "Lại sai."
+   }
+  ]
+ },
+ "s3_25": {
+  "vai": "bestie",
+  "loi": "Cậu thích đồ ăn miễn phí.",
+  "chon": 2,
+  "khop": 0.833,
+  "dai": 1.28,
+  "chu": "Cậu thích đồ ăn miệng phí?",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.5,
+    "dai": 1.28,
+    "chu": "có kích đồ ăn miệng phí."
+   },
+   {
+    "k": 2,
+    "khop": 0.833,
+    "dai": 1.28,
+    "chu": "Cậu thích đồ ăn miệng phí?"
+   },
+   {
+    "k": 3,
+    "khop": 0.5,
+    "dai": 1.36,
+    "chu": "Cô kích đồ ăn biển phí."
+   }
+  ]
+ },
+ "s3_26": {
+  "vai": "side",
+  "loi": "Điều đó khá chính xác.",
+  "chon": 1,
+  "khop": 1.0,
+  "dai": 1.44,
+  "chu": "Điều đó khá chính xác.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 1.44,
+    "chu": "Điều đó khá chính xác."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 1.44,
+    "chu": "Điều đó khá chính xác."
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 1.52,
+    "chu": "Điều đó khá chính xác."
+   }
+  ]
+ },
+ "s3_27": {
+  "vai": "main",
+  "loi": "Mình đang bị xúc phạm ngay trong chính căn nhà của mình!",
+  "chon": 2,
+  "khop": 0.833,
+  "dai": 3.36,
+  "chu": "Mình đang bị xuất phạng ngay trong chính căn nhà của mình.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.75,
+    "dai": 3.76,
+    "chu": "Mình đang bị xuất phạm ngay trong chiến canh nhà của mình."
+   },
+   {
+    "k": 2,
+    "khop": 0.833,
+    "dai": 3.36,
+    "chu": "Mình đang bị xuất phạng ngay trong chính căn nhà của mình."
+   },
+   {
+    "k": 3,
+    "khop": 0.833,
+    "dai": 3.68,
+    "chu": "Mình đang bị xuất phạm ngay trong chính canh nhà của mình."
+   }
+  ]
+ },
+ "s3_28": {
+  "vai": "bestie",
+  "loi": "Câu cuối cùng! Main thích kiểu con gái như thế nào?",
+  "chon": 1,
+  "khop": 0.909,
+  "dai": 2.48,
+  "chu": "Câu cuối cùng, mày thích kiểu con gái như thế nào?",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.909,
+    "dai": 2.48,
+    "chu": "Câu cuối cùng, mày thích kiểu con gái như thế nào?"
+   },
+   {
+    "k": 2,
+    "khop": 0.818,
+    "dai": 2.48,
+    "chu": "Cậu cuối cùng, Mènh thích kiểu con gái như thế nào?"
+   },
+   {
+    "k": 3,
+    "khop": 0.636,
+    "dai": 2.4,
+    "chu": "Cô quốc cùng mang chức kiểu con gái như thế nào?"
+   }
+  ]
+ },
+ "s3_29": {
+  "vai": "main",
+  "loi": "Ơ... câu này hơi riêng tư...",
+  "chon": 2,
+  "khop": 0.833,
+  "dai": 2.08,
+  "chu": "Ờ, câu này hơi riêng tư.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.833,
+    "dai": 2.24,
+    "chu": "Ờ, câu này hơi riêng tư."
+   },
+   {
+    "k": 2,
+    "khop": 0.833,
+    "dai": 2.08,
+    "chu": "Ờ, câu này hơi riêng tư."
+   },
+   {
+    "k": 3,
+    "khop": 0.833,
+    "dai": 2.56,
+    "chu": "Ờ, câu này hơi riêng tư."
+   }
+  ]
+ },
+ "s3_30": {
+  "vai": "bestie",
+  "loi": "Trả lời đi!",
+  "chon": 1,
+  "khop": 1.0,
+  "dai": 0.72,
+  "chu": "Trả lời đi!",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 0.72,
+    "chu": "Trả lời đi!"
+   },
+   {
+    "k": 2,
+    "khop": 0.667,
+    "dai": 0.8,
+    "chu": "Chán lời đi!"
+   },
+   {
+    "k": 3,
+    "khop": 0.333,
+    "dai": 0.8,
+    "chu": "Chả là đi."
+   }
+  ]
+ },
+ "s3_31": {
+  "vai": "main",
+  "loi": "Mình thích người tốt bụng, vui vẻ, biết quan tâm người khác...",
+  "chon": 1,
+  "khop": 1.0,
+  "dai": 4.08,
+  "chu": "Mình thích người tốt bụng, vui vẻ, biết quan tâm người khác.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 4.08,
+    "chu": "Mình thích người tốt bụng, vui vẻ, biết quan tâm người khác."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 4.24,
+    "chu": "Mình thích người tốt bụng, vui vẻ, biết quan tâm người khác."
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 4.24,
+    "chu": "Mình thích người tốt bụng vui vẻ, biết quan tâm người khác."
+   }
+  ]
+ },
+ "s3_32": {
+  "vai": "main",
+  "loi": "Và đôi khi hơi nghịch ngợm một chút.",
+  "chon": 1,
+  "khop": 0.875,
+  "dai": 2.4,
+  "chu": "và đôi khi hơi nghịch ngựa một chút.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.875,
+    "dai": 2.4,
+    "chu": "và đôi khi hơi nghịch ngựa một chút."
+   },
+   {
+    "k": 2,
+    "khop": 0.75,
+    "dai": 2.64,
+    "chu": "và đôi khi hơi nịch ngựa một chút."
+   },
+   {
+    "k": 3,
+    "khop": 0.75,
+    "dai": 2.48,
+    "chu": "và đôi khi hơi nhịt nợ một chút."
+   }
+  ]
+ },
+ "s3_33": {
+  "vai": "rival",
+  "loi": "Vậy còn tôi?",
+  "chon": 2,
+  "khop": 1.0,
+  "dai": 1.12,
+  "chu": "Vậy còn tôi?",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.667,
+    "dai": 1.04,
+    "chu": "Vậy con tôi"
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 1.12,
+    "chu": "Vậy còn tôi?"
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 1.12,
+    "chu": "Vậy còn tôi?"
+   }
+  ]
+ },
+ "s3_34": {
+  "vai": "main",
+  "loi": "Cậu... thông minh, mạnh mẽ, và...",
+  "chon": 3,
+  "khop": 1.0,
+  "dai": 2.4,
+  "chu": "Cậu thông minh, mạnh mẽ và...",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 2.64,
+    "chu": "Cậu thông minh mạnh mẽ và..."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 2.48,
+    "chu": "Cậu thông minh, mạnh mẽ và..."
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 2.4,
+    "chu": "Cậu thông minh, mạnh mẽ và..."
+   }
+  ]
+ },
+ "s3_35": {
+  "vai": "rival",
+  "loi": "Và?",
+  "chon": 2,
+  "khop": 0.0,
+  "dai": 0.64,
+  "chu": "Vâng!",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.0,
+    "dai": 0.72,
+    "chu": "Vâng!"
+   },
+   {
+    "k": 2,
+    "khop": 0.0,
+    "dai": 0.64,
+    "chu": "Vâng!"
+   },
+   {
+    "k": 3,
+    "khop": 0.0,
+    "dai": 0.8,
+    "chu": "Vâng!"
+   }
+  ]
+ },
+ "s3_36": {
+  "vai": "main",
+  "loi": "Đôi khi hơi đáng sợ.",
+  "chon": 3,
+  "khop": 1.0,
+  "dai": 1.68,
+  "chu": "đôi khi hơi đáng sợ.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 1.76,
+    "chu": "đôi khi hơi đáng sợ."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 1.76,
+    "chu": "đôi khi hơi đáng sợ."
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 1.68,
+    "chu": "đôi khi hơi đáng sợ."
+   }
+  ]
+ },
+ "s3_37": {
+  "vai": "rival",
+  "loi": "Cậu vừa nói gì?",
+  "chon": 1,
+  "khop": 1.0,
+  "dai": 1.28,
+  "chu": "Cậu vừa nói gì?",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 1.28,
+    "chu": "Cậu vừa nói gì?"
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 1.28,
+    "chu": "Cậu vừa nói gì?"
+   },
+   {
+    "k": 3,
+    "khop": 0.75,
+    "dai": 1.12,
+    "chu": "Cô vừa nói gì?"
+   }
+  ]
+ },
+ "s3_38": {
+  "vai": "main",
+  "loi": "Mình nói cậu rất đáng yêu!",
+  "chon": 2,
+  "khop": 1.0,
+  "dai": 2.16,
+  "chu": "Mình nói cậu rất đáng yêu.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 2.24,
+    "chu": "Mình nói cậu rất đáng yêu."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 2.16,
+    "chu": "Mình nói cậu rất đáng yêu."
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 2.24,
+    "chu": "Mình nói cậu rất đáng yêu"
+   }
+  ]
+ },
+ "s3_39": {
+  "vai": "bestie",
+  "loi": "Tuyệt vời! Cậu vừa tự cứu mạng mình bằng một lời nói dối!",
+  "chon": 2,
+  "khop": 0.769,
+  "dai": 2.96,
+  "chu": "Tuyệt vời, câu vừa từ cứu mạng mình bằng một lời nói chối.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.385,
+    "dai": 2.8,
+    "chu": "Vì vậy, cầu vừa từ cứu bạn mình bàn một lời nó giối."
+   },
+   {
+    "k": 2,
+    "khop": 0.769,
+    "dai": 2.96,
+    "chu": "Tuyệt vời, câu vừa từ cứu mạng mình bằng một lời nói chối."
+   },
+   {
+    "k": 3,
+    "khop": 0.769,
+    "dai": 2.96,
+    "chu": "tuyệt vời, câu vừa tự cứu mạn mình bằng một lời nó dối."
+   }
+  ]
+ },
+ "s4_01": {
+  "vai": "crush",
+  "loi": "Mình tự làm đấy. Cậu thử đi.",
+  "chon": 1,
+  "khop": 1.0,
+  "dai": 1.68,
+  "chu": "Mình tự làm đấy, cậu thử đi.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 1.68,
+    "chu": "Mình tự làm đấy, cậu thử đi."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 1.76,
+    "chu": "Mình tự làm đấy, cậu thử đi."
+   },
+   {
+    "k": 3,
+    "khop": 0.933,
+    "dai": 1.84,
+    "chu": "Vì mình tự làm đấy, cậu thử đi."
+   }
+  ]
+ },
+ "s4_02": {
+  "vai": "main",
+  "loi": "Cậu làm cho mình sao?",
+  "chon": 1,
+  "khop": 1.0,
+  "dai": 1.76,
+  "chu": "Cậu làm cho mình sao?",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 1.76,
+    "chu": "Cậu làm cho mình sao?"
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 1.76,
+    "chu": "Cậu làm cho mình sao?"
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 1.76,
+    "chu": "Cậu làm cho mình sao?"
+   }
+  ]
+ },
+ "s4_03": {
+  "vai": "crush",
+  "loi": "Ừ. Hy vọng cậu thích.",
+  "chon": 3,
+  "khop": 1.0,
+  "dai": 1.28,
+  "chu": "Ừ, hy vọng cậu thích",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.8,
+    "dai": 1.28,
+    "chu": "Ừ, hy vọng cổ thích"
+   },
+   {
+    "k": 2,
+    "khop": 0.8,
+    "dai": 1.28,
+    "chu": "Ừ, hy vọng cậu thấy"
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 1.28,
+    "chu": "Ừ, hy vọng cậu thích"
+   }
+  ]
+ },
+ "s4_04": {
+  "vai": "main",
+  "loi": "Cô ấy làm cơm hình trái tim cho mình...",
+  "chon": 2,
+  "khop": 1.0,
+  "dai": 2.64,
+  "chu": "Cô ấy làm cơm hình trái tim cho mình.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 2.88,
+    "chu": "Cô ấy làm cơm hình trái tim cho mình."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 2.64,
+    "chu": "Cô ấy làm cơm hình trái tim cho mình."
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 2.8,
+    "chu": "Cô ấy làm cơm hình trái tim cho mình."
+   }
+  ]
+ },
+ "s4_05": {
+  "vai": "main",
+  "loi": "Ngon lắm!",
+  "chon": 3,
+  "khop": 1.0,
+  "dai": 0.96,
+  "chu": "ngon lắm",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 1.04,
+    "chu": "ngon lắm"
+   },
+   {
+    "k": 2,
+    "khop": 0.5,
+    "dai": 1.04,
+    "chu": "Mòn lắm."
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 0.96,
+    "chu": "ngon lắm"
+   }
+  ]
+ },
+ "s4_06": {
+  "vai": "crush",
+  "loi": "Thật sao?",
+  "chon": 1,
+  "khop": 1.0,
+  "dai": 0.64,
+  "chu": "Thật sao?",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 0.64,
+    "chu": "Thật sao?"
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 0.64,
+    "chu": "Thật sao?"
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 0.72,
+    "chu": "Thật sao?"
+   }
+  ]
+ },
+ "s4_07": {
+  "vai": "main",
+  "loi": "Thật!",
+  "chon": 2,
+  "khop": 1.0,
+  "dai": 0.56,
+  "chu": "Thật",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.0,
+    "dai": 0.56,
+    "chu": "PUT!"
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 0.56,
+    "chu": "Thật"
+   },
+   {
+    "k": 3,
+    "khop": 0.0,
+    "dai": 0.48,
+    "chu": "Cắt."
+   }
+  ]
+ },
+ "s4_08": {
+  "vai": "rival",
+  "loi": "Tôi cũng có chuẩn bị.",
+  "chon": 1,
+  "khop": 1.0,
+  "dai": 1.36,
+  "chu": "tôi cũng có chuẩn bị.\"",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 1.36,
+    "chu": "tôi cũng có chuẩn bị.\""
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 1.36,
+    "chu": "tôi cũng có chuẩn bị."
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 1.52,
+    "chu": "tôi cũng có chuẩn bị."
+   }
+  ]
+ },
+ "s4_09": {
+  "vai": "main",
+  "loi": "Ồ!",
+  "chon": 2,
+  "khop": 1.0,
+  "dai": 0.56,
+  "chu": "ồ",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 0.64,
+    "chu": "ồ"
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 0.56,
+    "chu": "ồ"
+   },
+   {
+    "k": 3,
+    "khop": 0.0,
+    "dai": 0.72,
+    "chu": "4."
+   }
+  ]
+ },
+ "s4_10": {
+  "vai": "rival",
+  "loi": "Đầu bếp riêng của nhà tôi chuẩn bị. Tôi đã yêu cầu làm theo khẩu vị của cậu.",
+  "chon": 2,
+  "khop": 1.0,
+  "dai": 4.24,
+  "chu": "Đầu bếp riêng của nhà tôi chuẩn bị, tôi đã yêu cầu làm theo khẩu vị của cậu.\"",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 4.56,
+    "chu": "Đầu bếp riêng của nhà tôi chuẩn bị. Tôi đã yêu cầu làm theo khẩu vị của cậu."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 4.24,
+    "chu": "Đầu bếp riêng của nhà tôi chuẩn bị, tôi đã yêu cầu làm theo khẩu vị của cậu.\""
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 4.24,
+    "chu": "Đầu bếp riêng của nhà tôi chuẩn bị, tôi đã yêu cầu làm theo khẩu vị của cậu."
+   }
+  ]
+ },
+ "s4_11": {
+  "vai": "crush",
+  "loi": "Cậu nhờ đầu bếp làm sao?",
+  "chon": 2,
+  "khop": 1.0,
+  "dai": 1.36,
+  "chu": "Cậu nhờ đầu bếp làm sao?",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.833,
+    "dai": 1.36,
+    "chu": "Cậu nhờ đều bếp làm sao?"
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 1.36,
+    "chu": "Cậu nhờ đầu bếp làm sao?"
+   },
+   {
+    "k": 3,
+    "khop": 0.833,
+    "dai": 1.52,
+    "chu": "Cậu nhờ đồ bếp làm sao?"
+   }
+  ]
+ },
+ "s4_12": {
+  "vai": "rival",
+  "loi": "Ít nhất tôi biết cách chuẩn bị một bữa ăn tử tế.",
+  "chon": 1,
+  "khop": 0.917,
+  "dai": 2.8,
+  "chu": "Kích nhất, tôi biết cách chuẩn bị một bữa ăn tử tế.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.917,
+    "dai": 2.8,
+    "chu": "Kích nhất, tôi biết cách chuẩn bị một bữa ăn tử tế."
+   },
+   {
+    "k": 2,
+    "khop": 0.833,
+    "dai": 3.04,
+    "chu": "ít nhất, tôi biết cách chuẩn bị một bữa an tử tề."
+   },
+   {
+    "k": 3,
+    "khop": 0.917,
+    "dai": 2.88,
+    "chu": "Ý nhất tôi biết cách chuẩn bị một bữa ăn tử tế."
+   }
+  ]
+ },
+ "s4_13": {
+  "vai": "crush",
+  "loi": "Cậu đang ám chỉ điều gì?",
+  "chon": 1,
+  "khop": 1.0,
+  "dai": 1.44,
+  "chu": "Cậu đang ám chỉ điều gì?",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 1.44,
+    "chu": "Cậu đang ám chỉ điều gì?"
+   },
+   {
+    "k": 2,
+    "khop": 0.833,
+    "dai": 1.36,
+    "chu": "Cậu đang ám chị điều gì?"
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 1.6,
+    "chu": "Cậu đang ám chỉ điều gì?"
+   }
+  ]
+ },
+ "s4_14": {
+  "vai": "rival",
+  "loi": "Không có gì.",
+  "chon": 2,
+  "khop": 1.0,
+  "dai": 1.04,
+  "chu": "Không có gì.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 1.12,
+    "chu": "Không có gì."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 1.04,
+    "chu": "Không có gì."
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 1.12,
+    "chu": "Không có gì."
+   }
+  ]
+ },
+ "s4_15": {
+  "vai": "main",
+  "loi": "Hai người... bình tĩnh nào.",
+  "chon": 2,
+  "khop": 1.0,
+  "dai": 1.76,
+  "chu": "Hai người bình tĩnh nào?",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 2.08,
+    "chu": "Hai người, bình tĩnh nào?"
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 1.76,
+    "chu": "Hai người bình tĩnh nào?"
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 2.0,
+    "chu": "2 người bình tĩnh nào"
+   }
+  ]
+ },
+ "s4_16": {
+  "vai": "bestie",
+  "loi": "Ồ! Có đồ ăn miễn phí à?",
+  "chon": 1,
+  "khop": 0.571,
+  "dai": 1.6,
+  "chu": "Ô, có đồ ăn đỉnh vĩ à?",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.571,
+    "dai": 1.6,
+    "chu": "Ô, có đồ ăn đỉnh vĩ à?"
+   },
+   {
+    "k": 2,
+    "khop": 0.571,
+    "dai": 1.6,
+    "chu": "Ô, có đồ ăn biển thí à?"
+   },
+   {
+    "k": 3,
+    "khop": 0.571,
+    "dai": 1.6,
+    "chu": "Ô, có đồ ăn miệng phí nha!"
+   }
+  ]
+ },
+ "s4_17": {
+  "vai": "main",
+  "loi": "Không. Đây là cuộc chiến.",
+  "chon": 2,
+  "khop": 1.0,
+  "dai": 2.08,
+  "chu": "Không, đây là cuộc chiến.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 2.16,
+    "chu": "Không, đây là cuộc chiến."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 2.08,
+    "chu": "Không, đây là cuộc chiến."
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 2.24,
+    "chu": "Không, đây là cuộc chiến."
+   }
+  ]
+ },
+ "s4_18": {
+  "vai": "bestie",
+  "loi": "Vậy tôi sẽ là người phán xét.",
+  "chon": 3,
+  "khop": 1.0,
+  "dai": 1.6,
+  "chu": "Vậy tôi sẽ là người phán xét.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.857,
+    "dai": 1.52,
+    "chu": "Vì tôi sẽ là người phán xét."
+   },
+   {
+    "k": 2,
+    "khop": 0.857,
+    "dai": 1.44,
+    "chu": "Vậy tôi sẽ là người phán xế."
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 1.6,
+    "chu": "Vậy tôi sẽ là người phán xét."
+   }
+  ]
+ },
+ "s4_19": {
+  "vai": "bestie",
+  "loi": "Ngon!",
+  "chon": 2,
+  "khop": 0.0,
+  "dai": 0.4,
+  "chu": "Nó.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.0,
+    "dai": 0.48,
+    "chu": "Nào."
+   },
+   {
+    "k": 2,
+    "khop": 0.0,
+    "dai": 0.4,
+    "chu": "Nó."
+   },
+   {
+    "k": 3,
+    "khop": 0.0,
+    "dai": 0.48,
+    "chu": "Mắm!"
+   }
+  ]
+ },
+ "s4_20": {
+  "vai": "bestie",
+  "loi": "Cũng ngon!",
+  "chon": 3,
+  "khop": 1.0,
+  "dai": 0.64,
+  "chu": "Cũng ngon!",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.5,
+    "dai": 0.72,
+    "chu": "Cũng hông?"
+   },
+   {
+    "k": 2,
+    "khop": 0.5,
+    "dai": 0.56,
+    "chu": "Cũng ơn."
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 0.64,
+    "chu": "Cũng ngon!"
+   }
+  ]
+ },
+ "s4_21": {
+  "vai": "bestie",
+  "loi": "Tôi chọn cả hai.",
+  "chon": 3,
+  "khop": 0.75,
+  "dai": 0.96,
+  "chu": "Bêu chọn cả hai.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.25,
+    "dai": 1.04,
+    "chu": "Với chọn các hay."
+   },
+   {
+    "k": 2,
+    "khop": 0.5,
+    "dai": 0.96,
+    "chu": "Tôi chọn các hay."
+   },
+   {
+    "k": 3,
+    "khop": 0.75,
+    "dai": 0.96,
+    "chu": "Bêu chọn cả hai."
+   }
+  ]
+ },
+ "s4_22": {
+  "vai": "main",
+  "loi": "Cậu không phải người được chọn!",
+  "chon": 1,
+  "khop": 1.0,
+  "dai": 1.76,
+  "chu": "Cậu không phải người được chọn.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 1.76,
+    "chu": "Cậu không phải người được chọn."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 1.92,
+    "chu": "Cậu không phải người được chọn."
+   },
+   {
+    "k": 3,
+    "khop": 0.833,
+    "dai": 1.84,
+    "chu": "Cậu không phải người được trọn."
+   }
+  ]
+ },
+ "s4_23": {
+  "vai": "bestie",
+  "loi": "Tại sao? Tôi cũng đang đói mà!",
+  "chon": 1,
+  "khop": 1.0,
+  "dai": 1.76,
+  "chu": "Tại sao tôi cũng đang đói mà?",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 1.76,
+    "chu": "Tại sao tôi cũng đang đói mà?"
+   },
+   {
+    "k": 2,
+    "khop": 0.857,
+    "dai": 1.52,
+    "chu": "Lại sao? Tôi cũng đang đói, mà!"
+   },
+   {
+    "k": 3,
+    "khop": 0.857,
+    "dai": 1.6,
+    "chu": "Tại sao, tôi cũng đang nói mà..."
+   }
+  ]
+ },
+ "s4_24": {
+  "vai": "side",
+  "loi": "Mình nghĩ tình yêu không nên được đánh giá qua đồ ăn...",
+  "chon": 3,
+  "khop": 0.917,
+  "dai": 2.8,
+  "chu": "Tình nghĩ tình yêu không nên được đánh giá qua đồ ăn.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.833,
+    "dai": 2.72,
+    "chu": "Bình nghĩ tình yêu không nên được đến giá qua đồ ăn."
+   },
+   {
+    "k": 2,
+    "khop": 0.917,
+    "dai": 3.12,
+    "chu": "Mình nghĩ tình yêu không nên được đánh giác qua đồ ăn."
+   },
+   {
+    "k": 3,
+    "khop": 0.917,
+    "dai": 2.8,
+    "chu": "Tình nghĩ tình yêu không nên được đánh giá qua đồ ăn."
+   }
+  ]
+ },
+ "s4_25": {
+  "vai": "side",
+  "loi": "Nhưng món này ngon thật.",
+  "chon": 1,
+  "khop": 1.0,
+  "dai": 1.2,
+  "chu": "Nhưng món này ngon thật.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 1.2,
+    "chu": "Nhưng món này ngon thật."
+   },
+   {
+    "k": 2,
+    "khop": 0.2,
+    "dai": 1.04,
+    "chu": "Viên quấn này ngân thực."
+   },
+   {
+    "k": 3,
+    "khop": 0.8,
+    "dai": 1.2,
+    "chu": "Tình món này ngon thật."
+   }
+  ]
+ },
+ "s4_26": {
+  "vai": "gamer",
+  "loi": "Mọi người đang ăn gì vậy?",
+  "chon": 3,
+  "khop": 1.0,
+  "dai": 1.84,
+  "chu": "Mọi người đang ăn gì vậy?",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 1.92,
+    "chu": "Mọi người đang ăn gì vậy?"
+   },
+   {
+    "k": 2,
+    "khop": 0.923,
+    "dai": 2.8,
+    "chu": "Mọi người đang ăn gì vậy? Xin!"
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 1.84,
+    "chu": "Mọi người đang ăn gì vậy?"
+   }
+  ]
+ },
+ "s4_27": {
+  "vai": "bestie",
+  "loi": "Bữa ăn tình yêu.",
+  "chon": 3,
+  "khop": 0.571,
+  "dai": 0.96,
+  "chu": "Buồn tình yêu!",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.25,
+    "dai": 0.88,
+    "chu": "Buông an thật yêu!"
+   },
+   {
+    "k": 2,
+    "khop": 0.5,
+    "dai": 0.88,
+    "chu": "Be an tình yêu!"
+   },
+   {
+    "k": 3,
+    "khop": 0.571,
+    "dai": 0.96,
+    "chu": "Buồn tình yêu!"
+   }
+  ]
+ },
+ "s4_28": {
+  "vai": "gamer",
+  "loi": "Nghe nguy hiểm đấy. Tôi chỉ ăn snack thôi.",
+  "chon": 2,
+  "khop": 1.0,
+  "dai": 3.2,
+  "chu": "Nghe nguy hiểm đấy, tôi chỉ ăn snack thôi.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.889,
+    "dai": 2.96,
+    "chu": "Ngày nguy hiểm đấy, tôi chỉ ăn snack thôi."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 3.2,
+    "chu": "Nghe nguy hiểm đấy, tôi chỉ ăn snack thôi."
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 3.28,
+    "chu": "Nghe nguy hiểm đấy, tôi chỉ ăn snack thôi."
+   }
+  ]
+ },
+ "s4_29": {
+  "vai": "main",
+  "loi": "Mình chỉ muốn ăn trưa. Tại sao lại cần một hội đồng thẩm định tình yêu?!",
+  "chon": 2,
+  "khop": 0.938,
+  "dai": 5.44,
+  "chu": "Mình chỉ muốn ăn chưa? Tại sao lại cần một hội đồng thẩm định tình yêu?",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.875,
+    "dai": 5.28,
+    "chu": "Mình chỉ muốn ăn chưa. Tại sao lại cần một hội đồng thầm định tình yêu?"
+   },
+   {
+    "k": 2,
+    "khop": 0.938,
+    "dai": 5.44,
+    "chu": "Mình chỉ muốn ăn chưa? Tại sao lại cần một hội đồng thẩm định tình yêu?"
+   },
+   {
+    "k": 3,
+    "khop": 0.875,
+    "dai": 4.96,
+    "chu": "Mình chỉ muốn ăn chưa? Tại sao lại cần một hội đồng thầm định tình yêu?"
+   }
+  ]
+ },
+ "s5_01": {
+  "vai": "crush",
+  "loi": "Main, cuối tuần này cậu có rảnh không?",
+  "chon": 2,
+  "khop": 0.75,
+  "dai": 1.92,
+  "chu": "Mành cuối tuần này, cậu có giảnh không?",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.706,
+    "dai": 1.92,
+    "chu": "Mày đi cuối tuần này, cậu có giành không?"
+   },
+   {
+    "k": 2,
+    "khop": 0.75,
+    "dai": 1.92,
+    "chu": "Mành cuối tuần này, cậu có giảnh không?"
+   },
+   {
+    "k": 3,
+    "khop": 0.75,
+    "dai": 2.08,
+    "chu": "Man, cuối tuần này cậu có giảnh không?"
+   }
+  ]
+ },
+ "s5_02": {
+  "vai": "main",
+  "loi": "Có. Sao vậy?",
+  "chon": 2,
+  "khop": 1.0,
+  "dai": 1.28,
+  "chu": "Có sao vậy?",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 1.36,
+    "chu": "Có sao vậy?"
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 1.28,
+    "chu": "Có sao vậy?"
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 1.36,
+    "chu": "Có sao vậy?"
+   }
+  ]
+ },
+ "s5_03": {
+  "vai": "crush",
+  "loi": "Mình muốn đi chơi với cậu.",
+  "chon": 1,
+  "khop": 1.0,
+  "dai": 1.28,
+  "chu": "Mình muốn đi chơi với cậu.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 1.28,
+    "chu": "Mình muốn đi chơi với cậu."
+   },
+   {
+    "k": 2,
+    "khop": 0.833,
+    "dai": 1.28,
+    "chu": "Mình muốn đi chơi về cậu."
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 1.36,
+    "chu": "Mình muốn đi chơi với cậu."
+   }
+  ]
+ },
+ "s5_04": {
+  "vai": "main",
+  "loi": "Chỉ hai chúng ta?",
+  "chon": 3,
+  "khop": 0.75,
+  "dai": 1.36,
+  "chu": "Chỉ hãi chúng ta.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.75,
+    "dai": 1.52,
+    "chu": "Chỉ hãy chúng ta."
+   },
+   {
+    "k": 2,
+    "khop": 0.75,
+    "dai": 1.52,
+    "chu": "Chỉ hãy chúng ta."
+   },
+   {
+    "k": 3,
+    "khop": 0.75,
+    "dai": 1.36,
+    "chu": "Chỉ hãi chúng ta."
+   }
+  ]
+ },
+ "s5_05": {
+  "vai": "crush",
+  "loi": "Ừ.",
+  "chon": 1,
+  "khop": 0.0,
+  "dai": 0.48,
+  "chu": "ồ",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.0,
+    "dai": 0.48,
+    "chu": "ồ"
+   },
+   {
+    "k": 2,
+    "khop": 0.0,
+    "dai": 0.56,
+    "chu": "Ồ!"
+   },
+   {
+    "k": 3,
+    "khop": 0.0,
+    "dai": 0.48,
+    "chu": "ồ"
+   }
+  ]
+ },
+ "s5_06": {
+  "vai": "main",
+  "loi": "Một buổi hẹn riêng! Cuối cùng cũng đến ngày này!",
+  "chon": 3,
+  "khop": 1.0,
+  "dai": 3.36,
+  "chu": "Một buổi hẹn riêng, cuối cùng cũng đến ngày này.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.8,
+    "dai": 3.52,
+    "chu": "Một bồi hẹn riêng, cuối cùng cũng đến ngày nay."
+   },
+   {
+    "k": 2,
+    "khop": 0.9,
+    "dai": 3.44,
+    "chu": "Một bồi hẹn riêng, cuối cùng cũng đến ngày này."
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 3.36,
+    "chu": "Một buổi hẹn riêng, cuối cùng cũng đến ngày này."
+   }
+  ]
+ },
+ "s5_07": {
+  "vai": "main",
+  "loi": "Được chứ! Mình rất rảnh!",
+  "chon": 1,
+  "khop": 0.8,
+  "dai": 2.0,
+  "chu": "Được chứ? Mình rất dành!",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.8,
+    "dai": 2.0,
+    "chu": "Được chứ? Mình rất dành!"
+   },
+   {
+    "k": 2,
+    "khop": 0.8,
+    "dai": 2.0,
+    "chu": "Được chứ? Mình rất danh."
+   },
+   {
+    "k": 3,
+    "khop": 0.8,
+    "dai": 2.16,
+    "chu": "Được chứ? Mình rất dành!"
+   }
+  ]
+ },
+ "s5_08": {
+  "vai": "rival",
+  "loi": "Cậu ấy đã có hẹn với tôi rồi.",
+  "chon": 3,
+  "khop": 1.0,
+  "dai": 1.84,
+  "chu": "Cậu ấy đã có hẹn với tôi rồi.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 2.08,
+    "chu": "Cậu ấy đã có hẹn với tôi rồi."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 2.08,
+    "chu": "Cậu ấy đã có hẹn với tôi rồi."
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 1.84,
+    "chu": "Cậu ấy đã có hẹn với tôi rồi."
+   }
+  ]
+ },
+ "s5_09": {
+  "vai": "main",
+  "loi": "Hả?!",
+  "chon": 2,
+  "khop": 1.0,
+  "dai": 0.72,
+  "chu": "Hả?",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.0,
+    "dai": 0.88,
+    "chu": "Ha..."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 0.72,
+    "chu": "Hả?"
+   },
+   {
+    "k": 3,
+    "khop": 0.0,
+    "dai": 0.72,
+    "chu": "Ha!"
+   }
+  ]
+ },
+ "s5_10": {
+  "vai": "rival",
+  "loi": "Tôi cũng định mời cậu đi chơi cuối tuần này.",
+  "chon": 2,
+  "khop": 1.0,
+  "dai": 2.48,
+  "chu": "Tôi cũng định mời cậu đi chơi cuối tuần này.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 2.56,
+    "chu": "Tôi cũng định mời cậu đi chơi cuối tuần này."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 2.48,
+    "chu": "Tôi cũng định mời cậu đi chơi cuối tuần này."
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 2.72,
+    "chu": "Tôi cũng định mời cậu đi chơi cuối tuần này."
+   }
+  ]
+ },
+ "s5_11": {
+  "vai": "crush",
+  "loi": "Cậu có thể chọn ngày khác mà.",
+  "chon": 3,
+  "khop": 1.0,
+  "dai": 1.52,
+  "chu": "Cậu có thể chọn ngày khác mà!",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 1.68,
+    "chu": "Cậu có thể chọn ngày khác mà."
+   },
+   {
+    "k": 2,
+    "khop": 0.714,
+    "dai": 1.6,
+    "chu": "Cậu có thể chọn này khác nè!"
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 1.52,
+    "chu": "Cậu có thể chọn ngày khác mà!"
+   }
+  ]
+ },
+ "s5_12": {
+  "vai": "rival",
+  "loi": "Tôi thích ngày đó.",
+  "chon": 1,
+  "khop": 1.0,
+  "dai": 1.28,
+  "chu": "Tôi thích ngày đó.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 1.28,
+    "chu": "Tôi thích ngày đó."
+   },
+   {
+    "k": 2,
+    "khop": 0.75,
+    "dai": 1.2,
+    "chu": "Tôi thích này đó."
+   },
+   {
+    "k": 3,
+    "khop": 0.75,
+    "dai": 1.12,
+    "chu": "Tôi thích này đó."
+   }
+  ]
+ },
+ "s5_13": {
+  "vai": "crush",
+  "loi": "Vậy tôi cũng thích ngày đó.",
+  "chon": 1,
+  "khop": 1.0,
+  "dai": 1.44,
+  "chu": "Vậy tôi cũng thích ngày đó.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 1.44,
+    "chu": "Vậy tôi cũng thích ngày đó."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 1.44,
+    "chu": "Vậy tôi cũng thích ngày đó."
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 1.44,
+    "chu": "Vậy tôi cũng thích ngày đó."
+   }
+  ]
+ },
+ "s5_14": {
+  "vai": "main",
+  "loi": "Hai người có thể chọn ngày khác không?!",
+  "chon": 3,
+  "khop": 1.0,
+  "dai": 2.4,
+  "chu": "Hai người có thể chọn ngày khác không?",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.875,
+    "dai": 2.48,
+    "chu": "2 người có thể chọn này khác không?"
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 2.56,
+    "chu": "Hai người có thể chọn ngày khác không?"
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 2.4,
+    "chu": "Hai người có thể chọn ngày khác không?"
+   }
+  ]
+ },
+ "s5_15": {
+  "vai": "crush",
+  "loi": "Không.",
+  "chon": 3,
+  "khop": 1.0,
+  "dai": 0.56,
+  "chu": "Không.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.0,
+    "dai": 0.48,
+    "chu": "Phong!"
+   },
+   {
+    "k": 2,
+    "khop": 0.0,
+    "dai": 0.64,
+    "chu": "Hôm."
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 0.56,
+    "chu": "Không."
+   }
+  ]
+ },
+ "s5_16": {
+  "vai": "rival",
+  "loi": "Không.",
+  "chon": 2,
+  "khop": 1.0,
+  "dai": 0.64,
+  "chu": "Không.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.0,
+    "dai": 0.56,
+    "chu": "Hôm."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 0.64,
+    "chu": "Không."
+   },
+   {
+    "k": 3,
+    "khop": 0.0,
+    "dai": 0.8,
+    "chu": "Hôm"
+   }
+  ]
+ },
+ "s5_17": {
+  "vai": "main",
+  "loi": "Tuyệt. Họ vừa đồng ý với nhau lần đầu tiên trong đời... chỉ để cùng từ chối mình.",
+  "chon": 3,
+  "khop": 1.0,
+  "dai": 5.84,
+  "chu": "Tuyệt, họ vừa đồng ý với nhau lần đầu tiên trong đời, chỉ để cùng từ chối mình.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 6.24,
+    "chu": "Tuyệt họ vừa đồng ý với nhau lần đầu tiên trong đời, chỉ để cùng từ chối mình."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 6.08,
+    "chu": "Tuyệt, họ vừa đồng ý với nhau lần đầu tiên trong đời, chỉ để cùng từ chối mình."
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 5.84,
+    "chu": "Tuyệt, họ vừa đồng ý với nhau lần đầu tiên trong đời, chỉ để cùng từ chối mình."
+   }
+  ]
+ },
+ "s5_18": {
+  "vai": "bestie",
+  "loi": "Tôi có giải pháp!",
+  "chon": 1,
+  "khop": 0.75,
+  "dai": 1.12,
+  "chu": "Tôi có chạy pháp.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.75,
+    "dai": 1.12,
+    "chu": "Tôi có chạy pháp."
+   },
+   {
+    "k": 2,
+    "khop": 0.5,
+    "dai": 0.88,
+    "chu": "Tôi có chè sắp."
+   },
+   {
+    "k": 3,
+    "khop": 0.5,
+    "dai": 0.96,
+    "chu": "Tôi có chạy sắp"
+   }
+  ]
+ },
+ "s5_19": {
+  "vai": "main",
+  "loi": "Làm ơn đừng!",
+  "chon": 1,
+  "khop": 1.0,
+  "dai": 1.04,
+  "chu": "Làm ơn đừng.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 1.04,
+    "chu": "Làm ơn đừng."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 1.2,
+    "chu": "Làm ơn đừng."
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 1.04,
+    "chu": "Làm ơn đừng."
+   }
+  ]
+ },
+ "s5_20": {
+  "vai": "bestie",
+  "loi": "Một buổi hẹn hò kép!",
+  "chon": 3,
+  "khop": 0.4,
+  "dai": 1.04,
+  "chu": "Một buổi hành khó kết.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.2,
+    "dai": 1.04,
+    "chu": "Một môi hình hóa kết."
+   },
+   {
+    "k": 2,
+    "khop": 0.0,
+    "dai": 1.04,
+    "chu": "Mùi bồn xin khó kết."
+   },
+   {
+    "k": 3,
+    "khop": 0.4,
+    "dai": 1.04,
+    "chu": "Một buổi hành khó kết."
+   }
+  ]
+ },
+ "s5_21": {
+  "vai": "main",
+  "loi": "Hẹn hò kép?",
+  "chon": 3,
+  "khop": 0.667,
+  "dai": 1.12,
+  "chu": "Hẹn hào kép!",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.333,
+    "dai": 1.04,
+    "chu": "Hẹn gặp lại!"
+   },
+   {
+    "k": 2,
+    "khop": 0.333,
+    "dai": 1.2,
+    "chu": "Hẹn gặp lại!"
+   },
+   {
+    "k": 3,
+    "khop": 0.667,
+    "dai": 1.12,
+    "chu": "Hẹn hào kép!"
+   }
+  ]
+ },
+ "s5_22": {
+  "vai": "bestie",
+  "loi": "Đúng! Main sẽ đi chơi với cả hai người cùng lúc!",
+  "chon": 1,
+  "khop": 0.909,
+  "dai": 2.24,
+  "chu": "Đúng, Mai sẽ đi chơi với cả hai người cùng lúc.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.909,
+    "dai": 2.24,
+    "chu": "Đúng, Mai sẽ đi chơi với cả hai người cùng lúc."
+   },
+   {
+    "k": 2,
+    "khop": 0.909,
+    "dai": 2.32,
+    "chu": "Đúng, Mai sẽ đi chơi với cả hai người cùng lúc."
+   },
+   {
+    "k": 3,
+    "khop": 0.909,
+    "dai": 2.24,
+    "chu": "Đúng. Mày sẽ đi chơi với cả hai người cùng lúc."
+   }
+  ]
+ },
+ "s5_23": {
+  "vai": "main",
+  "loi": "Đó không phải hẹn hò kép. Đó là một cuộc họp khẩn cấp!",
+  "chon": 1,
+  "khop": 1.0,
+  "dai": 4.4,
+  "chu": "Đó không phải hẹn hò kép. Đó là một cuộc họp khẩn cấp.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 4.4,
+    "chu": "Đó không phải hẹn hò kép. Đó là một cuộc họp khẩn cấp."
+   },
+   {
+    "k": 2,
+    "khop": 0.923,
+    "dai": 3.92,
+    "chu": "Đó không phải hẹn họ kép. Đó là một cuộc họp khẩn cấp."
+   },
+   {
+    "k": 3,
+    "khop": 0.923,
+    "dai": 4.16,
+    "chu": "Đó không phải hẹn họ kép. Đó là một cuộc họp khẩn cấp."
+   }
+  ]
+ },
+ "s5_24": {
+  "vai": "crush",
+  "loi": "Mình đồng ý.",
+  "chon": 1,
+  "khop": 1.0,
+  "dai": 0.8,
+  "chu": "Mình đồng ý.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 0.8,
+    "chu": "Mình đồng ý."
+   },
+   {
+    "k": 2,
+    "khop": 0.667,
+    "dai": 0.8,
+    "chu": "Vinh đồng ý."
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 0.8,
+    "chu": "Mình đồng ý."
+   }
+  ]
+ },
+ "s5_25": {
+  "vai": "rival",
+  "loi": "Tôi cũng vậy.",
+  "chon": 2,
+  "khop": 1.0,
+  "dai": 0.88,
+  "chu": "Tôi cũng vậy.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.667,
+    "dai": 0.96,
+    "chu": "Vù cũng vậy."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 0.88,
+    "chu": "Tôi cũng vậy."
+   },
+   {
+    "k": 3,
+    "khop": 0.667,
+    "dai": 0.96,
+    "chu": "Rồi cũng vậy."
+   }
+  ]
+ },
+ "s5_26": {
+  "vai": "main",
+  "loi": "Tôi nhớ cuộc sống độc thân của mình rồi.",
+  "chon": 2,
+  "khop": 1.0,
+  "dai": 2.48,
+  "chu": "Tôi nhớ cuộc sống độc thân của mình rồi.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 2.88,
+    "chu": "Tôi nhớ cuộc sống độc thân của mình rồi."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 2.48,
+    "chu": "Tôi nhớ cuộc sống độc thân của mình rồi."
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 2.72,
+    "chu": "Tôi nhớ cuộc sống độc thân của mình rồi."
+   }
+  ]
+ },
+ "s6_01": {
+  "vai": "main",
+  "loi": "Được rồi. Chúng ta cứ vui vẻ nhé. Không cạnh tranh, không cãi nhau, không gây rắc rối.",
+  "chon": 3,
+  "khop": 0.944,
+  "dai": 6.56,
+  "chu": "Được rồi, chúng ta cứ vui vẻ nhé, không cạnh tranh, không cạnh nhau, không gây rắc rối.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.889,
+    "dai": 6.96,
+    "chu": "Được rồi! Chúng ta cứ vui vẻ nhé! Không cạnh tranh, không cại nhau, không gây giắc rối!"
+   },
+   {
+    "k": 2,
+    "khop": 0.944,
+    "dai": 6.72,
+    "chu": "Được rồi, chúng ta cứ vui vẻ nhé, không cạnh tranh, không cãi nhau, không gây giắc rối."
+   },
+   {
+    "k": 3,
+    "khop": 0.944,
+    "dai": 6.56,
+    "chu": "Được rồi, chúng ta cứ vui vẻ nhé, không cạnh tranh, không cạnh nhau, không gây rắc rối."
+   }
+  ]
+ },
+ "s6_02": {
+  "vai": "crush",
+  "loi": "Đồng ý!",
+  "chon": 1,
+  "khop": 1.0,
+  "dai": 0.64,
+  "chu": "Đồng ý.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 0.64,
+    "chu": "Đồng ý."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 0.64,
+    "chu": "Đồng ý."
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 0.72,
+    "chu": "Đồng ý."
+   }
+  ]
+ },
+ "s6_03": {
+  "vai": "rival",
+  "loi": "Tôi không có ý định gây rắc rối.",
+  "chon": 2,
+  "khop": 0.75,
+  "dai": 2.0,
+  "chu": "tôi không có ý định gây giác dối.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.75,
+    "dai": 2.08,
+    "chu": "tôi không có ý định gây giác dối."
+   },
+   {
+    "k": 2,
+    "khop": 0.75,
+    "dai": 2.0,
+    "chu": "tôi không có ý định gây giác dối."
+   },
+   {
+    "k": 3,
+    "khop": 0.75,
+    "dai": 2.08,
+    "chu": "tôi không có ý định gây giác dối."
+   }
+  ]
+ },
+ "s6_04": {
+  "vai": "crush",
+  "loi": "Main! Chơi trò này với mình đi!",
+  "chon": 3,
+  "khop": 0.857,
+  "dai": 1.68,
+  "chu": "Mắt chơi trò này với mình đi!",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.857,
+    "dai": 1.84,
+    "chu": "Man, chơi trò này với mình đi!"
+   },
+   {
+    "k": 2,
+    "khop": 0.857,
+    "dai": 2.0,
+    "chu": "Man, chơi trò này với mình đi!"
+   },
+   {
+    "k": 3,
+    "khop": 0.857,
+    "dai": 1.68,
+    "chu": "Mắt chơi trò này với mình đi!"
+   }
+  ]
+ },
+ "s6_05": {
+  "vai": "rival",
+  "loi": "Cậu ấy sẽ chơi trò này với tôi trước.",
+  "chon": 3,
+  "khop": 1.0,
+  "dai": 2.16,
+  "chu": "Cậu ấy sẽ chơi trò này với tôi trước.\"",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 2.24,
+    "chu": "Cậu ấy sẽ chơi trò này với tôi trước."
+   },
+   {
+    "k": 2,
+    "khop": 0.778,
+    "dai": 2.08,
+    "chu": "Cậu ý dễ chơi trò này với tôi trước."
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 2.16,
+    "chu": "Cậu ấy sẽ chơi trò này với tôi trước.\""
+   }
+  ]
+ },
+ "s6_06": {
+  "vai": "crush",
+  "loi": "Tại sao?",
+  "chon": 1,
+  "khop": 1.0,
+  "dai": 0.64,
+  "chu": "Tại sao?",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 0.64,
+    "chu": "Tại sao?"
+   },
+   {
+    "k": 2,
+    "khop": 0.0,
+    "dai": 0.72,
+    "chu": "Tạch sau!"
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 0.8,
+    "chu": "Tại sao?"
+   }
+  ]
+ },
+ "s6_07": {
+  "vai": "rival",
+  "loi": "Vì tôi đã đặt vé.",
+  "chon": 1,
+  "khop": 1.0,
+  "dai": 1.52,
+  "chu": "Vì tôi đã đặt vé.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 1.52,
+    "chu": "Vì tôi đã đặt vé."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 1.52,
+    "chu": "Vì tôi đã đặt vé."
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 1.52,
+    "chu": "Vì tôi đã đặt vé."
+   }
+  ]
+ },
+ "s6_08": {
+  "vai": "main",
+  "loi": "Khoan! Tôi có thể tự quyết định mà!",
+  "chon": 1,
+  "khop": 1.0,
+  "dai": 2.8,
+  "chu": "Khoan, tôi có thể tự quyết định mà.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 2.8,
+    "chu": "Khoan, tôi có thể tự quyết định mà."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 3.04,
+    "chu": "Khoan, tôi có thể tự quyết định mà."
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 2.88,
+    "chu": "Khoan, tôi có thể tự quyết định mà."
+   }
+  ]
+ },
+ "s6_09": {
+  "vai": "main",
+  "loi": "Tôi... chọn trò chơi nào có ghế ngồi.",
+  "chon": 2,
+  "khop": 0.875,
+  "dai": 2.72,
+  "chu": "Tôi chọn cho chơi nào có ghế ngồi.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.75,
+    "dai": 2.8,
+    "chu": "Tôi chọn cho chơi nào có ghé ngồi."
+   },
+   {
+    "k": 2,
+    "khop": 0.875,
+    "dai": 2.72,
+    "chu": "Tôi chọn cho chơi nào có ghế ngồi."
+   },
+   {
+    "k": 3,
+    "khop": 0.875,
+    "dai": 3.12,
+    "chu": "Tôi, chọn cho chơi nào có ghế ngồi."
+   }
+  ]
+ },
+ "s6_10": {
+  "vai": "crush",
+  "loi": "Nếu cậu thắng, mình sẽ tặng cậu một món quà!",
+  "chon": 3,
+  "khop": 0.9,
+  "dai": 2.16,
+  "chu": "Nếu cậu thắng mình sẽ tặng cậu 1 món qua.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.8,
+    "dai": 1.92,
+    "chu": "Nếu cậu kháng mình sẽ tặng cậu 1 món qua."
+   },
+   {
+    "k": 2,
+    "khop": 0.9,
+    "dai": 2.24,
+    "chu": "Nếu cậu thắng mình sẽ tặng cậu 1 món qua."
+   },
+   {
+    "k": 3,
+    "khop": 0.9,
+    "dai": 2.16,
+    "chu": "Nếu cậu thắng mình sẽ tặng cậu 1 món qua."
+   }
+  ]
+ },
+ "s6_11": {
+  "vai": "main",
+  "loi": "Thật sao?",
+  "chon": 3,
+  "khop": 1.0,
+  "dai": 0.88,
+  "chu": "Thật sao.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.5,
+    "dai": 1.04,
+    "chu": "Thật xào."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 0.96,
+    "chu": "Thật sao?"
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 0.88,
+    "chu": "Thật sao."
+   }
+  ]
+ },
+ "s6_12": {
+  "vai": "rival",
+  "loi": "Nếu cậu thắng trò này, tôi cũng có quà.",
+  "chon": 1,
+  "khop": 0.889,
+  "dai": 2.64,
+  "chu": "Nếu cậu thắng cho này, tôi cũng có quà.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.889,
+    "dai": 2.64,
+    "chu": "Nếu cậu thắng cho này, tôi cũng có quà."
+   },
+   {
+    "k": 2,
+    "khop": 0.778,
+    "dai": 2.56,
+    "chu": "Nếu cậu thẳng trò này, tôi cũng có qua."
+   },
+   {
+    "k": 3,
+    "khop": 0.737,
+    "dai": 2.56,
+    "chu": "Nếu cậu thắng cho vào này, tôi cũng có qua."
+   }
+  ]
+ },
+ "s6_13": {
+  "vai": "main",
+  "loi": "Hai người đang thi với tôi à?",
+  "chon": 3,
+  "khop": 1.0,
+  "dai": 2.16,
+  "chu": "Hai người đang thi với tôi à?",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.857,
+    "dai": 2.16,
+    "chu": "Hai người đang thi với tôi ạ."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 2.24,
+    "chu": "Hai người đang thi với tôi à?"
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 2.16,
+    "chu": "Hai người đang thi với tôi à?"
+   }
+  ]
+ },
+ "s6_14": {
+  "vai": "crush",
+  "loi": "Không. Bọn mình đang cổ vũ cậu.",
+  "chon": 1,
+  "khop": 1.0,
+  "dai": 1.52,
+  "chu": "Không, bọn mình đang cổ vũ cậu.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 1.52,
+    "chu": "Không, bọn mình đang cổ vũ cậu."
+   },
+   {
+    "k": 2,
+    "khop": 0.857,
+    "dai": 1.76,
+    "chu": "Không, bọn mình đang cổ vũ cầu."
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 1.76,
+    "chu": "Không, bọn mình đang cổ vũ cậu."
+   }
+  ]
+ },
+ "s6_15": {
+  "vai": "main",
+  "loi": "Được rồi. Hãy xem kỹ năng của tôi!",
+  "chon": 1,
+  "khop": 1.0,
+  "dai": 2.64,
+  "chu": "Được rồi, hãy xem kỹ năng của tôi.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 2.64,
+    "chu": "Được rồi, hãy xem kỹ năng của tôi."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 2.88,
+    "chu": "Được rồi. Hãy xem kỹ năng của tôi."
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 2.88,
+    "chu": "Được rồi, hãy xem kỹ năng của tôi."
+   }
+  ]
+ },
+ "s6_16": {
+  "vai": "main",
+  "loi": "Đó là... khởi động.",
+  "chon": 2,
+  "khop": 1.0,
+  "dai": 1.6,
+  "chu": "Đó là khởi động.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 1.84,
+    "chu": "Đó là khởi động."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 1.6,
+    "chu": "Đó là khởi động."
+   },
+   {
+    "k": 3,
+    "khop": 0.75,
+    "dai": 1.44,
+    "chu": "Đó là khởi đậu."
+   }
+  ]
+ },
+ "s6_17": {
+  "vai": "rival",
+  "loi": "Cậu ném vòng như đang cố tấn công không khí.",
+  "chon": 2,
+  "khop": 1.0,
+  "dai": 2.32,
+  "chu": "Cậu ném vòng như đang cố tấn công không khí.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.8,
+    "dai": 2.4,
+    "chu": "Cậu ném vòng như đang cố tính công khung khí."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 2.32,
+    "chu": "Cậu ném vòng như đang cố tấn công không khí."
+   },
+   {
+    "k": 3,
+    "khop": 0.9,
+    "dai": 2.32,
+    "chu": "Cậu ném vòng như đang cố tính công không khí."
+   }
+  ]
+ },
+ "s6_18": {
+  "vai": "crush",
+  "loi": "Không sao! Cậu thử lại đi!",
+  "chon": 2,
+  "khop": 1.0,
+  "dai": 1.36,
+  "chu": "Không sao, cậu thử lại đi!",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 1.52,
+    "chu": "Không sao, cậu thử lại đi."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 1.36,
+    "chu": "Không sao, cậu thử lại đi!"
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 1.68,
+    "chu": "Không sao, cậu thử lại đi."
+   }
+  ]
+ },
+ "s6_19": {
+  "vai": "main",
+  "loi": "Tôi xin lỗi!",
+  "chon": 1,
+  "khop": 1.0,
+  "dai": 1.28,
+  "chu": "Tôi xin lỗi",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 1.28,
+    "chu": "Tôi xin lỗi"
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 1.36,
+    "chu": "Tôi xin lỗi."
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 1.44,
+    "chu": "Tôi xin lỗi."
+   }
+  ]
+ },
+ "s6_20": {
+  "vai": "crush",
+  "loi": "Cậu có sợ không?",
+  "chon": 3,
+  "khop": 1.0,
+  "dai": 0.96,
+  "chu": "Cậu có sợ không?",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 1.12,
+    "chu": "Cậu có sợ không?"
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 1.04,
+    "chu": "Cậu có sợ không?"
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 0.96,
+    "chu": "Cậu có sợ không?"
+   }
+  ]
+ },
+ "s6_21": {
+  "vai": "main",
+  "loi": "Không. Mình là đàn ông trưởng thành.",
+  "chon": 2,
+  "khop": 1.0,
+  "dai": 2.88,
+  "chu": "Không. Mình là đàn ông trưởng thành.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.857,
+    "dai": 2.56,
+    "chu": "Không. Mình là đàn ông trường thành."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 2.88,
+    "chu": "Không. Mình là đàn ông trưởng thành."
+   },
+   {
+    "k": 3,
+    "khop": 0.714,
+    "dai": 2.56,
+    "chu": "Không, mình là đàn ông trường Thanh."
+   }
+  ]
+ },
+ "s6_22": {
+  "vai": "main",
+  "loi": "Á á á á á á!",
+  "chon": 1,
+  "khop": 0.0,
+  "dai": 2.16,
+  "chu": "Ả Ả Ả Ả Ả",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.0,
+    "dai": 2.16,
+    "chu": "Ả Ả Ả Ả Ả"
+   },
+   {
+    "k": 2,
+    "khop": 0.0,
+    "dai": 2.24,
+    "chu": "À, à, à, à, à, à, à."
+   },
+   {
+    "k": 3,
+    "khop": 0.0,
+    "dai": 2.48,
+    "chu": "Ả Ả Ả Ả Ả Ả..."
+   }
+  ]
+ },
+ "s6_23": {
+  "vai": "rival",
+  "loi": "Cậu ấy đang hét to hơn cả tiếng động cơ.",
+  "chon": 3,
+  "khop": 0.9,
+  "dai": 2.24,
+  "chu": "Cậu ấy đang hết to hơn cả tiếng động cơ.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.9,
+    "dai": 2.4,
+    "chu": "Cậu ấy đang hép to hơn cả tiếng động cơ."
+   },
+   {
+    "k": 2,
+    "khop": 0.8,
+    "dai": 2.56,
+    "chu": "Cậu ấy đang hết to hơn cả kiếm động cơ."
+   },
+   {
+    "k": 3,
+    "khop": 0.9,
+    "dai": 2.24,
+    "chu": "Cậu ấy đang hết to hơn cả tiếng động cơ."
+   }
+  ]
+ },
+ "s6_24": {
+  "vai": "main",
+  "loi": "Mình... mình vẫn ổn.",
+  "chon": 1,
+  "khop": 1.0,
+  "dai": 1.84,
+  "chu": "Mình. Mình vẫn ổn.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 1.84,
+    "chu": "Mình. Mình vẫn ổn."
+   },
+   {
+    "k": 2,
+    "khop": 0.75,
+    "dai": 1.76,
+    "chu": "Mình, mình vẫn ồn."
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 1.92,
+    "chu": "Mình. Mình vẫn ổn."
+   }
+  ]
+ },
+ "s6_25": {
+  "vai": "crush",
+  "loi": "Cậu có muốn nghỉ một chút không?",
+  "chon": 1,
+  "khop": 0.857,
+  "dai": 1.52,
+  "chu": "Cậu có muốn nghĩ một chút không?",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.857,
+    "dai": 1.52,
+    "chu": "Cậu có muốn nghĩ một chút không?"
+   },
+   {
+    "k": 2,
+    "khop": 0.714,
+    "dai": 1.52,
+    "chu": "Cậu còn muốn nghĩ một chút không?"
+   },
+   {
+    "k": 3,
+    "khop": 0.857,
+    "dai": 1.52,
+    "chu": "Cậu có muốn gì một chút không?"
+   }
+  ]
+ },
+ "s6_26": {
+  "vai": "rival",
+  "loi": "Tôi lấy nước cho cậu.",
+  "chon": 2,
+  "khop": 1.0,
+  "dai": 1.28,
+  "chu": "Tôi lấy nước cho cậu.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 1.44,
+    "chu": "Tôi lấy nước cho cậu."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 1.28,
+    "chu": "Tôi lấy nước cho cậu."
+   },
+   {
+    "k": 3,
+    "khop": 0.8,
+    "dai": 1.36,
+    "chu": "Coi lấy nước cho cậu."
+   }
+  ]
+ },
+ "s6_27": {
+  "vai": "main",
+  "loi": "Đáng ghét thật... Họ đều tốt với mình theo cách riêng.",
+  "chon": 1,
+  "khop": 1.0,
+  "dai": 3.68,
+  "chu": "Đáng ghét thật, họ đều tốt với mình theo cách riêng.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 3.68,
+    "chu": "Đáng ghét thật, họ đều tốt với mình theo cách riêng."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 3.76,
+    "chu": "Đáng ghét thật, họ đều tốt với mình theo cách riêng."
+   },
+   {
+    "k": 3,
+    "khop": 0.818,
+    "dai": 3.84,
+    "chu": "đã ghét thật, họ điều tốt với mình theo cách riêng."
+   }
+  ]
+ },
+ "s6_28": {
+  "vai": "main",
+  "loi": "Cảm ơn hai người.",
+  "chon": 1,
+  "khop": 1.0,
+  "dai": 1.36,
+  "chu": "Cảm ơn 2 người.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 1.36,
+    "chu": "Cảm ơn 2 người."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 1.44,
+    "chu": "Cảm ơn 2 người."
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 1.44,
+    "chu": "Cảm ơn 2 người."
+   }
+  ]
+ },
+ "s7_01": {
+  "vai": "crush",
+  "loi": "Main, cậu có rảnh không?",
+  "chon": 1,
+  "khop": 0.6,
+  "dai": 1.36,
+  "chu": "Mẹ, cậu có giảnh không?",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.6,
+    "dai": 1.36,
+    "chu": "Mẹ, cậu có giảnh không?"
+   },
+   {
+    "k": 2,
+    "khop": 0.6,
+    "dai": 1.36,
+    "chu": "Mình cậu có giảnh không?"
+   },
+   {
+    "k": 3,
+    "khop": 0.545,
+    "dai": 1.36,
+    "chu": "Mà En, cậu có giảnh không?"
+   }
+  ]
+ },
+ "s7_02": {
+  "vai": "main",
+  "loi": "Có chuyện gì vậy?",
+  "chon": 1,
+  "khop": 1.0,
+  "dai": 1.28,
+  "chu": "Có chuyện gì vậy?",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 1.28,
+    "chu": "Có chuyện gì vậy?"
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 1.44,
+    "chu": "Có chuyện gì vậy?"
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 1.36,
+    "chu": "Có chuyện gì vậy?"
+   }
+  ]
+ },
+ "s7_03": {
+  "vai": "crush",
+  "loi": "Mình muốn hỏi cậu một điều.",
+  "chon": 1,
+  "khop": 1.0,
+  "dai": 1.36,
+  "chu": "Mình muốn hỏi cậu một điều.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 1.36,
+    "chu": "Mình muốn hỏi cậu một điều."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 1.36,
+    "chu": "Mình muốn hỏi cậu một điều"
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 1.36,
+    "chu": "Mình muốn hỏi cậu một điều."
+   }
+  ]
+ },
+ "s7_04": {
+  "vai": "main",
+  "loi": "Ừ?",
+  "chon": 1,
+  "khop": 0.0,
+  "dai": 0.56,
+  "chu": "Ơ",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.0,
+    "dai": 0.56,
+    "chu": "Ơ"
+   },
+   {
+    "k": 2,
+    "khop": 0.0,
+    "dai": 0.64,
+    "chu": "Ư."
+   },
+   {
+    "k": 3,
+    "khop": 0.0,
+    "dai": 0.72,
+    "chu": "Ư."
+   }
+  ]
+ },
+ "s7_05": {
+  "vai": "crush",
+  "loi": "Cậu có thích Rival không?",
+  "chon": 1,
+  "khop": 0.8,
+  "dai": 1.44,
+  "chu": "Cậu có thích Revo không?",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.8,
+    "dai": 1.44,
+    "chu": "Cậu có thích Revo không?"
+   },
+   {
+    "k": 2,
+    "khop": 0.8,
+    "dai": 1.52,
+    "chu": "Cậu có thích Revolve không?"
+   },
+   {
+    "k": 3,
+    "khop": 0.8,
+    "dai": 1.52,
+    "chu": "Cậu có thích Revol không?"
+   }
+  ]
+ },
+ "s7_06": {
+  "vai": "main",
+  "loi": "Mình... không biết nữa. Cô ấy khá khó gần, nhưng cũng có những lúc rất tốt bụng.",
+  "chon": 3,
+  "khop": 1.0,
+  "dai": 5.76,
+  "chu": "Mình, không biết nữa, cô ấy khá khó gần nhưng cũng có những lúc rất tốt bụng.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 5.92,
+    "chu": "Mình, không biết nữa, cô ấy khá khó gần, nhưng cũng có những lúc rất tốt bụng."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 6.24,
+    "chu": "Mình không biết nữa, cô ấy khá khó gần, nhưng cũng có những lúc rất tốt bụng."
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 5.76,
+    "chu": "Mình, không biết nữa, cô ấy khá khó gần nhưng cũng có những lúc rất tốt bụng."
+   }
+  ]
+ },
+ "s7_07": {
+  "vai": "crush",
+  "loi": "Vậy còn mình?",
+  "chon": 1,
+  "khop": 1.0,
+  "dai": 0.88,
+  "chu": "Vậy còn mình?",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 0.88,
+    "chu": "Vậy còn mình?"
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 0.88,
+    "chu": "Vậy còn mình?"
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 0.88,
+    "chu": "Vậy còn mình?"
+   }
+  ]
+ },
+ "s7_08": {
+  "vai": "main",
+  "loi": "Cậu biết mình nghĩ gì mà.",
+  "chon": 1,
+  "khop": 1.0,
+  "dai": 1.76,
+  "chu": "Cậu biết mình nghĩ gì mà.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 1.76,
+    "chu": "Cậu biết mình nghĩ gì mà."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 1.76,
+    "chu": "Cậu biết mình nghĩ gì mà"
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 1.92,
+    "chu": "Cậu biết mình nghĩ gì mà!"
+   }
+  ]
+ },
+ "s7_09": {
+  "vai": "crush",
+  "loi": "Mình muốn nghe cậu nói.",
+  "chon": 1,
+  "khop": 1.0,
+  "dai": 1.2,
+  "chu": "Mình muốn nghe cậu nói.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 1.2,
+    "chu": "Mình muốn nghe cậu nói."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 1.28,
+    "chu": "Mình muốn nghe cậu nói"
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 1.28,
+    "chu": "Mình muốn nghe cậu nói."
+   }
+  ]
+ },
+ "s7_10": {
+  "vai": "main",
+  "loi": "Mình thích cậu.",
+  "chon": 2,
+  "khop": 0.667,
+  "dai": 1.2,
+  "chu": "Mình thích cầu.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.667,
+    "dai": 1.28,
+    "chu": "Mình thích cầu."
+   },
+   {
+    "k": 2,
+    "khop": 0.667,
+    "dai": 1.2,
+    "chu": "Mình thích cầu."
+   },
+   {
+    "k": 3,
+    "khop": 0.667,
+    "dai": 1.2,
+    "chu": "Mình thích cầu."
+   }
+  ]
+ },
+ "s7_11": {
+  "vai": "crush",
+  "loi": "Thật sao?",
+  "chon": 1,
+  "khop": 1.0,
+  "dai": 0.64,
+  "chu": "Thật sao!",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 0.64,
+    "chu": "Thật sao!"
+   },
+   {
+    "k": 2,
+    "khop": 0.0,
+    "dai": 0.64,
+    "chu": "Tạm biệt!"
+   },
+   {
+    "k": 3,
+    "khop": 0.0,
+    "dai": 0.64,
+    "chu": "Cơ sâu!"
+   }
+  ]
+ },
+ "s7_12": {
+  "vai": "main",
+  "loi": "Ừ. Mình đã thích cậu từ trước khi tất cả chuyện này xảy ra.",
+  "chon": 2,
+  "khop": 1.0,
+  "dai": 4.48,
+  "chu": "Ừ, mình đã thích cậu từ trước khi tất cả chuyện này xảy ra.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.963,
+    "dai": 4.0,
+    "chu": "Mình đã thích cậu từ trước khi tất cả chuyện này xảy ra."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 4.48,
+    "chu": "Ừ, mình đã thích cậu từ trước khi tất cả chuyện này xảy ra."
+   },
+   {
+    "k": 3,
+    "khop": 0.929,
+    "dai": 4.48,
+    "chu": "Ngử, mình đã thích cậu từ trước khi tất cả chuyện này xảy ra."
+   }
+  ]
+ },
+ "s7_13": {
+  "vai": "crush",
+  "loi": "Vậy tại sao cậu vẫn để Rival theo đuổi?",
+  "chon": 3,
+  "khop": 0.889,
+  "dai": 2.16,
+  "chu": "Vậy tại sao cậu vẫn để review theo đuổi?",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.889,
+    "dai": 2.24,
+    "chu": "Vậy tại sao cậu vẫn để review theo đuổi?"
+   },
+   {
+    "k": 2,
+    "khop": 0.889,
+    "dai": 2.24,
+    "chu": "Vậy tại sao cậu vẫn để review theo đuổi?"
+   },
+   {
+    "k": 3,
+    "khop": 0.889,
+    "dai": 2.16,
+    "chu": "Vậy tại sao cậu vẫn để review theo đuổi?"
+   }
+  ]
+ },
+ "s7_14": {
+  "vai": "main",
+  "loi": "Vì mình không muốn làm tổn thương cô ấy.",
+  "chon": 1,
+  "khop": 1.0,
+  "dai": 2.48,
+  "chu": "vì mình không muốn làm tổn thương cô ấy.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 2.48,
+    "chu": "vì mình không muốn làm tổn thương cô ấy."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 2.48,
+    "chu": "vì mình không muốn làm tổn thương cô ấy."
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 2.48,
+    "chu": "vì mình không muốn làm tổn thương cô ấy."
+   }
+  ]
+ },
+ "s7_15": {
+  "vai": "crush",
+  "loi": "Cậu không thể làm hài lòng tất cả mọi người đâu, Main.",
+  "chon": 1,
+  "khop": 0.917,
+  "dai": 2.4,
+  "chu": "Cậu không thể làm hài lòng tất cả mọi người đâu mình.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.917,
+    "dai": 2.4,
+    "chu": "Cậu không thể làm hài lòng tất cả mọi người đâu mình."
+   },
+   {
+    "k": 2,
+    "khop": 0.917,
+    "dai": 2.4,
+    "chu": "Cậu không thể làm hài lòng tất cả mọi người đâu, men."
+   },
+   {
+    "k": 3,
+    "khop": 0.917,
+    "dai": 2.56,
+    "chu": "Cậu không thể làm hài lóng tất cả mọi người đâu, main!"
+   }
+  ]
+ },
+ "s7_16": {
+  "vai": "main",
+  "loi": "Mình biết.",
+  "chon": 2,
+  "khop": 1.0,
+  "dai": 0.88,
+  "chu": "Mình biết.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 0.96,
+    "chu": "Mình biết"
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 0.88,
+    "chu": "Mình biết."
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 0.88,
+    "chu": "Mình biết"
+   }
+  ]
+ },
+ "s7_17": {
+  "vai": "crush",
+  "loi": "Vậy hãy thành thật với cả hai.",
+  "chon": 2,
+  "khop": 1.0,
+  "dai": 1.52,
+  "chu": "Vậy hãy thành thật với cả hai.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 1.6,
+    "chu": "Vậy hãy thành thật với cả hai."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 1.52,
+    "chu": "Vậy hãy thành thật với cả hai."
+   },
+   {
+    "k": 3,
+    "khop": 0.857,
+    "dai": 1.6,
+    "chu": "Vậy hãy thanh thật với cả hai."
+   }
+  ]
+ },
+ "s7_18": {
+  "vai": "main",
+  "loi": "Có lẽ đã đến lúc mình phải đưa ra quyết định.",
+  "chon": 1,
+  "khop": 1.0,
+  "dai": 3.28,
+  "chu": "Có lẽ đã đến lúc mình phải đưa ra quyết định.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 3.28,
+    "chu": "Có lẽ đã đến lúc mình phải đưa ra quyết định."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 3.44,
+    "chu": "Có lẽ đã đến lúc mình phải đưa ra quyết định."
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 3.44,
+    "chu": "Có lẽ đã đến lúc mình phải đưa ra quyết định."
+   }
+  ]
+ },
+ "s7_19": {
+  "vai": "crush",
+  "loi": "Ngủ ngon nhé, bạn trai giả.",
+  "chon": 3,
+  "khop": 0.833,
+  "dai": 1.36,
+  "chu": "Ngủ ngon nhé bạn trai dà!",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.667,
+    "dai": 1.36,
+    "chu": "Ngủ ngon nhé bạn chạy ra!"
+   },
+   {
+    "k": 2,
+    "khop": 0.5,
+    "dai": 1.36,
+    "chu": "Vũ ngon nhất bạn trái giả!"
+   },
+   {
+    "k": 3,
+    "khop": 0.833,
+    "dai": 1.36,
+    "chu": "Ngủ ngon nhé bạn trai dà!"
+   }
+  ]
+ },
+ "s7_20": {
+  "vai": "main",
+  "loi": "Ngủ ngon...",
+  "chon": 2,
+  "khop": 1.0,
+  "dai": 0.88,
+  "chu": "Ngủ ngon!",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 0.96,
+    "chu": "Ngủ ngon."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 0.88,
+    "chu": "Ngủ ngon!"
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 0.96,
+    "chu": "Ngủ ngon"
+   }
+  ]
+ },
+ "s8_01": {
+  "vai": "main",
+  "loi": "Mình muốn nói chuyện với hai người.",
+  "chon": 3,
+  "khop": 1.0,
+  "dai": 2.24,
+  "chu": "Mình muốn nói chuyện với hai người.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 2.4,
+    "chu": "Mình muốn nói chuyện với hai người."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 2.4,
+    "chu": "Mình muốn nói chuyện với hai người."
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 2.24,
+    "chu": "Mình muốn nói chuyện với hai người."
+   }
+  ]
+ },
+ "s8_02": {
+  "vai": "rival",
+  "loi": "Có chuyện gì?",
+  "chon": 1,
+  "khop": 1.0,
+  "dai": 0.96,
+  "chu": "Có chuyện gì?",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 0.96,
+    "chu": "Có chuyện gì?"
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 1.04,
+    "chu": "Có chuyện gì?"
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 1.12,
+    "chu": "Có chuyện gì?"
+   }
+  ]
+ },
+ "s8_03": {
+  "vai": "crush",
+  "loi": "Cậu định nói gì vậy?",
+  "chon": 2,
+  "khop": 1.0,
+  "dai": 1.12,
+  "chu": "Cậu định nói gì vậy?",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 1.2,
+    "chu": "Cậu định nói gì vậy?"
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 1.12,
+    "chu": "Cậu định nói gì vậy?"
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 1.12,
+    "chu": "Cậu định nói gì vậy?"
+   }
+  ]
+ },
+ "s8_04": {
+  "vai": "main",
+  "loi": "Mình đã suy nghĩ rất nhiều.",
+  "chon": 2,
+  "khop": 1.0,
+  "dai": 2.0,
+  "chu": "Mình đã suy nghĩ rất nhiều.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 2.08,
+    "chu": "Mình đã suy nghĩ rất nhiều."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 2.0,
+    "chu": "Mình đã suy nghĩ rất nhiều."
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 2.08,
+    "chu": "Mình đã suy nghĩ rất nhiều."
+   }
+  ]
+ },
+ "s8_05": {
+  "vai": "main",
+  "loi": "Mình thích Crush. Mình không muốn giả vờ rằng điều đó không đúng.",
+  "chon": 2,
+  "khop": 1.0,
+  "dai": 4.32,
+  "chu": "Mình thích crush, mình không muốn giả vờ rằng điều đó không đúng.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 4.4,
+    "chu": "Mình thích crush. Mình không muốn giả vờ rằng điều đó không đúng."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 4.32,
+    "chu": "Mình thích crush, mình không muốn giả vờ rằng điều đó không đúng."
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 4.8,
+    "chu": "Mình thích crush. Mình không muốn giả vờ rằng điều đó không đúng."
+   }
+  ]
+ },
+ "s8_06": {
+  "vai": "main",
+  "loi": "Nhưng mình cũng không muốn lợi dụng tình cảm của Rival. Vì vậy...",
+  "chon": 3,
+  "khop": 1.0,
+  "dai": 4.0,
+  "chu": "nhưng mình cũng không muốn lợi dụng tình cảm của Rival vì vậy.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 4.08,
+    "chu": "nhưng mình cũng không muốn lợi dụng tình cảm của rival vì vậy."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 4.32,
+    "chu": "nhưng mình cũng không muốn lợi dụng tình cảm của rival vì vậy."
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 4.0,
+    "chu": "nhưng mình cũng không muốn lợi dụng tình cảm của Rival vì vậy."
+   }
+  ]
+ },
+ "s8_07": {
+  "vai": "main",
+  "loi": "Mình xin lỗi. Mình không thể đáp lại tình cảm của cậu như cậu mong muốn.",
+  "chon": 1,
+  "khop": 1.0,
+  "dai": 5.28,
+  "chu": "Mình xin lỗi, mình không thể đáp lại tình cảm của cậu như cậu mong muốn.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 5.28,
+    "chu": "Mình xin lỗi, mình không thể đáp lại tình cảm của cậu như cậu mong muốn."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 5.68,
+    "chu": "Mình xin lỗi. Mình không thể đáp lại tình cảm của cậu như cậu mong muốn."
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 5.68,
+    "chu": "Mình xin lỗi, mình không thể đáp lại tình cảm của cậu như cậu mong muốn."
+   }
+  ]
+ },
+ "s8_08": {
+  "vai": "rival",
+  "loi": "Tôi hiểu.",
+  "chon": 1,
+  "khop": 0.5,
+  "dai": 0.72,
+  "chu": "tôi yêu.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.5,
+    "dai": 0.72,
+    "chu": "tôi yêu."
+   },
+   {
+    "k": 2,
+    "khop": 0.5,
+    "dai": 0.88,
+    "chu": "tôi yêu."
+   },
+   {
+    "k": 3,
+    "khop": 0.5,
+    "dai": 0.8,
+    "chu": "Tó hiểu."
+   }
+  ]
+ },
+ "s8_09": {
+  "vai": "main",
+  "loi": "Cậu không giận sao?",
+  "chon": 2,
+  "khop": 0.75,
+  "dai": 1.52,
+  "chu": "Cậu không dẫn sao?",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.75,
+    "dai": 1.6,
+    "chu": "Cậu không dẫn sao."
+   },
+   {
+    "k": 2,
+    "khop": 0.75,
+    "dai": 1.52,
+    "chu": "Cậu không dẫn sao?"
+   },
+   {
+    "k": 3,
+    "khop": 0.75,
+    "dai": 1.52,
+    "chu": "Cậu không dẫn sao"
+   }
+  ]
+ },
+ "s8_10": {
+  "vai": "rival",
+  "loi": "Tôi thất vọng. Nhưng ít nhất cậu cũng đủ can đảm để nói thật.",
+  "chon": 1,
+  "khop": 1.0,
+  "dai": 3.76,
+  "chu": "tôi thất vọng, nhưng ít nhất cậu cũng đủ can đảm để nói thật.\"",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 3.76,
+    "chu": "tôi thất vọng, nhưng ít nhất cậu cũng đủ can đảm để nói thật.\""
+   },
+   {
+    "k": 2,
+    "khop": 0.929,
+    "dai": 3.6,
+    "chu": "tôi thất vọng, nhưng ít nhất cậu cũng đủ can đàm để nói thật.\""
+   },
+   {
+    "k": 3,
+    "khop": 0.857,
+    "dai": 3.76,
+    "chu": "tôi thất vọng, nhưng ít nhất cậu cũng đủ căn đàm để nói thật."
+   }
+  ]
+ },
+ "s8_11": {
+  "vai": "rival",
+  "loi": "Đừng nghĩ rằng cậu đã thắng.",
+  "chon": 2,
+  "khop": 1.0,
+  "dai": 1.68,
+  "chu": "Đừng nghĩ rằng cậu đã thắng.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 1.92,
+    "chu": "Đừng nghĩ rằng cậu đã thắng"
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 1.68,
+    "chu": "Đừng nghĩ rằng cậu đã thắng."
+   },
+   {
+    "k": 3,
+    "khop": 0.833,
+    "dai": 2.08,
+    "chu": "Lưng nghĩ rằng, Cậu đã thắng."
+   }
+  ]
+ },
+ "s8_12": {
+  "vai": "crush",
+  "loi": "Mình đâu có nói vậy.",
+  "chon": 1,
+  "khop": 1.0,
+  "dai": 1.12,
+  "chu": "Mình đâu có nói vậy.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 1.12,
+    "chu": "Mình đâu có nói vậy."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 1.12,
+    "chu": "mình đâu có nói vậy."
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 1.12,
+    "chu": "Mình đâu có nói vậy?"
+   }
+  ]
+ },
+ "s8_13": {
+  "vai": "rival",
+  "loi": "Tốt. Vì tôi vẫn chưa bỏ cuộc.",
+  "chon": 2,
+  "khop": 1.0,
+  "dai": 2.16,
+  "chu": "Tốt, vì tôi vẫn chưa bỏ cuộc.\"",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 2.24,
+    "chu": "Tốt, vì tôi vẫn chưa bỏ cuộc."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 2.16,
+    "chu": "Tốt, vì tôi vẫn chưa bỏ cuộc.\""
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 2.16,
+    "chu": "Tốt vì tôi vẫn chưa bỏ cuộc."
+   }
+  ]
+ },
+ "s8_14": {
+  "vai": "main",
+  "loi": "Khoan... ý cậu là sao?!",
+  "chon": 1,
+  "khop": 1.0,
+  "dai": 1.92,
+  "chu": "Khoan, ý cậu là sao?",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 1.92,
+    "chu": "Khoan, ý cậu là sao?"
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 2.24,
+    "chu": "Khoan, ý cậu là sao?"
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 2.16,
+    "chu": "Khoan, ý cậu là sao?"
+   }
+  ]
+ },
+ "s8_15": {
+  "vai": "rival",
+  "loi": "Tôi vẫn thích cậu. Nhưng tôi sẽ không ép cậu chọn tôi.",
+  "chon": 1,
+  "khop": 1.0,
+  "dai": 3.44,
+  "chu": "Tôi vẫn thích cậu, nhưng tôi sẽ không ép cậu chọn tôi.\"",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 3.44,
+    "chu": "Tôi vẫn thích cậu, nhưng tôi sẽ không ép cậu chọn tôi.\""
+   },
+   {
+    "k": 2,
+    "khop": 0.917,
+    "dai": 3.52,
+    "chu": "Tôi vẫn thích cậu, nhưng tôi sẽ không ép cậu trọn tôi."
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 3.6,
+    "chu": "Tôi vẫn thích cậu, nhưng tôi sẽ không ép cậu chọn tôi.\""
+   }
+  ]
+ },
+ "s8_16": {
+  "vai": "main",
+  "loi": "Cô ấy vừa từ chối bỏ cuộc một cách lịch sự. Tôi không biết phải phản ứng thế nào nữa.",
+  "chon": 3,
+  "khop": 1.0,
+  "dai": 6.08,
+  "chu": "Cô ấy vừa từ chối bỏ cuộc một cách lịch sự, tôi không biết phải phản ứng thế nào nữa.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 6.32,
+    "chu": "Cô ấy vừa từ chối bỏ cuộc một cách lịch sự. Tôi không biết phải phản ứng thế nào nữa."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 6.48,
+    "chu": "Cô ấy vừa từ chối bỏ cuộc một cách lịch sự, tôi không biết phải phản ứng thế nào nữa."
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 6.08,
+    "chu": "Cô ấy vừa từ chối bỏ cuộc một cách lịch sự, tôi không biết phải phản ứng thế nào nữa."
+   }
+  ]
+ },
+ "s8_17": {
+  "vai": "crush",
+  "loi": "Vậy còn chúng ta?",
+  "chon": 1,
+  "khop": 1.0,
+  "dai": 1.12,
+  "chu": "Vậy còn chúng ta?",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 1.12,
+    "chu": "Vậy còn chúng ta?"
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 1.12,
+    "chu": "Vậy còn chúng ta?"
+   },
+   {
+    "k": 3,
+    "khop": 0.75,
+    "dai": 1.04,
+    "chu": "Gọi còn chúng ta!"
+   }
+  ]
+ },
+ "s8_18": {
+  "vai": "main",
+  "loi": "Chúng ta... có thể thử hẹn hò thật không?",
+  "chon": 2,
+  "khop": 1.0,
+  "dai": 3.04,
+  "chu": "Chúng ta có thể thử hẹn hò thật không?",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 3.12,
+    "chu": "Chúng ta có thể thử hẹn hò thật không?"
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 3.04,
+    "chu": "Chúng ta có thể thử hẹn hò thật không?"
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 3.04,
+    "chu": "Chúng ta có thể thử hẹn hò thật không?"
+   }
+  ]
+ },
+ "s8_19": {
+  "vai": "crush",
+  "loi": "Mình chờ câu đó lâu rồi đấy.",
+  "chon": 1,
+  "khop": 1.0,
+  "dai": 1.44,
+  "chu": "Mình chờ câu đó lâu rồi đấy.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 1.44,
+    "chu": "Mình chờ câu đó lâu rồi đấy."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 1.52,
+    "chu": "Mình chờ câu đó lâu rồi đấy."
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 1.6,
+    "chu": "Mình chờ câu đó lâu rồi đấy."
+   }
+  ]
+ },
+ "s8_20": {
+  "vai": "main",
+  "loi": "Vậy... mình có thể nắm tay cậu không?",
+  "chon": 2,
+  "khop": 1.0,
+  "dai": 2.72,
+  "chu": "Vậy mình có thể nắm tay cậu không?",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 3.12,
+    "chu": "Vậy mình có thể nắm tay cậu không?"
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 2.72,
+    "chu": "Vậy mình có thể nắm tay cậu không?"
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 2.8,
+    "chu": "Vậy, mình có thể nắm tay cậu không?"
+   }
+  ]
+ },
+ "s8_21": {
+  "vai": "crush",
+  "loi": "Được chứ.",
+  "chon": 3,
+  "khop": 1.0,
+  "dai": 0.56,
+  "chu": "Được chứ!",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 0.64,
+    "chu": "Được chứ?"
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 0.64,
+    "chu": "Được chứ?"
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 0.56,
+    "chu": "Được chứ!"
+   }
+  ]
+ },
+ "s9_01": {
+  "vai": "gamer",
+  "loi": "Xin lỗi đã phá hỏng khoảnh khắc lãng mạn này.",
+  "chon": 3,
+  "khop": 0.9,
+  "dai": 3.12,
+  "chu": "Xin lỗi đã phá hổng khoảnh khắc lãng mạn này.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.9,
+    "dai": 3.84,
+    "chu": "Xin lỗi đã phá hỏng khoảnh khắc lãng mạng này."
+   },
+   {
+    "k": 2,
+    "khop": 0.8,
+    "dai": 3.04,
+    "chu": "Xin lỗi đã phá hổng khoảnh khắc lãng mạng này."
+   },
+   {
+    "k": 3,
+    "khop": 0.9,
+    "dai": 3.12,
+    "chu": "Xin lỗi đã phá hổng khoảnh khắc lãng mạn này."
+   }
+  ]
+ },
+ "s9_02": {
+  "vai": "main",
+  "loi": "Cậu muốn gì?",
+  "chon": 1,
+  "khop": 1.0,
+  "dai": 0.96,
+  "chu": "Cậu muốn gì?",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 0.96,
+    "chu": "Cậu muốn gì?"
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 1.04,
+    "chu": "Cậu muốn gì?"
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 1.12,
+    "chu": "Cậu muốn gì?"
+   }
+  ]
+ },
+ "s9_03": {
+  "vai": "gamer",
+  "loi": "Tôi có một món quà cho hai người.",
+  "chon": 3,
+  "khop": 1.0,
+  "dai": 2.16,
+  "chu": "Tôi có 1 món quà cho 2 người.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 2.24,
+    "chu": "Tôi có 1 món quà cho 2 người."
+   },
+   {
+    "k": 2,
+    "khop": 0.875,
+    "dai": 2.16,
+    "chu": "Tôi có 1 món quài cho 2 người."
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 2.16,
+    "chu": "Tôi có 1 món quà cho 2 người."
+   }
+  ]
+ },
+ "s9_04": {
+  "vai": "crush",
+  "loi": "Món quà gì?",
+  "chon": 1,
+  "khop": 0.667,
+  "dai": 0.88,
+  "chu": "Món quả gì?",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.667,
+    "dai": 0.88,
+    "chu": "Món quả gì?"
+   },
+   {
+    "k": 2,
+    "khop": 0.667,
+    "dai": 0.88,
+    "chu": "Món quả gì?"
+   },
+   {
+    "k": 3,
+    "khop": 0.667,
+    "dai": 0.88,
+    "chu": "Món quả gì?"
+   }
+  ]
+ },
+ "s9_05": {
+  "vai": "gamer",
+  "loi": "Một video cực kỳ cảm động.",
+  "chon": 2,
+  "khop": 1.0,
+  "dai": 2.08,
+  "chu": "Một video cực kỳ cảm động.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 2.16,
+    "chu": "một video cực kỳ cảm động."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 2.08,
+    "chu": "Một video cực kỳ cảm động."
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 2.24,
+    "chu": "Một video cực kỳ cảm động."
+   }
+  ]
+ },
+ "s9_06": {
+  "vai": "main",
+  "loi": "Crush... mình nghĩ cậu rất đặc biệt...",
+  "chon": 2,
+  "khop": 1.0,
+  "dai": 2.72,
+  "chu": "Crush, mình nghĩ cậu rất đặc biệt.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.857,
+    "dai": 2.64,
+    "chu": "Crash. Mình nghĩ cậu rất đặc biệt."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 2.72,
+    "chu": "Crush, mình nghĩ cậu rất đặc biệt."
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 2.88,
+    "chu": "Crush. Mình nghĩ cậu rất đặc biệt."
+   }
+  ]
+ },
+ "s9_07": {
+  "vai": "main",
+  "loi": "Ôi trời ơi!",
+  "chon": 1,
+  "khop": 1.0,
+  "dai": 1.12,
+  "chu": "Ôi trời ơi!",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 1.12,
+    "chu": "Ôi trời ơi!"
+   },
+   {
+    "k": 2,
+    "khop": 0.667,
+    "dai": 1.36,
+    "chu": "Úi trời ơi!"
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 1.2,
+    "chu": "Ôi trời ơi"
+   }
+  ]
+ },
+ "s9_09": {
+  "vai": "main",
+  "loi": "Tắt nó đi!",
+  "chon": 2,
+  "khop": 1.0,
+  "dai": 0.96,
+  "chu": "Tắt nó đi.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 1.12,
+    "chu": "Tắt nó đi."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 0.96,
+    "chu": "Tắt nó đi."
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 1.12,
+    "chu": "Tắt nó đi."
+   }
+  ]
+ },
+ "s9_10": {
+  "vai": "gamer",
+  "loi": "Khoan! Còn phần hay nhất!",
+  "chon": 1,
+  "khop": 1.0,
+  "dai": 2.08,
+  "chu": "Khoan, còn phần hay nhất?",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 2.08,
+    "chu": "Khoan, còn phần hay nhất?"
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 2.24,
+    "chu": "Khoan! Còn phần hay nhất!"
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 2.08,
+    "chu": "Khoan, còn phần hay nhất?"
+   }
+  ]
+ },
+ "s9_11": {
+  "vai": "main",
+  "loi": "Không sao. Nếu cô ấy từ chối, mình sẽ chuyển đến một đất nước khác.",
+  "chon": 3,
+  "khop": 1.0,
+  "dai": 5.2,
+  "chu": "Không sao, nếu cô ấy từ chối, mình sẽ chuyển đến một đất nước khác.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 5.36,
+    "chu": "Không sao. Nếu cô ấy từ chối, mình sẽ chuyển đến một đất nước khác."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 5.36,
+    "chu": "Không sao, nếu cô ấy từ chối, mình sẽ chuyển đến một đất nước khác."
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 5.2,
+    "chu": "Không sao, nếu cô ấy từ chối, mình sẽ chuyển đến một đất nước khác."
+   }
+  ]
+ },
+ "s9_12": {
+  "vai": "bestie",
+  "loi": "Cậu định chuyển đi đâu?",
+  "chon": 2,
+  "khop": 0.8,
+  "dai": 1.2,
+  "chu": "Công định chuyển đi đâu?",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.4,
+    "dai": 1.12,
+    "chu": "Câu định chuyến gì đâu?"
+   },
+   {
+    "k": 2,
+    "khop": 0.8,
+    "dai": 1.2,
+    "chu": "Công định chuyển đi đâu?"
+   },
+   {
+    "k": 3,
+    "khop": 0.6,
+    "dai": 1.12,
+    "chu": "Câu định chuyển gì đâu?"
+   }
+  ]
+ },
+ "s9_13": {
+  "vai": "main",
+  "loi": "Nơi không có tình yêu.",
+  "chon": 2,
+  "khop": 1.0,
+  "dai": 1.52,
+  "chu": "nơi không có tình yêu.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 1.92,
+    "chu": "nơi không có tình yêu."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 1.52,
+    "chu": "nơi không có tình yêu."
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 1.6,
+    "chu": "nơi không có tình yêu."
+   }
+  ]
+ },
+ "s9_14": {
+  "vai": "crush",
+  "loi": "Cậu đã tập tỏ tình với mình từ trước sao?",
+  "chon": 3,
+  "khop": 0.9,
+  "dai": 2.0,
+  "chu": "Cậu đã tập tỏ tình với mình từ trước sau.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.9,
+    "dai": 2.24,
+    "chu": "Cậu đã tập tỏ tình với mình từ trước sau."
+   },
+   {
+    "k": 2,
+    "khop": 0.9,
+    "dai": 2.08,
+    "chu": "Cậu đã tập tỏ tình với mình từ trước sau."
+   },
+   {
+    "k": 3,
+    "khop": 0.9,
+    "dai": 2.0,
+    "chu": "Cậu đã tập tỏ tình với mình từ trước sau."
+   }
+  ]
+ },
+ "s9_15": {
+  "vai": "main",
+  "loi": "Mình có thể giải thích.",
+  "chon": 3,
+  "khop": 1.0,
+  "dai": 1.52,
+  "chu": "Mình có thể giải thích.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 1.6,
+    "chu": "Mình có thể giải thích."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 1.76,
+    "chu": "Mình có thể giải thích."
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 1.52,
+    "chu": "Mình có thể giải thích."
+   }
+  ]
+ },
+ "s9_16": {
+  "vai": "rival",
+  "loi": "Không cần. Tôi đã xem hết rồi.",
+  "chon": 1,
+  "khop": 1.0,
+  "dai": 2.16,
+  "chu": "Không cần. Tôi đã xem hết rồi.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 2.16,
+    "chu": "Không cần. Tôi đã xem hết rồi."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 2.24,
+    "chu": "Không cần tôi đã xem hết rồi."
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 2.32,
+    "chu": "Không cần. Tôi đã xem hết rồi."
+   }
+  ]
+ },
+ "s9_17": {
+  "vai": "main",
+  "loi": "Tại sao tất cả mọi người đều xem được video này?!",
+  "chon": 2,
+  "khop": 1.0,
+  "dai": 3.44,
+  "chu": "Tại sao tất cả mọi người đều xem được video này?",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 3.6,
+    "chu": "Tại sao tất cả mọi người đều xem được video này?"
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 3.44,
+    "chu": "Tại sao tất cả mọi người đều xem được video này?"
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 3.52,
+    "chu": "Tại sao tất cả mọi người đều xem được video này?"
+   }
+  ]
+ },
+ "s9_18": {
+  "vai": "gamer",
+  "loi": "Vì tôi đã gửi vào nhóm chat.",
+  "chon": 2,
+  "khop": 0.857,
+  "dai": 1.92,
+  "chu": "vì tôi đã gửi vào nhóm chát.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.857,
+    "dai": 2.08,
+    "chu": "vì tôi đã gửi vào nhóm chát."
+   },
+   {
+    "k": 2,
+    "khop": 0.857,
+    "dai": 1.92,
+    "chu": "vì tôi đã gửi vào nhóm chát."
+   },
+   {
+    "k": 3,
+    "khop": 0.857,
+    "dai": 2.4,
+    "chu": "vì tôi đã gửi vào nhóm chát."
+   }
+  ]
+ },
+ "s9_19": {
+  "vai": "side",
+  "loi": "Dễ thương quá! Chúc mừng hai người nhé!",
+  "chon": 2,
+  "khop": 0.75,
+  "dai": 2.48,
+  "chu": "Dạ cương quá, chúc mừng hai người nhé!",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.625,
+    "dai": 2.32,
+    "chu": "Dễ kênh quá, trúc mừng hai người nha."
+   },
+   {
+    "k": 2,
+    "khop": 0.75,
+    "dai": 2.48,
+    "chu": "Dạ cương quá, chúc mừng hai người nhé!"
+   },
+   {
+    "k": 3,
+    "khop": 0.75,
+    "dai": 2.48,
+    "chu": "Để thương quá, trúc mừng 2 người nhé!"
+   }
+  ]
+ },
+ "s9_20": {
+  "vai": "main",
+  "loi": "Mình sẽ xóa nhóm chat này.",
+  "chon": 3,
+  "khop": 0.833,
+  "dai": 2.0,
+  "chu": "Mình sẽ xóa nhóm chất này.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.833,
+    "dai": 2.16,
+    "chu": "Mình sẽ xóa nhóm chát này."
+   },
+   {
+    "k": 2,
+    "khop": 0.833,
+    "dai": 2.16,
+    "chu": "Mình sẽ xóa nhóm chát này."
+   },
+   {
+    "k": 3,
+    "khop": 0.833,
+    "dai": 2.0,
+    "chu": "Mình sẽ xóa nhóm chất này."
+   }
+  ]
+ },
+ "s9_21": {
+  "vai": "gamer",
+  "loi": "Cậu không thể. Tôi là quản trị viên.",
+  "chon": 3,
+  "khop": 1.0,
+  "dai": 2.8,
+  "chu": "Cậu không thể. Tôi là quản trị viên.\"",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 3.12,
+    "chu": "Cậu không thể. Tôi là quản trị viên."
+   },
+   {
+    "k": 2,
+    "khop": 0.875,
+    "dai": 2.72,
+    "chu": "Cậu không thể. Tôi là quãng trị viên.\""
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 2.8,
+    "chu": "Cậu không thể. Tôi là quản trị viên.\""
+   }
+  ]
+ },
+ "s9_22": {
+  "vai": "main",
+  "loi": "Tôi đã tìm được tình yêu. Nhưng tôi cũng đã đánh mất quyền riêng tư.",
+  "chon": 2,
+  "khop": 1.0,
+  "dai": 4.48,
+  "chu": "Tôi đã tìm được tình yêu, nhưng tôi cũng đã đánh mất quyền riêng tư.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 4.64,
+    "chu": "tôi đã tìm được tình yêu, nhưng tôi cũng đã đánh mất quyền riêng tư."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 4.48,
+    "chu": "Tôi đã tìm được tình yêu, nhưng tôi cũng đã đánh mất quyền riêng tư."
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 4.8,
+    "chu": "Tôi đã tìm được tình yêu, nhưng tôi cũng đã đánh mất quyền riêng tư."
+   }
+  ]
+ },
+ "s9_23": {
+  "vai": "crush",
+  "loi": "Đừng lo. Mình thấy video đó dễ thương mà.",
+  "chon": 1,
+  "khop": 1.0,
+  "dai": 2.08,
+  "chu": "Đừng lo, mình thấy video đó dễ thương mà!",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 2.08,
+    "chu": "Đừng lo, mình thấy video đó dễ thương mà!"
+   },
+   {
+    "k": 2,
+    "khop": 0.889,
+    "dai": 2.08,
+    "chu": "Đừng lo mình thấy video đó sẽ thương mà."
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 2.08,
+    "chu": "Đừng lo mình thấy video đó dễ thương mà!"
+   }
+  ]
+ },
+ "s9_24": {
+  "vai": "main",
+  "loi": "Thật sao?",
+  "chon": 3,
+  "khop": 1.0,
+  "dai": 1.04,
+  "chu": "Thật sao.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.0,
+    "dai": 1.12,
+    "chu": "Cắt xao."
+   },
+   {
+    "k": 2,
+    "khop": 0.5,
+    "dai": 1.04,
+    "chu": "Thật xào."
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 1.04,
+    "chu": "Thật sao."
+   }
+  ]
+ },
+ "s9_25": {
+  "vai": "crush",
+  "loi": "Ừ. Nhưng lần sau, cậu có thể tập tỏ tình mà không cần tuyên bố sẽ chuyển quốc gia được không?",
+  "chon": 1,
+  "khop": 1.0,
+  "dai": 4.32,
+  "chu": "Ừ, nhưng lần sau, cậu có thể tập tỏ tình mà không cần tuyên bố sẽ chuyển quốc gia được không?",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 4.32,
+    "chu": "Ừ, nhưng lần sau, cậu có thể tập tỏ tình mà không cần tuyên bố sẽ chuyển quốc gia được không?"
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 4.64,
+    "chu": "Ừ, nhưng lần sau, cậu có thể tập tỏ tình mà không cần tuyên bố sẽ chuyển quốc gia được không?"
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 4.48,
+    "chu": "Ừ, nhưng lần sau, cậu có thể tập tỏ tình mà không cần tuyên bố sẽ chuyển quốc gia được không?"
+   }
+  ]
+ },
+ "s9_26": {
+  "vai": "main",
+  "loi": "Mình sẽ cố.",
+  "chon": 2,
+  "khop": 1.0,
+  "dai": 1.12,
+  "chu": "Mình sẽ cố.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 1.2,
+    "chu": "Mình sẽ cố."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 1.12,
+    "chu": "Mình sẽ cố."
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 1.36,
+    "chu": "Mình sẽ cố."
+   }
+  ]
+ },
+ "s9_27": {
+  "vai": "rival",
+  "loi": "Dù sao thì, tôi vẫn sẽ có ngày khiến cậu hối hận vì đã không chọn tôi.",
+  "chon": 2,
+  "khop": 1.0,
+  "dai": 4.4,
+  "chu": "Dù sao thì, tôi vẫn sẽ có ngày khiến cậu hối hận vì đã không chọn tôi.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 4.64,
+    "chu": "Dù sao thì tôi vẫn sẽ có ngày khiến cậu hối hận vì đã không chọn tôi."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 4.4,
+    "chu": "Dù sao thì, tôi vẫn sẽ có ngày khiến cậu hối hận vì đã không chọn tôi."
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 4.72,
+    "chu": "Dù sao thì tôi vẫn sẽ có ngày khiến cậu hối hận vì đã không chọn tôi."
+   }
+  ]
+ },
+ "s9_28": {
+  "vai": "main",
+  "loi": "Cậu có thể đừng nói những câu như phản diện trong phim được không?!",
+  "chon": 3,
+  "khop": 1.0,
+  "dai": 4.16,
+  "chu": "Cậu có thể đừng nói những câu như phản diện trong phim được không?",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 0.929,
+    "dai": 4.4,
+    "chu": "Cậu có thể đừng nói miễn câu như phản diện trong phim được không?"
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 4.32,
+    "chu": "Cậu có thể đừng nói những câu như phản diện trong phim được không?"
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 4.16,
+    "chu": "Cậu có thể đừng nói những câu như phản diện trong phim được không?"
+   }
+  ]
+ },
+ "s9_29": {
+  "vai": "gamer",
+  "loi": "Tôi đã quay lại câu đó rồi.",
+  "chon": 3,
+  "khop": 1.0,
+  "dai": 2.0,
+  "chu": "Tôi đã quay lại câu đó rồi.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 2.08,
+    "chu": "Tôi đã quay lại câu đó rồi."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 2.32,
+    "chu": "tôi đã quay lại câu đó rồi."
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 2.0,
+    "chu": "Tôi đã quay lại câu đó rồi."
+   }
+  ]
+ },
+ "s9_30": {
+  "vai": "main",
+  "loi": "Đừng đăng nữa!",
+  "chon": 3,
+  "khop": 1.0,
+  "dai": 1.12,
+  "chu": "Đừng đăng nữa!",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 1.2,
+    "chu": "Đừng đăng nữa!"
+   },
+   {
+    "k": 2,
+    "khop": 0.667,
+    "dai": 1.12,
+    "chu": "Đừng trăng nữa."
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 1.12,
+    "chu": "Đừng đăng nữa!"
+   }
+  ]
+ },
+ "o_01": {
+  "vai": "main",
+  "loi": "Nếu có hai cô gái cùng thích bạn, bạn sẽ làm gì?",
+  "chon": 1,
+  "khop": 1.0,
+  "dai": 3.6,
+  "chu": "Nếu có 2 cô gái cùng thích bạn, bạn sẽ làm gì?",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 3.6,
+    "chu": "Nếu có 2 cô gái cùng thích bạn, bạn sẽ làm gì?"
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 3.84,
+    "chu": "Nếu có 2 cô gái cùng thích bạn, bạn sẽ làm gì?"
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 3.68,
+    "chu": "Nếu có hai cô gái cùng thích bạn, bạn sẽ làm gì?"
+   }
+  ]
+ },
+ "o_02": {
+  "vai": "main",
+  "loi": "Còn tôi? Tôi nghĩ mình cần một kỳ nghỉ... ở một đất nước không có Wi-Fi.",
+  "chon": 1,
+  "khop": 1.0,
+  "dai": 5.68,
+  "chu": "Còn tôi, tôi nghĩ mình cần một kỳ nghỉ, ở một đất nước không có Wi-Fi.",
+  "cac_ban": [
+   {
+    "k": 1,
+    "khop": 1.0,
+    "dai": 5.68,
+    "chu": "Còn tôi, tôi nghĩ mình cần một kỳ nghỉ, ở một đất nước không có Wi-Fi."
+   },
+   {
+    "k": 2,
+    "khop": 1.0,
+    "dai": 5.68,
+    "chu": "Còn tôi, tôi nghĩ mình cần một kỳ nghỉ ở một đất nước không có Wi-Fi."
+   },
+   {
+    "k": 3,
+    "khop": 1.0,
+    "dai": 5.68,
+    "chu": "Còn tôi, tôi nghĩ mình cần một kỳ nghỉ, ở một đất nước không có Wi-Fi."
+   }
+  ]
+ }
+}

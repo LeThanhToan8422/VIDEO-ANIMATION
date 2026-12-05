@@ -1,0 +1,207 @@
+# id|vai|lời (vai: main, crush, bestie, rival, side, gamer). Lời ĐỌC: chữ in hoa viết thường, số viết thành chữ. Bỏ các câu "..." (im lặng). Tin nhắn/chữ trên màn hình là thẻ chữ (T) trong dung.txt, không đọc.
+s1_01|main|Có một câu nói mà mọi chàng trai đều muốn nghe từ cô gái mình thích...
+s1_02|crush|Cậu có thể... giả làm bạn trai mình được không?
+s1_03|main|Khoan đã. Mình vừa nghe thấy gì vậy?
+s1_04|crush|Bạn trai. Giả. Của mình.
+s1_05|main|Cậu vừa nói... bạn trai?
+s1_06|crush|Ừ.
+s1_07|main|Của cậu?
+s1_08|crush|Đúng rồi.
+s1_09|main|Và người đó là... mình?
+s1_10|crush|Nếu cậu không muốn thì thôi.
+s1_11|main|Không! Ý mình là... có! Mình muốn!
+s1_12|main|Đây rồi! Cuối cùng! Sau bao nhiêu ngày tháng đau khổ, vũ trụ đã quyết định trả công cho mình!
+s1_13|crush|Cậu vui đến vậy sao?
+s1_14|main|Không... mình chỉ đang ủng hộ tình bạn thôi.
+s1_15|crush|Tình bạn?
+s1_16|main|Ý mình là tình... bạn trai!
+s1_17|crush|Cậu đúng là kỳ lạ.
+s1_18|main|Tuyệt vời. Mới bắt đầu đã tự biến mình thành trò hề.
+s2_01|crush|Trước khi bắt đầu, chúng ta cần thống nhất vài quy tắc.
+s2_02|main|Quy tắc? Được! Mình rất chuyên nghiệp trong các mối quan hệ!
+s2_03|crush|Thứ nhất, chúng ta chỉ giả làm người yêu trước mặt mọi người.
+s2_04|main|Được.
+s2_05|crush|Thứ hai, không được tự ý ôm mình.
+s2_06|main|Được.
+s2_07|crush|Thứ ba, không được hôn mình.
+s2_08|main|Được.
+s2_09|crush|Thứ tư, không được ghen khi mình nói chuyện với người khác.
+s2_10|main|Được.
+s2_11|crush|Thứ năm, tuyệt đối không được yêu mình thật.
+s2_12|main|Cái gì?
+s2_13|crush|Không được yêu mình thật.
+s2_14|main|À... cái đó...
+s2_15|main|Yên tâm. Mình là người rất lý trí.
+s2_16|main|Lý trí của mình đã nghỉ việc từ lâu rồi.
+s2_17|crush|Cậu nghe rõ chưa?
+s2_18|main|Rõ. Rõ như ban ngày.
+s2_19|crush|Vậy ký đi.
+s2_20|crush|Cậu thậm chí còn chưa đọc hết.
+s2_21|main|Tình yêu... à không, hợp đồng mà! Mình tin tưởng cậu!
+s2_22|crush|Chúng ta bắt đầu từ ngày mai nhé.
+s2_23|main|Ngày mai?
+s2_24|crush|Ừ. Có một người cứ liên tục theo đuổi mình. Mình muốn anh ta nghĩ rằng mình đã có bạn trai.
+s2_25|main|Người đó là ai?
+s2_26|crush|Cậu không cần biết đâu.
+s2_27|main|Không cần biết? Tuyệt. Mình vừa nhận một công việc mà ngay cả khách hàng cũng không chịu tiết lộ thông tin.
+s3_01|main|Được rồi. Hôm nay mình sẽ trở thành một người bạn trai hoàn hảo.
+s3_02|main|Chào em, công chúa.
+s3_03|main|Không. Nghe như ông chú bán bảo hiểm.
+s3_04|main|Chào em, bé yêu.
+s3_05|main|Mình cần được cấp cứu.
+s3_06|crush|Cậu sẵn sàng chưa?
+s3_07|main|Luôn sẵn sàng!
+s3_08|crush|Vậy nắm tay mình nhé.
+s3_09|main|Bây giờ luôn sao?
+s3_10|crush|Chúng ta đang giả làm người yêu mà.
+s3_11|main|Đúng! Người yêu! Mình biết!
+s3_12|main|Tay cô ấy... đang ở trong tay mình...
+s3_13|crush|Sao tay cậu lạnh vậy?
+s3_14|main|Vì... mình vừa nhìn thấy tương lai.
+s3_15|crush|Tương lai gì?
+s3_16|main|Tương lai mình phải đi khám tim.
+s3_17|bestie|Ơ kìa! Hai người đang nắm tay nhau à?
+s3_18|main|Không! À... có! Ý mình là...
+s3_19|crush|Bọn mình đang hẹn hò.
+s3_20|side|Thật sao?! Mình tưởng hai người chỉ là bạn cùng nhà!
+s3_21|bestie|Khoan... Từ khi nào?!
+s3_22|main|Từ... từ hôm qua!
+s3_23|bestie|Hôm qua? Vậy hôm kia cậu còn nói với tôi rằng cậu không có cơ hội với Crush mà?
+s3_24|main|Đó là chuyện của một Main Character khác!
+s3_25|bestie|À. Vậy chắc tôi đang nói chuyện với phiên bản lỗi.
+s3_26|bestie|Hai người trông giống một cặp đôi thật đấy.
+s3_27|bestie|Đặc biệt là giống hai người đang bị bắt cóc và phải diễn theo kịch bản.
+s3_28|main|Cậu không thể để tôi hạnh phúc dù chỉ năm phút à?!
+s4_01|bestie|Được rồi. Nếu đã giả làm người yêu thì phải diễn cho giống!
+s4_02|main|Chúng tôi đang diễn rất tốt mà!
+s4_03|bestie|Cậu vừa nắm tay Crush như đang cầm một quả bom.
+s4_04|crush|Mình thấy cũng dễ thương mà.
+s4_05|bestie|Không! Cần tự nhiên hơn!
+s4_06|bestie|Bài tập số một: nhìn vào mắt nhau trong mười giây.
+s4_07|main|Dễ thôi!
+s4_08|bestie|Bắt đầu!
+s4_09|main|Đừng nhìn môi cô ấy. Đừng nhìn môi cô ấy. Đừng...
+s4_10|bestie|Tôi thấy hết đấy!
+s4_11|main|Tôi đang kiểm tra xem cô ấy có dính thức ăn không!
+s4_12|crush|Mình chưa ăn gì cả.
+s4_13|main|Vậy thì... kiểm tra trước!
+s4_14|bestie|Tuyệt. Bài tập số hai: gọi nhau bằng biệt danh tình cảm.
+s4_15|main|Không đời nào.
+s4_16|bestie|Cậu muốn Crush bị phát hiện là đang giả vờ hẹn hò sao?
+s4_17|crush|Vậy cậu gọi mình là gì?
+s4_18|main|Bánh bao?
+s4_19|crush|Hả?
+s4_20|main|Không... công chúa bánh bao?
+s4_21|bestie|Tôi xin nghỉ làm bạn của cậu.
+s4_22|crush|Mình thích tên đó.
+s4_23|main|Thật à?
+s4_24|crush|Ừ. Nghe ngốc nghếch nhưng dễ thương.
+s4_25|bestie|Được rồi. Tôi sẽ đi mua thuốc đau đầu.
+s5_01|rival|Ồ. Hai người đang làm gì vậy?
+s5_02|crush|Bọn mình đang hẹn hò.
+s5_03|rival|Cậu?
+s5_04|main|Đúng. Tôi.
+s5_05|rival|Thú vị thật.
+s5_06|main|Cảm ơn.
+s5_07|rival|Tôi không khen cậu.
+s5_08|main|À.
+s5_09|rival|Tôi không biết cậu có điểm gì hấp dẫn đến vậy.
+s5_10|main|Có lẽ là sự khiêm tốn.
+s5_11|rival|Cậu có khiêm tốn sao?
+s5_12|main|Không. Nhưng tôi có thể giả vờ.
+s5_13|rival|Dù sao thì... chúc mừng.
+s5_14|main|Khoan đã. Rival vừa chúc mừng mình? Cô ấy bị sốt à?
+s5_15|rival|Tại sao lại là tên ngốc đó chứ?
+s5_16|gamer|Cậu đang nói chuyện một mình à?
+s5_17|rival|Không.
+s5_18|gamer|Vậy cậu đang nói chuyện với ai?
+s5_19|rival|Không ai cả!
+s5_20|gamer|Ồ. Vậy chắc tôi vừa nghe thấy tiếng ghen tuông phát ra từ không khí.
+s5_21|rival|Cậu muốn bị khóa tài khoản không?
+s5_22|gamer|Tôi chỉ hỏi thôi mà!
+s6_01|main|Cô ấy mời mình đi ăn?!
+s6_02|crush|Cậu có vẻ vui nhỉ?
+s6_03|main|Không. Bình thường thôi.
+s6_04|crush|Cậu đang cười mà.
+s6_05|main|Đây là biểu cảm trung lập của mình.
+s6_06|crush|Vậy biểu cảm vui vẻ của cậu chắc đáng sợ lắm.
+s6_07|crush|Cảm ơn nhé.
+s6_08|main|Không có gì.
+s6_09|crush|Cậu ổn chứ?
+s6_10|main|Mình vừa đánh rơi sự nam tính.
+s6_11|crush|Cậu biết không... ở bên cậu khá vui đấy.
+s6_12|main|Thật sao?
+s6_13|crush|Ừ. Cậu rất ngốc, nhưng không hiểu sao mình lại thấy thoải mái.
+s6_14|main|Mình sẽ coi đó là lời khen.
+s6_15|crush|Cậu nên thế.
+s6_16|main|Cô ấy vừa chạm vào mặt mình...
+s6_17|crush|Sao cậu lại im lặng?
+s6_18|main|Mình đang cố không ngất.
+s6_19|crush|Cậu thật sự kỳ lạ.
+s6_20|rival|Hai người đó... trông vui vẻ thật.
+s6_21|rival|Không. Mình không quan tâm.
+s6_22|rival|Tắt điện thoại đi!
+s7_01|bestie|Này. Tôi hỏi thật nhé.
+s7_02|main|Gì?
+s7_03|bestie|Cậu và Crush thực sự đang yêu nhau à?
+s7_04|bestie|Đừng nói dối. Tôi biết hai người đang giả vờ.
+s7_05|main|Cậu biết từ bao giờ?!
+s7_06|bestie|Từ lúc cậu gọi Crush là bánh bao.
+s7_07|main|Cái biệt danh đó có vấn đề gì?!
+s7_08|bestie|Không. Chỉ là người bình thường không gọi người yêu mình như gọi món ăn sáng.
+s7_09|main|Được rồi. Bọn tôi chỉ giả làm người yêu thôi.
+s7_10|bestie|Tại sao?
+s7_11|main|Crush muốn tránh một người đang theo đuổi cô ấy.
+s7_12|bestie|Ai vậy?
+s7_13|main|Cô ấy không nói.
+s7_14|bestie|Cậu có nghĩ người đó thật sự đáng sợ không?
+s7_15|main|Không biết.
+s7_16|bestie|Hay người đó giàu có, đẹp trai, thông minh?
+s7_17|main|Vậy thì tại sao cô ấy lại chọn tôi?
+s7_18|bestie|Đúng. Câu hỏi hay đấy.
+s7_19|main|Cậu có thể đừng đồng ý nhanh như vậy không?!
+s7_20|bestie|Thôi được rồi. Nhưng có một chuyện cậu nên biết.
+s7_21|main|Chuyện gì?
+s7_22|bestie|Crush không phải kiểu người dễ nhờ ai giả làm bạn trai đâu.
+s7_23|bestie|Có lẽ cậu nên hỏi xem lý do thật sự là gì.
+s8_01|main|Này. Mình hỏi cậu một chuyện được không?
+s8_02|crush|Ừ?
+s8_03|main|Tại sao cậu lại chọn mình?
+s8_04|crush|Ý cậu là sao?
+s8_05|main|Cậu có thể nhờ bất kỳ ai giả làm bạn trai. Nhưng cậu lại chọn mình.
+s8_06|crush|Vì mình tin cậu.
+s8_07|main|Chỉ vậy thôi sao?
+s8_08|crush|Và vì mình thích ở bên cậu.
+s8_09|main|Thích... ở bên mình?
+s8_10|crush|Ừ. Cậu không hoàn hảo. Cậu vụng về, đôi khi ngốc nghếch, lại hay nói những câu chẳng ai hiểu.
+s8_11|main|Cậu đang cố an ủi mình hay đang viết bản đánh giá nhân sự vậy?
+s8_12|crush|Nhưng mình thấy vui khi ở cạnh cậu.
+s8_13|crush|Thật ra, mình không cần cậu phải diễn quá tốt đâu.
+s8_14|main|Vậy mình có thể dừng việc giả làm bạn trai không?
+s8_15|crush|Cậu muốn dừng sao?
+s8_16|main|Không... ý mình là... nếu cậu muốn.
+s8_17|crush|Mình chưa muốn dừng.
+s8_18|main|Có phải... mình đang có cơ hội không?
+s9_01|crush|Vậy chúng ta tiếp tục nhé?
+s9_02|main|Tiếp tục... giả làm người yêu?
+s9_03|crush|Ừ. Thêm một tuần nữa.
+s9_04|main|Tại sao?
+s9_05|crush|Vì mình thích có bạn trai.
+s9_06|main|Mình cũng thích làm bạn trai của cậu.
+s9_07|crush|Nhưng mình chưa nói là bạn trai thật đâu nhé.
+s9_08|main|À. Đúng rồi. Mình quên mất.
+s9_09|rival|Vậy nếu hai người chưa phải người yêu thật...
+s9_10|rival|Tôi vẫn còn cơ hội chứ?
+s9_11|main|Khoan. Cậu vừa nói gì?
+s9_12|rival|Tôi nói tôi muốn hẹn hò với cậu.
+s9_13|rival|Sao? Cậu không nghe rõ à?
+s9_14|main|Không. Tôi nghe rõ. Tôi chỉ đang kiểm tra xem mình có bị sốt không.
+s9_15|crush|Cậu đang đùa đấy à?
+s9_16|rival|Không. Tôi nghiêm túc.
+s9_17|main|Một phút trước mình còn là bạn trai giả. Bây giờ mình có hai người muốn hẹn hò? Đây là phần thưởng hay hình phạt vậy?!
+s9_18|gamer|Tôi đã ghi lại toàn bộ rồi nhé.
+s9_19|main|Xóa ngay!
+s9_20|gamer|Không. Tôi sẽ đăng lên nhóm chat.
+s9_21|main|Đừng!
+o_01|main|Nếu là bạn, bạn sẽ chọn ai? Crush, Rival... hay chọn cách sống độc thân để bảo toàn tính mạng?
+o_02|main|Thôi được rồi. Tôi chọn... chuyển nhà!

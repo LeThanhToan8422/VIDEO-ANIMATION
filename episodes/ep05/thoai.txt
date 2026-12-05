@@ -1,0 +1,202 @@
+# id|vai|lời (vai: main, crush, bestie, rival, side, gamer, mys; "ms-<vai>" = tin nhắn điện thoại, đọc bằng giọng vai đó qua bộ lọc điện thoại). Lời ĐỌC: chữ in hoa viết thường, số viết thành chữ. Bỏ "..." và chỉ dẫn sân khấu (im lặng). Không có người dẫn chuyện; độc thoại của Main đọc bằng giọng Main.
+s1_01|main|Tôi từng nghĩ cuộc sống của mình khá đơn giản.
+s1_02|main|Không bạn gái. Không drama. Không phải lo lắng về việc ai đó giận mình chỉ vì tôi quên ngày kỷ niệm.
+s1_03|main|Nói chung... một cuộc sống hoàn hảo.
+s1_04|ms-crush|Chào buổi sáng, anh yêu!
+s1_05|main|Anh yêu?
+s1_06|main|Chắc cô ấy gửi nhầm.
+s1_07|ms-crush|Tối qua anh ngủ ngon không? Em nhớ anh quá!
+s1_08|main|Khoan... tối qua?
+s1_09|ms-bestie|Chào buổi sáng, bạn trai yêu quý! Hôm nay nhớ mua trà sữa cho em nhé!
+s1_10|ms-side|Chào anh! Em đã chuẩn bị bữa sáng cho bạn trai của mình rồi!
+s1_11|ms-gamer|Dậy chưa, người yêu? Hôm nay chơi game với em nhé. Nếu thắng, em có phần thưởng đặc biệt.
+s1_12|ms-rival|Đừng đến muộn. Tôi không thích phải chờ bạn trai của mình.
+s1_13|main|Tôi có năm bạn gái từ bao giờ?!
+s1_14|main|Và đó chỉ mới là buổi sáng.
+s2_01|crush|Chào buổi sáng, anh yêu!
+s2_02|main|Chào... buổi sáng?
+s2_03|crush|Sao vậy? Hôm nay anh không hôn em à?
+s2_04|main|H... hôn?
+s2_05|crush|Ừm. Bình thường anh vẫn hôn lên trán em mà.
+s2_06|main|Được rồi. Bình tĩnh. Có lẽ đây là một trò đùa.
+s2_07|main|Em có bị sốt không?
+s2_08|crush|Anh đang kiểm tra xem em có bị bệnh à?
+s2_09|main|Đúng vậy. Bởi vì em đang nói những điều rất đáng lo ngại.
+s2_10|bestie|Chào buổi sáng, cặp đôi đáng yêu!
+s2_11|bestie|Ồ? Cậu cũng ở đây à?
+s2_12|crush|Tất nhiên. Đây là nhà của bạn trai mình mà.
+s2_13|bestie|Bạn trai cậu?
+s2_14|bestie|Cậu ấy đang nói gì vậy?
+s2_15|main|Tôi cũng đang muốn biết!
+s2_16|bestie|Được rồi, đừng đùa nữa. Main là bạn trai của tôi.
+s2_17|bestie|Sao hai người nhìn tôi như vậy?
+s2_18|crush|Vì cậu vừa nói một câu rất kỳ lạ.
+s2_19|bestie|Kỳ lạ? Cậu mới là người kỳ lạ!
+s2_20|main|Khoan! Hai người... đều nghĩ tôi là bạn trai của mình sao?
+s2_21|crush|Đương nhiên!
+s2_22|bestie|Câu hỏi ngớ ngẩn thật!
+s2_23|main|Tôi muốn nghỉ việc khỏi cuộc đời này.
+s3_01|main|Được rồi. Chúng ta cần nói chuyện nghiêm túc.
+s3_02|bestie|Được thôi, anh yêu.
+s3_03|crush|Anh muốn nói gì vậy, tình yêu của em?
+s3_04|main|Đừng gọi tôi như vậy khi người kia đang ngồi ở đây!
+s3_05|bestie|Cậu đang ghen à?
+s3_06|crush|Tôi mới là người nên hỏi câu đó!
+s3_07|main|Không ai ghen cả! Tôi chỉ muốn biết chuyện gì đang xảy ra!
+s3_08|bestie|Đơn giản thôi. Tối qua cậu đã hứa sẽ đi chơi với tôi.
+s3_09|crush|Không thể nào. Tối qua anh ấy nhắn tin chúc tôi ngủ ngon.
+s3_10|bestie|Cậu ấy cũng nhắn tôi!
+s3_11|main|Tôi không nhắn ai cả!
+s3_12|bestie|Vậy ai nhắn cho tôi câu "Ngủ ngon nhé, công chúa"?
+s3_13|main|Câu đó không giống tôi chút nào.
+s3_14|crush|Vậy anh có nhắn cho em câu "Anh chỉ muốn ôm em cả đêm" không?
+s3_15|main|Tôi càng không nhắn câu đó!
+s3_16|bestie|Ồ... anh yêu của tôi cũng lãng mạn ghê.
+s3_17|main|Tôi chưa từng nói như vậy!
+s3_18|bestie|Đây. Tin nhắn từ tài khoản của cậu.
+s3_19|main|Đó là tài khoản của tôi thật...
+s3_20|crush|Vậy tại sao anh lại nói không biết?
+s3_21|main|Bởi vì tôi không gửi nó!
+s3_22|main|Có ai đó đang giả mạo tôi.
+s3_23|main|Và người đó có vẻ đang cố phá hủy cuộc đời tôi.
+s4_01|side|Chào mọi người! Em mang bánh cho bạn trai của mình đây!
+s4_02|main|Em cũng vậy sao?
+s4_03|side|Dạ? Anh đang nói gì vậy?
+s4_04|main|Em nghĩ anh là bạn trai của em?
+s4_05|side|Tất nhiên rồi!
+s4_06|main|Tại sao?!
+s4_07|side|Vì... anh rất tốt với em. Anh còn từng nói em có nụ cười dễ thương.
+s4_08|main|Đó là lời khen xã giao!
+s4_09|side|Vậy... anh không thích nụ cười của em sao?
+s4_10|main|Không! Ý anh không phải vậy!
+s4_11|gamer|Xin lỗi vì đến muộn, người yêu!
+s4_12|main|Đừng nói nữa!
+s4_13|gamer|Ồ? Sao hôm nay cậu căng thẳng thế?
+s4_14|main|Cậu cũng nghĩ tôi là bạn trai cậu à?
+s4_15|gamer|Ừ. Có vấn đề gì sao?
+s4_16|main|Có! Rất nhiều là đằng khác!
+s4_17|rival|Mọi người đang làm gì ở đây?
+s4_18|main|Tôi đang cố tìm hiểu tại sao tất cả mọi người đều nghĩ tôi là bạn trai của họ.
+s4_19|rival|Vậy là cậu đã kể với họ rồi?
+s4_20|main|Kể cái gì?!
+s4_21|rival|Rằng chúng ta đang hẹn hò.
+s4_22|main|Cậu cũng nữa?!
+s4_23|rival|Có gì đáng ngạc nhiên?
+s4_24|bestie|Khoan! Cậu cũng thích Main à?!
+s4_25|rival|Tôi không cần phải giải thích chuyện riêng tư của mình.
+s4_26|bestie|Ồ! Vậy là thích thật rồi!
+s4_27|rival|Im đi!
+s4_28|main|Năm cô gái.
+s4_29|main|Năm người đều nghĩ tôi là bạn trai của họ.
+s4_30|main|Và không ai có vẻ muốn chia sẻ.
+s4_31|main|Tôi nghĩ mình cần một luật sư.
+s5_01|crush|Anh yêu, hôm nay chúng ta cùng xem phim nhé?
+s5_02|main|Được... nhưng chỉ xem phim thôi đúng không?
+s5_03|crush|Anh muốn làm gì khác à?
+s5_04|main|Không! Tôi chỉ hỏi cho chắc!
+s5_05|crush|Anh dễ thương thật đấy.
+s5_06|bestie|Đây là những việc bạn trai phải làm.
+s5_07|main|Sao dài thế này?
+s5_08|bestie|Đầu tiên, mua đồ ăn cho tôi. Thứ hai, nghe tôi kể chuyện. Thứ ba, luôn trả lời tin nhắn trong vòng ba phút.
+s5_09|main|Còn thứ tư?
+s5_10|bestie|Không được có bạn gái khác.
+s5_11|main|Tôi có thể xin nghỉ phép không?
+s5_12|bestie|Không.
+s5_13|gamer|Nếu thắng trận này, em sẽ thưởng cho anh.
+s5_14|main|Phần thưởng gì?
+s5_15|gamer|Bí mật.
+s5_16|main|Được. Tôi sẽ cố hết sức.
+s5_17|gamer|Vậy phần thưởng của anh là... rửa bát.
+s5_18|main|Tôi biết ngay mà!
+s5_19|side|Em tự làm đấy. Anh ăn thử nhé?
+s5_20|main|Cảm ơn.
+s5_21|main|Ngon... lắm...
+s5_22|side|Thật sao?
+s5_23|main|Ừ... nếu em muốn thử thách hệ tiêu hóa của anh.
+s5_24|side|Hả?
+s5_25|main|Không có gì!
+s5_26|rival|Tôi muốn cậu đi cùng tôi.
+s5_27|main|Đi đâu?
+s5_28|rival|Mua sắm.
+s5_29|main|Tại sao lại là tôi?
+s5_30|rival|Vì cậu là bạn trai tôi.
+s5_31|main|Có ai hỏi ý kiến tôi chưa?!
+s5_32|rival|Không cần.
+s5_33|main|Tôi bắt đầu hiểu tại sao người ta sợ hôn nhân.
+s6_01|gamer|Khoan đã...
+s6_02|bestie|Sao thế?
+s6_03|gamer|Tôi tìm thấy một thứ rất kỳ lạ.
+s6_04|gamer|Có một ứng dụng mới được cài trên điện thoại của tất cả mọi người.
+s6_05|main|Ứng dụng gì?
+s6_06|gamer|Tên của nó là... Love Link.
+s6_07|crush|Love Link?
+s6_08|gamer|Đúng. Nó đã gửi những tin nhắn giả mạo từ tài khoản của Main.
+s6_09|main|Vậy là tôi vô tội?!
+s6_10|gamer|Về cơ bản là vậy.
+s6_11|main|Tạ ơn trời!
+s6_12|rival|Vậy ai cài nó?
+s6_13|gamer|Tôi chưa biết. Nhưng ứng dụng có một chức năng kỳ lạ. Nó tự động ghép những người có mức độ tương tác cao với Main thành các mối quan hệ giả lập.
+s6_14|bestie|Tức là nó khiến chúng tôi nghĩ Main là bạn trai của mình?
+s6_15|gamer|Chính xác.
+s6_16|side|Vậy những tin nhắn... đều là giả sao?
+s6_17|gamer|Đúng vậy.
+s6_18|main|Cuối cùng! Cuộc đời tôi được cứu rồi!
+s6_19|crush|Nhưng... nếu không có ứng dụng đó, anh vẫn thích em chứ?
+s6_20|bestie|Ồ! Câu hỏi khó đấy!
+s6_21|rival|Tôi cũng muốn nghe câu trả lời.
+s6_22|main|Tại sao mọi người vẫn chưa bỏ qua chuyện này?!
+s7_01|gamer|Tôi có thể xóa Love Link. Nhưng trước khi làm, mọi người nên biết một điều.
+s7_02|main|Còn gì nữa?!
+s7_03|gamer|Ứng dụng chỉ tạo ra mối quan hệ giả. Nó không thể tạo ra cảm xúc thật.
+s7_04|gamer|Nó chỉ chọn những người vốn đã có nhiều tương tác với Main.
+s7_05|main|Ý cậu là...
+s7_06|bestie|Không có gì đâu.
+s7_07|side|Đúng vậy...
+s7_08|rival|Đừng nhìn tôi.
+s7_09|main|Khoan đã. Vậy có nghĩa là...
+s7_10|bestie|Đừng tự tin quá nhé!
+s7_11|main|Tôi còn chưa nói gì!
+s7_12|bestie|Mặt cậu đang nói hết rồi!
+s7_13|gamer|Được rồi. Tôi xóa nó đây.
+s7_14|main|Xong rồi?
+s7_15|gamer|Xong.
+s7_16|main|Cuối cùng tôi cũng độc thân trở lại!
+s7_17|crush|Anh nói như thể có bạn gái là điều tồi tệ lắm vậy.
+s7_18|main|Không! Ý anh là...
+s7_19|bestie|Ồ, anh yêu đang sợ bị chia tay à?
+s7_20|main|Tôi chưa từng hẹn hò với cậu!
+s8_01|main|Cuối cùng mọi thứ cũng kết thúc.
+s8_02|main|Không còn tin nhắn kỳ lạ.
+s8_03|main|Không còn những cuộc hẹn bất đắc dĩ.
+s8_04|main|Không còn năm cô gái gọi tôi là bạn trai.
+s8_05|main|Một ngày tuyệt vời.
+s8_06|crush|Main?
+s8_07|main|Ừ?
+s8_08|crush|Em muốn hỏi anh một chuyện.
+s8_09|main|Chuyện gì?
+s8_10|crush|Nếu ứng dụng đó chưa từng tồn tại... anh có muốn hẹn hò với em không?
+s8_11|main|Anh...
+s8_12|bestie|Tôi cũng muốn biết câu trả lời!
+s8_13|main|Cậu ở đâu chui ra vậy?!
+s8_14|rival|Tôi cũng đang chờ câu trả lời.
+s8_15|side|Mình cũng vậy...
+s8_16|gamer|Tôi đã đặt cược vào câu trả lời này rồi.
+s8_17|main|Các cậu đang tổ chức hội nghị gì vậy?!
+s8_18|crush|Em chỉ muốn biết anh nghĩ gì thôi.
+s8_19|main|Anh... thích em.
+s8_20|main|Nhưng anh không muốn mọi chuyện trở nên phức tạp hơn.
+s8_21|bestie|Muộn rồi.
+s8_22|rival|Quá muộn.
+s8_23|gamer|Chúc mừng. Cậu vừa mở khóa cấp độ khó nhất.
+s8_24|main|Cấp độ gì?!
+s8_25|main|Không thể nào.
+s8_26|main|Ai... vừa nhắn cho tôi vậy?
+s8_27|mys|Anh yêu? Em đến rồi đây!
+s8_28|main|Tôi không có bạn gái thứ sáu đâu!
+o_01|main|Nếu tất cả các cô gái đều nghĩ bạn là bạn trai của họ, bạn sẽ làm gì?
+o_02|main|A. Chọn một người.
+o_03|main|B. Cố gắng giải thích.
+o_04|main|C. Chạy trốn và đổi số điện thoại.
+o_05|main|Tôi chọn D. Chuyển sang sống trên núi.
+o_06|bestie|Tôi sẽ đi cùng cậu!
+o_07|main|Không!
