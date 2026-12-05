@@ -1,0 +1,300 @@
+# id|vai|lời (vai: main, crush, bestie, rival, side, gamer). Tập 6 theo KICH-BAN.md (giữ nguyên lời; chữ in hoa viết thường, số viết thành chữ). Bỏ các dòng '...' (im lặng). Chữ trên giấy/màn hình/thông báo là thẻ chữ (T) trong dung.txt.
+# --- CẢNH 1 ---
+s1_01|main|Có một điều tôi luôn tin tưởng trong cuộc sống.
+s1_02|main|Nếu một cô gái nhìn bạn, mỉm cười rồi quay đi... có thể cô ấy thích bạn.
+s1_03|main|Nếu cô ấy liên tục nhắn tin cho bạn... có thể cô ấy thích bạn.
+s1_04|main|Và nếu cô ấy nhìn bạn như thể bạn vừa nợ cô ấy năm trăm triệu...
+s1_05|main|Thì có lẽ bạn nên kiểm tra lại tài khoản ngân hàng.
+s1_06|crush|Chào buổi sáng!
+s1_07|main|Ồ, chào buổi sáng.
+s1_08|crush|À... tối qua cậu ngủ ngon chứ?
+s1_09|main|Ừ. Sao vậy?
+s1_10|crush|Không có gì! Chỉ là... tớ tò mò thôi.
+s1_11|main|Cậu hỏi như thể tối qua tôi đã làm chuyện gì đó đáng xấu hổ vậy.
+s1_12|crush|Không! Ý tớ là... nếu có chuyện gì xảy ra tối qua thì cậu cứ nói với tớ nhé!
+s1_13|main|Khoan.
+s1_14|main|Tại sao cô ấy lại hỏi như thể tối qua chúng tôi vừa phạm tội cùng nhau vậy?
+s1_15|crush|May quá... cậu ấy vẫn chưa biết.
+s1_16|main|Cậu vừa nói gì?
+s1_17|crush|Tớ nói là hôm nay trời đẹp!
+s1_18|main|Ừ. Đẹp đến mức ông trời đang khóc.
+s1_19|main|Đây là lần thứ ba trong tuần cô ấy hành xử kỳ lạ như vậy.
+s1_20|main|Và tôi bắt đầu nghi ngờ...
+s1_21|main|Crush đang giấu tôi một bí mật.
+s1_22|main|Một bí mật có thể thay đổi hoàn toàn mối quan hệ của chúng tôi.
+s1_23|main|Hoặc đơn giản là cô ấy đang nợ tiền ai đó.
+# --- CẢNH 2 ---
+s2_01|bestie|Gì đấy? Mặt cậu trông như vừa phát hiện mình là con nuôi vậy.
+s2_02|main|Tớ cần hỏi cậu một chuyện.
+s2_03|bestie|Nếu là vay tiền thì không.
+s2_04|main|Không phải tiền!
+s2_05|bestie|Vậy càng đáng sợ.
+s2_06|main|Cậu có thấy Crush gần đây rất kỳ lạ không?
+s2_07|bestie|Ồoooo... chuyện tình cảm à?
+s2_08|main|Đừng có bắt đầu.
+s2_09|bestie|Cậu ấy cuối cùng cũng định tỏ tình với cậu sao?
+s2_10|main|CÁI GÌ?!
+s2_11|bestie|À, tớ chỉ đoán thôi.
+s2_12|main|Cậu biết chuyện gì đúng không?
+s2_13|bestie|Không. Tớ không biết gì cả.
+s2_14|main|Cậu vừa cười.
+s2_15|bestie|Tớ cười vì bánh ngon.
+s2_16|main|Cậu đang cầm bánh úp ngược.
+s2_17|bestie|...Nó có cá tính riêng.
+s2_18|main|Nói đi. Crush đang giấu chuyện gì?
+s2_19|bestie|Tớ không thể nói.
+s2_20|main|Tại sao?
+s2_21|bestie|Vì nếu nói ra, tớ sẽ mất một người bạn.
+s2_22|main|Cậu đang nói đến tôi hay Crush?
+s2_23|bestie|Cả hai. Và có thể cả chiếc bánh này.
+s2_24|main|NÀY! QUAY LẠI ĐÂY!
+s2_25|main|Được rồi.
+s2_26|main|Nếu Bestie không chịu nói...
+s2_27|main|Tôi sẽ tìm người khác.
+# --- CẢNH 3 ---
+s3_01|main|Này, cậu có biết Crush đang giấu bí mật gì không?
+s3_02|side|Bí mật?
+s3_03|main|Ừ.
+s3_04|side|À! Cậu đang nói về chuyện đó sao?
+s3_05|main|CẬU BIẾT?!
+s3_06|side|Tớ... tớ không chắc có nên nói không.
+s3_07|main|Ai cũng nói câu đó! Tại sao cuộc đời tôi lại giống một bộ phim trinh thám hạng B vậy?!
+s3_08|side|Nhưng tớ nghĩ cậu nên chuẩn bị tinh thần.
+s3_09|main|Chuẩn bị cho cái gì?
+s3_10|side|Có thể cậu sẽ rất sốc.
+s3_11|side|Và... có thể chuyện đó liên quan đến một người đàn ông.
+s3_12|main|Một người đàn ông?!
+s3_13|side|Ừ...
+s3_14|main|Cô ấy có bạn trai rồi sao?!
+s3_15|side|Tớ không nói vậy!
+s3_16|main|Vậy là chồng?!
+s3_17|side|CẬU ĐANG NHẢY CÓC QUÁ XA RỒI!
+s3_18|main|Không thể nào.
+s3_19|main|Crush có người yêu?
+s3_20|main|Vậy còn những lần cô ấy nhìn tôi bằng ánh mắt dịu dàng?
+s3_21|main|Những lần cô ấy hỏi tôi đã ăn chưa?
+s3_22|main|Những lần cô ấy...
+s3_23|main|Khoan đã. Có khi cô ấy chỉ muốn kiểm tra xem tôi còn sống không.
+s3_24|gamer|Các cậu đang nói về Crush à?
+s3_25|main|Cậu cũng biết?!
+s3_26|gamer|Biết gì cơ?
+s3_27|main|BÍ MẬT CỦA CÔ ẤY!
+s3_28|gamer|Ồ. Cậu vẫn chưa biết à?
+s3_29|main|TẠI SAO AI CŨNG BIẾT TRỪ TÔI?!
+s3_30|gamer|Vì cậu là nhân vật chính nhưng lại không chịu đọc kịch bản.
+# --- CẢNH 4 ---
+s4_01|main|Crush? Cậu có ở trong đó không?
+s4_02|main|Hửm?
+s4_03|main|"Anh ấy có đôi mắt ngốc nghếch, thường xuyên nói những câu vô nghĩa,
+s4_04|main|nhưng lại khiến trái tim cô đập nhanh mỗi khi ở gần."
+s4_05|main|Mô tả này nghe quen quen.
+s4_06|main|Khoan đã.
+s4_07|main|Đừng nói là...
+s4_08|main|CÔ ẤY ĐANG VIẾT TIỂU SỬ CỦA TÔI?!
+s4_09|rival|Cậu đang làm gì trong phòng người khác?
+s4_10|main|Tớ chỉ... đang điều tra.
+s4_11|rival|Điều tra hay rình mò?
+s4_12|main|Hai từ đó khác nhau ở góc độ pháp lý.
+s4_13|rival|Đặt cuốn sổ xuống.
+s4_14|rival|Cậu không nên đọc những thứ không thuộc về mình.
+s4_15|main|Vậy cậu biết bí mật của Crush đúng không?
+s4_16|main|Cậu biết thật?!
+s4_17|rival|Tôi biết. Nhưng nếu cô ấy chưa muốn nói, cậu không nên ép cô ấy.
+s4_18|main|Tại sao?
+s4_19|rival|Bởi vì có những chuyện... một khi bị tiết lộ, sẽ không thể quay lại như trước.
+s4_20|main|Được rồi.
+s4_21|main|Bây giờ tôi chắc chắn một trăm phần trăm.
+s4_22|main|Bí mật của Crush nghiêm trọng hơn tôi tưởng.
+# --- CẢNH 5 ---
+s5_01|main|Tớ cần cậu giúp.
+s5_02|gamer|Nếu là sửa máy tính thì được. Nếu là sửa cuộc đời thì tớ không có bản cập nhật đó.
+s5_03|main|Tìm giúp tớ thông tin về một cuốn tiểu thuyết.
+s5_04|gamer|Tên gì?
+s5_05|main|Tớ không biết. Chỉ có một câu trong bản thảo.
+s5_06|main|"Anh ấy có đôi mắt ngốc nghếch..."
+s5_07|main|Sao vậy?
+s5_08|gamer|Cậu vừa mô tả một cuốn tiểu thuyết nổi tiếng.
+s5_09|main|Cái gì?!
+s5_10|gamer|Có một tác giả ẩn danh rất nổi tiếng.
+s5_11|gamer|Cô ấy chuyên viết truyện tình cảm, những câu chuyện lãng mạn pha hài hước. Độc giả gọi cô ấy là...
+s5_12|gamer|"Pink Moon."
+s5_13|main|Pink Moon?
+s5_14|gamer|Đúng. Không ai biết danh tính thật của tác giả này. Nhưng sách của cô ấy bán rất chạy.
+s5_15|main|Vậy thì liên quan gì đến Crush?
+s5_16|gamer|Nhìn đi.
+s5_17|main|TẠI SAO HẮN LẠI GIỐNG TÔI?!
+s5_18|gamer|Có lẽ cậu là nguồn cảm hứng.
+s5_19|main|Nguồn cảm hứng?!
+s5_20|gamer|Cậu biết không? Trong phần giới thiệu, nhân vật này được miêu tả là một chàng trai vụng về,
+s5_21|gamer|hay suy nghĩ quá nhiều và thường xuyên tự khiến mình xấu hổ.
+s5_22|main|Này! Tại sao nghe giống bản kiểm điểm của tôi vậy?!
+s5_23|gamer|Còn đây là câu nổi tiếng nhất trong truyện.
+s5_24|main|Khoan.
+s5_25|main|Cậu đang nói rằng...
+s5_26|gamer|Tớ nghĩ Crush chính là Pink Moon.
+s5_27|main|Crush... là một tác giả tiểu thuyết tình cảm?!
+s5_28|gamer|Có vẻ vậy.
+s5_29|main|Và nhân vật nam chính...
+s5_30|gamer|Rất có thể là cậu.
+s5_31|main|Tôi cần một phút để xử lý thông tin.
+s5_32|gamer|Cậu muốn tớ tắt máy không?
+s5_33|main|Không. Tớ muốn tắt cuộc đời.
+# --- CẢNH 6 ---
+s6_01|gamer|Đây rồi. Bình luận mới nhất.
+s6_02|main|Đọc đi.
+s6_03|gamer|"Chương mới nóng quá! Tôi phải bật quạt dù đang là mùa đông!"
+s6_04|gamer|"Nam chính cuối cùng cũng biết cách khiến nữ chính mất bình tĩnh. Tôi cần thêm chương ngay lập tức!"
+s6_05|gamer|"Xin tác giả hãy viết thêm cảnh hai người ở riêng trong phòng. Tôi không hỏi nhiều đâu."
+s6_06|main|DỪNG LẠI!
+s6_07|gamer|Sao?
+s6_08|main|Tôi không muốn biết thêm!
+s6_09|gamer|Nhưng cậu là nhân vật chính mà.
+s6_10|main|TÔI KHÔNG ĐĂNG KÝ LÀM NAM CHÍNH TRONG MỘT CUỐN TIỂU THUYẾT TÌNH CẢM!
+s6_11|gamer|Ít nhất cậu cũng được xây dựng rất tốt.
+s6_12|main|Tôi không cần được xây dựng! Tôi cần được yên ổn!
+s6_13|gamer|Ồ, có thông báo mới.
+s6_14|main|Gì nữa?
+s6_15|gamer|Tác giả vừa đăng một dòng trạng thái:
+s6_16|gamer|"Chương tiếp theo sẽ là chương đặc biệt.
+s6_17|gamer|Một bí mật mà nữ chính đã giữ trong lòng suốt thời gian dài cuối cùng sẽ được tiết lộ."
+s6_18|main|Chương tiếp theo?
+s6_19|gamer|Ừ. Đăng vào tối nay.
+s6_20|main|Không được.
+s6_21|gamer|Sao?
+s6_22|main|Tôi phải tìm Crush trước khi cô ấy xuất bản chương đó!
+# --- CẢNH 7 ---
+s7_01|main|Chúng ta cần nói chuyện.
+s7_02|crush|Hửm? Có chuyện gì vậy?
+s7_03|main|Tớ biết rồi.
+s7_04|crush|Biết... chuyện gì?
+s7_05|main|Pink Moon.
+s7_06|main|Tớ biết cậu là tác giả đó.
+s7_07|crush|Ai nói với cậu?
+s7_08|main|Gamer Girl.
+s7_09|crush|Tớ biết ngay mà...
+s7_10|main|Tại sao cậu lại giấu tớ?
+s7_11|crush|Vì tớ sợ cậu sẽ nghĩ tớ kỳ lạ.
+s7_12|main|Kỳ lạ?
+s7_13|crush|Tớ viết truyện tình cảm. Và... nhân vật nam chính được lấy cảm hứng từ cậu.
+s7_14|main|Vậy những chuyện trong truyện...
+s7_15|crush|Không phải tất cả đều có thật!
+s7_16|main|Còn những cảnh...
+s7_17|crush|ĐỪNG ĐỌC NHỮNG CẢNH ĐÓ!
+s7_18|main|Được rồi! Tớ chưa đọc hết!
+s7_19|crush|Chưa đọc hết?!
+s7_20|main|Tớ chỉ đọc vài đoạn thôi!
+s7_21|crush|Vậy cậu đã đọc đến chương nào?
+s7_22|main|Chương có tiêu đề... "Đêm Không Ngủ".
+s7_23|crush|Ôi trời ơi...
+s7_24|main|Tớ chỉ muốn hỏi một điều.
+s7_25|crush|Gì vậy?
+s7_26|main|Nhân vật nam chính có thật sự giống tớ đến vậy không?
+s7_27|crush|Có.
+s7_28|main|Cậu nghĩ tớ hấp dẫn đến vậy sao?
+s7_29|crush|Cậu... đừng tự tin quá!
+s7_30|main|Nhưng cậu vừa thừa nhận mà.
+s7_31|crush|TỚ CÓ THỂ RÚT LẠI LỜI NÓI!
+s7_32|main|Vậy tại sao cậu không nói với tớ?
+s7_33|crush|Vì tớ không muốn cậu biết những suy nghĩ ngốc nghếch của mình.
+s7_34|main|Suy nghĩ ngốc nghếch?
+s7_35|crush|Ừ. Có những lúc tớ tưởng tượng về chúng ta... cùng đi chơi, cùng ăn tối, cùng xem phim...
+s7_36|main|Nghe bình thường mà.
+s7_37|crush|Rồi tớ bắt đầu tưởng tượng xa hơn một chút.
+s7_38|crush|Và... tớ không biết phải nhìn mặt cậu thế nào nếu cậu biết.
+s7_39|main|Crush, tớ không thấy điều đó kỳ lạ đâu.
+s7_40|crush|Thật sao?
+s7_41|main|Ừ. Nhưng có một vấn đề.
+s7_42|crush|Vấn đề gì?
+s7_43|main|Tại sao nhân vật nam chính trong truyện lại có vẻ đẹp trai hơn tôi ngoài đời?
+s7_44|crush|Vì trong truyện tớ có quyền chỉnh sửa ngoại hình của cậu!
+s7_45|main|Được rồi. Câu đó đau hơn tôi tưởng.
+# --- CẢNH 8 ---
+s8_01|bestie|Vậy là hai người đã nói chuyện xong rồi à?
+s8_02|main|Các cậu nghe lén từ bao giờ?
+s8_03|gamer|Từ đoạn "Đêm Không Ngủ".
+s8_04|main|TÔI BIẾT NGAY MÀ!
+s8_05|side|Tớ xin lỗi... tớ chỉ đi ngang qua thôi.
+s8_06|rival|Còn tôi thì chỉ đến để đảm bảo cậu không làm chuyện ngu ngốc.
+s8_07|bestie|Tớ đến vì tò mò.
+s8_08|main|Ít nhất cậu cũng thành thật!
+s8_09|bestie|Vậy cậu định nói cho cậu ấy biết bí mật cuối cùng chưa?
+s8_10|main|Bí mật cuối cùng?!
+s8_11|crush|Bestie!
+s8_12|main|Khoan đã. Còn bí mật nữa sao?
+s8_13|crush|Thật ra... có một lý do khác khiến tớ không thể tiết lộ danh tính.
+s8_14|main|Là gì?
+s8_15|crush|Nhà xuất bản đã ký hợp đồng với tớ. Danh tính tác giả phải được giữ kín cho đến khi bộ truyện kết thúc.
+s8_16|gamer|Và ngày mai là ngày phát hành chương cuối.
+s8_17|main|Vậy sau ngày mai cậu có thể công khai?
+s8_18|crush|Ừ. Nhưng...
+s8_19|main|Nhưng sao?
+s8_20|crush|Tớ đã viết một cái kết mà tớ không biết có nên xuất bản hay không.
+s8_21|bestie|Ồ! Cái kết đó!
+s8_22|main|Cái gì nữa?!
+s8_23|crush|Trong chương cuối, nữ chính sẽ hỏi nam chính một câu.
+s8_24|crush|"Anh có muốn trở thành người yêu thật sự của em không?"
+s8_25|main|Khoan.
+s8_26|main|Cậu viết câu đó cho nhân vật trong truyện...
+s8_27|main|Hay cho tớ?
+s8_28|crush|Tớ... chưa quyết định.
+s8_29|bestie|TRỜI ƠI! CUỐI CÙNG CŨNG ĐẾN ĐOẠN HAY RỒI!
+s8_30|main|Cậu có thể nhỏ tiếng hơn không?!
+s8_31|gamer|Tớ cá là chương cuối sẽ phá kỷ lục lượt đọc.
+s8_32|rival|Đừng làm như thể chuyện này là một trò giải trí.
+s8_33|bestie|Nhưng nó đúng là một bộ phim tình cảm mà!
+s8_34|main|Nếu cậu muốn biết câu trả lời...
+s8_35|crush|Ừ?
+s8_36|main|Thì có lẽ cậu nên hỏi tôi ngoài đời, chứ không phải thông qua một cuốn tiểu thuyết.
+s8_37|crush|Vậy... tớ có thể hỏi không?
+s8_38|main|Được.
+s8_39|crush|Cậu có muốn... thử hẹn hò với tớ không?
+s8_40|main|Tớ...
+s8_41|main|Tớ cần suy nghĩ.
+s8_42|main|Khoảng ba giây.
+s8_43|crush|HẢ?
+s8_44|main|Được. Tớ đồng ý.
+s8_45|bestie|AAAAAA! Tớ biết mà!
+s8_46|gamer|Đợi đã. Tớ phải lưu khoảnh khắc này.
+s8_47|rival|Hai người đúng là phiền phức.
+s8_48|side|Tớ... tớ thấy vui cho hai người.
+# --- CẢNH 9 ---
+s9_01|main|Hửm? Có chương mới à?
+s9_02|main|Ồ. Crush xuất bản rồi sao?
+s9_03|crush|"Ngày hôm ấy, tôi cuối cùng cũng nói ra bí mật của mình."
+s9_04|crush|"Anh ấy đã biết tôi viết về anh ấy. Anh ấy đã biết tất cả những điều tôi luôn giấu kín."
+s9_05|crush|"Và tôi nghĩ... có lẽ từ hôm nay, chúng tôi sẽ bắt đầu một câu chuyện mới."
+s9_06|main|Cũng lãng mạn đấy chứ.
+s9_07|crush|"Nhưng có một điều mà anh ấy vẫn chưa biết..."
+s9_08|main|Hửm?
+s9_09|crush|"Trong suốt thời gian qua, tôi không phải người duy nhất viết câu chuyện này."
+s9_10|main|Cái gì?
+s9_11|main|BESTIE?!
+s9_12|bestie|Chào buổi sáng, cặp đôi mới cưới!
+s9_13|main|TẠI SAO CẬU LẠI LÀ ĐỒNG TÁC GIẢ?!
+s9_14|bestie|À... tớ chỉ giúp Crush viết vài đoạn thôi.
+s9_15|main|VÀI ĐOẠN NÀO?!
+s9_16|bestie|Những đoạn thú vị nhất.
+s9_17|main|ĐỪNG NÓI LÀ...
+s9_18|bestie|Đúng rồi! Chính tớ đã đề xuất chương "Đêm Không Ngủ".
+s9_19|main|Tôi muốn chuyển nhà.
+s9_20|crush|BESTIE! CẬU ĐỪNG NÓI NỮA!
+s9_21|bestie|Sao? Chúng ta là đồng tác giả mà!
+s9_22|main|Vậy những cảnh lãng mạn kia...
+s9_23|bestie|Một nửa là Crush viết.
+s9_24|crush|BESTIE!
+s9_25|bestie|Còn nửa còn lại là tớ chỉnh sửa!
+s9_26|main|Tôi cần một luật sư.
+s9_27|main|Không!
+s9_28|main|Tôi từng nghĩ yêu một cô gái là điều khó khăn nhất.
+s9_29|main|Nhưng tôi đã nhầm.
+s9_30|main|Yêu một cô gái viết tiểu thuyết tình cảm về chính mình...
+s9_31|main|Và có một cô bạn thân chuyên thêm thắt những cảnh không cần thiết...
+s9_32|main|Mới là địa ngục thực sự.
+# --- OUTRO ---
+o_01|main|Và đó là câu chuyện về bí mật mà Crush đã cố giấu tôi suốt thời gian qua.
+o_02|main|Nhưng tôi vẫn còn một câu hỏi...
+o_03|main|Nếu Crush viết một cuốn tiểu thuyết về bạn, bạn muốn cô ấy viết thể loại nào?
+o_04|bestie|Lãng mạn! Và nhớ thêm vài cảnh nóng nhé!
+o_05|main|CẬU RA KHỎI ĐẦU TÔI NGAY!
+o_06|crush|Hẹn gặp lại mọi người trong câu chuyện tiếp theo nhé!
+o_07|main|Và làm ơn... đừng để ai viết tiểu thuyết về tôi nữa!

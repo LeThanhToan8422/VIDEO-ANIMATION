@@ -1,0 +1,49 @@
+{
+ "slug": "toon-ep04-sua1",
+ "refs_dir": "nhan-vat-moi/chuan2",
+ "items": {
+  "s1d": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Grown adult women with mature figures in glamorous flirty fashion, fully clothed, wholesome romantic-comedy mood, no nudity. References in order: reference 1 is the cartoon boy with a smooth glossy black round ball head, big white eyes with black pupils and red blush, wearing a bright green hoodie and black baggy cargo pants, reference 2 is the adult woman with very long wavy dark burgundy-brown hair, full bangs and a pink hair bow, wearing a tight pink off-the-shoulder cropped knit top with a plunging neckline and bare midriff, a black micro mini pleated skirt and black lace-top thigh-high stockings, reference 3 is the adult woman with long wavy dark purple hair, purple eyes, a small purple X hair clip and a black choker, wearing a skin-tight black plunging mini dress with waist cut-outs and a high slit, black thigh-high stockings with garter straps and black heeled boots. Scene: a clean cosy apartment living room with a sofa, coffee table, big window, wooden floor. the character from reference 1 throws both hands up between the two girls in panic, sweating. the character from reference 2 and the character from reference 3 glare at each other. Every character's eyes must show a clear solid black pupil inside the white of each eye, both eyes always visible, never blank white eyes and never a missing eye; deadpan eyes are half-lidded but the black pupils stay visible. Draw every person exactly once. Anatomy must be perfect: every person has exactly two eyes each with a clear black pupil, exactly two arms and two hands with five fingers each, exactly two legs and two feet, no extra or missing limbs. Exactly 3 people in the picture and nobody else; no duplicate, no background people. Absolutely no letters, words, logos or captions anywhere: posters show only abstract colourful artwork, screens show only abstract light, signs are blank. The boy's head is a perfectly round, smooth, glossy black ball: completely bald, no hair, no bangs, no fringe, no tuft, no pointed top, symmetrical. Every woman wears exactly the new glamorous outfit from her reference picture (cropped top with plunging neckline and bare midriff, mini skirt or micro shorts, thigh-high stockings or socks, bare shoulders); never a hoodie, never a long or knee-length skirt, never the old modest clothes. Mood detail: leaning slightly toward the viewer so her cleavage shows, a shy sweet blush. Both of the boy's eyes show a clear round black pupil. There is only ONE boy and no other person anywhere.",
+   "refs": [
+    "main",
+    "crush",
+    "rival"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    42,
+    43,
+    44
+   ]
+  },
+  "s6c": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Grown adult women with mature figures in glamorous flirty fashion, fully clothed, wholesome romantic-comedy mood, no nudity. References in order: reference 1 is the cartoon boy with a smooth glossy black round ball head, big white eyes with black pupils and red blush, wearing a bright green hoodie and black baggy cargo pants. Scene: a colourful sunny amusement park, empty of other people, with a carousel and roller coaster in the background. the character from reference 1 stands alone in the middle of the path shouting with both arms stretched wide to the sides as if being pulled, comic. Nobody else is in the picture. Every character's eyes must show a clear solid black pupil inside the white of each eye, both eyes always visible, never blank white eyes and never a missing eye; deadpan eyes are half-lidded but the black pupils stay visible. Draw every person exactly once. Anatomy must be perfect: every person has exactly two eyes each with a clear black pupil, exactly two arms and two hands with five fingers each, exactly two legs and two feet, no extra or missing limbs. Exactly 1 person in the picture and nobody else; no duplicate, no background people. Absolutely no letters, words, logos or captions anywhere: posters show only abstract colourful artwork, screens show only abstract light, signs are blank. The boy's head is a perfectly round, smooth, glossy black ball: completely bald, no hair, no bangs, no fringe, no tuft, no pointed top, symmetrical. Both of the boy's eyes show a clear round black pupil. There is only ONE boy and no other person anywhere.",
+   "refs": [
+    "main"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    42,
+    43,
+    44
+   ]
+  },
+  "s9v": {
+   "p": "Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed background, wide 16:9 cinematic composition. No text, no letters, no writing anywhere. Grown adult women with mature figures in glamorous flirty fashion, fully clothed, wholesome romantic-comedy mood, no nudity. References in order: reference 1 is the cartoon boy with a smooth glossy black round ball head, big white eyes with black pupils and red blush, wearing a bright green hoodie and black baggy cargo pants. Scene: A remote empty tropical beach with one hammock and palm trees at sunset. the character from reference 1 lies alone in the hammock relaxing happily, a phone beside him. He is the only person on the beach. Every character's eyes must show a clear solid black pupil inside the white of each eye, both eyes always visible, never blank white eyes and never a missing eye; deadpan eyes are half-lidded but the black pupils stay visible. Draw every person exactly once. Anatomy must be perfect: every person has exactly two eyes each with a clear black pupil, exactly two arms and two hands with five fingers each, exactly two legs and two feet, no extra or missing limbs. Exactly 1 person in the picture and nobody else; no duplicate, no background people. Absolutely no letters, words, logos or captions anywhere: posters show only abstract colourful artwork, screens show only abstract light, signs are blank. The boy's head is a perfectly round, smooth, glossy black ball: completely bald, no hair, no bangs, no fringe, no tuft, no pointed top, symmetrical. Both of the boy's eyes show a clear round black pupil. There is only ONE boy and no other person anywhere.",
+   "refs": [
+    "main"
+   ],
+   "w": 1280,
+   "h": 720,
+   "seeds": [
+    42,
+    43,
+    44
+   ]
+  }
+ },
+ "steps": 4,
+ "guidance": 1.0
+}

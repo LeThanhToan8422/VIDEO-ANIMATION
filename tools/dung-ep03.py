@@ -9,6 +9,7 @@ from pathlib import Path
 import numpy as np, soundfile as sf
 from PIL import Image, ImageFilter
 import imageio_ffmpeg, importlib.util
+_ns = importlib.util.spec_from_file_location("nen_am_thanh", Path(__file__).resolve().parent / "nen-am-thanh.py"); NEN = importlib.util.module_from_spec(_ns); _ns.loader.exec_module(NEN)
 _hs = importlib.util.spec_from_file_location("hoat_hinh", Path(__file__).resolve().parent / "hoat-hinh.py"); HH = importlib.util.module_from_spec(_hs); _hs.loader.exec_module(HH)
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 ROOT = Path(__file__).resolve().parent.parent; E = ROOT / "episodes" / "ep03"; W = E / "dung"
@@ -25,6 +26,7 @@ def events(chi):
     for l in (E / "dung.txt").read_text(encoding="utf-8").splitlines():
         if not l.strip() or l.startswith("#"): continue
         p = l.split("|"); opt = dict(kv.split("=", 1) for kv in (p[3].split(";") if len(p) > 3 and p[3] and p[0] != "T" else []))
+        opt.pop("act", None)  # người dùng bỏ chuyển động nhân vật (ảnh bị vỡ)
         if p[0] == "L": ev = {"k": "L", "id": p[1], "img": p[2], "o": opt, "sc": p[1].split("_")[0]}
         elif p[0] == "T": ev = {"k": "B", "img": p[1], "dur": float(p[2]), "o": {}, "sc": None, "title": p[3]}
         else: ev = {"k": "B", "img": p[1], "dur": float(p[2]), "o": opt, "sc": None}
@@ -88,7 +90,7 @@ def zp(mv, n):
     return f"scale=3840:2160:flags=lanczos,zoompan=z='{z0}':x='{cx}':y='{cy}':d={n}:s={VW}x{VH}:fps={FPS},format=yuv420p"
 
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument("--chi", default=""); ap.add_argument("--ra", default="ep03"); a = ap.parse_args()
+    ap = argparse.ArgumentParser(); ap.add_argument("--chi", default=""); ap.add_argument("--ra", default="ep03"); ap.add_argument("--khong-nen", action="store_true", help="tắt âm trường + nhạc nền"); a = ap.parse_args()
     chi = set(a.chi.split(",")) if a.chi else None; W.mkdir(exist_ok=True); TH = lines(); EV = events(chi)
     (W / "fonts").mkdir(exist_ok=True)
     for f in ("arial.ttf", "arialbd.ttf", "ariali.ttf", "arialbi.ttf"):
@@ -109,11 +111,12 @@ def main():
         tl.append(ev)
     total = t + 0.8; tl[-1]["gap"] += 0.8
     # 2) âm thanh
-    au = np.zeros(int(total * SR) + SR, dtype="float32")
+    au = np.zeros(int(total * SR) + SR, dtype="float32"); vo = np.zeros_like(au)
     for ev in tl:
-        if ev["k"] == "L": s = int(ev["voice_t"] * SR); c = clips[ev["id"]]; au[s:s + len(c)] += c
+        if ev["k"] == "L": s = int(ev["voice_t"] * SR); c = clips[ev["id"]]; au[s:s + len(c)] += c; vo[s:s + len(c)] += c
         for it in [x for x in ev["o"].get("sfx", "").split("+") if x]:
             n, off = it.split("@"); s = int((ev["t0"] + float(off)) * SR); c = sfx(n); au[s:s + len(c)] += c[:len(au) - s] if s + len(c) > len(au) else c
+    if not a.khong_nen: au += NEN.bed(tl, total, SR, vo)[:len(au)]
     au = au[:int(total * SR)]; pk = np.abs(au).max(); au = au * (0.97 / pk) if pk > 0.97 else au
     sf.write(str(W / f"{a.ra}.wav"), au, SR); (W / f"{a.ra}.ass").write_text(make_ass(subs), encoding="utf-8")
     # 3) đoạn hình: gộp các sự kiện liên tiếp cùng ảnh

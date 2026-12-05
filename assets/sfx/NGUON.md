@@ -52,3 +52,17 @@
 | `nhac_vui` | 17 | Kenney (music-jingles) | CC0 |
 | `nhac_8bit` | 17 | Kenney (music-jingles) | CC0 |
 | `nhac_hit` | 17 | Kenney (music-jingles) | CC0 |
+
+## Âm trường và nhạc nền (thêm 5/12) — thư mục `assets/am-truong/` và `assets/nhac-nen/`, đều CC0 (đã kiểm giấy phép trên từng trang OpenGameArt)
+
+| File | Nguồn | Giấy phép |
+|---|---|---|
+| `am-truong/cong_vien_chim.wav`, `cong_vien_gio.wav` | "Park Ambiences" — https://opengameart.org/content/park-ambiences | CC0 |
+| `am-truong/pho_xe_co.ogg` | "High traffic road sounds" — https://opengameart.org/content/high-traffic-road-sounds | CC0 |
+| `am-truong/dam_dong.ogg` | "Crowd shouting/speaking ambience" — https://opengameart.org/content/crowd-shoutingspeaking-ambience | CC0 (chưa dùng, chưa nghe thử) |
+| `nhac-nen/flowerbed_fields.ogg` | https://opengameart.org/content/flowerbed-fields-loop | CC0 |
+| `nhac-nen/chill_lofi.ogg` | "Chill Lofi inspired" — https://opengameart.org/content/chill-lofi-inspired | CC0 |
+| `nhac-nen/daisy.ogg` | "Daisy" — https://opengameart.org/content/daisy | CC0 |
+| `nhac-nen/bleu.mp3` | Komiku, "Bleu" — https://opengameart.org/content/bleu | CC0 |
+
+Tiếng phòng (room tone) trong nhà do dựng bằng code (nhiễu lọc thấp), không tải.

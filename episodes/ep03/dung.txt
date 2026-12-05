@@ -1,6 +1,6 @@
 # Bảng dựng tập 3. L|id thoại|ảnh [|tuỳ chọn] ; B|ảnh|giây [|tuỳ chọn] = đoạn không lời ; T|ảnh|giây|chữ = thẻ chữ (\N xuống dòng).
 # Tuỳ chọn (cách nhau ;): cut=<nhân vật-biểu cảm>, mv=zoomin|zoomout|panl|panr|shake, sfx=tên@giây+tên@giây, pad=giây, gap=giây
-L|s1_01|s1a|act=talk
+L|s1_01|s1a
 L|s1_02|s1b
 L|s1_03|s1c|cut=main-shocked
 L|s1_04|s1d
@@ -10,16 +10,16 @@ L|s1_07|s1c
 L|s1_08|s1d
 L|s1_09|s1c
 L|s1_10|s1b
-L|s1_11|s1e|act=jump
-L|s1_12|s1f|act=jump
+L|s1_11|s1e
+L|s1_12|s1f
 L|s1_13|s1g
 L|s1_14|s1g
 L|s1_15|s1g
 L|s1_16|s1h
 L|s1_17|s1g
-L|s1_18|s1i|act=droop
+L|s1_18|s1i
 L|s2_01|s2a
-L|s2_02|s2b|act=pop
+L|s2_02|s2b
 L|s2_03|s2c
 L|s2_04|s2c
 L|s2_05|s2c
@@ -67,10 +67,10 @@ L|s3_14|s3i
 L|s3_15|s3i
 L|s3_16|s3i
 B|s3j|1.0
-L|s3_17|s3k|act=pop
+L|s3_17|s3k
 L|s3_18|s3l
 L|s3_19|s3l
-L|s3_20|s3m|act=pop
+L|s3_20|s3m
 L|s3_21|s3n|cut=bestie-shocked
 L|s3_22|s3o
 L|s3_23|s3n
@@ -79,18 +79,18 @@ L|s3_25|s3q
 L|s3_26|s3p
 B|s3q|1.0
 L|s3_27|s3q
-L|s3_28|s3r|act=shake
-L|s4_01|s4a|act=pop
+L|s3_28|s3r
+L|s4_01|s4a
 L|s4_02|s4b
 L|s4_03|s4c
 L|s4_04|s4d
 L|s4_05|s4e
 L|s4_06|s4b
 L|s4_07|s4b
-L|s4_08|s4f|act=pop
+L|s4_08|s4f
 B|s4f|3.5
 L|s4_09|s4g
-L|s4_10|s4h|act=shake
+L|s4_10|s4h
 L|s4_11|s4i|cut=main-panic
 L|s4_12|s4i
 L|s4_13|s4i
@@ -159,7 +159,7 @@ L|s6_19|s6l
 L|s6_20|s6m
 L|s6_21|s6m
 T|s6n|3.0|Cậu đã nhìn họ 17 phút rồi.
-L|s6_22|s6o|act=shake
+L|s6_22|s6o
 L|s7_01|s7a
 L|s7_02|s7a
 L|s7_03|s7b
@@ -179,7 +179,7 @@ L|s7_15|s7e
 L|s7_16|s7g
 L|s7_17|s7g
 L|s7_18|s7g
-L|s7_19|s7h|act=shake
+L|s7_19|s7h
 B|s7h|0.8
 L|s7_20|s7i
 L|s7_21|s7i
@@ -224,12 +224,12 @@ L|s9_13|s9f
 L|s9_14|s9g
 L|s9_15|s9h
 L|s9_16|s9h
-L|s9_17|s9i|act=talk
+L|s9_17|s9i
 L|s9_18|s9j
-L|s9_19|s9k|act=pop
+L|s9_19|s9k
 L|s9_20|s9j
 L|s9_21|s9k|cut=main-panic;mv=shake
 B|s9l|2.0
 L|o_01|s9m
-L|o_02|s9n|act=pop
+L|o_02|s9n
 T|s9n|3.8|WHO WOULD YOU DATE?\NSUBSCRIBE FOR MORE WHAT IF STORIES!

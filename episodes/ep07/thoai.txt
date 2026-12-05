@@ -1,0 +1,223 @@
+# id|vai|lời (vai: main, crush, bestie, sys, dan). Tập 7: thang máy. Lời đọc: chữ in hoa viết thường, số viết thành chữ. Bỏ các câu '...' (im lặng).
+s1_01|main|Cuối cùng cũng xong một ngày dài!
+s1_02|main|Tôi chỉ muốn về nhà, tắm rửa, ăn chút gì đó rồi nằm xem phim.
+s1_03|main|Một cuộc sống bình thường. Không rắc rối. Không bất ngờ.
+s1_04|main|Và quan trọng nhất… Không có cô gái nào khiến tim tôi đập nhanh đến mức phải kiểm tra xem mình có bị bệnh tim không.
+s1_05|crush|Ơ! Main!
+s1_06|main|Hả?!
+s1_07|main|Khoan đã… Tại sao lại là cô ấy?!
+s1_08|crush|Cậu cũng vừa về à?
+s1_09|main|À… Ừ! Tớ vừa về!
+s1_10|crush|Vậy vào cùng đi.
+s1_11|main|Bình tĩnh! Chỉ là đi chung thang máy thôi.
+s1_12|main|Không phải hẹn hò. Không phải cầu hôn. Không phải đám cưới. Đừng tưởng tượng nữa, đồ ngốc!
+s1_13|crush|Cậu đứng xa thế làm gì? Tớ có ăn thịt cậu đâu.
+s1_14|main|Tớ… tớ thích không gian riêng!
+s1_15|crush|Vậy à? Thế mà lúc nào cậu cũng nhìn trộm tớ.
+s1_16|main|Tớ không có!
+s1_17|crush|Tớ có nói cậu nhìn ai đâu?
+s1_18|main|Tôi vừa tự đào một cái hố và nhảy xuống.
+s2_01|crush|Hôm nay cậu có vẻ mệt nhỉ?
+s2_02|main|Ừ. Hơi nhiều việc thôi.
+s2_03|crush|Vậy lát nữa về nhớ nghỉ ngơi nhé.
+s2_04|main|Ừ, cảm ơn cậu.
+s2_05|main|Á!!!
+s2_06|crush|Á! Chuyện gì vậy?!
+s2_07|main|Đừng nói với tớ là…
+s2_08|crush|Thang máy bị kẹt rồi?!
+s2_09|main|Không thể nào!
+s2_10|main|Mở ra! Mở ra nào!
+s2_11|crush|Cậu bấm nút mở cửa thì nó cũng đâu có nghe lời cậu.
+s2_12|main|Ít nhất tớ phải thử chứ!
+s2_13|sys|Xin quý khách bình tĩnh. Bộ phận kỹ thuật đã nhận được thông báo và sẽ tiến hành xử lý.
+s2_14|main|Bao lâu nữa?
+s2_15|sys|Dự kiến… chưa xác định.
+s2_16|main|Chưa xác định?!
+s2_17|crush|Bình tĩnh nào. Chắc họ sẽ xử lý sớm thôi.
+s2_18|main|Tôi đang bị nhốt trong một chiếc hộp kim loại với Crush.
+s2_19|main|Đây có thể là cơ hội tuyệt vời nhất đời tôi. Hoặc là thảm họa lớn nhất đời tôi.
+s2_20|main|Và với vận may của tôi… Chắc chắn là vế thứ hai.
+s3_01|main|Để tớ gọi điện cho đội cứu hộ.
+s3_02|crush|Sao vậy?
+s3_03|main|Điện thoại tớ mất sóng.
+s3_04|crush|Của tớ cũng vậy.
+s3_05|main|Chúng ta… thật sự bị nhốt ở đây rồi.
+s3_06|crush|Có vẻ vậy.
+s3_07|main|Không sao. Chúng ta chỉ cần chờ.
+s3_08|main|Một tiếng. Hai tiếng. Ba tiếng. Cùng lắm là cả đêm.
+s3_09|main|Khoan đã! Cả đêm?!
+s3_10|crush|Main?
+s3_11|main|Hả?!
+s3_12|crush|Cậu vừa đứng im vừa nhìn trần nhà suốt một phút đấy.
+s3_13|main|Tớ đang… kiểm tra kết cấu thang máy!
+s3_14|crush|Ồ. Chuyên gia cơ khí à?
+s3_15|main|Đúng vậy. Chuyên gia… đứng im.
+s3_16|crush|Cậu ngốc thật đấy.
+s4_01|crush|Cậu có lạnh không?
+s4_02|main|Không. Tớ ổn.
+s4_03|crush|Cậu đang run kìa.
+s4_04|main|Đây là… phản ứng sinh học bình thường!
+s4_05|crush|Cậu nói dối dở thật.
+s4_06|crush|Mặc vào đi.
+s4_07|main|Không cần đâu. Cậu sẽ lạnh mất.
+s4_08|crush|Tớ có áo bên trong mà.
+s4_09|main|Cô ấy vừa đưa áo cho tôi. Áo của Crush.
+s4_10|main|Có mùi hương của Crush. Tôi đang cầm áo của Crush.
+s4_11|main|Tại sao tôi lại cảm thấy mình đang tham gia một bộ phim tình cảm?!
+s4_12|crush|Cậu định ôm cái áo đến sáng à?
+s4_13|main|À! Đúng rồi!
+s4_14|crush|Hahaha! Trông cậu như trẻ con mặc trộm áo người lớn vậy.
+s4_15|main|Ít nhất nó ấm!
+s4_16|crush|Ừ, dễ thương đấy.
+s4_17|main|Cậu… vừa nói gì?
+s4_18|crush|Tớ nói cái áo dễ thương.
+s4_19|main|À…
+s4_20|crush|Cậu muốn tớ nói cậu dễ thương hơn à?
+s4_21|main|Không!
+s5_01|crush|Chán quá. Chơi trò hỏi thật đi.
+s5_02|main|Trò gì?
+s5_03|crush|Mỗi người hỏi một câu. Người kia phải trả lời thật.
+s5_04|main|Nghe nguy hiểm đấy.
+s5_05|crush|Sợ à?
+s5_06|main|Ai sợ chứ!
+s5_07|crush|Vậy tớ hỏi trước. Cậu đã từng thích ai chưa?
+s5_08|main|Rồi.
+s5_09|crush|Ồ? Ai vậy?
+s5_10|main|Không nói được.
+s5_11|crush|Sao thế? Người đó đáng sợ lắm à?
+s5_12|main|Không. Chỉ là… tớ sợ nói ra sẽ làm mọi thứ thay đổi.
+s5_13|crush|Vậy chắc người đó quan trọng với cậu lắm.
+s5_14|main|Ừ.
+s5_15|crush|Đến lượt cậu.
+s5_16|main|Cậu đã từng thích ai chưa?
+s5_17|crush|Rồi.
+s5_18|main|Ai?!
+s5_19|crush|Cậu vừa nói không muốn trả lời mà.
+s5_20|main|Đó là chuyện khác!
+s5_21|crush|Hahaha! Sao cậu tò mò thế?
+s5_22|main|Tớ chỉ hỏi cho công bằng thôi!
+s5_23|crush|Được rồi. Có.
+s5_24|main|Là ai?
+s5_25|crush|Một người hơi ngốc.
+s5_26|crush|Hay đỏ mặt.
+s5_27|crush|Và thường xuyên giả vờ không nhìn tớ.
+s5_28|main|Khoan đã…
+s5_29|crush|Sao?
+s5_30|main|Không có gì!
+s5_31|main|Đừng nói là… Không thể nào.
+s5_32|main|Chắc chắn cô ấy đang nói về một người khác. Một người khác cũng ngốc. Cũng đỏ mặt. Cũng thường xuyên nhìn trộm cô ấy.
+s5_33|main|Tại sao mô tả nghe giống tôi đến thế?!
+s6_01|crush|Tớ hơi đói rồi.
+s6_02|main|Tớ cũng vậy.
+s6_03|main|May quá. Tớ còn cái này.
+s6_04|crush|Cậu có đồ ăn mà không nói sớm!
+s6_05|main|Tớ định để dành.
+s6_06|crush|Cho tớ một miếng nhé?
+s6_07|main|Ừ.
+s6_08|crush|Hahaha! Cậu chia đồ ăn cũng vụng về thế à?
+s6_09|main|Ít nhất tớ có đồ ăn!
+s6_10|crush|Ngon thật.
+s6_11|main|Ừ.
+s6_12|crush|Cậu biết không… tớ thấy vui đấy.
+s6_13|main|Vui?
+s6_14|crush|Ừ. Dù bị mắc kẹt ở đây, nhưng được nói chuyện với cậu thế này cũng không tệ.
+s6_15|main|Cậu không thấy khó chịu khi ở đây với tớ à?
+s6_16|crush|Tại sao phải khó chịu?
+s6_17|main|Vì… chúng ta phải ở gần nhau suốt đêm.
+s6_18|crush|Thế cậu không thích ở gần tớ à?
+s6_19|main|Tớ không có ý đó!
+s6_20|crush|Vậy là cậu thích?
+s6_21|main|Tớ…
+s6_22|main|Cứu tôi. Ai đó làm ơn cứu tôi.
+s6_23|main|Tôi thà sửa máy tính cho cả công ty còn hơn trả lời câu hỏi này!
+s7_01|crush|Main.
+s7_02|main|Ừ?
+s7_03|crush|Nếu ngày mai chúng ta ra khỏi đây… Cậu có muốn đi chơi với tớ không?
+s7_04|main|Đi chơi?
+s7_05|crush|Ừ. Chỉ hai chúng ta thôi.
+s7_06|main|Tớ…
+s7_07|main|Đây rồi. Cơ hội mà mình đã chờ đợi.
+s7_08|main|Chỉ cần nói đồng ý. Một từ thôi. Một từ đơn giản.
+s7_09|main|Đồng ý!
+s7_10|main|Tớ…
+s7_11|crush|Á!!!
+s7_12|main|Áááá!
+s7_13|crush|Cậu ổn chứ?
+s7_14|main|Tớ… đang cố gắng ổn.
+s7_15|crush|Xin lỗi!
+s7_16|main|Không sao!
+s7_17|main|Tôi vừa được Crush ôm theo cách không ai có thể dự đoán.
+s7_18|main|Tôi nên vui. Nhưng tim tôi đang đập nhanh đến mức có thể tự tạo ra điện!
+s8_01|crush|Main này.
+s8_02|main|Ừ?
+s8_03|crush|Tớ muốn nói với cậu một chuyện.
+s8_04|main|Chuyện gì?
+s8_05|crush|Thật ra… tớ đã định nói với cậu từ lâu rồi.
+s8_06|main|Cậu định nói gì?
+s8_07|crush|Tớ…
+s8_08|crush|Tớ thích cậu.
+s8_09|crush|Tớ biết nghe hơi bất ngờ. Nhưng tớ không muốn cứ giữ trong lòng nữa.
+s8_10|main|Cậu… thích tớ thật sao?
+s8_11|crush|Ừ.
+s8_12|main|Không phải đang trêu tớ chứ?
+s8_13|crush|Cậu muốn tớ chứng minh không?
+s8_14|main|Không! Ý tớ là… Có! À không! Ý tớ là…
+s8_15|main|Tớ cũng thích cậu.
+s8_16|crush|Thật à?
+s8_17|main|Ừ. Tớ thích cậu từ lâu rồi.
+s8_18|crush|Vậy thì tốt quá.
+s8_19|main|Khoan đã. Tôi vừa tỏ tình. Cô ấy cũng thích tôi.
+s8_20|main|Và chúng tôi đang ngồi cạnh nhau trong thang máy lúc gần sáng.
+s8_21|main|Đây là giấc mơ đẹp nhất đời tôi.
+s9_01|sys|Kính mời quý khách giữ bình tĩnh. Thang máy đã được khôi phục và sẽ mở cửa trong giây lát.
+s9_02|main|Cuối cùng!
+s9_03|crush|Chúng ta thoát rồi!
+s9_04|main|Một đêm dài. Một sự cố bất ngờ.
+s9_05|main|Một lời tỏ tình. Và cuối cùng, tôi đã có được điều mình mong muốn.
+s9_06|crush|Main.
+s9_07|main|Ừ?
+s9_08|crush|Chuyện tối qua… cậu vẫn nhớ chứ?
+s9_09|main|Tất nhiên rồi.
+s9_10|crush|Vậy hôm nay đi chơi với tớ nhé?
+s9_11|main|Được!
+s10_01|bestie|Ốiiii! Hai người đây rồi!
+s10_02|main|Hả?!
+s10_03|bestie|Hai người ngủ ngon không?
+s10_04|main|Cái gì?!
+s10_05|crush|Bestie?!
+s10_06|bestie|Tớ nghe nói hai người bị kẹt trong thang máy cả đêm!
+s10_07|main|Sao cậu biết?!
+s10_08|bestie|Camera hành lang ghi lại hết mà!
+s10_09|main|Camera…?
+s10_10|bestie|Ừ! Tớ còn thấy hai người ngồi sát nhau, chia chocolate, rồi…
+s10_11|main|Đừng nói nữa!!!
+s10_12|bestie|Rồi cậu còn ngã lên người Crush nữa!
+s10_13|main|Cái đó là tai nạn!
+s10_14|crush|Bestie! Đừng kể nữa!
+s10_15|bestie|Ồ? Sao thế? Có chuyện gì đáng xấu hổ à?
+s10_16|bestie|À mà này…
+s10_17|main|Gì nữa?!
+s10_18|bestie|Thật ra thang máy đã được sửa xong từ khoảng hai giờ sáng rồi.
+s10_19|main|Cậu vừa nói cái gì?!
+s10_20|bestie|Nhưng kỹ thuật viên bảo phải kiểm tra thêm nên chưa mở cửa được ngay.
+s10_21|main|Vậy sao không ai nói với chúng tôi?!
+s10_22|bestie|Tớ cũng mới biết thôi mà!
+s10_23|bestie|Mà này, Crush. Tối qua có chuyện gì thú vị không?
+s10_24|crush|Không có gì hết!
+s10_25|bestie|Thế sao mặt cậu đỏ thế?
+s10_26|main|Tôi đã sống sót qua một đêm trong thang máy.
+s10_27|main|Nhưng tôi không chắc mình có sống sót qua những lời trêu chọc của Bestie hay không.
+s10_28|bestie|Này Main! Tối nay hai người có muốn đi thang máy cùng nhau nữa không?
+s10_29|main|Tôi sẽ đi cầu thang bộ từ giờ đến cuối đời!!!
+o_01|main|Và đó là câu chuyện về đêm tôi bị mắc kẹt trong thang máy với Crush.
+o_02|main|Một đêm đáng nhớ… Nhưng cũng là đêm tôi mất đi sự bình yên của mình.
+o_03|crush|Main, ngày mai chúng ta lại đi chơi nhé?
+o_04|main|Được chứ!
+o_05|bestie|Nhớ kể chi tiết cho tớ nghe đấy!
+o_06|main|Ai đó làm ơn bịt miệng cô ấy lại!!!
+o_07|dan|Nếu bị mắc kẹt trong thang máy suốt một đêm với Crush, bạn sẽ làm gì?
+o_08|dan|Một. Tìm mọi cách thoát ra.
+o_09|dan|Hai. Tận dụng cơ hội để tỏ tình.
+o_10|dan|Ba. Giả vờ ngủ để được tựa vào vai Crush.
+o_11|dan|Bốn. Hoảng loạn đến mức quên cả tên mình.
+o_12|dan|Đừng quên Like, Subscribe và bình luận lựa chọn của bạn nhé!
