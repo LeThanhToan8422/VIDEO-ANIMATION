@@ -1,0 +1,328 @@
+# id|vai|lời (vai: main, crush, bestie, rival, leo, tn-<vai>=suy nghĩ). Tập 12 (bản dán ghi TẬP 14): Crush là người yêu cũ của Leo, bạn thân Main. Số viết thành chữ. Tin nhắn đọc bằng giọng người gửi.
+s1_01|main|Tôi từng nghĩ tình yêu là một thứ rất đơn giản.
+s1_02|main|Bạn thích một người. Người đó thích bạn. Hai người hẹn hò.
+s1_03|main|Hết!
+s1_04|main|Nhưng có vẻ tôi đã quên mất một chi tiết nhỏ…
+s1_05|main|Cuộc đời tôi chưa bao giờ đơn giản.
+s1_06|crush|Anh đang nhìn gì vậy?
+s1_07|main|À… anh đang nhìn…
+s1_08|main|Cà phê.
+s1_09|crush|Em biết. Nó ở ngay trước mặt anh mà.
+s1_10|main|Đúng. Một phát hiện rất xuất sắc.
+s1_11|crush|Anh lúc nào cũng kỳ lạ như vậy sao?
+s1_12|main|Chỉ khi ở cạnh người đặc biệt thôi.
+s1_13|main|Khoan. Mình vừa thả thính à?
+s1_14|main|Mình vừa thả thính thật à?!
+s1_15|crush|Người đặc biệt?
+s1_16|main|Ý anh là… người có khả năng làm anh mất tập trung.
+s1_17|crush|Vậy em có nên xin lỗi không?
+s1_18|main|Không. Em có thể tiếp tục.
+s1_19|leo|Ê! Tối nay đi chơi không? Lâu rồi chưa gặp!
+s1_20|main|Ồ, Leo nhắn.
+s1_21|crush|Leo nào?
+s1_22|main|Bạn thân của anh. Cậu ấy là một tên ngốc, nhưng khá tốt bụng.
+s1_23|crush|Leo… họ gì?
+s1_24|main|Nguyễn. Sao vậy?
+s1_25|crush|Không có gì. Chắc em biết một người trùng tên thôi.
+s1_26|main|Tôi không biết rằng cái tên vừa xuất hiện trên điện thoại mình…
+s1_27|main|Sắp biến buổi hẹn hò bình thường thành một bộ phim dài tập.
+s2_01|bestie|Ông đang làm gì vậy?
+s2_02|main|Chuẩn bị đi gặp bạn.
+s2_03|bestie|Bạn nào mà ông chải tóc đến lần thứ mười?
+s2_04|main|Bạn bình thường.
+s2_05|bestie|Bạn bình thường mà ông xịt nước hoa?
+s2_06|main|Thời đại này ai chẳng cần thơm tho?
+s2_07|bestie|Vậy sao ông mặc chiếc áo đẹp nhất?
+s2_08|bestie|À há! Có cô gái rồi!
+s2_09|main|Không có!
+s2_10|bestie|Thế tên cô ấy là gì?
+s2_11|main|Không nói.
+s2_12|bestie|Vậy chắc chắn là có!
+s2_13|main|Leo! Tao đến ngay!
+s2_14|bestie|Khoan! Leo nào?
+s2_15|main|Bạn thân tao!
+s2_16|bestie|Ồ. Vậy đi vui vẻ nhé!
+s2_17|bestie|Có gì đó không ổn. Một người giấu Crush, một người lại nhắc tên Leo…
+s2_18|bestie|Có drama mới. Chuẩn bị tinh thần.
+s2_19|leo|Ê! Người anh em!
+s2_20|main|Lâu rồi không gặp!
+s2_21|leo|Nghe nói dạo này mày có người trong lòng?
+s2_22|main|Ai nói?
+s2_23|leo|Nhìn mặt mày là biết.
+s2_24|main|Mặt tao có ghi chữ đó à?
+s2_25|leo|Có. Viết bằng chữ đỏ, nhấp nháy như biển quảng cáo.
+s2_26|main|Đừng nói linh tinh.
+s2_27|leo|Thế cô ấy tên gì?
+s2_28|main|Crush.
+s2_29|leo|Đó là biệt danh, không phải tên!
+s2_30|main|Ảnh này là ai?
+s2_31|leo|Bạn gái cũ.
+s2_32|main|Ồ. Hai người chia tay lâu chưa?
+s2_33|leo|Một thời gian rồi.
+s2_34|main|Vậy giờ ổn chứ?
+s2_35|leo|Ừ. Chuyện cũ rồi.
+s2_36|leo|Đừng nói chuyện tình cảm nữa. Kể tao nghe về cô gái của mày đi.
+s2_37|main|Cô ấy rất dễ thương…
+s2_38|leo|Nghe có vẻ nghiêm trọng rồi đấy.
+s3_01|crush|Hôm nay anh có vui không?
+s3_02|main|Có. Nói chuyện với em luôn khiến anh vui.
+s3_03|crush|Anh nói chuyện ngọt ngào như vậy với tất cả mọi người à?
+s3_04|main|Không. Anh chỉ có một lượng đường giới hạn.
+s3_05|crush|Vậy em được bao nhiêu?
+s3_06|main|Em lấy hết rồi.
+s3_07|main|Cô ấy gửi trái tim! Cô ấy gửi trái tim thật rồi!
+s3_08|main|Bình tĩnh. Đàn ông trưởng thành không được mất kiểm soát vì một biểu tượng trái tim.
+s3_09|main|Nhưng có thể mất kiểm soát một chút.
+s3_10|main|Ủa? Chiếc cốc này…
+s3_11|crush|Anh thấy quen không?
+s3_12|main|Em quen Leo à?
+s3_13|crush|Em từng quen cậu ấy.
+s3_14|main|QUEN?
+s3_15|crush|Ừm…
+s3_16|main|Quen kiểu bạn bè?
+s3_17|crush|Không.
+s3_18|main|Quen kiểu đồng nghiệp?
+s3_19|crush|Cũng không.
+s3_20|main|Quen kiểu… cùng câu lạc bộ?
+s3_21|crush|Anh đang cố tình giả vờ không hiểu à?
+s3_22|main|Không thể nào.
+s3_23|main|Không thể nào trùng hợp đến mức đó được.
+s3_24|crush|Leo là người yêu cũ của em.
+s3_25|main|…Cái gì?
+s3_26|crush|Em xin lỗi vì không nói sớm.
+s3_27|main|Không sao…
+s3_28|main|Không sao…
+s3_29|main|SAO LẠI KHÔNG SAO ĐƯỢC?!
+s4_01|bestie|Được rồi. Tóm tắt tình hình.
+s4_02|bestie|Main thích Crush. Crush từng hẹn hò với Leo. Leo là bạn thân của Main.
+s4_03|rival|Vậy vấn đề là gì?
+s4_04|main|Vấn đề là cô ấy là người yêu cũ của bạn thân tôi!
+s4_05|bestie|Và?
+s4_06|main|Và tôi đang thích cô ấy!
+s4_07|bestie|Đúng là tình huống khó xử.
+s4_08|rival|Anh có thích cô ấy thật không?
+s4_09|main|Có.
+s4_10|rival|Vậy anh định làm gì?
+s4_11|main|Không biết.
+s4_12|bestie|Tôi có một ý tưởng.
+s4_13|bestie|Phương án một: Từ bỏ Crush để giữ tình bạn.
+s4_14|main|Nghe đau lòng quá.
+s4_15|bestie|Phương án hai: Hẹn hò với Crush nhưng mất bạn thân.
+s4_16|main|Còn đau hơn.
+s4_17|bestie|Phương án ba: Hẹn hò với Leo.
+s4_18|main|…Cái gì?
+s4_19|rival|Cô ấy đang đùa.
+s4_20|bestie|Ít nhất Leo sẽ không ghen khi Main đi với Crush.
+s4_21|main|TÔI KHÔNG CÓ THÍCH LEO!
+s4_22|bestie|Vậy là ông có thích Crush. Ghi nhận.
+s4_23|rival|Đừng biến tình cảm của người khác thành trò đùa.
+s4_24|bestie|Được rồi. Nhưng ông phải nói chuyện thẳng thắn với Leo.
+s4_25|main|Nếu cậu ấy phản đối thì sao?
+s4_26|rival|Thì ít nhất anh cũng biết mình nên làm gì.
+s4_27|bestie|Còn nếu cậu ấy đánh ông…
+s4_28|bestie|Tôi sẽ quay video làm bằng chứng.
+s5_01|leo|Mày bị gì vậy? Mặt như vừa nhận hóa đơn tiền điện.
+s5_02|main|Tao có chuyện muốn nói.
+s5_03|leo|Nói đi.
+s5_04|main|Chuyện này hơi khó nói.
+s5_05|leo|Thế thì nói nhanh. Tao không có cả ngày.
+s5_06|main|Tao thích một cô gái.
+s5_07|leo|Biết rồi. Kể tiếp.
+s5_08|main|Cô ấy… là người yêu cũ của mày.
+s5_09|leo|…Ai?
+s5_10|main|Crush.
+s5_11|leo|À.
+s5_12|main|À?
+s5_13|leo|Ừ.
+s5_14|main|Chỉ vậy thôi?
+s5_15|leo|Thế mày muốn tao làm gì? Ngất xỉu à?
+s5_16|main|Tao tưởng mày sẽ tức giận.
+s5_17|leo|Tại sao?
+s5_18|main|Vì cô ấy từng là bạn gái mày.
+s5_19|leo|Đó là chuyện quá khứ rồi.
+s5_20|main|Nhưng mày chắc chứ?
+s5_21|leo|Tao không sở hữu cô ấy. Cũng không sở hữu quyền quyết định ai được thích cô ấy.
+s5_22|main|Vậy tao có thể…
+s5_23|leo|Khoan.
+s5_24|leo|Có một chuyện tao muốn hỏi.
+s5_25|main|Gì?
+s5_26|leo|Mày thích cô ấy thật, hay chỉ thích cảm giác có một cô gái xinh đẹp quan tâm đến mình?
+s5_27|leo|Đừng biến cô ấy thành một cuộc thử nghiệm. Nếu mày nghiêm túc, hãy đối xử với cô ấy nghiêm túc.
+s5_28|main|Tao hiểu.
+s5_29|leo|Và đừng có làm cô ấy khóc.
+s5_30|leo|Không thì tao sẽ bắt mày nghe tao kể chuyện tình cũ suốt tám tiếng.
+s5_31|main|Thà đánh tao đi.
+s5_32|leo|Không. Kể chuyện còn đau hơn.
+s6_01|crush|Anh đến rồi.
+s6_02|main|Ừ. Xin lỗi vì hôm qua anh hơi bất ngờ.
+s6_03|crush|Anh có giận em không?
+s6_04|main|Không. Anh chỉ muốn hiểu rõ hơn.
+s6_05|crush|Em và Leo từng yêu nhau. Nhưng bọn em đã chia tay trước khi em gặp anh.
+s6_06|main|Vì sao hai người chia tay?
+s6_07|crush|Cậu ấy từng nói muốn đi xa để theo đuổi một cơ hội mới. Em không muốn giữ chân cậu ấy.
+s6_08|main|Vậy là hai người chia tay vì khoảng cách?
+s6_09|crush|Không hẳn. Em nghĩ điều khiến bọn em chia tay là… cả hai đều không nói thật với nhau.
+s6_10|crush|Em từng nghĩ nếu yêu nhau thật lòng thì mọi chuyện sẽ tự ổn. Nhưng không phải vậy.
+s6_11|main|Em vẫn còn thích Leo sao?
+s6_12|crush|Em vẫn quý cậu ấy. Nhưng em không muốn quay lại.
+s6_13|main|Vậy còn anh?
+s6_14|crush|Anh là một người khác.
+s6_15|main|Khác như thế nào?
+s6_16|crush|Anh khiến em cảm thấy mình có thể bắt đầu lại.
+s6_17|main|Anh không muốn trở thành người thay thế bất kỳ ai.
+s6_18|crush|Em biết.
+s6_19|main|Anh muốn được thích vì chính anh.
+s6_20|crush|Vậy thì đừng cố giống Leo. Em không cần một Leo thứ hai.
+s6_21|crush|Em muốn tìm hiểu con người anh.
+s6_22|main|Cô ấy vừa nói muốn tìm hiểu mình.
+s6_23|main|Tôi có nên hỏi cô ấy muốn tìm hiểu phần nào trước không?
+s6_24|main|Không. Đừng phá hỏng khoảnh khắc này.
+s7_01|bestie|Vậy hai người đang tìm hiểu nhau à?
+s7_02|crush|Ừm… có thể nói là vậy.
+s7_03|main|Chúng tôi đang…
+s7_04|bestie|Đang trong giai đoạn chưa chính thức nhưng đã có tín hiệu?
+s7_05|main|Bà có thể ngừng bình luận không?
+s7_06|bestie|Không. Tôi là bình luận viên của cuộc đời ông.
+s7_07|crush|Leo nhắn.
+s7_08|crush|Cậu ấy hỏi em có thể gặp một chút không.
+s7_09|main|Em muốn đi không?
+s7_10|crush|Em nghĩ nên nói chuyện rõ ràng với cậu ấy.
+s7_11|main|Ừ. Anh hiểu.
+s7_12|bestie|Ông ổn chứ?
+s7_13|main|Ổn.
+s7_14|bestie|Ông vừa bóp nát chiếc khăn giấy.
+s7_15|main|À. Nó có lỗi với tôi.
+s7_16|bestie|Đừng tự tưởng tượng ra những chuyện chưa xảy ra.
+s7_17|main|Nhưng nếu họ quay lại thì sao?
+s7_18|bestie|Thì ông phải chấp nhận sự thật.
+s7_19|main|Bà an ủi kiểu gì vậy?
+s7_20|bestie|Tôi đang chuẩn bị tinh thần cho ông.
+s7_21|rival|Cô ấy đi đâu rồi?
+s7_22|main|Gặp Leo.
+s7_23|rival|Anh định làm gì?
+s7_24|main|Không làm gì cả.
+s7_25|rival|Vậy thì đừng tự biến mình thành nạn nhân trước khi có chuyện xảy ra.
+s7_26|rival|Nếu cô ấy chọn anh, hãy tin cô ấy. Nếu không, ít nhất anh cũng đã thành thật.
+s7_27|bestie|Ồ. Hôm nay cô nói chuyện trưởng thành ghê.
+s7_28|rival|Cô có thể im lặng không?
+s7_29|bestie|À. Cô đã trở lại bình thường rồi.
+s8_01|leo|Lâu rồi mới nói chuyện riêng.
+s8_02|crush|Ừ.
+s8_03|leo|Cậu đang tìm hiểu Main à?
+s8_04|crush|Cậu ấy nói với cậu rồi sao?
+s8_05|leo|Không. Nhìn cách cậu ấy cười là biết.
+s8_06|crush|Cậu vẫn hay quan sát người khác như vậy.
+s8_07|leo|Còn cậu vẫn hay giả vờ mọi thứ đều ổn.
+s8_08|leo|Tớ xin lỗi.
+s8_09|crush|Vì chuyện gì?
+s8_10|leo|Vì ngày trước tớ đã tự quyết định mọi thứ mà không hỏi cậu muốn gì.
+s8_11|leo|Tớ cứ nghĩ rời đi là cách tốt nhất để không cản trở cậu. Nhưng tớ không nhận ra rằng cậu cũng có quyền lựa chọn.
+s8_12|crush|Chúng ta đều đã mắc sai lầm.
+s8_13|leo|Cậu có hạnh phúc không?
+s8_14|crush|Có lẽ. Tớ đang thử bắt đầu một điều gì đó mới.
+s8_15|leo|Với Main?
+s8_16|crush|Ừ.
+s8_17|leo|Vậy thì đừng để cậu ấy phải đoán xem cậu đang nghĩ gì. Tớ đã từng thất bại vì điều đó rồi.
+s8_18|crush|Cậu không ghen sao?
+s8_19|leo|Có một chút.
+s8_20|leo|Nhưng tớ không muốn quay lại. Tớ chỉ muốn biết cậu ổn.
+s8_21|crush|Cảm ơn cậu.
+s8_22|leo|Và nhớ bảo Main đừng có làm cậu khóc.
+s8_23|crush|Cậu ấy không giống cậu.
+s8_24|leo|Hy vọng vậy. Cậu ấy có vẻ còn ngốc hơn tớ.
+s9_01|crush|Anh đợi lâu chưa?
+s9_02|main|Không. Anh mới đến.
+s9_03|crush|Anh lại nói dối rồi.
+s9_04|main|Anh chỉ muốn tạo ấn tượng tốt.
+s9_05|crush|Vậy ấn tượng của anh là một người không biết xem giờ?
+s9_06|main|Ít nhất anh rất kiên trì.
+s9_07|main|Em đã nói chuyện với Leo chưa?
+s9_08|crush|Rồi. Bọn em đã giải quyết xong chuyện cũ.
+s9_09|main|Vậy tốt rồi.
+s9_10|main|Anh có một điều muốn nói.
+s9_11|crush|Em đang nghe.
+s9_12|main|Anh thích em. Không phải vì em từng là bạn gái của Leo. Cũng không phải vì anh muốn thắng ai đó.
+s9_13|main|Anh thích em vì khi ở cạnh em, anh cảm thấy mình có thể là chính mình. Dù đôi khi anh hơi ngốc.
+s9_14|crush|Đôi khi thôi sao?
+s9_15|main|Đừng phá hỏng lời tỏ tình của anh!
+s9_16|crush|Em cũng thích anh.
+s9_17|main|Thật à?
+s9_18|crush|Anh muốn em nói lại lần thứ hai không?
+s9_19|main|Có.
+s9_20|crush|Em thích anh.
+s9_21|main|Lần thứ ba được không?
+s9_22|crush|Anh tham lam quá đấy.
+s9_23|main|Anh chỉ đang xác nhận dữ liệu.
+s9_24|crush|Vậy chúng ta thử hẹn hò nhé?
+s9_25|main|Được.
+s9_26|main|Tôi đã nghĩ mình sẽ phải lựa chọn giữa tình bạn và tình yêu.
+s9_27|main|Nhưng hóa ra, điều quan trọng nhất là thành thật với tất cả mọi người.
+s9_28|main|Và đôi khi…
+s9_29|main|Chúng ta không cần phải thắng một cuộc chiến nào để có được tình yêu.
+s10_01|crush|Chào buổi sáng. Hôm nay em nhớ anh rồi.
+s10_02|main|Cô ấy nhớ mình!
+s10_03|main|Đây chính là hạnh phúc!
+s10_04|leo|Ê. Tối nay gặp tao.
+s10_05|main|Có chuyện gì?
+s10_06|leo|Chuyện quan trọng.
+s10_07|main|Chết rồi. Cậu ấy đổi ý à?
+s10_08|main|Có chuyện gì vậy?
+s10_09|leo|Tao muốn đưa mày cái này.
+s10_10|main|Cái gì đây?
+s10_11|leo|Mở ra đi.
+s10_12|main|Chìa khóa?
+s10_13|leo|Chìa khóa căn hộ cũ của tao.
+s10_14|main|Thì sao?
+s10_15|leo|Tao sắp chuyển đi một thời gian.
+s10_16|main|Lại đi xa à?
+s10_17|leo|Ừ. Nhưng lần này tao đã nói rõ với mọi người rồi.
+s10_18|main|Vậy chúc mừng mày.
+s10_19|leo|Còn một chuyện nữa.
+s10_20|main|Gì?
+s10_21|leo|Tao đã biết mày thích cô ấy từ trước khi mày nói.
+s10_22|main|Cái gì?!
+s10_23|leo|Lần đầu mày kể về Crush, mày cười như một tên ngốc.
+s10_24|leo|Tao chỉ muốn chắc chắn mày không thích cô ấy chỉ vì tò mò về người yêu cũ của tao.
+s10_25|main|Vậy nên mày mới hỏi tao có nghiêm túc không?
+s10_26|leo|Ừ.
+s10_27|leo|Chăm sóc cô ấy nhé.
+s10_28|main|Tao sẽ làm vậy.
+s10_29|leo|Và nhớ…
+s10_30|leo|Đừng bao giờ gọi tao là anh vợ cũ.
+s10_31|main|TAO CÓ BAO GIỜ GỌI ĐÂU?!
+s10_32|leo|Chưa. Nhưng tao biết mày đang nghĩ.
+s11_01|bestie|Chúc mừng nhé! Nghe nói ông chính thức hẹn hò với Crush rồi?
+s11_02|main|Ai kể?
+s11_03|bestie|Tin tức lan nhanh hơn Wi-Fi nhà ông.
+s11_04|rival|Đừng làm cô ấy thất vọng.
+s11_05|main|Cảm ơn…
+s11_06|crush|À, em có một điều chưa kể cho anh.
+s11_07|main|Điều gì?
+s11_08|crush|Trước đây, Leo từng nói với em rằng có một người bạn thân rất ngốc, nhưng cực kỳ tốt bụng.
+s11_09|main|Ừ?
+s11_10|crush|Cậu ấy nói nếu một ngày em gặp được người đó, em nên cho người ấy một cơ hội.
+s11_11|main|Khoan…
+s11_12|main|Leo đã nói về anh với em từ trước rồi sao?
+s11_13|crush|Ừm. Nhưng em không nghĩ người đó lại chính là anh.
+s11_14|main|Vậy ra…
+s11_15|main|Leo không chỉ chấp nhận chuyện tôi thích người yêu cũ của cậu ấy.
+s11_16|main|Cậu ấy còn âm thầm mong tôi có được một cơ hội.
+s11_17|main|Đôi khi, người bạn tốt nhất không phải người giữ bạn lại…
+s11_18|main|Mà là người vui vẻ nhìn bạn bước tiếp.
+s11_19|crush|Ngày mai anh rảnh không? Em muốn hẹn hò.
+s11_20|main|Anh rảnh!
+s11_21|main|Khoan… mình vừa trả lời trong không phẩy hai giây.
+s11_22|main|Danh dự đàn ông của tôi…
+s11_23|bestie|Nhân tiện, tôi đã đặt tên nhóm chat mới là "HỘI NGƯỜI YÊU CŨ VÀ NGƯỜI YÊU MỚI".
+s11_24|main|ĐỪNG CÓ THÊM TÔI VÀO!
+s11_25|bestie|Chào mừng thành viên mới!
+s11_26|leo|Chào em trai!
+s11_27|crush|Chào anh yêu.
+s11_28|main|SAO LEO CŨNG Ở TRONG NHÓM NÀY?!
+s11_29|bestie|Vì drama không bao giờ kết thúc!
+s11_30|main|Tôi chỉ muốn yêu một người bình thường thôi mà…
+o_01|main|Nếu Crush của bạn lại là người yêu cũ của bạn thân, bạn sẽ làm gì? Từ bỏ tình cảm để giữ tình bạn, hay thành thật và cho cả hai một cơ hội?
+o_02|main|Để lại bình luận nhé! Và đừng quên đăng ký Stories I Tell để không bỏ lỡ những câu chuyện điên rồ tiếp theo!
+o_03|bestie|Và nhớ Like video! Nếu không, tôi sẽ kể hết chuyện tình cũ của bạn!
+o_04|main|BÀ BIẾT GÌ VỀ CHUYỆN TÌNH CŨ CỦA TÔI?!
+o_05|bestie|Tôi biết tất cả.

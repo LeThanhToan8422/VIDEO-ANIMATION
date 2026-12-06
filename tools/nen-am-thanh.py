@@ -4,6 +4,7 @@ Dùng trong tools/dung-epNN.py:  bed(tl, total, SR, vo)  -> mảng float32 cùng
 Nguồn: assets/am-truong/, assets/nhac-nen/ (CC0, xem assets/sfx/NGUON.md). Tiếng phòng trong nhà dựng bằng nhiễu lọc."""
 from pathlib import Path
 import numpy as np, soundfile as sf
+from scipy.signal import fftconvolve  # tích chập nhanh (np.convolve với cửa sổ 0.5s mất ~40 phút/tập)
 ROOT = Path(__file__).resolve().parent.parent; AM = ROOT / "assets" / "am-truong"; NH = ROOT / "assets" / "nhac-nen"
 # Mức (RMS) mong muốn: tiếng nền rất nhỏ, chỉ để lấp khoảng lặng
 ROOM, STREET, BIRDS, WIND = 0.006, 0.020, 0.010, 0.018
@@ -34,8 +35,8 @@ def _loop(a, n, off, sr, xf=1.0):
 
 def _room(n, sr, rng):
     """Tiếng phòng yên: nhiễu nâu lọc thấp + hơi 'thở' rất chậm."""
-    w = rng.standard_normal(n).astype("float32"); b = np.cumsum(w); b -= np.convolve(b, np.ones(sr // 2) / (sr // 2), mode="same")
-    k = np.hanning(int(sr * 0.004) * 2 + 1); k /= k.sum(); b = np.convolve(b, k, mode="same")
+    w = rng.standard_normal(n).astype("float32"); b = np.cumsum(w); b -= fftconvolve(b, np.ones(sr // 2) / (sr // 2), mode="same")
+    k = np.hanning(int(sr * 0.004) * 2 + 1); k /= k.sum(); b = fftconvolve(b, k, mode="same")
     b = b / (np.sqrt((b ** 2).mean()) + 1e-9); t = np.arange(n) / sr
     return (b * (1 + 0.15 * np.sin(2 * np.pi * 0.07 * t))).astype("float32")
 

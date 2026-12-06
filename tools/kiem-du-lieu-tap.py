@@ -5,7 +5,7 @@ from pathlib import Path
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 ROOT = Path(__file__).resolve().parent.parent
 ep = sys.argv[1]; D = ROOT / "episodes" / ep; err = []
-CH = {"main", "crush", "bestie", "rival", "side", "gamer"}
+CH = {"main", "crush", "bestie", "rival", "side", "gamer", "me", "bo", "mecrush", "leo"}
 ROLES = CH | {"dan", "mys", "sys"}
 KBC = {p.name.rsplit("-s", 1)[0] for p in (ROOT / "nhan-vat-moi" / "kbc").glob("*.png")} | {p.stem for p in (ROOT / "nhan-vat-moi" / "kbc").glob("*.png")}
 SFX = {p.name.rsplit("_", 1)[0] for p in (ROOT / "assets" / "sfx").glob("*.ogg")}

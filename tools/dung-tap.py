@@ -74,7 +74,7 @@ def cutimg(name):  # cận mặt biểu cảm: nền mờ + ảnh giữa
 
 def ass_time(t): h = int(t // 3600); m = int(t % 3600 // 60); s = t % 60; return f"{h}:{m:02d}:{s:05.2f}"
 def make_ass(subs):
-    col = {"dan": "&H00FFFFFF", "main": "&H0096FF96", "crush": "&H00D2AAFF", "bestie": "&H006EE1FF", "rival": "&H00FFA0C8", "side": "&H0078B4FF", "gamer": "&H00FFE696"}
+    col = {"dan": "&H00FFFFFF", "main": "&H0096FF96", "crush": "&H00D2AAFF", "bestie": "&H006EE1FF", "rival": "&H00FFA0C8", "side": "&H0078B4FF", "gamer": "&H00FFE696", "me": "&H00B4DCFF", "bo": "&H00FFDCB4", "mecrush": "&H00E6B4FF", "leo": "&H00B4FFDC"}
     st = "\n".join(f"Style: {r},Arial,58,{c},&H000000FF,&H00000000,&H64000000,-1,{1 if r == 'dan' else 0},0,0,100,100,0,0,1,5,1,2,170,170,62,1" for r, c in col.items())
     st += "\n" + "\n".join(f"Style: tn-{r},Arial,56,{c},&H000000FF,&H00000000,&H64000000,-1,-1,0,0,100,100,0,0,1,5,1,2,170,170,62,1" for r, c in col.items() if r != "dan")
     st += "\nStyle: title,Arial,104,&H0000E6FF,&H000000FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,8,2,5,150,150,60,1"

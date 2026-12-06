@@ -1,0 +1,214 @@
+# id|vai|lời (vai: main, crush, bestie, rival, tn-<vai>=suy nghĩ). Tập 11 (bản dán ghi TẬP 13): hai cô gái cùng thích Main. Số viết thành chữ. Tin nhắn đọc bằng giọng người gửi.
+s1_01|main|Cuộc sống của tôi dạo này khá bình thường.
+s1_02|main|Không người yêu. Không hẹn hò. Không drama.
+s1_03|main|Nói chung là một cuộc đời bình yên đến mức… hơi đáng thương.
+s1_04|crush|Anh ngủ chưa? Em có chuyện muốn hỏi…
+s1_05|main|Ồ? Crush nhắn tin cho mình lúc gần nửa đêm?
+s1_06|main|Bình tĩnh. Đừng trả lời quá nhanh. Phải tỏ ra mình là một người đàn ông bận rộn.
+s1_07|main|Anh đang bận.
+s1_08|main|Anh sắp ngủ.
+s1_09|main|Chưa. Có chuyện gì vậy em?
+s1_10|crush|Em chỉ muốn nghe giọng anh một chút thôi.
+s1_11|main|CÁI GÌ?!
+s1_12|rival|Ngày mai anh có rảnh không?
+s1_13|main|Khoan đã…
+s1_14|main|Một người muốn nghe giọng mình. Một người muốn gặp mình.
+s1_15|main|Hay là… điện thoại tôi đang bị hack?
+s1_16|tn-crush|Không biết anh ấy có nhận ra mình thích anh ấy không nhỉ…
+s1_17|tn-rival|Chỉ là một buổi gặp mặt bình thường thôi. Không có gì đặc biệt cả.
+s1_18|crush|Ngày mai nhất định phải nói với anh ấy!
+s1_19|rival|Ngày mai mình sẽ tỏ tình.
+s1_20|crush|Anh ấy nhất định phải là của mình!
+s1_21|rival|Anh ấy nhất định phải là của mình!
+s1_22|main|Tôi không biết rằng… ngày mai cuộc đời mình sẽ biến thành một chương trình truyền hình thực tế.
+s2_01|crush|Chào anh! Em đến muộn không?
+s2_02|main|Không đâu. Anh mới đến thôi.
+s2_03|tn-main|Tôi đã ngồi đây nửa tiếng. Nhưng vì tình yêu, đàn ông có thể làm những điều phi thường.
+s2_04|crush|Anh gọi gì chưa?
+s2_05|main|Rồi. Anh gọi cà phê đen.
+s2_06|crush|Anh thích cà phê đắng à?
+s2_07|main|Ừ. Anh thích những thứ trưởng thành.
+s2_08|crush|Vậy sao ly của anh trông giống món tráng miệng vậy?
+s2_09|main|Đó là… cà phê có tuổi thơ hạnh phúc.
+s2_10|crush|Thật ra hôm nay em muốn hỏi anh một chuyện.
+s2_11|main|Chuyện gì?
+s2_12|crush|Nếu có một cô gái thích anh… anh sẽ làm gì?
+s2_13|main|Anh sẽ… kiểm tra xem cô ấy có đang đùa không.
+s2_14|crush|Còn nếu cô ấy thật lòng?
+s2_15|main|Thì anh sẽ rất vui.
+s2_16|crush|Vậy… anh có đang thích ai không?
+s2_17|main|À… chuyện đó…
+s2_18|rival|Anh đang ở đâu? Tôi có chuyện cần nói.
+s2_19|main|Chết rồi.
+s2_20|crush|Có chuyện gì sao?
+s2_21|main|Không! Chỉ là… ngân hàng đang nhắc anh trả nợ.
+s2_22|crush|Anh vay tiền à?
+s2_23|main|Không. Anh vay sự bình yên.
+s3_01|rival|Anh đến muộn ba phút.
+s3_02|main|Xin lỗi. Anh gặp chút chuyện.
+s3_03|rival|Không sao. Tôi cũng không chờ anh lâu.
+s3_04|tn-main|Cô ấy nói không chờ lâu. Nhưng có vẻ cô ấy đã chờ từ thời tiền sử.
+s3_05|rival|Đi thôi. Tôi muốn nói chuyện với anh.
+s3_06|rival|Anh nghĩ sao về những cô gái chủ động tỏ tình?
+s3_07|main|Anh nghĩ họ rất dũng cảm.
+s3_08|rival|Vậy nếu tôi nói… có một người đang thích anh thì sao?
+s3_09|main|Cô ấy là ai?
+s3_10|rival|Anh không cần biết.
+s3_11|main|Nhưng anh muốn biết!
+s3_12|rival|Anh tò mò về cô ấy đến vậy sao?
+s3_13|main|Không! Anh chỉ muốn biết để… chuẩn bị tinh thần.
+s3_14|rival|Nếu người đó là tôi thì sao?
+s3_15|main|Cô… cô vừa nói gì?
+s3_16|rival|Tôi nói nếu người đó là tôi.
+s3_17|main|À… nếu là cô thì…
+s3_18|rival|Thì sao?
+s3_19|main|Thì… anh cần một chiếc ghế.
+s3_20|rival|Anh đúng là hết thuốc chữa.
+s4_01|bestie|Ê. Ông bị gì vậy?
+s4_02|main|Không có gì.
+s4_03|bestie|Ông vừa cười một mình, vừa thở dài, vừa nhìn điện thoại mỗi ba giây.
+s4_04|main|Đó gọi là sống nội tâm.
+s4_05|bestie|Không. Đó gọi là có vấn đề.
+s4_06|main|Ê! Trả đây!
+s4_07|bestie|Ồ? Crush nhắn tin? Rival cũng nhắn tin?
+s4_08|bestie|Khoan…
+s4_09|main|Đừng nghĩ linh tinh.
+s4_10|bestie|Ông đang được hai cô gái quan tâm cùng lúc?
+s4_11|main|Không phải như bà nghĩ!
+s4_12|bestie|Vậy là đúng như tôi nghĩ!
+s4_13|main|Tôi còn chưa biết họ có thích tôi không!
+s4_14|bestie|Nghe này. Nếu hai cô gái cùng thích ông, ông phải cực kỳ cẩn thận.
+s4_15|main|Cẩn thận cái gì?
+s4_16|bestie|Đừng để họ phát hiện ra nhau.
+s4_17|main|Vì sao?
+s4_18|bestie|Vì một khi họ biết, ông sẽ không còn là nam chính nữa.
+s4_19|main|Vậy tôi sẽ là gì?
+s4_20|bestie|Nhân vật hy sinh đầu tiên.
+s4_21|bestie|À, và nếu ông làm một trong hai người khóc…
+s4_22|bestie|Tôi sẽ là người khóc hộ họ. Bằng cách đấm ông.
+s5_01|crush|Chiều nay anh đi mua sắm với em nhé? Em muốn chọn một món quà cho anh.
+s5_02|rival|Tôi cần anh đi cùng để chọn một món đồ. Đừng từ chối.
+s5_03|main|Không thể nào…
+s5_04|main|Hai người. Cùng một ngày. Cùng một địa điểm.
+s5_05|main|Tôi sẽ phải chia đôi thời gian!
+s5_06|crush|Anh thấy chiếc áo này thế nào?
+s5_07|main|Đẹp lắm! Rất hợp với anh!
+s5_08|crush|Em chọn cho anh mà.
+s5_09|main|Anh biết. Em có gu tuyệt vời.
+s5_10|rival|Anh đâu rồi?
+s5_11|main|Anh… đang ở một nơi rất gần đây.
+s5_12|rival|Vậy đến ngay.
+s5_13|crush|Anh có việc à?
+s5_14|main|Không. Anh chỉ đang… nhớ ra mình có một cuộc hẹn với nha sĩ.
+s5_15|crush|Nhưng anh vừa nói anh không có vấn đề về răng mà?
+s5_16|main|Đúng. Anh đi kiểm tra xem chúng có còn ở đó không.
+s6_01|rival|Anh có đang giấu tôi chuyện gì không?
+s6_02|main|Không!
+s6_03|rival|Anh trả lời nhanh quá.
+s6_04|main|Vì anh là người trung thực.
+s6_05|rival|Vậy nhìn vào mắt tôi và nói lại.
+s6_06|main|Anh… không… giấu…
+s6_07|crush|Anh ơi! Anh đang ở đâu vậy?
+s6_08|rival|Ai gọi anh?
+s6_09|main|Dịch vụ giao hàng.
+s6_10|rival|Giao hàng mà gọi anh là anh ơi?
+s6_11|main|Dịch vụ cao cấp.
+s6_12|rival|Anh đang làm gì vậy?
+s6_13|main|Bảo vệ thông tin cá nhân.
+s6_14|crush|Em đang ở nhà hàng gần anh. Có phải anh cũng ở đó không?
+s6_15|tn-main|Không. Không. Không.
+s6_16|main|Anh cần đi vệ sinh!
+s6_17|rival|Anh bị làm sao vậy?!
+s6_18|crush|Ơ? Hình như là anh ấy…
+s6_19|tn-main|Tôi đang trốn sau một cái cây cao chưa tới đầu gối.
+s6_20|main|Đây là đỉnh cao của sự tuyệt vọng.
+s6_21|crush|Chắc mình nhìn nhầm rồi.
+s6_22|rival|Anh đang làm gì ở đây?
+s6_23|main|Anh… đang tưới cây.
+s6_24|rival|Trong nhà hàng?
+s6_25|main|Cây cũng cần tình yêu.
+s7_01|tn-crush|Mình không thể cứ giữ bí mật mãi được…
+s7_02|crush|Ngày mai em muốn gặp anh. Có chuyện quan trọng muốn nói.
+s7_03|crush|Trời ơi! Mình vừa gửi thật rồi!
+s7_04|rival|Tôi thích anh.
+s7_05|rival|Không. Nghe yếu đuối quá.
+s7_06|rival|Tôi muốn ở bên anh.
+s7_07|rival|Không thể tin được mình lại nói những lời này.
+s7_08|rival|Ngày mai gặp tôi. Tôi có chuyện cần nói.
+s7_09|main|Ngày mai?
+s7_10|main|Cả hai người đều muốn gặp mình vào ngày mai?
+s7_11|main|Có lẽ… mình nên chuyển sang sống ở một hành tinh khác.
+s8_01|main|Hôm nay mình phải giải quyết mọi chuyện.
+s8_02|crush|Anh!
+s8_03|main|Chào em…
+s8_04|crush|Em có chuyện muốn nói với anh.
+s8_05|rival|Anh đến rồi à?
+s8_06|main|Không…
+s8_07|rival|Cô đang làm gì vậy?
+s8_08|crush|Ơ… tôi mới là người muốn hỏi câu đó.
+s8_09|main|Khoan đã. Hai người quen nhau à?
+s8_10|crush|Có chứ. Chúng tôi biết nhau mà.
+s8_11|rival|Vấn đề là tại sao cô lại nắm tay anh ấy?
+s8_12|crush|Vì em thích anh ấy.
+s8_13|rival|Cái gì?
+s8_14|crush|Em nói em thích anh ấy.
+s8_15|rival|Anh và cô ấy đang hẹn hò?
+s8_16|main|Không! Chưa! Có lẽ! Anh không biết!
+s8_17|rival|Anh không biết?
+s8_18|main|Đây là một tình huống phức tạp!
+s8_19|crush|Khoan đã… cô cũng thích anh ấy sao?
+s8_20|rival|Đúng.
+s8_21|crush|Vậy ra… chúng ta đều…
+s8_22|rival|Đúng vậy.
+s8_23|main|Anh có thể giải thích.
+s8_24|crush|Vậy anh giải thích đi.
+s8_25|rival|Tôi đang nghe.
+s8_26|main|Thật ra…
+s8_27|main|Anh cũng không hiểu chuyện gì đang xảy ra nữa!
+s8_28|bestie|VÀ ĐÓ LÀ LÝ DO TÔI ĐÃ BẢO ÔNG ĐỪNG ĐỂ HỌ GẶP NHAU!
+s8_29|main|BÀ THEO DÕI TÔI À?!
+s8_30|bestie|Không. Tôi theo dõi drama.
+s9_01|main|Anh xin lỗi vì đã không nói rõ mọi chuyện.
+s9_02|crush|Em không giận vì anh có người khác thích.
+s9_03|rival|Tôi cũng không có quyền bắt anh phải thích riêng tôi.
+s9_04|crush|Nhưng em không muốn trở thành người bị lừa dối.
+s9_05|rival|Tôi cũng vậy.
+s9_06|main|Anh chưa hề hứa hẹn điều gì với ai cả. Nhưng anh đã cư xử thiếu rõ ràng. Anh xin lỗi.
+s9_07|crush|Vậy… anh có thích ai trong hai chúng em không?
+s9_08|main|Anh…
+s9_09|rival|Đừng trả lời chỉ vì anh cảm thấy có lỗi.
+s9_10|crush|Đúng vậy. Em muốn anh thành thật.
+s9_11|main|Anh có tình cảm với cả hai người theo những cách khác nhau. Nhưng anh không muốn nói dối hay khiến bất kỳ ai phải cạnh tranh để được chọn.
+s9_12|crush|Em hiểu.
+s9_13|rival|Ít nhất anh cũng thành thật.
+s9_14|crush|Vậy chúng ta nên làm gì?
+s9_15|rival|Cho anh ấy thời gian. Và chúng ta cũng cần thời gian.
+s9_16|main|Cảm ơn hai em…
+s9_17|crush|Nhưng có một điều em muốn nói.
+s9_18|main|Điều gì?
+s9_19|crush|Em vẫn thích anh.
+s9_20|rival|Tôi cũng vậy.
+s9_21|main|Ông trời ơi… con chỉ muốn có một cuộc sống bình thường thôi mà.
+s10_01|main|Hôm nay tôi đã học được một điều.
+s10_02|main|Tình yêu không phải trò chơi.
+s10_03|main|Và việc có hai người thích mình không có nghĩa là cuộc đời sẽ dễ dàng hơn.
+s10_04|crush|Ngủ ngon nhé. Hôm nay em vẫn rất vui khi được gặp anh.
+s10_05|rival|Đừng nghĩ hôm nay là kết thúc. Tôi vẫn sẽ gặp anh.
+s10_06|main|Có vẻ mọi chuyện vẫn chưa kết thúc…
+s10_07|bestie|Tôi vừa lập một nhóm chat mới.
+s10_08|tn-main|Cuộc chiến giành Main. Không có khoan nhượng.
+s10_09|main|BÀ LẬP NHÓM GÌ ĐẤY?!
+s10_10|bestie|Chào mừng nhân vật chính!
+s10_11|crush|Chào anh.
+s10_12|rival|Đừng có nhắn trái tim liên tục.
+s10_13|crush|Chị ghen à?
+s10_14|rival|Cô muốn gây chuyện sao?
+s10_15|bestie|BẮT ĐẦU RỒI! BẮT ĐẦU RỒI!
+s10_16|main|Tôi muốn độc thân trở lại…
+s10_17|crush|À, ngày mai em muốn mời anh đi ăn riêng nhé.
+s10_18|rival|Tôi cũng vậy.
+s10_19|main|Có ai biết cách chuyển hộ khẩu sang Sao Hỏa không?
+o_01|main|Nếu hai cô gái cùng yêu bạn, bạn sẽ làm gì? Chọn một người, cho cả hai thời gian, hay chạy thật xa trước khi mọi chuyện trở nên phức tạp hơn?
+o_02|main|Để lại bình luận nhé! Và đừng quên đăng ký Stories I Tell để xem những tình huống điên rồ tiếp theo!
+o_03|bestie|Và nhớ nhấn Like! Nếu không tôi sẽ thêm bạn vào nhóm chat!
+o_04|main|ĐỪNG!

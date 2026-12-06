@@ -1,0 +1,321 @@
+# id|vai|lời (vai: main, crush, bestie, rival, side, gamer, tn-main=độc thoại). Tập 10 (bản dán ghi TẬP 12): Crush vào phòng Main lúc nửa đêm. Số viết thành chữ. Bỏ các câu '...' (im lặng).
+s1_01|main|Khò… khò…
+s1_02|main|Năm phút nữa…
+s1_03|main|Mẹ ơi… con không ăn bánh quy nữa đâu…
+s1_04|main|Á! Có trộm?!
+s1_05|main|Ngươi là ai?! Ta không có tiền! Chỉ có một chiếc máy tính cũ và ba gói mì!
+s1_06|crush|Main… là em đây.
+s1_07|main|Giọng này…
+s1_08|crush|Chào anh.
+s1_09|crush|Anh định để em đứng ngoài này đến sáng à?
+s1_10|main|Crush?!
+s1_11|main|Cô đang làm gì ở đây lúc nửa đêm?!
+s1_12|crush|Em đến thăm anh.
+s1_13|main|Vào lúc mười hai giờ đêm?!
+s1_14|crush|Ừm. Có vấn đề gì sao?
+s1_15|main|Có chứ! Rất nhiều vấn đề!
+s1_16|crush|Ví dụ?
+s1_17|main|Ví dụ như… người bình thường không đến phòng con trai vào giờ này!
+s1_18|crush|Vậy anh không muốn em vào à?
+s1_19|main|Tôi… không phải… ý tôi là…
+s1_20|crush|Vậy em về nhé?
+s1_21|main|Khoan!
+s1_22|crush|Ồ? Anh muốn em ở lại à?
+s1_23|main|Tôi chỉ… sợ cô đi một mình vào giờ này thôi!
+s1_24|crush|Vậy anh cho em vào nhé?
+s1_25|tn-main|Mình vừa tự mở cửa địa ngục cho chính mình.
+s1_26|crush|Cảm ơn anh nhé, chồng tương lai.
+s1_27|main|Đừng gọi tôi như vậy!
+s2_01|crush|Phòng anh trông cũng dễ thương đấy.
+s2_02|main|Cảm ơn. Nhưng cô không cần nhìn kỹ đâu.
+s2_03|crush|Tại sao?
+s2_04|main|Vì… nó hơi bừa bộn!
+s2_05|crush|Hơi thôi sao?
+s2_06|main|Đó là phong cách sống tối giản.
+s2_07|crush|Tối giản đến mức quần áo nằm dưới sàn luôn à?
+s2_08|main|Đó là hệ thống lưu trữ mới.
+s2_09|crush|Ồ. Vậy cái tất dưới gầm giường cũng nằm trong hệ thống đó?
+s2_10|main|Nó là một phần của kiến trúc!
+s2_11|crush|Anh dễ thương thật đấy.
+s2_12|main|Đừng dùng từ đó với tôi.
+s2_13|crush|Tại sao? Anh không thích được khen à?
+s2_14|main|Tôi thích… nhưng không phải lúc cô nhìn tôi như vậy.
+s2_15|crush|Như thế nào?
+s2_16|main|Tôi cần nước.
+s2_17|crush|Anh có thể cho em mượn giường một chút không?
+s2_18|main|Giường?!
+s2_19|crush|Em mỏi chân rồi.
+s2_20|main|À… được.
+s2_21|crush|Anh đứng đó làm gì?
+s2_22|main|Đứng canh.
+s2_23|crush|Canh gì?
+s2_24|main|Canh… an ninh!
+s2_25|crush|Anh sợ em ăn trộm thứ gì à?
+s2_26|main|Không. Tôi sợ trái tim mình bị đánh cắp.
+s2_27|crush|Anh vừa nói gì cơ?
+s2_28|main|Tôi nói là… cái điều hòa đang hết lạnh!
+s2_29|crush|Em nghe rõ mà.
+s3_01|crush|Main này.
+s3_02|main|Sao?
+s3_03|crush|Em hỏi anh vài câu được không?
+s3_04|main|Tùy câu hỏi.
+s3_05|crush|Anh đã từng thích ai chưa?
+s3_06|main|Rồi.
+s3_07|crush|Người đó có xinh không?
+s3_08|main|Rất xinh.
+s3_09|crush|Dễ thương không?
+s3_10|main|Có.
+s3_11|crush|Tốt bụng không?
+s3_12|main|Ừ.
+s3_13|crush|Vậy anh có muốn cưới cô ấy không?
+s3_14|main|Khụ! Khụ!
+s3_15|crush|Sao vậy? Nước có vấn đề à?
+s3_16|main|Không! Chỉ là câu hỏi của cô hơi nguy hiểm!
+s3_17|crush|Anh chưa trả lời.
+s3_18|main|Tôi… chưa nghĩ đến chuyện đó.
+s3_19|crush|Vậy nếu cô ấy bất ngờ đến phòng anh lúc nửa đêm thì sao?
+s3_20|main|Tôi sẽ gọi cấp cứu.
+s3_21|crush|Tại sao?
+s3_22|main|Vì tim tôi có thể ngừng đập!
+s3_23|crush|Anh nói chuyện ngọt ngào hơn em tưởng đấy.
+s3_24|main|Tôi đang bị ép cung!
+s3_25|crush|Được rồi. Câu tiếp theo.
+s3_26|crush|Anh thích con gái mặc đồ ngủ dễ thương hay quyến rũ?
+s3_27|main|Tôi xin phép không trả lời.
+s3_28|crush|Tại sao?
+s3_29|main|Vì tôi muốn sống đến sáng mai.
+s3_30|crush|Vậy em phải mặc thế nào anh mới thích?
+s3_31|main|Crush!
+s3_32|crush|Em chỉ hỏi thôi mà.
+s3_33|tn-main|Cô ấy đang làm gì vậy? Đây là Crush mà mình biết sao? Hay mình đang mơ? Nếu là mơ thì xin đừng đánh thức mình… nhưng cũng đừng để mình nói linh tinh!
+s3_34|crush|Anh đang nghĩ gì thế?
+s3_35|main|Không có gì!
+s3_36|crush|Mặt anh đỏ quá.
+s3_37|main|Phòng nóng!
+s3_38|crush|Nhưng điều hòa đang bật mà.
+s3_39|main|Điều hòa hỏng!
+s4_01|crush|Main này.
+s4_02|main|Lại gì nữa?
+s4_03|crush|Em buồn ngủ rồi.
+s4_04|main|Vậy cô về phòng ngủ đi.
+s4_05|crush|Nhưng em không muốn về.
+s4_06|crush|Em có thể ngủ ở đây tối nay không?
+s4_07|main|Hả?!
+s4_08|crush|Em chỉ muốn ngủ một chút thôi.
+s4_09|main|Cô có phòng riêng mà!
+s4_10|crush|Em biết.
+s4_11|main|Có giường riêng mà!
+s4_12|crush|Em biết.
+s4_13|main|Có chăn riêng mà!
+s4_14|crush|Em biết mà!
+s4_15|main|Vậy tại sao lại muốn ngủ ở đây?!
+s4_16|crush|Vì em muốn ở gần anh.
+s4_17|main|Tôi cần một luật sư.
+s4_18|crush|Anh không muốn à?
+s4_19|main|Tôi muốn… nhưng…
+s4_20|crush|Nhưng?
+s4_21|main|Tôi sợ mình sẽ không ngủ được.
+s4_22|crush|Vậy thì anh cứ thức.
+s4_23|main|Cô có biết câu đó nghe nguy hiểm thế nào không?!
+s4_24|crush|Anh nghĩ đi đâu vậy?
+s4_25|main|Tôi không nghĩ gì cả!
+s4_26|crush|Em chỉ muốn nằm nói chuyện với anh một lúc thôi.
+s4_27|crush|Anh có thể nằm bên kia. Em không chiếm hết đâu.
+s4_28|main|Được. Nhưng chúng ta phải giữ khoảng cách an toàn.
+s4_29|crush|Khoảng cách bao nhiêu?
+s4_30|main|Ít nhất một mét.
+s4_31|crush|Một mét?
+s4_32|main|Ừ.
+s4_33|crush|Vậy anh đo đi.
+s4_34|crush|Anh thật sự có thước dây trong phòng à?
+s4_35|main|An toàn là trên hết!
+s4_36|crush|Anh ngủ kiểu gì thế?
+s4_37|main|Bình thường.
+s4_38|crush|Anh trông giống người đang bị bắt cóc hơn.
+s4_39|main|Tôi đang cố không làm điều gì khiến cô hiểu lầm!
+s4_40|crush|Vậy nếu em chủ động nắm tay anh thì sao?
+s4_41|crush|Anh có muốn rút tay ra không?
+s4_42|main|Không.
+s5_01|crush|Main…
+s5_02|main|Ừ?
+s5_03|crush|Anh có thấy em phiền không?
+s5_04|main|Không.
+s5_05|crush|Thật không?
+s5_06|main|Thật. Cô có thể đến đây bất cứ khi nào cô cần người trò chuyện.
+s5_07|crush|Vậy nếu em đến thường xuyên thì sao?
+s5_08|main|Tôi sẽ mua thêm gối.
+s5_09|crush|Để làm gì?
+s5_10|main|Để cô có thể lấy một chiếc thay vì lấy luôn của tôi.
+s5_11|crush|Đồ ngốc.
+s5_12|bestie|Cậu đang làm gì đấy?
+s5_13|main|Đang ngủ.
+s5_14|bestie|Xạo! Tớ vừa thấy Crush đi vào phòng cậu!
+s5_15|main|Cậu theo dõi tôi đấy à?!
+s5_16|bestie|Không. Tớ đi lấy nước.
+s5_17|main|Lúc một giờ sáng?!
+s5_18|bestie|Tớ khát!
+s5_19|bestie|Mà này. Hai người đang làm gì thế?
+s5_20|main|Không làm gì cả!
+s5_21|crush|Anh đang nói chuyện với ai vậy?
+s5_22|main|Không ai cả!
+s5_23|bestie|Tớ nghe thấy giọng con gái!
+s5_24|main|Đó là tiếng ti vi!
+s5_25|bestie|Ti vi nhà cậu biết gọi anh à?!
+s5_26|crush|Bestie à? Đúng không?
+s5_27|bestie|Crush?!
+s5_28|crush|Chào cậu.
+s5_29|bestie|Trời ơi! Hai người đang ở chung phòng?!
+s5_30|main|Cậu nói nhỏ thôi!
+s5_31|bestie|Tớ không thể im lặng trước một sự kiện lịch sử!
+s5_32|main|Sự kiện gì?!
+s5_33|bestie|Đêm nay, tình yêu đã chính thức đổ bộ vào phòng Main!
+s5_34|main|Tắt điện thoại ngay!
+s5_35|bestie|Tin khẩn cấp: Crush đang ở phòng Main lúc một giờ sáng!
+s5_36|main|Tôi sẽ chuyển đến một hòn đảo.
+s5_37|crush|Em nghĩ anh nên tắt điện thoại trước khi cô ấy gọi thêm người đến.
+s6_01|main|Đừng nói là…
+s6_02|rival|Cậu đang làm cái trò gì vậy?
+s6_03|main|Tôi có thể hỏi câu đó với cậu không?
+s6_04|rival|Bestie nói Crush đang ở đây.
+s6_05|main|Cô ấy chỉ đến nói chuyện thôi!
+s6_06|rival|Lúc một giờ sáng?
+s6_07|main|Đúng!
+s6_08|rival|Trong phòng ngủ của cậu?
+s6_09|main|Đúng!
+s6_10|rival|Trên giường của cậu?
+s6_11|main|Cậu có cần hỏi thêm chi tiết không?!
+s6_12|rival|Crush. Cậu nên về phòng đi.
+s6_13|crush|Tại sao?
+s6_14|rival|Vì đã muộn rồi.
+s6_15|crush|Tớ biết.
+s6_16|rival|Vậy sao cậu còn ở đây?
+s6_17|crush|Vì tớ muốn.
+s6_18|rival|Tùy cậu.
+s6_19|rival|Main.
+s6_20|main|Gì?
+s6_21|rival|Đừng làm gì khiến Crush phải hối hận.
+s6_22|main|Tôi biết.
+s6_23|rival|Và đừng có nghĩ rằng cậu thắng rồi.
+s6_24|main|Thắng gì?
+s6_25|rival|Không có gì!
+s6_26|crush|Cậu ấy ghen à?
+s6_27|main|Tôi nghĩ vậy.
+s6_28|crush|Anh có thích cảm giác được nhiều người quan tâm không?
+s6_29|main|Tôi thích được ngủ hơn.
+s6_30|crush|Anh đúng là không biết tận hưởng cuộc sống.
+s6_31|main|Cuộc sống của tôi đang bị mọi người làm cho hỗn loạn!
+s7_01|crush|Main này.
+s7_02|main|Ừ?
+s7_03|crush|Em nói thật nhé?
+s7_04|main|Cô còn có điều gì chưa nói thật à?
+s7_05|crush|Lúc đầu em định nói dối anh.
+s7_06|main|Hả?
+s7_07|crush|Em bảo mình không ngủ được. Nhưng thật ra… em chỉ muốn gặp anh.
+s7_08|main|Tại sao lại là tối nay?
+s7_09|crush|Hôm nay em nghe Bestie nói rằng anh có thể sẽ đi hẹn hò với người khác.
+s7_10|main|Cái gì?!
+s7_11|crush|Em biết chuyện đó không phải việc của mình. Nhưng em vẫn thấy khó chịu.
+s7_12|main|Anh không hẹn hò với ai cả.
+s7_13|crush|Em biết. Nhưng em vẫn lo.
+s7_14|crush|Em không muốn lúc nào cũng chỉ là người đứng bên cạnh anh rồi giả vờ như không có gì.
+s7_15|main|Crush…
+s7_16|crush|Em thích ở bên anh. Thích khi anh lo lắng cho em. Thích khi anh đỏ mặt chỉ vì em trêu một chút.
+s7_17|crush|Và em thích anh.
+s7_18|main|Cô vừa nói…
+s7_19|crush|Em thích anh.
+s7_20|crush|Anh không định nói gì sao?
+s7_21|main|Tôi đang cố nhớ cách thở.
+s7_22|crush|Anh không cần phải trả lời ngay.
+s7_23|main|Không. Anh muốn trả lời.
+s7_24|main|Anh cũng thích em. Từ lâu rồi.
+s7_25|crush|Thật sao?
+s7_26|main|Ừ. Anh chỉ không nghĩ mình sẽ được nghe điều đó từ em vào lúc hai giờ sáng.
+s7_27|crush|Vậy em nên nói lúc mấy giờ?
+s7_28|main|Có thể là lúc tám giờ tối. Khi anh đã ăn tối và chuẩn bị tinh thần.
+s7_29|crush|Đồ ngốc!
+s7_30|crush|Vậy tối nay em có thể ở đây thêm một chút không?
+s7_31|main|Được.
+s7_32|crush|Không cần giữ khoảng cách một mét nữa à?
+s7_33|main|Chúng ta có thể thương lượng.
+s8_01|crush|Main này.
+s8_02|main|Sao?
+s8_03|crush|Em có thể hỏi anh một chuyện hơi táo bạo không?
+s8_04|main|Tôi có quyền từ chối không?
+s8_05|crush|Có.
+s8_06|main|Vậy hỏi đi.
+s8_07|crush|Anh đã từng hôn ai chưa?
+s8_08|main|Khụ! Khụ! Khụ!
+s8_09|crush|Chưa à?
+s8_10|main|Tại sao cô lại hỏi chuyện đó?!
+s8_11|crush|Em tò mò thôi.
+s8_12|main|Vậy còn cô?
+s8_13|crush|Anh muốn biết sao?
+s8_14|main|Không! À… có! Không! Ý tôi là…
+s8_15|crush|Em chưa từng hôn ai cả.
+s8_16|main|Thật sao?
+s8_17|crush|Ừ. Anh thì sao?
+s8_18|main|Anh cũng vậy.
+s8_19|crush|Vậy chúng ta đều là người mới.
+s8_20|main|Nghe giống như đang chuẩn bị làm một nhiệm vụ nguy hiểm vậy.
+s8_21|crush|Có lẽ đúng là vậy.
+s8_22|main|Crush…
+s8_23|crush|Sao?
+s8_24|main|Em đang đến gần quá.
+s8_25|crush|Anh không thích à?
+s8_26|main|Anh thích.
+s8_27|crush|Vậy nhắm mắt lại đi.
+s8_28|crush|Ngủ ngon nhé.
+s8_29|main|Khoan! Chỉ vậy thôi à?!
+s8_30|crush|Anh muốn thêm à?
+s8_31|main|Tôi không nói vậy!
+s8_32|crush|Vậy anh muốn gì?
+s8_33|main|Một nụ hôn nữa.
+s8_34|crush|Được thôi.
+s8_35|bestie|Bắt quả tang!!!
+s8_36|side|Ơ… hai người đang…
+s8_37|gamer|Ồ. Tín hiệu tình yêu đã được xác nhận.
+s8_38|bestie|Tớ đã biết ngay mà!
+s8_39|main|Tại sao các cậu lại ở đây?!
+s8_40|bestie|Tớ đến kiểm tra tình hình!
+s8_41|main|Lúc hai giờ sáng?!
+s8_42|gamer|Chúng tôi đã nghe thấy tiếng động đáng ngờ.
+s8_43|main|Đó là tiếng cửa!
+s8_44|bestie|Không! Đó là tiếng tình yêu!
+s8_45|side|Tớ nghĩ chúng ta nên để hai người có không gian riêng…
+s8_46|bestie|Đúng! Vậy chúng ta sẽ đóng cửa lại!
+s8_47|bestie|À quên! Chúc mừng hai người nhé!
+s8_48|main|Biến đi!!!
+s9_01|tn-main|Đêm qua… Mình đã nói thích Crush. Cô ấy cũng nói thích mình. Và… chúng mình đã hôn nhau.
+s9_02|main|Aaaaa! Mình đã hôn Crush!
+s9_03|main|Á! Đau!
+s9_04|crush|Chào buổi sáng, anh yêu.
+s9_05|main|Anh yêu?!
+s9_06|main|Chào buổi sáng, cô gái khiến anh mất ngủ cả đêm.
+s9_07|crush|Vậy tối nay em sang tiếp nhé?
+s9_08|main|Tối nay?!
+s9_09|crush|Đùa thôi. Nhưng nếu anh muốn thì em không ngại đâu.
+s9_10|main|Cô ấy đang đùa… đúng không? Đúng không?!
+s9_11|bestie|Thông báo! Từ hôm nay Main và Crush chính thức là một cặp!
+s9_12|gamer|Đã cập nhật trạng thái quan hệ.
+s9_13|side|Chúc mừng hai cậu nhé!
+s9_14|rival|Tôi không quan tâm.
+s9_15|rival|Nhưng Main, nếu cậu làm Crush khóc, tôi sẽ tìm cậu.
+s9_16|main|Tôi chỉ muốn có một buổi sáng bình thường thôi mà!
+s9_17|crush|À, em quên nói một chuyện.
+s9_18|main|Chuyện gì?
+s9_19|crush|Em để quên chiếc gối ở phòng anh rồi.
+s9_20|main|Ừ, anh sẽ giữ giúp em.
+s9_21|crush|Vậy tối nay em sang lấy nhé.
+s9_22|main|Được.
+s9_23|crush|Và tiện thể… em muốn mượn luôn chiếc áo hoodie của anh.
+s9_24|main|Sao em không lấy luôn cả căn phòng đi?!
+s9_25|crush|Nếu anh cho thì em cũng không từ chối đâu.
+s9_26|main|Tôi thua rồi!!!
+o_01|main|Vậy nếu Crush bất ngờ xuất hiện trong phòng bạn lúc nửa đêm, bạn sẽ làm gì?
+o_02|main|Cho cô ấy vào? Giả vờ ngủ? Hay lập tức gọi Bestie đến làm nhân chứng?!
+o_03|main|Và nếu Crush nói rằng cô ấy thích bạn, bạn sẽ đủ can đảm để tỏ tình lại không?
+o_04|main|Hãy để lại bình luận bên dưới nhé!
+o_05|main|Đừng quên like, subscribe và bật chuông thông báo để không bỏ lỡ những câu chuyện What If tiếp theo của Stories I Tell!
+o_06|main|Còn tôi… tôi phải mua thêm một chiếc giường.
+o_07|bestie|Mua giường đôi đi!!!
+o_08|main|Bestie!!!

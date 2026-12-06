@@ -1,0 +1,268 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: dan,Arial,58,&H00FFFFFF,&H000000FF,&H00000000,&H64000000,-1,1,0,0,100,100,0,0,1,5,1,2,170,170,62,1
+Style: main,Arial,58,&H0096FF96,&H000000FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,5,1,2,170,170,62,1
+Style: crush,Arial,58,&H00D2AAFF,&H000000FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,5,1,2,170,170,62,1
+Style: bestie,Arial,58,&H006EE1FF,&H000000FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,5,1,2,170,170,62,1
+Style: rival,Arial,58,&H00FFA0C8,&H000000FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,5,1,2,170,170,62,1
+Style: side,Arial,58,&H0078B4FF,&H000000FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,5,1,2,170,170,62,1
+Style: gamer,Arial,58,&H00FFE696,&H000000FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,5,1,2,170,170,62,1
+Style: me,Arial,58,&H00B4DCFF,&H000000FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,5,1,2,170,170,62,1
+Style: bo,Arial,58,&H00FFDCB4,&H000000FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,5,1,2,170,170,62,1
+Style: mecrush,Arial,58,&H00E6B4FF,&H000000FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,5,1,2,170,170,62,1
+Style: leo,Arial,58,&H00B4FFDC,&H000000FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,5,1,2,170,170,62,1
+Style: tn-main,Arial,56,&H0096FF96,&H000000FF,&H00000000,&H64000000,-1,-1,0,0,100,100,0,0,1,5,1,2,170,170,62,1
+Style: tn-crush,Arial,56,&H00D2AAFF,&H000000FF,&H00000000,&H64000000,-1,-1,0,0,100,100,0,0,1,5,1,2,170,170,62,1
+Style: tn-bestie,Arial,56,&H006EE1FF,&H000000FF,&H00000000,&H64000000,-1,-1,0,0,100,100,0,0,1,5,1,2,170,170,62,1
+Style: tn-rival,Arial,56,&H00FFA0C8,&H000000FF,&H00000000,&H64000000,-1,-1,0,0,100,100,0,0,1,5,1,2,170,170,62,1
+Style: tn-side,Arial,56,&H0078B4FF,&H000000FF,&H00000000,&H64000000,-1,-1,0,0,100,100,0,0,1,5,1,2,170,170,62,1
+Style: tn-gamer,Arial,56,&H00FFE696,&H000000FF,&H00000000,&H64000000,-1,-1,0,0,100,100,0,0,1,5,1,2,170,170,62,1
+Style: tn-me,Arial,56,&H00B4DCFF,&H000000FF,&H00000000,&H64000000,-1,-1,0,0,100,100,0,0,1,5,1,2,170,170,62,1
+Style: tn-bo,Arial,56,&H00FFDCB4,&H000000FF,&H00000000,&H64000000,-1,-1,0,0,100,100,0,0,1,5,1,2,170,170,62,1
+Style: tn-mecrush,Arial,56,&H00E6B4FF,&H000000FF,&H00000000,&H64000000,-1,-1,0,0,100,100,0,0,1,5,1,2,170,170,62,1
+Style: tn-leo,Arial,56,&H00B4FFDC,&H000000FF,&H00000000,&H64000000,-1,-1,0,0,100,100,0,0,1,5,1,2,170,170,62,1
+Style: title,Arial,104,&H0000E6FF,&H000000FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,8,2,5,150,150,60,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.20,0:00:01.90,title,,0,0,0,,SÁNG HÔM ĐÓ
+Dialogue: 0,0:00:02.00,0:00:03.87,main,,0,0,0,,Ahhh… Cuộc sống độc thân đúng là tuyệt vời!
+Dialogue: 0,0:00:04.22,0:00:10.24,main,,0,0,0,,Không phải nhắn tin báo cáo mình đang ở đâu. Không phải nhớ ngày kỷ niệm. Không phải giải thích tại sao mình thả tim ảnh của một cô gái…
+Dialogue: 0,0:00:10.59,0:00:13.56,main,,0,0,0,,Và quan trọng nhất… không phải chia sẻ đồ ăn với bất kỳ ai!
+Dialogue: 0,0:00:14.71,0:00:15.26,me,,0,0,0,,Con trai!
+Dialogue: 0,0:00:15.61,0:00:18.87,main,,0,0,0,,Á! Mẹ! Mẹ vừa cướp đi tài sản quý giá nhất của con đấy!
+Dialogue: 0,0:00:19.22,0:00:21.54,me,,0,0,0,,Mẹ có chuyện quan trọng muốn thông báo.
+Dialogue: 0,0:00:21.89,0:00:25.38,main,,0,0,0,,Nếu là tiền điện thì con không liên quan. Con chỉ dùng điện thoại thôi.
+Dialogue: 0,0:00:25.73,0:00:27.77,me,,0,0,0,,Không. Chuyện này còn quan trọng hơn.
+Dialogue: 0,0:00:28.12,0:00:30.58,bo,,0,0,0,,Con trai. Đã đến lúc con phải trưởng thành rồi.
+Dialogue: 0,0:00:30.93,0:00:32.48,main,,0,0,0,,Bố… con mới hai mươi mấy tuổi mà.
+Dialogue: 0,0:00:32.83,0:00:36.07,bo,,0,0,0,,Bố biết. Nhưng bố mẹ đã tìm được người phù hợp để con kết hôn.
+Dialogue: 0,0:00:37.22,0:00:37.54,main,,0,0,0,,Hả?
+Dialogue: 0,0:00:37.89,0:00:42.08,me,,0,0,0,,Chúng ta đã bàn bạc với gia đình bên kia rồi. Hai nhà đều rất hài lòng.
+Dialogue: 0,0:00:42.43,0:00:44.24,main,,0,0,0,,Khoan! Kết hôn?! Ai kết hôn?!
+Dialogue: 0,0:00:44.59,0:00:45.00,bo,,0,0,0,,Con.
+Dialogue: 0,0:00:45.35,0:00:47.74,main,,0,0,0,,Con biết là con rồi! Nhưng tại sao lại là con?!
+Dialogue: 0,0:00:48.09,0:00:49.56,me,,0,0,0,,Vì con là con trai mẹ.
+Dialogue: 0,0:00:49.91,0:00:51.11,main,,0,0,0,,Lý do thuyết phục thật đấy!
+Dialogue: 0,0:00:51.46,0:00:55.77,main,,0,0,0,,Bố mẹ không thể tự nhiên quyết định chuyện lớn như vậy được! Ít nhất cũng phải hỏi ý kiến con chứ!
+Dialogue: 0,0:00:56.12,0:01:00.78,bo,,0,0,0,,Bố mẹ chỉ muốn hai đứa gặp nhau và tìm hiểu. Không ai ép con phải cưới ngay ngày mai.
+Dialogue: 0,0:01:01.13,0:01:01.82,main,,0,0,0,,Vậy bao giờ?
+Dialogue: 0,0:01:02.17,0:01:05.68,me,,0,0,0,,Cuối tháng này, nếu hai đứa đồng ý thì sẽ bắt đầu chuẩn bị.
+Dialogue: 0,0:01:06.03,0:01:06.53,main,,0,0,0,,Cuối tháng?!
+Dialogue: 0,0:01:06.88,0:01:11.41,tn-main,,0,0,0,,Mình còn chưa chuẩn bị tinh thần để có bạn gái, vậy mà đã chuẩn bị lên chức chồng rồi sao?!
+Dialogue: 0,0:01:11.76,0:01:13.02,bo,,0,0,0,,À, còn một chuyện nữa.
+Dialogue: 0,0:01:13.37,0:01:13.87,main,,0,0,0,,Còn nữa?!
+Dialogue: 0,0:01:14.22,0:01:18.44,bo,,0,0,0,,Chiều nay gia đình bên kia sẽ đến ăn tối. Con nhớ ăn mặc cho đàng hoàng.
+Dialogue: 0,0:01:18.79,0:01:20.08,main,,0,0,0,,Con có quyền từ chối không?
+Dialogue: 0,0:01:20.43,0:01:21.38,me,,0,0,0,,Có chứ.
+Dialogue: 0,0:01:22.53,0:01:24.96,me,,0,0,0,,Nhưng trước tiên, con phải gặp cô gái đó đã.
+Dialogue: 0,0:01:25.31,0:01:27.50,main,,0,0,0,,Con cảm thấy mình vừa bị lừa một cách rất lịch sự.
+Dialogue: 0,0:01:27.85,0:01:34.31,main,,0,0,0,,Được rồi. Bình tĩnh. Có thể cô gái đó là người xa lạ. Chỉ cần gặp mặt, nói chuyện bình thường, rồi từ chối khéo léo là xong.
+Dialogue: 0,0:01:34.66,0:01:35.60,main,,0,0,0,,Kế hoạch hoàn hảo!
+Dialogue: 0,0:01:36.75,0:01:39.70,bestie,,0,0,0,,Nghe nói cậu sắp lấy vợ rồi hả? Chúc mừng nha, chồng quốc dân!
+Dialogue: 0,0:01:40.05,0:01:41.17,main,,0,0,0,,Ai đã nói cho cô ấy?!
+Dialogue: 0,0:01:41.72,0:01:43.42,title,,0,0,0,,BUỔI TỐI
+Dialogue: 0,0:01:44.32,0:01:46.89,me,,0,0,0,,Ôi, lâu quá mới gặp! Mời anh chị vào nhà!
+Dialogue: 0,0:01:47.24,0:01:48.12,bo,,0,0,0,,Mời mọi người ngồi!
+Dialogue: 0,0:01:48.47,0:01:53.03,tn-main,,0,0,0,,Được rồi. Chỉ cần lịch sự. Không được nói linh tinh. Không được làm mất mặt bố mẹ.
+Dialogue: 0,0:01:53.38,0:01:54.93,mecrush,,0,0,0,,Đây là con gái tôi.
+Dialogue: 0,0:01:57.78,0:01:59.39,tn-main,,0,0,0,,Không! Không thể nào!
+Dialogue: 0,0:01:59.74,0:02:00.13,crush,,0,0,0,,Main?
+Dialogue: 0,0:02:00.48,0:02:00.84,main,,0,0,0,,Crush?!
+Dialogue: 0,0:02:01.19,0:02:02.21,main,,0,0,0,,Sao lại là cô?!
+Dialogue: 0,0:02:02.56,0:02:03.93,me,,0,0,0,,Hai đứa quen nhau rồi à?
+Dialogue: 0,0:02:04.28,0:02:05.49,crush,,0,0,0,,Dạ… bọn con là bạn.
+Dialogue: 0,0:02:05.84,0:02:08.22,main,,0,0,0,,Vâng! Bạn! Bạn bình thường! Cực kỳ bình thường!
+Dialogue: 0,0:02:08.57,0:02:11.51,bo,,0,0,0,,Thế thì tốt quá. Đỡ phải làm quen từ đầu.
+Dialogue: 0,0:02:11.86,0:02:17.50,tn-main,,0,0,0,,Không tốt chút nào! Đây là người mình thích! Sao bố mẹ lại biến chuyện tình cảm của mình thành một cuộc họp gia đình vậy?!
+Dialogue: 0,0:02:17.85,0:02:19.90,mecrush,,0,0,0,,Cháu thấy con gái cô thế nào?
+Dialogue: 0,0:02:20.25,0:02:21.54,main,,0,0,0,,Dạ… cô ấy rất tốt ạ.
+Dialogue: 0,0:02:21.89,0:02:24.53,me,,0,0,0,,Còn chuyện kết hôn, cháu có thấy phù hợp không?
+Dialogue: 0,0:02:24.88,0:02:25.77,main,,0,0,0,,Dạ… cháu…
+Dialogue: 0,0:02:26.12,0:02:27.16,crush,,0,0,0,,Anh định trả lời thế nào?
+Dialogue: 0,0:02:27.51,0:02:28.99,main,,0,0,0,,Tôi còn đang cố sống sót đây!
+Dialogue: 0,0:02:29.34,0:02:30.52,crush,,0,0,0,,Vậy anh không muốn cưới em à?
+Dialogue: 0,0:02:30.87,0:02:32.82,main,,0,0,0,,Không! Ý tôi là… không phải… tôi…
+Dialogue: 0,0:02:33.17,0:02:35.42,me,,0,0,0,,Hai đứa đang bàn chuyện gì mà thân mật thế?
+Dialogue: 0,0:02:35.77,0:02:37.91,main,,0,0,0,,Dạ! Bọn con đang bàn về… thời tiết!
+Dialogue: 0,0:02:38.26,0:02:40.63,crush,,0,0,0,,Vâng. Thời tiết hôm nay rất… thích hợp để kết hôn.
+Dialogue: 0,0:02:40.98,0:02:41.44,main,,0,0,0,,Crush?!
+Dialogue: 0,0:02:43.49,0:02:45.19,title,,0,0,0,,NGÀY HÔM SAU
+Dialogue: 0,0:02:45.29,0:02:48.30,bestie,,0,0,0,,Để tớ hiểu nhé. Bố mẹ cậu sắp xếp cho cậu kết hôn với Crush?
+Dialogue: 0,0:02:48.65,0:02:49.03,main,,0,0,0,,Đúng.
+Dialogue: 0,0:02:49.38,0:02:50.40,bestie,,0,0,0,,Và cậu không phản đối?
+Dialogue: 0,0:02:50.75,0:02:51.49,main,,0,0,0,,Tớ có phản đối!
+Dialogue: 0,0:02:51.84,0:02:53.91,bestie,,0,0,0,,Vậy sao mặt cậu lại giống người vừa trúng xổ số?
+Dialogue: 0,0:02:54.26,0:02:55.46,main,,0,0,0,,Đây là vẻ mặt đau khổ!
+Dialogue: 0,0:02:55.81,0:02:57.68,bestie,,0,0,0,,Ừ. Đau khổ vì sắp có vợ xinh đẹp.
+Dialogue: 0,0:02:58.03,0:02:59.66,main,,0,0,0,,Cậu có thể nghiêm túc một lần được không?
+Dialogue: 0,0:03:00.01,0:03:03.24,bestie,,0,0,0,,Được thôi. Với tư cách là chuyên gia tình yêu, tớ có ba lời khuyên.
+Dialogue: 0,0:03:03.59,0:03:05.52,bestie,,0,0,0,,Thứ nhất: Đừng bao giờ để vợ tương lai đói.
+Dialogue: 0,0:03:05.87,0:03:07.73,main,,0,0,0,,Chưa cưới mà đã phải lo ăn uống rồi sao?
+Dialogue: 0,0:03:08.08,0:03:09.73,bestie,,0,0,0,,Thứ hai: Luôn khen cô ấy xinh đẹp.
+Dialogue: 0,0:03:10.08,0:03:11.10,main,,0,0,0,,Cái đó thì không khó.
+Dialogue: 0,0:03:11.45,0:03:11.78,bestie,,0,0,0,,Ồ?
+Dialogue: 0,0:03:12.13,0:03:14.43,main,,0,0,0,,Ý tớ là… khen người khác cũng là phép lịch sự!
+Dialogue: 0,0:03:14.78,0:03:17.35,bestie,,0,0,0,,Thứ ba: Tuyệt đối không được nhìn cô gái khác quá ba giây.
+Dialogue: 0,0:03:17.70,0:03:20.39,main,,0,0,0,,Cậu đang tư vấn hôn nhân hay đang huấn luyện tù nhân vậy?
+Dialogue: 0,0:03:20.74,0:03:21.90,bestie,,0,0,0,,Còn một điều quan trọng nữa.
+Dialogue: 0,0:03:22.25,0:03:22.87,bestie,,0,0,0,,Đêm tân hôn…
+Dialogue: 0,0:03:23.22,0:03:24.27,main,,0,0,0,,Này! Đừng nói to!
+Dialogue: 0,0:03:24.62,0:03:26.70,bestie,,0,0,0,,…nhớ đặt báo thức. Sáng hôm sau còn phải đi làm.
+Dialogue: 0,0:03:27.05,0:03:28.24,main,,0,0,0,,Tớ vừa bị cậu lừa à?
+Dialogue: 0,0:03:28.59,0:03:31.33,bestie,,0,0,0,,Tớ chỉ đang giúp cậu chuẩn bị cho cuộc sống trưởng thành thôi!
+Dialogue: 0,0:03:31.68,0:03:35.98,bestie,,0,0,0,,Mà nói thật nhé… cậu thích Crush lâu như vậy rồi. Giờ cơ hội đến tận cửa, sao không thử xem?
+Dialogue: 0,0:03:36.33,0:03:40.05,main,,0,0,0,,Tớ thích cô ấy, nhưng tớ không muốn cô ấy bị ép phải đồng ý chỉ vì bố mẹ hai bên.
+Dialogue: 0,0:03:40.40,0:03:42.45,bestie,,0,0,0,,Ồ. Cuối cùng cũng nói được một câu trưởng thành.
+Dialogue: 0,0:03:42.80,0:03:43.95,main,,0,0,0,,Tớ vẫn là người trưởng thành mà.
+Dialogue: 0,0:03:44.30,0:03:47.18,bestie,,0,0,0,,Ừ. Người trưởng thành vừa ăn vụng snack vừa khóc trong phòng khách.
+Dialogue: 0,0:03:47.53,0:03:48.58,main,,0,0,0,,Đó là chuyện riêng tư!
+Dialogue: 0,0:03:49.13,0:03:50.83,title,,0,0,0,,BUỔI CHIỀU
+Dialogue: 0,0:03:50.93,0:03:55.32,me,,0,0,0,,Chiều nay con đưa Crush đi chơi nhé. Hai đứa nên dành thời gian tìm hiểu nhau.
+Dialogue: 0,0:03:55.67,0:03:57.88,main,,0,0,0,,Mẹ đang điều hành cuộc đời con bằng tin nhắn à?!
+Dialogue: 0,0:03:58.23,0:03:59.51,crush,,0,0,0,,Anh đang nói chuyện với ai vậy?
+Dialogue: 0,0:03:59.86,0:04:00.99,main,,0,0,0,,À… không có gì.
+Dialogue: 0,0:04:01.34,0:04:02.64,crush,,0,0,0,,Đi thôi. Em muốn ăn kem.
+Dialogue: 0,0:04:02.99,0:04:04.98,main,,0,0,0,,Vậy… cô có thường đi công viên không?
+Dialogue: 0,0:04:05.33,0:04:08.14,crush,,0,0,0,,Có chứ. Nhưng hôm nay em đi với người sắp trở thành chồng mình.
+Dialogue: 0,0:04:08.49,0:04:10.62,main,,0,0,0,,Đừng nói như thể chuyện đó đã được quyết định rồi!
+Dialogue: 0,0:04:10.97,0:04:11.92,crush,,0,0,0,,Sao? Anh sợ à?
+Dialogue: 0,0:04:12.27,0:04:14.41,main,,0,0,0,,Không! Tôi chỉ… chưa chuẩn bị tinh thần.
+Dialogue: 0,0:04:14.76,0:04:16.38,crush,,0,0,0,,Vậy anh có muốn kết hôn với em không?
+Dialogue: 0,0:04:17.53,0:04:17.84,main,,0,0,0,,Tôi…
+Dialogue: 0,0:04:18.19,0:04:20.20,crush,,0,0,0,,Em đùa thôi. Anh căng thẳng quá rồi đấy.
+Dialogue: 0,0:04:20.55,0:04:22.95,main,,0,0,0,,Cô đùa kiểu đó sẽ khiến tim người khác ngừng đập đấy!
+Dialogue: 0,0:04:23.30,0:04:25.58,crush,,0,0,0,,Thật ra em cũng bất ngờ khi biết người được chọn là anh.
+Dialogue: 0,0:04:25.93,0:04:27.30,main,,0,0,0,,Vậy cô có muốn từ chối không?
+Dialogue: 0,0:04:27.65,0:04:28.77,crush,,0,0,0,,Anh muốn em từ chối à?
+Dialogue: 0,0:04:29.12,0:04:31.58,main,,0,0,0,,Không! Ý tôi là… cô có quyền quyết định mà.
+Dialogue: 0,0:04:31.93,0:04:35.12,crush,,0,0,0,,Em biết. Nhưng em muốn tự mình tìm hiểu xem chúng ta có hợp nhau không.
+Dialogue: 0,0:04:35.47,0:04:38.15,main,,0,0,0,,Vậy… chúng ta cứ xem đây là một buổi hẹn hò bình thường nhé?
+Dialogue: 0,0:04:38.50,0:04:39.88,crush,,0,0,0,,Được thôi. Nhưng có một quy tắc.
+Dialogue: 0,0:04:40.23,0:04:40.86,main,,0,0,0,,Quy tắc gì?
+Dialogue: 0,0:04:41.21,0:04:42.36,crush,,0,0,0,,Hôm nay anh phải chiều em.
+Dialogue: 0,0:04:42.71,0:04:43.56,main,,0,0,0,,Tôi biết ngay mà…
+Dialogue: 0,0:04:45.11,0:04:48.53,main,,0,0,0,,Tôi tưởng đây là buổi hẹn hò tìm hiểu nhau, không phải buổi kiểm tra sức bền!
+Dialogue: 0,0:04:48.88,0:04:51.23,crush,,0,0,0,,Anh muốn làm chồng em thì phải tập luyện từ bây giờ chứ.
+Dialogue: 0,0:04:51.58,0:04:53.08,main,,0,0,0,,Tôi có thể xin đổi môn không?!
+Dialogue: 0,0:04:54.43,0:04:55.30,crush,,0,0,0,,Hôm nay vui thật.
+Dialogue: 0,0:04:55.65,0:04:56.80,main,,0,0,0,,Ừ. Tôi cũng thấy vậy.
+Dialogue: 0,0:04:57.15,0:04:59.10,crush,,0,0,0,,Vậy nếu sau này chúng ta thật sự kết hôn…
+Dialogue: 0,0:04:59.45,0:04:59.80,main,,0,0,0,,Hả?
+Dialogue: 0,0:05:00.15,0:05:01.67,crush,,0,0,0,,Anh có nghĩ mình sẽ hạnh phúc không?
+Dialogue: 0,0:05:02.02,0:05:04.23,main,,0,0,0,,Nếu người đó là cô… có lẽ tôi sẽ muốn thử.
+Dialogue: 0,0:05:04.58,0:05:04.96,crush,,0,0,0,,Đồ ngốc…
+Dialogue: 0,0:05:05.51,0:05:07.21,title,,0,0,0,,NGÀY HÔM SAU
+Dialogue: 0,0:05:08.11,0:05:10.53,main,,0,0,0,,Nếu lại là người đến chúc mừng đám cưới thì tôi sẽ chuyển nhà!
+Dialogue: 0,0:05:10.88,0:05:13.09,rival,,0,0,0,,Tôi nghe nói cậu sắp kết hôn.
+Dialogue: 0,0:05:13.44,0:05:14.71,main,,0,0,0,,Tin tức lan nhanh thật…
+Dialogue: 0,0:05:15.06,0:05:16.08,rival,,0,0,0,,Với Crush?
+Dialogue: 0,0:05:16.43,0:05:18.24,main,,0,0,0,,Ừ. Nhưng chưa có gì chắc chắn cả.
+Dialogue: 0,0:05:18.59,0:05:19.69,rival,,0,0,0,,Vậy cậu định đồng ý?
+Dialogue: 0,0:05:20.04,0:05:21.03,main,,0,0,0,,Tôi vẫn đang suy nghĩ.
+Dialogue: 0,0:05:21.38,0:05:22.47,rival,,0,0,0,,Cậu đúng là một tên ngốc.
+Dialogue: 0,0:05:22.82,0:05:23.87,main,,0,0,0,,Cảm ơn vì lời động viên.
+Dialogue: 0,0:05:24.22,0:05:26.74,rival,,0,0,0,,Cậu có biết chuyện này ảnh hưởng đến người khác thế nào không?
+Dialogue: 0,0:05:27.09,0:05:27.93,main,,0,0,0,,Ý cậu là sao?
+Dialogue: 0,0:05:28.28,0:05:31.85,rival,,0,0,0,,Không có gì. Tôi chỉ nghĩ cậu nên cân nhắc kỹ trước khi quyết định.
+Dialogue: 0,0:05:32.20,0:05:34.34,bestie,,0,0,0,,Ôi chao! Ai đây? Người đến phá đám cưới à?
+Dialogue: 0,0:05:34.69,0:05:35.18,rival,,0,0,0,,Câm miệng.
+Dialogue: 0,0:05:35.53,0:05:36.70,bestie,,0,0,0,,Sao thế? Cậu ghen à?
+Dialogue: 0,0:05:37.05,0:05:37.71,rival,,0,0,0,,Tôi không ghen!
+Dialogue: 0,0:05:38.06,0:05:39.87,bestie,,0,0,0,,Tớ còn chưa nói cậu ghen với ai mà!
+Dialogue: 0,0:05:40.22,0:05:40.96,rival,,0,0,0,,Tôi về đây!
+Dialogue: 0,0:05:42.11,0:05:43.54,bestie,,0,0,0,,Thấy chưa? Cô ấy ghen rồi!
+Dialogue: 0,0:05:43.89,0:05:45.07,main,,0,0,0,,Đừng có tự biên tự diễn!
+Dialogue: 0,0:05:45.42,0:05:47.66,bestie,,0,0,0,,Vậy sao cậu không thử hỏi cô ấy có thích cậu không?
+Dialogue: 0,0:05:48.01,0:05:49.72,main,,0,0,0,,Tớ không muốn làm mọi chuyện phức tạp hơn.
+Dialogue: 0,0:05:50.07,0:05:52.86,bestie,,0,0,0,,Cậu đang chuẩn bị kết hôn rồi. Cuộc đời cậu đã phức tạp từ lâu!
+Dialogue: 0,0:05:53.41,0:05:55.11,title,,0,0,0,,BUỔI TỐI
+Dialogue: 0,0:05:55.21,0:05:57.75,bo,,0,0,0,,Hai đứa đã gặp nhau vài lần rồi. Cảm thấy thế nào?
+Dialogue: 0,0:05:58.10,0:05:59.09,main,,0,0,0,,Dạ… cũng tốt ạ.
+Dialogue: 0,0:05:59.44,0:06:01.80,mecrush,,0,0,0,,Crush, con thấy Main thế nào?
+Dialogue: 0,0:06:02.15,0:06:04.76,crush,,0,0,0,,Anh ấy khá tốt bụng. Hơi ngốc một chút, nhưng đáng tin cậy.
+Dialogue: 0,0:06:05.11,0:06:05.51,main,,0,0,0,,Này!
+Dialogue: 0,0:06:05.86,0:06:06.77,crush,,0,0,0,,Em đang khen anh mà.
+Dialogue: 0,0:06:07.12,0:06:11.88,me,,0,0,0,,Thế thì tốt quá. Nếu hai đứa đồng ý, chúng ta có thể bắt đầu chuẩn bị.
+Dialogue: 0,0:06:13.23,0:06:17.03,bo,,0,0,0,,Nhưng trước khi quyết định, bố mẹ muốn nghe ý kiến thật lòng của hai đứa.
+Dialogue: 0,0:06:17.38,0:06:22.01,mecrush,,0,0,0,,Chúng ta không muốn các con kết hôn chỉ vì mong muốn của người lớn.
+Dialogue: 0,0:06:22.36,0:06:24.35,main,,0,0,0,,Vậy… nếu chúng con không đồng ý thì sao ạ?
+Dialogue: 0,0:06:24.70,0:06:27.19,bo,,0,0,0,,Thì chúng ta sẽ tôn trọng quyết định của các con.
+Dialogue: 0,0:06:27.54,0:06:33.56,me,,0,0,0,,Bố mẹ chỉ muốn tạo cơ hội để hai đứa tìm hiểu nhau. Hạnh phúc là chuyện của các con, không phải của bố mẹ.
+Dialogue: 0,0:06:34.91,0:06:36.54,main,,0,0,0,,Vậy con muốn hỏi Crush một chuyện.
+Dialogue: 0,0:06:36.89,0:06:37.33,crush,,0,0,0,,Chuyện gì?
+Dialogue: 0,0:06:37.68,0:06:43.14,main,,0,0,0,,Nếu không có chuyện bố mẹ sắp xếp, nếu chúng ta chỉ là hai người bình thường gặp nhau… em có muốn hẹn hò với anh không?
+Dialogue: 0,0:06:44.99,0:06:46.15,crush,,0,0,0,,Anh đang hỏi em thật đấy à?
+Dialogue: 0,0:06:46.50,0:06:50.19,main,,0,0,0,,Ừ. Anh muốn biết câu trả lời của em, không phải câu trả lời của bố mẹ.
+Dialogue: 0,0:06:50.54,0:06:50.85,crush,,0,0,0,,Có.
+Dialogue: 0,0:06:51.20,0:06:57.34,crush,,0,0,0,,Em muốn thử hẹn hò với anh. Nhưng em muốn chúng ta bắt đầu từ tình cảm thật sự, chứ không phải một cuộc hôn nhân được quyết định sẵn.
+Dialogue: 0,0:06:57.69,0:06:58.95,main,,0,0,0,,Vậy… chúng ta hẹn hò nhé?
+Dialogue: 0,0:06:59.30,0:06:59.93,crush,,0,0,0,,Được thôi.
+Dialogue: 0,0:07:00.28,0:07:01.77,bestie,,0,0,0,,Aaaa! Cuối cùng cũng thành đôi!
+Dialogue: 0,0:07:02.12,0:07:03.29,main,,0,0,0,,Sao cậu lại ở đây?!
+Dialogue: 0,0:07:03.64,0:07:06.98,gamer,,0,0,0,,Chúng tôi đang theo dõi diễn biến của nhiệm vụ tình yêu.
+Dialogue: 0,0:07:07.33,0:07:08.60,side,,0,0,0,,Tớ còn ghi chép lại nữa…
+Dialogue: 0,0:07:08.95,0:07:11.14,main,,0,0,0,,Mọi người đang coi đây là chương trình truyền hình à?!
+Dialogue: 0,0:07:11.69,0:07:13.39,title,,0,0,0,,SAU BỮA TỐI
+Dialogue: 0,0:07:13.49,0:07:15.74,bo,,0,0,0,,Vậy là hai đứa đồng ý tìm hiểu nhau rồi nhỉ?
+Dialogue: 0,0:07:16.09,0:07:19.40,main,,0,0,0,,Dạ, nhưng bọn con muốn hẹn hò trước. Chuyện kết hôn thì để sau ạ.
+Dialogue: 0,0:07:19.75,0:07:22.10,mecrush,,0,0,0,,Tất nhiên rồi. Không cần vội vàng.
+Dialogue: 0,0:07:22.45,0:07:22.89,crush,,0,0,0,,Anh này.
+Dialogue: 0,0:07:23.24,0:07:23.83,main,,0,0,0,,Sao?
+Dialogue: 0,0:07:24.18,0:07:27.18,crush,,0,0,0,,Nếu một ngày em thật sự trở thành vợ anh, anh sẽ làm gì đầu tiên?
+Dialogue: 0,0:07:27.53,0:07:29.12,main,,0,0,0,,Chắc là… học cách nấu ăn?
+Dialogue: 0,0:07:29.47,0:07:29.92,crush,,0,0,0,,Tại sao?
+Dialogue: 0,0:07:30.27,0:07:36.66,main,,0,0,0,,Vì anh không muốn em phải làm tất cả mọi thứ. Với lại nếu anh nấu ăn dở, ít nhất anh cũng có thể tự chịu trách nhiệm với món ăn của mình.
+Dialogue: 0,0:07:37.01,0:07:37.85,crush,,0,0,0,,Nghe cũng được đấy.
+Dialogue: 0,0:07:38.20,0:07:40.99,main,,0,0,0,,Còn em? Nếu trở thành vợ anh, em sẽ làm gì đầu tiên?
+Dialogue: 0,0:07:41.34,0:07:41.86,crush,,0,0,0,,Em sẽ…
+Dialogue: 0,0:07:42.21,0:07:45.07,crush,,0,0,0,,Bắt anh cầu hôn em một lần nữa. Đàng hoàng, lãng mạn và có nhẫn.
+Dialogue: 0,0:07:45.42,0:07:48.10,main,,0,0,0,,Khoan đã! Vậy bữa tối hôm nay chưa tính là cầu hôn à?!
+Dialogue: 0,0:07:48.45,0:07:51.03,crush,,0,0,0,,Dĩ nhiên là không. Anh còn chưa quỳ xuống nữa mà.
+Dialogue: 0,0:07:51.38,0:07:53.28,main,,0,0,0,,Tôi tưởng hôm nay chỉ là buổi gặp mặt gia đình!
+Dialogue: 0,0:07:53.63,0:07:55.02,crush,,0,0,0,,Vậy anh muốn em phải chờ bao lâu?
+Dialogue: 0,0:07:55.37,0:07:58.02,main,,0,0,0,,Nếu là em… anh nghĩ mình không muốn chờ quá lâu đâu.
+Dialogue: 0,0:07:58.37,0:07:58.80,crush,,0,0,0,,Đồ ngốc!
+Dialogue: 0,0:08:00.85,0:08:02.55,title,,0,0,0,,ĐÊM KHUYA
+Dialogue: 0,0:08:02.65,0:08:04.45,tn-main,,0,0,0,,Hôm nay đúng là một ngày điên rồ.
+Dialogue: 0,0:08:04.80,0:08:09.07,tn-main,,0,0,0,,Sáng thì bị thông báo sắp kết hôn. Tối thì biết mình có thể hẹn hò với Crush.
+Dialogue: 0,0:08:09.42,0:08:12.48,tn-main,,0,0,0,,Mình đã nghĩ bố mẹ đang phá hỏng cuộc đời độc thân của mình…
+Dialogue: 0,0:08:12.83,0:08:15.59,tn-main,,0,0,0,,Nhưng có lẽ… mọi chuyện cũng không tệ như mình tưởng.
+Dialogue: 0,0:08:16.94,0:08:18.21,crush,,0,0,0,,Ngủ ngon nhé, chồng tương lai.
+Dialogue: 0,0:08:18.56,0:08:19.28,main,,0,0,0,,Chồng tương lai?!
+Dialogue: 0,0:08:20.43,0:08:23.26,main,,0,0,0,,Cô ấy vừa gọi mình là chồng tương lai! Mình phải trả lời sao đây?!
+Dialogue: 0,0:08:24.61,0:08:25.70,main,,0,0,0,,Ngủ ngon, vợ tương lai.
+Dialogue: 0,0:08:26.05,0:08:27.27,crush,,0,0,0,,Ai cho anh gọi em như vậy?
+Dialogue: 0,0:08:27.62,0:08:27.95,main,,0,0,0,,Ơ?!
+Dialogue: 0,0:08:28.30,0:08:30.78,main,,0,0,0,,Mình chết rồi. Nhưng lần này… mình chết trong hạnh phúc.
+Dialogue: 0,0:08:31.73,0:08:33.83,bestie,,0,0,0,,Thông báo! Tớ đã lập nhóm chuẩn bị đám cưới!
+Dialogue: 0,0:08:34.18,0:08:36.04,gamer,,0,0,0,,Tớ phụ trách nhạc và hiệu ứng.
+Dialogue: 0,0:08:36.39,0:08:37.69,side,,0,0,0,,Tớ có thể làm bánh cưới!
+Dialogue: 0,0:08:38.04,0:08:39.29,rival,,0,0,0,,Tôi không tham gia đâu.
+Dialogue: 0,0:08:40.64,0:08:41.85,rival,,0,0,0,,Gửi địa điểm cho tôi.
+Dialogue: 0,0:08:42.20,0:08:44.54,main,,0,0,0,,Khoan đã! Sao mọi người đã chuẩn bị đám cưới rồi?!
+Dialogue: 0,0:08:44.89,0:08:45.91,bestie,,0,0,0,,Tớ sẽ làm phù dâu!
+Dialogue: 0,0:08:46.26,0:08:48.47,gamer,,0,0,0,,Tớ đã tìm được mười hai mẫu váy cưới.
+Dialogue: 0,0:08:48.82,0:08:50.10,side,,0,0,0,,Tớ đặt thử bánh rồi nhé!
+Dialogue: 0,0:08:50.45,0:08:53.31,rival,,0,0,0,,Nếu cậu làm Crush buồn, tôi sẽ không tha cho cậu.
+Dialogue: 0,0:08:53.66,0:08:55.36,main,,0,0,0,,Mình chỉ mới đồng ý hẹn hò thôi mà!!!
+Dialogue: 0,0:08:56.51,0:08:58.14,main,,0,0,0,,Tôi muốn quay lại cuộc sống độc thân!
+Dialogue: 0,0:08:59.09,0:09:00.63,crush,,0,0,0,,Anh ngủ chưa? Mai mình đi chọn nhẫn nhé?
+Dialogue: 0,0:09:00.98,0:09:02.99,main,,0,0,0,,Thôi được. Độc thân cũng không vui đến thế.
+Dialogue: 0,0:09:03.34,0:09:05.08,main,,0,0,0,,Nhưng ai sẽ trả tiền cho đám cưới đây?!
+Dialogue: 0,0:09:05.43,0:09:10.34,main,,0,0,0,,Vậy nếu bố mẹ bất ngờ sắp xếp cho bạn một cuộc hôn nhân với chính Crush của mình, bạn sẽ phản ứng thế nào?
+Dialogue: 0,0:09:10.69,0:09:14.54,main,,0,0,0,,Bạn sẽ đồng ý tìm hiểu, phản đối ngay lập tức, hay tìm cách bỏ trốn như tôi?
+Dialogue: 0,0:09:14.89,0:09:17.41,main,,0,0,0,,Và nếu được chọn, bạn muốn ai trở thành cô dâu của mình?
+Dialogue: 0,0:09:18.76,0:09:20.24,main,,0,0,0,,Hãy để lại bình luận bên dưới nhé!
+Dialogue: 0,0:09:20.59,0:09:26.23,main,,0,0,0,,Đừng quên like, subscribe và bật chuông thông báo để không bỏ lỡ những câu chuyện What If tiếp theo của Stories I Tell!
+Dialogue: 0,0:09:26.58,0:09:27.23,main,,0,0,0,,Còn bây giờ…
+Dialogue: 0,0:09:27.58,0:09:29.93,main,,0,0,0,,Tôi đi ngủ đây. Ngày mai còn phải đi chọn nhẫn…
+Dialogue: 0,0:09:30.28,0:09:31.94,bestie,,0,0,0,,Nhớ chọn nhẫn đôi nha, chú rể!
+Dialogue: 0,0:09:32.29,0:09:34.21,main,,0,0,0,,Bestie! Đừng có quyết định thay tôi!!!
+Dialogue: 0,0:09:34.76,0:09:37.96,title,,0,0,0,,BẠN SẼ CHỌN GÌ?\NBÌNH LUẬN NGAY NHÉ!

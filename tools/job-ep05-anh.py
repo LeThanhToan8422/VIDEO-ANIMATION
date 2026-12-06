@@ -10,6 +10,10 @@ CHAR = {
  "rival": "the adult woman with long wavy dark purple hair, purple eyes, a small purple X hair clip and a black choker, wearing a skin-tight black plunging mini dress with waist cut-outs and a high slit, black thigh-high stockings with garter straps and black heeled boots",
  "side": "the adult woman with long wavy orange hair, round glasses and white bunny hair clips, wearing a tight white blouse tied above a bare midriff with a plunging neckline and a loose red ribbon bow, a cream cardigan fallen off her shoulders, a tight navy mini skirt and sheer black thigh-high stockings",
  "gamer": "the adult woman with short silvery-lavender hair, pink eyes, black cat-ear headphones and a black choker, wearing a black cat-print crop top with a plunging neckline, an oversized black-and-purple jacket fallen off her shoulders, black short shorts with a belt chain and thigh strap, purple striped thigh-high socks",
+ "me": "the middle-aged mother with shoulder-length wavy black hair, small gold earrings, a soft beige top under a long cream open cardigan, dark navy trousers and dark flat shoes, a gentle motherly face",
+ "bo": "the middle-aged father with short black hair greying at the temples, rectangular black glasses, a light-blue buttoned shirt with a chest pocket tucked into grey trousers with a brown belt and brown leather shoes, a serious kind face",
+ "mecrush": "the elegant middle-aged mother with dark burgundy hair in a low neat bun with a small pink flower clip, a rose-pink silk blouse and a long dark purple skirt with dark low heels, a graceful polite face",
+ "leo": "the cheerful young man with messy short brown hair and a big grin, a white t-shirt under an open navy denim jacket, light-blue jeans and white sneakers",
 }
 STY = ("Same characters and exactly the same art style as the reference pictures: anime-meets-webtoon, bold clean outline, soft cel shading, vivid colours, detailed background, wide 16:9 cinematic composition. "
        "No text, no letters, no writing anywhere. Grown adult women with mature figures in glamorous flirty fashion, fully clothed, wholesome romantic-comedy mood, no nudity.")

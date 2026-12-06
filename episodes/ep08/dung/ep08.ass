@@ -1,0 +1,259 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: dan,Arial,58,&H00FFFFFF,&H000000FF,&H00000000,&H64000000,-1,1,0,0,100,100,0,0,1,5,1,2,170,170,62,1
+Style: main,Arial,58,&H0096FF96,&H000000FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,5,1,2,170,170,62,1
+Style: crush,Arial,58,&H00D2AAFF,&H000000FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,5,1,2,170,170,62,1
+Style: bestie,Arial,58,&H006EE1FF,&H000000FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,5,1,2,170,170,62,1
+Style: rival,Arial,58,&H00FFA0C8,&H000000FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,5,1,2,170,170,62,1
+Style: side,Arial,58,&H0078B4FF,&H000000FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,5,1,2,170,170,62,1
+Style: gamer,Arial,58,&H00FFE696,&H000000FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,5,1,2,170,170,62,1
+Style: me,Arial,58,&H00B4DCFF,&H000000FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,5,1,2,170,170,62,1
+Style: bo,Arial,58,&H00FFDCB4,&H000000FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,5,1,2,170,170,62,1
+Style: mecrush,Arial,58,&H00E6B4FF,&H000000FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,5,1,2,170,170,62,1
+Style: leo,Arial,58,&H00B4FFDC,&H000000FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,5,1,2,170,170,62,1
+Style: tn-main,Arial,56,&H0096FF96,&H000000FF,&H00000000,&H64000000,-1,-1,0,0,100,100,0,0,1,5,1,2,170,170,62,1
+Style: tn-crush,Arial,56,&H00D2AAFF,&H000000FF,&H00000000,&H64000000,-1,-1,0,0,100,100,0,0,1,5,1,2,170,170,62,1
+Style: tn-bestie,Arial,56,&H006EE1FF,&H000000FF,&H00000000,&H64000000,-1,-1,0,0,100,100,0,0,1,5,1,2,170,170,62,1
+Style: tn-rival,Arial,56,&H00FFA0C8,&H000000FF,&H00000000,&H64000000,-1,-1,0,0,100,100,0,0,1,5,1,2,170,170,62,1
+Style: tn-side,Arial,56,&H0078B4FF,&H000000FF,&H00000000,&H64000000,-1,-1,0,0,100,100,0,0,1,5,1,2,170,170,62,1
+Style: tn-gamer,Arial,56,&H00FFE696,&H000000FF,&H00000000,&H64000000,-1,-1,0,0,100,100,0,0,1,5,1,2,170,170,62,1
+Style: tn-me,Arial,56,&H00B4DCFF,&H000000FF,&H00000000,&H64000000,-1,-1,0,0,100,100,0,0,1,5,1,2,170,170,62,1
+Style: tn-bo,Arial,56,&H00FFDCB4,&H000000FF,&H00000000,&H64000000,-1,-1,0,0,100,100,0,0,1,5,1,2,170,170,62,1
+Style: tn-mecrush,Arial,56,&H00E6B4FF,&H000000FF,&H00000000,&H64000000,-1,-1,0,0,100,100,0,0,1,5,1,2,170,170,62,1
+Style: tn-leo,Arial,56,&H00B4FFDC,&H000000FF,&H00000000,&H64000000,-1,-1,0,0,100,100,0,0,1,5,1,2,170,170,62,1
+Style: title,Arial,104,&H0000E6FF,&H000000FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,8,2,5,150,150,60,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.20,0:00:01.90,title,,0,0,0,,1:00 SÁNG
+Dialogue: 0,0:00:02.00,0:00:03.43,dan,,0,0,0,,Bạn đã bao giờ đi nhầm phòng chưa?
+Dialogue: 0,0:00:03.93,0:00:06.28,dan,,0,0,0,,Đi nhầm phòng vệ sinh thì còn có thể chữa cháy.
+Dialogue: 0,0:00:06.78,0:00:11.08,dan,,0,0,0,,Nhưng nếu bạn mở mắt ra và phát hiện mình vừa bước vào phòng của Crush lúc một giờ sáng…
+Dialogue: 0,0:00:11.58,0:00:12.41,dan,,0,0,0,,Thì xin chia buồn.
+Dialogue: 0,0:00:12.91,0:00:15.48,dan,,0,0,0,,Cuộc đời bạn sắp chuyển sang thể loại hài lãng mạn kinh dị.
+Dialogue: 0,0:00:16.98,0:00:17.88,main,,0,0,0,,Ugh… khát nước quá…
+Dialogue: 0,0:00:19.03,0:00:20.14,main,,0,0,0,,Cuối cùng cũng tới phòng mình…
+Dialogue: 0,0:00:21.69,0:00:22.29,crush,,0,0,0,,Main?
+Dialogue: 0,0:00:23.64,0:00:23.98,main,,0,0,0,,Tôi…
+Dialogue: 0,0:00:24.33,0:00:24.55,crush,,0,0,0,,Cậu…
+Dialogue: 0,0:00:24.90,0:00:25.72,main,,0,0,0,,Tôi có thể giải thích!
+Dialogue: 0,0:00:26.07,0:00:29.16,crush,,0,0,0,,Vậy giải thích đi. Sao cậu lại đứng trong phòng tôi lúc một giờ sáng?
+Dialogue: 0,0:00:29.51,0:00:31.04,main,,0,0,0,,Bởi vì… tôi đang kiểm tra an ninh!
+Dialogue: 0,0:00:31.39,0:00:32.46,crush,,0,0,0,,Trong phòng ngủ của tôi?
+Dialogue: 0,0:00:32.81,0:00:33.70,main,,0,0,0,,An ninh rất quan trọng!
+Dialogue: 0,0:00:35.05,0:00:36.38,crush,,0,0,0,,Cậu đang đi nhầm phòng phải không?
+Dialogue: 0,0:00:36.73,0:00:39.93,main,,0,0,0,,Không! Tôi đang đi đúng phòng… chỉ là phòng này nằm sai vị trí!
+Dialogue: 0,0:00:41.48,0:00:44.07,dan,,0,0,0,,Đó là lời biện hộ tệ nhất mà một con người từng tạo ra.
+Dialogue: 0,0:00:44.57,0:00:45.56,dan,,0,0,0,,Và Main biết điều đó.
+Dialogue: 0,0:00:46.06,0:00:47.67,main,,0,0,0,,Xin lỗi! Tôi đi ngay đây!
+Dialogue: 0,0:00:48.02,0:00:48.55,crush,,0,0,0,,Khoan đã!
+Dialogue: 0,0:00:48.90,0:00:49.43,main,,0,0,0,,Gì nữa?!
+Dialogue: 0,0:00:49.78,0:00:51.38,crush,,0,0,0,,Cậu vừa giẫm lên dép của tôi.
+Dialogue: 0,0:00:52.73,0:00:53.64,main,,0,0,0,,Tôi sẽ bồi thường.
+Dialogue: 0,0:00:53.99,0:00:55.84,crush,,0,0,0,,Bằng cách mua cho tôi một đôi dép mới à?
+Dialogue: 0,0:00:56.19,0:00:57.83,main,,0,0,0,,Bằng cách… trả lại chiếc dép này.
+Dialogue: 0,0:00:58.98,0:00:59.60,crush,,0,0,0,,Ha ha ha ha!
+Dialogue: 0,0:00:59.95,0:01:01.90,main,,0,0,0,,Đừng cười! Đây là một tai nạn lao động!
+Dialogue: 0,0:01:02.25,0:01:04.60,crush,,0,0,0,,Cậu làm nghề gì mà có tai nạn lao động trong phòng tôi?
+Dialogue: 0,0:01:04.95,0:01:05.68,main,,0,0,0,,Nghề… đi ngủ!
+Dialogue: 0,0:01:06.03,0:01:07.34,dan,,0,0,0,,Main đã thoát khỏi hiện trường.
+Dialogue: 0,0:01:07.84,0:01:10.82,dan,,0,0,0,,Nhưng cậu không biết rằng… Có một nhân chứng đã nhìn thấy tất cả.
+Dialogue: 0,0:01:11.32,0:01:11.57,bestie,,0,0,0,,Ồ…
+Dialogue: 0,0:01:11.92,0:01:12.66,bestie,,0,0,0,,Một giờ sáng…
+Dialogue: 0,0:01:13.01,0:01:13.41,bestie,,0,0,0,,Phòng Crush…
+Dialogue: 0,0:01:13.76,0:01:14.93,bestie,,0,0,0,,Tôi có chuyện để kể rồi!
+Dialogue: 0,0:01:15.48,0:01:17.18,title,,0,0,0,,SÁNG HÔM SAU
+Dialogue: 0,0:01:17.28,0:01:18.39,main,,0,0,0,,Hôm nay yên bình thật…
+Dialogue: 0,0:01:18.74,0:01:19.41,bestie,,0,0,0,,Này, Romeo!
+Dialogue: 0,0:01:19.76,0:01:20.79,main,,0,0,0,,Đừng gọi tôi như vậy.
+Dialogue: 0,0:01:21.14,0:01:22.10,bestie,,0,0,0,,Tối qua ngủ ngon không?
+Dialogue: 0,0:01:22.45,0:01:22.98,main,,0,0,0,,Bình thường.
+Dialogue: 0,0:01:23.33,0:01:24.35,bestie,,0,0,0,,Có mơ thấy ai không?
+Dialogue: 0,0:01:24.70,0:01:25.20,main,,0,0,0,,Không.
+Dialogue: 0,0:01:25.55,0:01:26.59,bestie,,0,0,0,,Có ghé thăm phòng ai không?
+Dialogue: 0,0:01:26.94,0:01:27.78,main,,0,0,0,,Khụ! Khụ!
+Dialogue: 0,0:01:28.13,0:01:29.51,bestie,,0,0,0,,Ồ! Phản ứng thú vị đấy!
+Dialogue: 0,0:01:29.86,0:01:31.38,side,,0,0,0,,Mọi người đang nói chuyện gì vậy?
+Dialogue: 0,0:01:31.73,0:01:33.20,bestie,,0,0,0,,Main tối qua lẻn vào phòng Crush.
+Dialogue: 0,0:01:33.55,0:01:34.20,main,,0,0,0,,Tôi không lẻn!
+Dialogue: 0,0:01:34.55,0:01:36.03,side,,0,0,0,,Vậy là cậu ấy được mời vào?
+Dialogue: 0,0:01:36.38,0:01:36.90,main,,0,0,0,,Cũng không!
+Dialogue: 0,0:01:37.25,0:01:38.65,side,,0,0,0,,Vậy… cậu ấy đột nhập?
+Dialogue: 0,0:01:39.00,0:01:40.78,main,,0,0,0,,Sao câu nào cũng nghe tôi giống tội phạm vậy?!
+Dialogue: 0,0:01:41.13,0:01:45.13,gamer,,0,0,0,,Tôi có thể đặt tên vụ này là “Vụ án phòng ngủ lúc một giờ sáng”.
+Dialogue: 0,0:01:45.48,0:01:49.14,rival,,0,0,0,,Thật không thể tin nổi. Có người chỉ cần đi ngủ cũng tạo ra scandal.
+Dialogue: 0,0:01:49.49,0:01:50.46,main,,0,0,0,,Tôi chỉ đi nhầm phòng!
+Dialogue: 0,0:01:50.81,0:01:53.16,bestie,,0,0,0,,Ừ, nhầm phòng. Nhầm đúng phòng của cô gái cậu thích.
+Dialogue: 0,0:01:54.51,0:01:55.64,main,,0,0,0,,Ai nói tôi thích cô ấy?!
+Dialogue: 0,0:01:56.59,0:01:57.71,crush,,0,0,0,,Có chuyện gì mà vui thế?
+Dialogue: 0,0:01:58.06,0:02:00.02,bestie,,0,0,0,,Chúng tôi đang nói về người yêu tương lai của cậu!
+Dialogue: 0,0:02:00.37,0:02:01.41,crush,,0,0,0,,Ồ? Là ai vậy?
+Dialogue: 0,0:02:01.76,0:02:02.96,bestie,,0,0,0,,Cậu nhìn sang bên trái đi.
+Dialogue: 0,0:02:03.31,0:02:04.03,crush,,0,0,0,,À… hiểu rồi.
+Dialogue: 0,0:02:04.38,0:02:06.53,crush,,0,0,0,,Chào buổi sáng, người đã đến thăm phòng tôi tối qua.
+Dialogue: 0,0:02:06.88,0:02:07.88,main,,0,0,0,,Tôi xin nghỉ ăn sáng!
+Dialogue: 0,0:02:08.43,0:02:10.13,title,,0,0,0,,BUỔI CHIỀU
+Dialogue: 0,0:02:10.23,0:02:10.98,crush,,0,0,0,,Này Main.
+Dialogue: 0,0:02:11.33,0:02:11.74,main,,0,0,0,,Gì?
+Dialogue: 0,0:02:12.09,0:02:14.47,crush,,0,0,0,,Tối qua cậu có nhìn thấy gì kỳ lạ trong phòng tôi không?
+Dialogue: 0,0:02:14.82,0:02:16.64,main,,0,0,0,,Không! Tôi không nhìn thấy gì cả!
+Dialogue: 0,0:02:16.99,0:02:18.76,crush,,0,0,0,,Tôi còn chưa nói là có gì kỳ lạ mà.
+Dialogue: 0,0:02:20.11,0:02:21.39,main,,0,0,0,,Cậu đang gài tôi đúng không?
+Dialogue: 0,0:02:21.74,0:02:22.18,crush,,0,0,0,,Có lẽ.
+Dialogue: 0,0:02:22.53,0:02:24.41,crush,,0,0,0,,Thế cậu có nhớ trong phòng tôi có gì không?
+Dialogue: 0,0:02:24.76,0:02:25.49,main,,0,0,0,,Một cái giường.
+Dialogue: 0,0:02:25.84,0:02:26.55,crush,,0,0,0,,Còn gì nữa?
+Dialogue: 0,0:02:26.90,0:02:27.61,main,,0,0,0,,Một cái bàn.
+Dialogue: 0,0:02:27.96,0:02:28.56,crush,,0,0,0,,Còn gì nữa?
+Dialogue: 0,0:02:28.91,0:02:31.23,main,,0,0,0,,Một… cô gái đang nhìn tôi như muốn lấy mạng tôi.
+Dialogue: 0,0:02:31.58,0:02:32.21,crush,,0,0,0,,Ha ha ha!
+Dialogue: 0,0:02:33.36,0:02:33.77,crush,,0,0,0,,Đồ ngốc!
+Dialogue: 0,0:02:34.12,0:02:35.56,main,,0,0,0,,Tôi chỉ cố gắng sống sót thôi!
+Dialogue: 0,0:02:35.91,0:02:37.98,crush,,0,0,0,,Vậy lần sau muốn vào phòng tôi thì cứ gõ cửa.
+Dialogue: 0,0:02:38.33,0:02:39.23,main,,0,0,0,,Tôi không có lần sau!
+Dialogue: 0,0:02:39.58,0:02:40.01,crush,,0,0,0,,Tiếc thật.
+Dialogue: 0,0:02:40.36,0:02:40.73,main,,0,0,0,,Hả?
+Dialogue: 0,0:02:41.08,0:02:41.72,crush,,0,0,0,,Không có gì.
+Dialogue: 0,0:02:42.07,0:02:46.29,dan,,0,0,0,,Main không biết rằng… Câu nói vừa rồi của Crush đã khiến bộ não cậu khởi động lại ba lần.
+Dialogue: 0,0:02:46.99,0:02:48.69,title,,0,0,0,,BUỔI TỐI
+Dialogue: 0,0:02:49.59,0:02:51.16,crush,,0,0,0,,Cậu có thể giúp tôi một việc không?
+Dialogue: 0,0:02:51.51,0:02:53.02,main,,0,0,0,,Hả? Cô ấy nhắn cho mình?
+Dialogue: 0,0:02:53.37,0:02:54.88,main,,0,0,0,,Bình tĩnh. Chỉ là một tin nhắn thôi.
+Dialogue: 0,0:02:55.23,0:02:57.81,crush,,0,0,0,,Tôi cần lấy một chiếc hộp trên nóc tủ. Cậu cao hơn tôi.
+Dialogue: 0,0:02:58.16,0:02:59.37,main,,0,0,0,,Ồ… chỉ vậy thôi à?
+Dialogue: 0,0:02:59.72,0:03:02.80,main,,0,0,0,,Tôi cứ tưởng cô ấy định hỏi tôi có muốn làm bạn trai cô ấy không.
+Dialogue: 0,0:03:03.15,0:03:05.25,main,,0,0,0,,Mà nếu hỏi thật thì… mình trả lời sao nhỉ?
+Dialogue: 0,0:03:05.60,0:03:06.55,crush,,0,0,0,,Main… tôi thích cậu.
+Dialogue: 0,0:03:06.90,0:03:07.31,main,,0,0,0,,Tôi cũng…
+Dialogue: 0,0:03:08.26,0:03:09.93,crush,,0,0,0,,Cậu còn sống không? Sao chưa trả lời?
+Dialogue: 0,0:03:10.28,0:03:10.95,main,,0,0,0,,Tôi đang đi!
+Dialogue: 0,0:03:12.30,0:03:13.94,main,,0,0,0,,Lần này phải cư xử như một quý ông.
+Dialogue: 0,0:03:15.09,0:03:16.03,main,,0,0,0,,Tôi vào được không?
+Dialogue: 0,0:03:16.38,0:03:16.87,crush,,0,0,0,,Vào đi!
+Dialogue: 0,0:03:18.02,0:03:18.80,main,,0,0,0,,Chiếc hộp ở đâu?
+Dialogue: 0,0:03:19.15,0:03:19.77,crush,,0,0,0,,Trên nóc tủ.
+Dialogue: 0,0:03:20.12,0:03:20.49,main,,0,0,0,,Đây.
+Dialogue: 0,0:03:20.84,0:03:21.41,crush,,0,0,0,,Cảm ơn cậu.
+Dialogue: 0,0:03:21.76,0:03:22.66,main,,0,0,0,,Ồ, ảnh gì vậy?
+Dialogue: 0,0:03:23.01,0:03:24.05,main,,0,0,0,,Khoan… đó là ảnh tôi à?
+Dialogue: 0,0:03:24.40,0:03:25.01,crush,,0,0,0,,Không phải!
+Dialogue: 0,0:03:25.36,0:03:26.34,main,,0,0,0,,Nhưng rõ ràng là tôi!
+Dialogue: 0,0:03:26.69,0:03:28.53,crush,,0,0,0,,Đó là… ảnh chụp chung của mọi người!
+Dialogue: 0,0:03:28.88,0:03:30.17,main,,0,0,0,,Vậy sao chỉ có mặt tôi?
+Dialogue: 0,0:03:30.52,0:03:31.44,crush,,0,0,0,,Cậu hỏi nhiều quá đấy!
+Dialogue: 0,0:03:31.99,0:03:33.69,title,,0,0,0,,HÔM SAU
+Dialogue: 0,0:03:33.79,0:03:35.50,main,,0,0,0,,Tôi nghĩ Crush đang giấu chuyện gì đó.
+Dialogue: 0,0:03:35.85,0:03:37.11,bestie,,0,0,0,,Cậu ấy có người yêu bí mật à?
+Dialogue: 0,0:03:37.46,0:03:37.87,main,,0,0,0,,Không biết.
+Dialogue: 0,0:03:38.22,0:03:40.69,side,,0,0,0,,Có thể cô ấy đang chuẩn bị một bữa tiệc bất ngờ.
+Dialogue: 0,0:03:41.04,0:03:43.17,gamer,,0,0,0,,Hoặc đang giấu một căn phòng bí mật.
+Dialogue: 0,0:03:43.52,0:03:45.27,rival,,0,0,0,,Các người có thể ngừng suy diễn được không?
+Dialogue: 0,0:03:45.62,0:03:46.50,bestie,,0,0,0,,Vậy cô nghĩ là gì?
+Dialogue: 0,0:03:46.85,0:03:52.07,rival,,0,0,0,,Tôi không biết. Nhưng nhìn Main thì có vẻ cậu ta sắp tự tưởng tượng ra cả một bộ phim truyền hình.
+Dialogue: 0,0:03:52.42,0:03:54.81,main,,0,0,0,,Tôi chỉ muốn biết tại sao cô ấy lại giữ ảnh của tôi!
+Dialogue: 0,0:03:55.16,0:03:56.03,bestie,,0,0,0,,Đơn giản thôi.
+Dialogue: 0,0:03:56.38,0:03:57.48,bestie,,0,0,0,,Có thể Crush thích cậu.
+Dialogue: 0,0:03:57.83,0:03:58.64,main,,0,0,0,,Không thể nào.
+Dialogue: 0,0:03:58.99,0:04:00.03,bestie,,0,0,0,,Vậy tại sao cậu đỏ mặt?
+Dialogue: 0,0:04:00.38,0:04:01.13,main,,0,0,0,,Vì trời nóng!
+Dialogue: 0,0:04:01.48,0:04:03.71,gamer,,0,0,0,,Nhiệt độ phòng là hai mươi ba độ.
+Dialogue: 0,0:04:04.06,0:04:05.10,main,,0,0,0,,Cậu tắt cái điều hòa đi!
+Dialogue: 0,0:04:06.95,0:04:12.16,dan,,0,0,0,,Và thế là Main quyết định điều tra. Không phải vì tò mò. Mà vì cậu muốn biết liệu mình có cơ hội hay không.
+Dialogue: 0,0:04:12.66,0:04:14.57,dan,,0,0,0,,Dù cậu sẽ không bao giờ thừa nhận điều đó.
+Dialogue: 0,0:04:15.27,0:04:16.97,title,,0,0,0,,ĐÊM
+Dialogue: 0,0:04:17.07,0:04:17.67,crush,,0,0,0,,Không… không được!
+Dialogue: 0,0:04:18.02,0:04:19.63,crush,,0,0,0,,Nếu mình nói ra, cậu ấy sẽ cười mất…
+Dialogue: 0,0:04:19.98,0:04:21.23,main,,0,0,0,,Cô ấy đang nói về ai vậy?
+Dialogue: 0,0:04:21.58,0:04:22.58,crush,,0,0,0,,Mình chỉ muốn nói rằng…
+Dialogue: 0,0:04:22.93,0:04:23.71,crush,,0,0,0,,Mình thích cậu ấy…
+Dialogue: 0,0:04:25.06,0:04:25.63,main,,0,0,0,,Khoan đã.
+Dialogue: 0,0:04:25.98,0:04:27.00,main,,0,0,0,,Cậu ấy… thích ai?
+Dialogue: 0,0:04:27.35,0:04:29.30,crush,,0,0,0,,Nhưng nếu cậu ấy biết mình đã viết những thứ đó…
+Dialogue: 0,0:04:29.65,0:04:30.54,main,,0,0,0,,Viết những thứ gì?!
+Dialogue: 0,0:04:31.69,0:04:32.52,crush,,0,0,0,,Ai ngoài cửa đấy?!
+Dialogue: 0,0:04:32.87,0:04:34.65,main,,0,0,0,,Là… nhân viên kiểm tra tiếng ồn!
+Dialogue: 0,0:04:35.00,0:04:35.43,crush,,0,0,0,,Main?!
+Dialogue: 0,0:04:36.98,0:04:38.68,title,,0,0,0,,SÁNG HÔM SAU
+Dialogue: 0,0:04:38.78,0:04:39.21,crush,,0,0,0,,Main.
+Dialogue: 0,0:04:39.56,0:04:39.92,main,,0,0,0,,Ừ?
+Dialogue: 0,0:04:40.27,0:04:42.20,crush,,0,0,0,,Tối qua cậu đứng ngoài cửa phòng tôi đúng không?
+Dialogue: 0,0:04:42.55,0:04:42.84,main,,0,0,0,,Không.
+Dialogue: 0,0:04:43.19,0:04:44.72,crush,,0,0,0,,Tôi nghe thấy tiếng điện thoại của cậu.
+Dialogue: 0,0:04:45.07,0:04:46.74,main,,0,0,0,,Điện thoại của tôi có nhiều người dùng.
+Dialogue: 0,0:04:47.09,0:04:48.67,crush,,0,0,0,,Vậy sao nó có hình nền là mặt cậu?
+Dialogue: 0,0:04:50.02,0:04:50.79,main,,0,0,0,,Tôi xin đầu hàng.
+Dialogue: 0,0:04:51.14,0:04:52.11,crush,,0,0,0,,Cậu nghe được gì rồi?
+Dialogue: 0,0:04:52.46,0:04:54.27,main,,0,0,0,,Tôi nghe cậu nói… cậu thích một người.
+Dialogue: 0,0:04:54.62,0:04:55.77,crush,,0,0,0,,Cậu nghe đến đó thôi à?
+Dialogue: 0,0:04:56.12,0:04:57.97,main,,0,0,0,,Và cậu nói đã viết những thứ gì đó.
+Dialogue: 0,0:04:59.52,0:05:01.09,crush,,0,0,0,,Thật ra… tôi đang viết một câu chuyện.
+Dialogue: 0,0:05:01.44,0:05:02.14,main,,0,0,0,,Một câu chuyện?
+Dialogue: 0,0:05:02.49,0:05:03.79,crush,,0,0,0,,Ừ. Một câu chuyện tình cảm.
+Dialogue: 0,0:05:04.14,0:05:05.31,main,,0,0,0,,Vậy tại sao cậu phải giấu?
+Dialogue: 0,0:05:05.66,0:05:08.41,crush,,0,0,0,,Bởi vì nhân vật nam chính được lấy cảm hứng từ một người tôi quen.
+Dialogue: 0,0:05:08.76,0:05:09.18,main,,0,0,0,,Ai vậy?
+Dialogue: 0,0:05:09.53,0:05:09.86,crush,,0,0,0,,Cậu.
+Dialogue: 0,0:05:10.21,0:05:10.51,main,,0,0,0,,Tôi?!
+Dialogue: 0,0:05:10.86,0:05:11.12,crush,,0,0,0,,Ừ.
+Dialogue: 0,0:05:11.47,0:05:13.54,main,,0,0,0,,Vậy trong câu chuyện… tôi là nam chính?
+Dialogue: 0,0:05:13.89,0:05:14.14,crush,,0,0,0,,Đúng.
+Dialogue: 0,0:05:14.49,0:05:17.41,main,,0,0,0,,Có phải tôi đẹp trai, thông minh, mạnh mẽ và cực kỳ cuốn hút không?
+Dialogue: 0,0:05:17.76,0:05:18.06,crush,,0,0,0,,Không.
+Dialogue: 0,0:05:18.41,0:05:21.95,crush,,0,0,0,,Cậu là một tên ngốc hay đỏ mặt, nói dối rất tệ và thường xuyên đi nhầm phòng.
+Dialogue: 0,0:05:22.30,0:05:23.87,main,,0,0,0,,Tại sao cậu lại viết về tôi như vậy?!
+Dialogue: 0,0:05:24.22,0:05:25.43,crush,,0,0,0,,Bởi vì đó là sự thật!
+Dialogue: 0,0:05:25.78,0:05:26.60,crush,,0,0,0,,Nhưng… tôi thích cậu.
+Dialogue: 0,0:05:26.95,0:05:27.78,main,,0,0,0,,Cậu vừa nói gì?
+Dialogue: 0,0:05:28.13,0:05:29.07,crush,,0,0,0,,Tôi nói tôi thích cậu.
+Dialogue: 0,0:05:29.42,0:05:30.29,main,,0,0,0,,Tôi… cũng thích cậu.
+Dialogue: 0,0:05:32.14,0:05:33.80,crush,,0,0,0,,Vậy lần sau, nếu muốn vào phòng tôi…
+Dialogue: 0,0:05:34.15,0:05:35.13,main,,0,0,0,,Tôi sẽ gõ cửa!
+Dialogue: 0,0:05:35.48,0:05:38.03,crush,,0,0,0,,Không. Ý tôi là… cậu có thể vào khi tôi mời.
+Dialogue: 0,0:05:38.38,0:05:39.20,main,,0,0,0,,Tôi cần một ly nước.
+Dialogue: 0,0:05:39.55,0:05:41.99,main,,0,0,0,,Vậy câu chuyện của cậu có kết thúc có hậu không?
+Dialogue: 0,0:05:42.34,0:05:43.28,crush,,0,0,0,,Tôi chưa viết xong.
+Dialogue: 0,0:05:43.63,0:05:44.78,main,,0,0,0,,Vậy cậu định viết gì tiếp?
+Dialogue: 0,0:05:45.13,0:05:47.99,crush,,0,0,0,,Tôi nghĩ sẽ viết cảnh nam chính cuối cùng cũng tỏ tình với nữ chính.
+Dialogue: 0,0:05:48.34,0:05:49.04,main,,0,0,0,,Nghe hay đấy.
+Dialogue: 0,0:05:49.39,0:05:51.24,bestie,,0,0,0,,Ồ! Vậy hai người đã nói chuyện xong chưa?
+Dialogue: 0,0:05:51.59,0:05:52.80,main,,0,0,0,,Cậu nghe lén từ lúc nào?!
+Dialogue: 0,0:05:53.15,0:05:54.00,bestie,,0,0,0,,Từ đoạn “tôi thích cậu”.
+Dialogue: 0,0:05:54.35,0:05:55.39,main,,0,0,0,,Cậu đang đùa tôi đấy à?!
+Dialogue: 0,0:05:55.74,0:05:57.48,bestie,,0,0,0,,À, mà có một chuyện tôi chưa kể.
+Dialogue: 0,0:05:57.83,0:05:58.72,crush,,0,0,0,,Bestie… đừng!
+Dialogue: 0,0:05:59.07,0:06:01.12,bestie,,0,0,0,,Tôi là người đã giúp Crush viết câu chuyện đó!
+Dialogue: 0,0:06:01.47,0:06:01.84,main,,0,0,0,,Hả?!
+Dialogue: 0,0:06:02.19,0:06:03.84,bestie,,0,0,0,,Và tôi là người đặt tên cho chương mới nhất.
+Dialogue: 0,0:06:04.19,0:06:04.62,main,,0,0,0,,Tên gì?
+Dialogue: 0,0:06:04.97,0:06:06.45,bestie,,0,0,0,,“Đêm Định Mệnh Trong Phòng Crush”.
+Dialogue: 0,0:06:06.80,0:06:07.22,main,,0,0,0,,Cái gì?!
+Dialogue: 0,0:06:07.57,0:06:08.06,crush,,0,0,0,,Bestie!!!
+Dialogue: 0,0:06:08.41,0:06:10.14,bestie,,0,0,0,,Tôi còn có bản nháp chương tiếp theo nữa!
+Dialogue: 0,0:06:10.49,0:06:11.19,bestie,,0,0,0,,Tên chương là…
+Dialogue: 0,0:06:11.54,0:06:13.26,bestie,,0,0,0,,“Lần Này, Anh Ấy Gõ Cửa Trước Khi Vào”.
+Dialogue: 0,0:06:13.61,0:06:14.58,main,,0,0,0,,Tôi cần chuyển nhà.
+Dialogue: 0,0:06:14.93,0:06:16.86,rival,,0,0,0,,Nhớ tìm căn nhà có khóa cửa tốt hơn.
+Dialogue: 0,0:06:17.21,0:06:19.36,gamer,,0,0,0,,Tôi đã tạo một nhóm chat mới rồi.
+Dialogue: 0,0:06:19.71,0:06:20.46,main,,0,0,0,,Tên nhóm là gì?
+Dialogue: 0,0:06:20.81,0:06:23.62,gamer,,0,0,0,,“Những Người Đã Từng Bước Nhầm Vào Phòng Crush”.
+Dialogue: 0,0:06:23.97,0:06:24.93,main,,0,0,0,,Tôi không muốn tham gia!
+Dialogue: 0,0:06:25.28,0:06:27.20,crush,,0,0,0,,Nhưng tôi vui vì tối đó cậu đã bước vào.
+Dialogue: 0,0:06:27.55,0:06:28.19,main,,0,0,0,,Tôi cũng vậy.
+Dialogue: 0,0:06:30.04,0:06:31.45,bestie,,0,0,0,,Ồ, câu này phải đưa vào chương cuối!
+Dialogue: 0,0:06:31.80,0:06:32.40,main,,0,0,0,,Xóa ngay!!!
+Dialogue: 0,0:06:32.75,0:06:36.09,dan,,0,0,0,,Và đó là câu chuyện về việc Main vô tình bước nhầm vào phòng Crush…
+Dialogue: 0,0:06:36.59,0:06:40.85,dan,,0,0,0,,Một sai lầm nhỏ. Một đống hiểu lầm. Và một mối tình bắt đầu theo cách không ai ngờ tới.
+Dialogue: 0,0:06:41.35,0:06:44.81,dan,,0,0,0,,Còn bạn thì sao? Nếu vô tình bước nhầm vào phòng Crush, bạn sẽ làm gì?
+Dialogue: 0,0:06:46.31,0:06:48.38,dan,,0,0,0,,A. Xin lỗi rồi chạy ngay lập tức.
+Dialogue: 0,0:06:48.88,0:06:50.59,dan,,0,0,0,,B. Đứng hình như máy tính bị treo.
+Dialogue: 0,0:06:51.09,0:06:52.94,dan,,0,0,0,,C. Giả vờ mình đang kiểm tra an ninh.
+Dialogue: 0,0:06:53.44,0:06:56.03,dan,,0,0,0,,D. Hay… hy vọng cô ấy sẽ mời mình ở lại nói chuyện?
+Dialogue: 0,0:06:56.53,0:07:02.96,dan,,0,0,0,,Hãy để lại lựa chọn của bạn bên dưới nhé! Và đừng quên đăng ký Stories I Tell để khám phá những tình huống What If điên rồ tiếp theo.
+Dialogue: 0,0:07:03.66,0:07:06.86,title,,0,0,0,,BẠN SẼ CHỌN GÌ?\NBÌNH LUẬN NGAY NHÉ!
+Dialogue: 0,0:07:06.96,0:07:09.43,main,,0,0,0,,Và làm ơn… nhớ gõ cửa trước khi vào phòng người khác!

@@ -1,13 +1,13 @@
 """Đọc lời thoại một tập bằng VieNeu v3 Turbo trên Kaggle (giọng dựng sẵn theo vai), TAKES=1, Main = Hải Đăng (người kể).
   source tools/kaggle-key.sh lthkimchung
-  python tools/doc-kaggle.py push ep06 [--vai main,tn-main]      # --vai: chỉ đọc các vai này (vd tập 4 chỉ đọc lại Main)
+  python tools/doc-kaggle.py push ep06 [--vai main,tn-main] [--ids s1_06,s2_14]      # --vai: chỉ đọc các vai này (vd tập 4 chỉ đọc lại Main)
   bash tools/kaggle-xep-hang.sh toon-doc-ep06 output/kaggle-toon-doc-ep06/kernel
   PYTHONUTF8=1 python tools/doc-kaggle.py pull ep06 [tên-thư-mục-ra]   # -> episodes/<ep>/<voice_raw|tên>/<id>_k1.wav
 Thoại: episodes/<ep>/thoai.txt (id|vai|lời). Vai: dan, main, crush, bestie, rival, side, gamer, mys, sys (giọng hệ thống) và tn-<vai> (suy nghĩ)."""
 import json, shutil, subprocess, sys
 from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
-VOICE = {"dan": "Hải Đăng", "main": "Hải Đăng", "crush": "Trúc Ly", "bestie": "Thùy Dung", "rival": "Đoan Trang", "side": "Thục Đoan", "gamer": "Mỹ Duyên", "mys": "Ngọc Huyền", "sys": "Ngọc Huyền"}
+VOICE = {"dan": "Hải Đăng", "main": "Hải Đăng", "crush": "Trúc Ly", "bestie": "Thùy Dung", "rival": "Đoan Trang", "side": "Thục Đoan", "gamer": "Mỹ Duyên", "mys": "Ngọc Huyền", "sys": "Ngọc Huyền", "me": "Ngọc Trân", "bo": "Quang Sơn", "mecrush": "Kim Thanh", "leo": "Đức Trí"}
 for _k in list(VOICE): VOICE["tn-" + _k] = VOICE[_k]; VOICE["ms-" + _k] = VOICE[_k]
 TAKES = 1
 KERNEL = r'''
@@ -36,12 +36,14 @@ open("/kaggle/tmp/g.py", "w", encoding="utf-8").write(code)
 sh("cd /kaggle/tmp/v && python /kaggle/tmp/g.py")
 print("ALL DONE", round(time.time() - T0), "s", flush=True)
 '''
+IDS = set(sys.argv[sys.argv.index("--ids") + 1].split(",")) if "--ids" in sys.argv else None  # --ids id1,id2: chỉ đọc lại các câu này
 def lines(D, vai):
     out = []
     for l in (D / "thoai.txt").read_text(encoding="utf-8").splitlines():
         if l.strip() and not l.startswith("#"):
             i, r, t = l.split("|", 2)
             if vai and r not in vai: continue
+            if IDS and i not in IDS: continue
             out.append({"id": i, "role": r, "text": t.strip()})
     return out
 if __name__ == "__main__":

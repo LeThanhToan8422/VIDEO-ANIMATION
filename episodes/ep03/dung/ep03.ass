@@ -1,0 +1,234 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: dan,Arial,58,&H00FFFFFF,&H000000FF,&H00000000,&H64000000,-1,1,0,0,100,100,0,0,1,5,1,2,170,170,62,1
+Style: main,Arial,58,&H0096FF96,&H000000FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,5,1,2,170,170,62,1
+Style: crush,Arial,58,&H00D2AAFF,&H000000FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,5,1,2,170,170,62,1
+Style: bestie,Arial,58,&H006EE1FF,&H000000FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,5,1,2,170,170,62,1
+Style: rival,Arial,58,&H00FFA0C8,&H000000FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,5,1,2,170,170,62,1
+Style: side,Arial,58,&H0078B4FF,&H000000FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,5,1,2,170,170,62,1
+Style: gamer,Arial,58,&H00FFE696,&H000000FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,5,1,2,170,170,62,1
+Style: tn-main,Arial,56,&H0096FF96,&H000000FF,&H00000000,&H64000000,-1,-1,0,0,100,100,0,0,1,5,1,2,170,170,62,1
+Style: tn-crush,Arial,56,&H00D2AAFF,&H000000FF,&H00000000,&H64000000,-1,-1,0,0,100,100,0,0,1,5,1,2,170,170,62,1
+Style: tn-bestie,Arial,56,&H006EE1FF,&H000000FF,&H00000000,&H64000000,-1,-1,0,0,100,100,0,0,1,5,1,2,170,170,62,1
+Style: tn-rival,Arial,56,&H00FFA0C8,&H000000FF,&H00000000,&H64000000,-1,-1,0,0,100,100,0,0,1,5,1,2,170,170,62,1
+Style: tn-side,Arial,56,&H0078B4FF,&H000000FF,&H00000000,&H64000000,-1,-1,0,0,100,100,0,0,1,5,1,2,170,170,62,1
+Style: tn-gamer,Arial,56,&H00FFE696,&H000000FF,&H00000000,&H64000000,-1,-1,0,0,100,100,0,0,1,5,1,2,170,170,62,1
+Style: title,Arial,104,&H0000E6FF,&H000000FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,8,2,5,150,150,60,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.00,0:00:02.85,main,,0,0,0,,Có một câu nói mà mọi chàng trai đều muốn nghe từ cô gái mình thích...
+Dialogue: 0,0:00:03.20,0:00:05.28,crush,,0,0,0,,Cậu có thể... giả làm bạn trai mình được không?
+Dialogue: 0,0:00:05.63,0:00:07.36,main,,0,0,0,,Khoan đã. Mình vừa nghe thấy gì vậy?
+Dialogue: 0,0:00:07.71,0:00:08.76,crush,,0,0,0,,Bạn trai. Giả. Của mình.
+Dialogue: 0,0:00:09.11,0:00:10.52,main,,0,0,0,,Cậu vừa nói... bạn trai?
+Dialogue: 0,0:00:10.87,0:00:11.13,crush,,0,0,0,,Ừ.
+Dialogue: 0,0:00:11.48,0:00:11.97,main,,0,0,0,,Của cậu?
+Dialogue: 0,0:00:12.32,0:00:12.98,crush,,0,0,0,,Đúng rồi.
+Dialogue: 0,0:00:13.33,0:00:14.43,main,,0,0,0,,Và người đó là... mình?
+Dialogue: 0,0:00:14.78,0:00:15.92,crush,,0,0,0,,Nếu cậu không muốn thì thôi.
+Dialogue: 0,0:00:16.27,0:00:18.22,main,,0,0,0,,Không! Ý mình là... có! Mình muốn!
+Dialogue: 0,0:00:18.57,0:00:23.20,main,,0,0,0,,Đây rồi! Cuối cùng! Sau bao nhiêu ngày tháng đau khổ, vũ trụ đã quyết định trả công cho mình!
+Dialogue: 0,0:00:23.55,0:00:24.60,crush,,0,0,0,,Cậu vui đến vậy sao?
+Dialogue: 0,0:00:24.95,0:00:27.14,main,,0,0,0,,Không... mình chỉ đang ủng hộ tình bạn thôi.
+Dialogue: 0,0:00:27.49,0:00:27.88,crush,,0,0,0,,Tình bạn?
+Dialogue: 0,0:00:28.23,0:00:29.58,main,,0,0,0,,Ý mình là tình... bạn trai!
+Dialogue: 0,0:00:29.93,0:00:30.84,crush,,0,0,0,,Cậu đúng là kỳ lạ.
+Dialogue: 0,0:00:31.19,0:00:33.59,main,,0,0,0,,Tuyệt vời. Mới bắt đầu đã tự biến mình thành trò hề.
+Dialogue: 0,0:00:33.94,0:00:36.29,crush,,0,0,0,,Trước khi bắt đầu, chúng ta cần thống nhất vài quy tắc.
+Dialogue: 0,0:00:36.64,0:00:39.28,main,,0,0,0,,Quy tắc? Được! Mình rất chuyên nghiệp trong các mối quan hệ!
+Dialogue: 0,0:00:39.63,0:00:42.31,crush,,0,0,0,,Thứ nhất, chúng ta chỉ giả làm người yêu trước mặt mọi người.
+Dialogue: 0,0:00:42.66,0:00:42.93,main,,0,0,0,,Được.
+Dialogue: 0,0:00:43.28,0:00:44.83,crush,,0,0,0,,Thứ hai, không được tự ý ôm mình.
+Dialogue: 0,0:00:45.18,0:00:45.44,main,,0,0,0,,Được.
+Dialogue: 0,0:00:45.79,0:00:46.98,crush,,0,0,0,,Thứ ba, không được hôn mình.
+Dialogue: 0,0:00:47.33,0:00:47.65,main,,0,0,0,,Được.
+Dialogue: 0,0:00:48.00,0:00:50.30,crush,,0,0,0,,Thứ tư, không được ghen khi mình nói chuyện với người khác.
+Dialogue: 0,0:00:50.65,0:00:51.00,main,,0,0,0,,Được.
+Dialogue: 0,0:00:51.35,0:00:53.20,crush,,0,0,0,,Thứ năm, tuyệt đối không được yêu mình thật.
+Dialogue: 0,0:00:54.55,0:00:55.03,main,,0,0,0,,Cái gì?
+Dialogue: 0,0:00:55.38,0:00:56.32,crush,,0,0,0,,Không được yêu mình thật.
+Dialogue: 0,0:00:56.67,0:00:57.28,main,,0,0,0,,À... cái đó...
+Dialogue: 0,0:00:57.63,0:00:59.41,main,,0,0,0,,Yên tâm. Mình là người rất lý trí.
+Dialogue: 0,0:01:00.36,0:01:02.17,main,,0,0,0,,Lý trí của mình đã nghỉ việc từ lâu rồi.
+Dialogue: 0,0:01:02.52,0:01:03.35,crush,,0,0,0,,Cậu nghe rõ chưa?
+Dialogue: 0,0:01:03.70,0:01:04.85,main,,0,0,0,,Rõ. Rõ như ban ngày.
+Dialogue: 0,0:01:05.20,0:01:05.96,crush,,0,0,0,,Vậy ký đi.
+Dialogue: 0,0:01:07.31,0:01:08.65,crush,,0,0,0,,Cậu thậm chí còn chưa đọc hết.
+Dialogue: 0,0:01:09.00,0:01:11.46,main,,0,0,0,,Tình yêu... à không, hợp đồng mà! Mình tin tưởng cậu!
+Dialogue: 0,0:01:11.81,0:01:13.23,crush,,0,0,0,,Chúng ta bắt đầu từ ngày mai nhé.
+Dialogue: 0,0:01:13.58,0:01:13.99,main,,0,0,0,,Ngày mai?
+Dialogue: 0,0:01:14.34,0:01:18.37,crush,,0,0,0,,Ừ. Có một người cứ liên tục theo đuổi mình. Mình muốn anh ta nghĩ rằng mình đã có bạn trai.
+Dialogue: 0,0:01:18.72,0:01:19.54,main,,0,0,0,,Người đó là ai?
+Dialogue: 0,0:01:19.89,0:01:20.94,crush,,0,0,0,,Cậu không cần biết đâu.
+Dialogue: 0,0:01:21.29,0:01:26.04,main,,0,0,0,,Không cần biết? Tuyệt. Mình vừa nhận một công việc mà ngay cả khách hàng cũng không chịu tiết lộ thông tin.
+Dialogue: 0,0:01:26.39,0:01:29.14,main,,0,0,0,,Được rồi. Hôm nay mình sẽ trở thành một người bạn trai hoàn hảo.
+Dialogue: 0,0:01:29.49,0:01:30.65,main,,0,0,0,,Chào em, công chúa.
+Dialogue: 0,0:01:31.00,0:01:32.73,main,,0,0,0,,Không. Nghe như ông chú bán bảo hiểm.
+Dialogue: 0,0:01:33.08,0:01:33.99,main,,0,0,0,,Chào em, bé yêu.
+Dialogue: 0,0:01:35.24,0:01:36.18,main,,0,0,0,,Mình cần được cấp cứu.
+Dialogue: 0,0:01:36.53,0:01:37.39,crush,,0,0,0,,Cậu sẵn sàng chưa?
+Dialogue: 0,0:01:37.74,0:01:38.67,main,,0,0,0,,Luôn sẵn sàng!
+Dialogue: 0,0:01:39.02,0:01:39.99,crush,,0,0,0,,Vậy nắm tay mình nhé.
+Dialogue: 0,0:01:40.34,0:01:41.23,main,,0,0,0,,Bây giờ luôn sao?
+Dialogue: 0,0:01:41.58,0:01:43.07,crush,,0,0,0,,Chúng ta đang giả làm người yêu mà.
+Dialogue: 0,0:01:43.42,0:01:44.63,main,,0,0,0,,Đúng! Người yêu! Mình biết!
+Dialogue: 0,0:01:46.38,0:01:48.10,main,,0,0,0,,Tay cô ấy... đang ở trong tay mình...
+Dialogue: 0,0:01:48.45,0:01:49.42,crush,,0,0,0,,Sao tay cậu lạnh vậy?
+Dialogue: 0,0:01:49.77,0:01:51.32,main,,0,0,0,,Vì... mình vừa nhìn thấy tương lai.
+Dialogue: 0,0:01:51.67,0:01:52.51,crush,,0,0,0,,Tương lai gì?
+Dialogue: 0,0:01:52.86,0:01:54.18,main,,0,0,0,,Tương lai mình phải đi khám tim.
+Dialogue: 0,0:01:55.53,0:01:57.15,bestie,,0,0,0,,Ơ kìa! Hai người đang nắm tay nhau à?
+Dialogue: 0,0:01:57.50,0:01:59.17,main,,0,0,0,,Không! À... có! Ý mình là...
+Dialogue: 0,0:01:59.52,0:02:00.59,crush,,0,0,0,,Bọn mình đang hẹn hò.
+Dialogue: 0,0:02:00.94,0:02:03.46,side,,0,0,0,,Thật sao?! Mình tưởng hai người chỉ là bạn cùng nhà!
+Dialogue: 0,0:02:03.81,0:02:04.62,bestie,,0,0,0,,Khoan... Từ khi nào?!
+Dialogue: 0,0:02:04.97,0:02:06.05,main,,0,0,0,,Từ... từ hôm qua!
+Dialogue: 0,0:02:06.40,0:02:10.62,bestie,,0,0,0,,Hôm qua? Vậy hôm kia cậu còn nói với tôi rằng cậu không có cơ hội với Crush mà?
+Dialogue: 0,0:02:10.97,0:02:12.92,main,,0,0,0,,Đó là chuyện của một Main Character khác!
+Dialogue: 0,0:02:13.27,0:02:15.62,bestie,,0,0,0,,À. Vậy chắc tôi đang nói chuyện với phiên bản lỗi.
+Dialogue: 0,0:02:15.97,0:02:17.67,bestie,,0,0,0,,Hai người trông giống một cặp đôi thật đấy.
+Dialogue: 0,0:02:19.02,0:02:22.22,bestie,,0,0,0,,Đặc biệt là giống hai người đang bị bắt cóc và phải diễn theo kịch bản.
+Dialogue: 0,0:02:22.57,0:02:24.85,main,,0,0,0,,Cậu không thể để tôi hạnh phúc dù chỉ năm phút à?!
+Dialogue: 0,0:02:25.20,0:02:27.99,bestie,,0,0,0,,Được rồi. Nếu đã giả làm người yêu thì phải diễn cho giống!
+Dialogue: 0,0:02:28.34,0:02:29.71,main,,0,0,0,,Chúng tôi đang diễn rất tốt mà!
+Dialogue: 0,0:02:30.06,0:02:32.29,bestie,,0,0,0,,Cậu vừa nắm tay Crush như đang cầm một quả bom.
+Dialogue: 0,0:02:32.64,0:02:33.82,crush,,0,0,0,,Mình thấy cũng dễ thương mà.
+Dialogue: 0,0:02:34.17,0:02:35.47,bestie,,0,0,0,,Không! Cần tự nhiên hơn!
+Dialogue: 0,0:02:35.82,0:02:38.23,bestie,,0,0,0,,Bài tập số một: nhìn vào mắt nhau trong mười giây.
+Dialogue: 0,0:02:38.58,0:02:39.19,main,,0,0,0,,Dễ thôi!
+Dialogue: 0,0:02:39.54,0:02:39.95,bestie,,0,0,0,,Bắt đầu!
+Dialogue: 0,0:02:43.80,0:02:46.34,main,,0,0,0,,Đừng nhìn môi cô ấy. Đừng nhìn môi cô ấy. Đừng...
+Dialogue: 0,0:02:46.69,0:02:47.45,bestie,,0,0,0,,Tôi thấy hết đấy!
+Dialogue: 0,0:02:47.80,0:02:50.15,main,,0,0,0,,Tôi đang kiểm tra xem cô ấy có dính thức ăn không!
+Dialogue: 0,0:02:50.50,0:02:51.44,crush,,0,0,0,,Mình chưa ăn gì cả.
+Dialogue: 0,0:02:51.79,0:02:53.16,main,,0,0,0,,Vậy thì... kiểm tra trước!
+Dialogue: 0,0:02:53.51,0:02:56.13,bestie,,0,0,0,,Tuyệt. Bài tập số hai: gọi nhau bằng biệt danh tình cảm.
+Dialogue: 0,0:02:56.48,0:02:57.12,main,,0,0,0,,Không đời nào.
+Dialogue: 0,0:02:57.47,0:03:00.02,bestie,,0,0,0,,Cậu muốn Crush bị phát hiện là đang giả vờ hẹn hò sao?
+Dialogue: 0,0:03:01.17,0:03:02.28,crush,,0,0,0,,Vậy cậu gọi mình là gì?
+Dialogue: 0,0:03:03.83,0:03:04.33,main,,0,0,0,,Bánh bao?
+Dialogue: 0,0:03:04.68,0:03:05.11,crush,,0,0,0,,Hả?
+Dialogue: 0,0:03:05.46,0:03:06.78,main,,0,0,0,,Không... công chúa bánh bao?
+Dialogue: 0,0:03:07.13,0:03:08.45,bestie,,0,0,0,,Tôi xin nghỉ làm bạn của cậu.
+Dialogue: 0,0:03:08.80,0:03:09.59,crush,,0,0,0,,Mình thích tên đó.
+Dialogue: 0,0:03:09.94,0:03:10.48,main,,0,0,0,,Thật à?
+Dialogue: 0,0:03:10.83,0:03:12.28,crush,,0,0,0,,Ừ. Nghe ngốc nghếch nhưng dễ thương.
+Dialogue: 0,0:03:12.63,0:03:14.22,bestie,,0,0,0,,Được rồi. Tôi sẽ đi mua thuốc đau đầu.
+Dialogue: 0,0:03:14.57,0:03:16.52,rival,,0,0,0,,Ồ. Hai người đang làm gì vậy?
+Dialogue: 0,0:03:16.87,0:03:17.86,crush,,0,0,0,,Bọn mình đang hẹn hò.
+Dialogue: 0,0:03:19.51,0:03:20.12,rival,,0,0,0,,Cậu?
+Dialogue: 0,0:03:20.47,0:03:21.09,main,,0,0,0,,Đúng. Tôi.
+Dialogue: 0,0:03:21.44,0:03:22.01,rival,,0,0,0,,Thú vị thật.
+Dialogue: 0,0:03:22.36,0:03:22.78,main,,0,0,0,,Cảm ơn.
+Dialogue: 0,0:03:23.13,0:03:24.07,rival,,0,0,0,,Tôi không khen cậu.
+Dialogue: 0,0:03:24.42,0:03:24.72,main,,0,0,0,,À.
+Dialogue: 0,0:03:25.07,0:03:27.35,rival,,0,0,0,,Tôi không biết cậu có điểm gì hấp dẫn đến vậy.
+Dialogue: 0,0:03:27.70,0:03:28.84,main,,0,0,0,,Có lẽ là sự khiêm tốn.
+Dialogue: 0,0:03:29.19,0:03:30.49,rival,,0,0,0,,Cậu có khiêm tốn sao?
+Dialogue: 0,0:03:30.84,0:03:32.52,main,,0,0,0,,Không. Nhưng tôi có thể giả vờ.
+Dialogue: 0,0:03:33.87,0:03:35.73,rival,,0,0,0,,Dù sao thì... chúc mừng.
+Dialogue: 0,0:03:36.08,0:03:38.52,main,,0,0,0,,Khoan đã. Rival vừa chúc mừng mình? Cô ấy bị sốt à?
+Dialogue: 0,0:03:38.87,0:03:40.56,rival,,0,0,0,,Tại sao lại là tên ngốc đó chứ?
+Dialogue: 0,0:03:40.91,0:03:42.61,gamer,,0,0,0,,Cậu đang nói chuyện một mình à?
+Dialogue: 0,0:03:42.96,0:03:43.38,rival,,0,0,0,,Không.
+Dialogue: 0,0:03:43.73,0:03:45.62,gamer,,0,0,0,,Vậy cậu đang nói chuyện với ai?
+Dialogue: 0,0:03:45.97,0:03:46.54,rival,,0,0,0,,Không ai cả!
+Dialogue: 0,0:03:46.89,0:03:51.33,gamer,,0,0,0,,Ồ. Vậy chắc tôi vừa nghe thấy tiếng ghen tuông phát ra từ không khí.
+Dialogue: 0,0:03:51.68,0:03:53.15,rival,,0,0,0,,Cậu muốn bị khóa tài khoản không?
+Dialogue: 0,0:03:53.50,0:03:54.86,gamer,,0,0,0,,Tôi chỉ hỏi thôi mà!
+Dialogue: 0,0:03:55.41,0:03:58.31,title,,0,0,0,,Tối nay cậu rảnh không? Đi ăn với mình nhé.
+Dialogue: 0,0:03:58.41,0:03:59.32,main,,0,0,0,,Cô ấy mời mình đi ăn?!
+Dialogue: 0,0:04:00.87,0:04:01.79,crush,,0,0,0,,Cậu có vẻ vui nhỉ?
+Dialogue: 0,0:04:02.14,0:04:03.49,main,,0,0,0,,Không. Bình thường thôi.
+Dialogue: 0,0:04:03.84,0:04:04.69,crush,,0,0,0,,Cậu đang cười mà.
+Dialogue: 0,0:04:05.04,0:04:06.64,main,,0,0,0,,Đây là biểu cảm trung lập của mình.
+Dialogue: 0,0:04:06.99,0:04:09.20,crush,,0,0,0,,Vậy biểu cảm vui vẻ của cậu chắc đáng sợ lắm.
+Dialogue: 0,0:04:09.55,0:04:10.12,crush,,0,0,0,,Cảm ơn nhé.
+Dialogue: 0,0:04:10.47,0:04:11.23,main,,0,0,0,,Không có gì.
+Dialogue: 0,0:04:12.58,0:04:13.18,crush,,0,0,0,,Cậu ổn chứ?
+Dialogue: 0,0:04:13.53,0:04:14.93,main,,0,0,0,,Mình vừa đánh rơi sự nam tính.
+Dialogue: 0,0:04:16.28,0:04:18.14,crush,,0,0,0,,Cậu biết không... ở bên cậu khá vui đấy.
+Dialogue: 0,0:04:18.49,0:04:18.96,main,,0,0,0,,Thật sao?
+Dialogue: 0,0:04:19.31,0:04:22.08,crush,,0,0,0,,Ừ. Cậu rất ngốc, nhưng không hiểu sao mình lại thấy thoải mái.
+Dialogue: 0,0:04:22.43,0:04:23.82,main,,0,0,0,,Mình sẽ coi đó là lời khen.
+Dialogue: 0,0:04:24.17,0:04:24.80,crush,,0,0,0,,Cậu nên thế.
+Dialogue: 0,0:04:26.35,0:04:27.59,main,,0,0,0,,Cô ấy vừa chạm vào mặt mình...
+Dialogue: 0,0:04:27.94,0:04:28.83,crush,,0,0,0,,Sao cậu lại im lặng?
+Dialogue: 0,0:04:29.18,0:04:30.14,main,,0,0,0,,Mình đang cố không ngất.
+Dialogue: 0,0:04:30.49,0:04:31.42,crush,,0,0,0,,Cậu thật sự kỳ lạ.
+Dialogue: 0,0:04:31.77,0:04:33.45,rival,,0,0,0,,Hai người đó... trông vui vẻ thật.
+Dialogue: 0,0:04:33.80,0:04:35.21,rival,,0,0,0,,Không. Mình không quan tâm.
+Dialogue: 0,0:04:35.76,0:04:38.46,title,,0,0,0,,Cậu đã nhìn họ 17 phút rồi.
+Dialogue: 0,0:04:38.56,0:04:39.63,rival,,0,0,0,,Tắt điện thoại đi!
+Dialogue: 0,0:04:39.98,0:04:41.04,bestie,,0,0,0,,Này. Tôi hỏi thật nhé.
+Dialogue: 0,0:04:41.39,0:04:41.73,main,,0,0,0,,Gì?
+Dialogue: 0,0:04:42.08,0:04:43.98,bestie,,0,0,0,,Cậu và Crush thực sự đang yêu nhau à?
+Dialogue: 0,0:04:44.33,0:04:46.23,bestie,,0,0,0,,Đừng nói dối. Tôi biết hai người đang giả vờ.
+Dialogue: 0,0:04:46.58,0:04:47.64,main,,0,0,0,,Cậu biết từ bao giờ?!
+Dialogue: 0,0:04:47.99,0:04:49.69,bestie,,0,0,0,,Từ lúc cậu gọi Crush là bánh bao.
+Dialogue: 0,0:04:50.04,0:04:51.57,main,,0,0,0,,Cái biệt danh đó có vấn đề gì?!
+Dialogue: 0,0:04:51.92,0:04:54.99,bestie,,0,0,0,,Không. Chỉ là người bình thường không gọi người yêu mình như gọi món ăn sáng.
+Dialogue: 0,0:04:56.54,0:04:58.80,main,,0,0,0,,Được rồi. Bọn tôi chỉ giả làm người yêu thôi.
+Dialogue: 0,0:04:59.15,0:04:59.72,bestie,,0,0,0,,Tại sao?
+Dialogue: 0,0:05:00.07,0:05:02.08,main,,0,0,0,,Crush muốn tránh một người đang theo đuổi cô ấy.
+Dialogue: 0,0:05:02.43,0:05:02.88,bestie,,0,0,0,,Ai vậy?
+Dialogue: 0,0:05:03.23,0:05:04.07,main,,0,0,0,,Cô ấy không nói.
+Dialogue: 0,0:05:04.42,0:05:06.30,bestie,,0,0,0,,Cậu có nghĩ người đó thật sự đáng sợ không?
+Dialogue: 0,0:05:06.65,0:05:07.11,main,,0,0,0,,Không biết.
+Dialogue: 0,0:05:07.46,0:05:09.32,bestie,,0,0,0,,Hay người đó giàu có, đẹp trai, thông minh?
+Dialogue: 0,0:05:09.67,0:05:11.46,main,,0,0,0,,Vậy thì tại sao cô ấy lại chọn tôi?
+Dialogue: 0,0:05:11.81,0:05:12.82,bestie,,0,0,0,,Đúng. Câu hỏi hay đấy.
+Dialogue: 0,0:05:13.17,0:05:14.93,main,,0,0,0,,Cậu có thể đừng đồng ý nhanh như vậy không?!
+Dialogue: 0,0:05:16.08,0:05:18.34,bestie,,0,0,0,,Thôi được rồi. Nhưng có một chuyện cậu nên biết.
+Dialogue: 0,0:05:18.69,0:05:19.41,main,,0,0,0,,Chuyện gì?
+Dialogue: 0,0:05:19.76,0:05:22.03,bestie,,0,0,0,,Crush không phải kiểu người dễ nhờ ai giả làm bạn trai đâu.
+Dialogue: 0,0:05:23.38,0:05:25.48,bestie,,0,0,0,,Có lẽ cậu nên hỏi xem lý do thật sự là gì.
+Dialogue: 0,0:05:27.03,0:05:28.67,main,,0,0,0,,Này. Mình hỏi cậu một chuyện được không?
+Dialogue: 0,0:05:29.02,0:05:29.36,crush,,0,0,0,,Ừ?
+Dialogue: 0,0:05:29.71,0:05:30.83,main,,0,0,0,,Tại sao cậu lại chọn mình?
+Dialogue: 0,0:05:31.18,0:05:32.11,crush,,0,0,0,,Ý cậu là sao?
+Dialogue: 0,0:05:32.46,0:05:35.74,main,,0,0,0,,Cậu có thể nhờ bất kỳ ai giả làm bạn trai. Nhưng cậu lại chọn mình.
+Dialogue: 0,0:05:37.29,0:05:38.05,crush,,0,0,0,,Vì mình tin cậu.
+Dialogue: 0,0:05:38.40,0:05:39.31,main,,0,0,0,,Chỉ vậy thôi sao?
+Dialogue: 0,0:05:39.66,0:05:40.99,crush,,0,0,0,,Và vì mình thích ở bên cậu.
+Dialogue: 0,0:05:41.34,0:05:42.20,main,,0,0,0,,Thích... ở bên mình?
+Dialogue: 0,0:05:42.55,0:05:46.59,crush,,0,0,0,,Ừ. Cậu không hoàn hảo. Cậu vụng về, đôi khi ngốc nghếch, lại hay nói những câu chẳng ai hiểu.
+Dialogue: 0,0:05:46.94,0:05:49.94,main,,0,0,0,,Cậu đang cố an ủi mình hay đang viết bản đánh giá nhân sự vậy?
+Dialogue: 0,0:05:50.29,0:05:51.71,crush,,0,0,0,,Nhưng mình thấy vui khi ở cạnh cậu.
+Dialogue: 0,0:05:52.06,0:05:54.32,crush,,0,0,0,,Thật ra, mình không cần cậu phải diễn quá tốt đâu.
+Dialogue: 0,0:05:54.67,0:05:56.80,main,,0,0,0,,Vậy mình có thể dừng việc giả làm bạn trai không?
+Dialogue: 0,0:05:57.15,0:05:58.00,crush,,0,0,0,,Cậu muốn dừng sao?
+Dialogue: 0,0:05:58.35,0:06:00.21,main,,0,0,0,,Không... ý mình là... nếu cậu muốn.
+Dialogue: 0,0:06:00.56,0:06:01.46,crush,,0,0,0,,Mình chưa muốn dừng.
+Dialogue: 0,0:06:01.81,0:06:03.59,main,,0,0,0,,Có phải... mình đang có cơ hội không?
+Dialogue: 0,0:06:03.94,0:06:05.03,crush,,0,0,0,,Vậy chúng ta tiếp tục nhé?
+Dialogue: 0,0:06:05.38,0:06:06.64,main,,0,0,0,,Tiếp tục... giả làm người yêu?
+Dialogue: 0,0:06:06.99,0:06:08.01,crush,,0,0,0,,Ừ. Thêm một tuần nữa.
+Dialogue: 0,0:06:08.36,0:06:08.90,main,,0,0,0,,Tại sao?
+Dialogue: 0,0:06:09.25,0:06:10.49,crush,,0,0,0,,Vì mình thích có bạn trai.
+Dialogue: 0,0:06:10.84,0:06:12.31,main,,0,0,0,,Mình cũng thích làm bạn trai của cậu.
+Dialogue: 0,0:06:12.66,0:06:14.44,crush,,0,0,0,,Nhưng mình chưa nói là bạn trai thật đâu nhé.
+Dialogue: 0,0:06:14.79,0:06:16.25,main,,0,0,0,,À. Đúng rồi. Mình quên mất.
+Dialogue: 0,0:06:16.60,0:06:18.73,rival,,0,0,0,,Vậy nếu hai người chưa phải người yêu thật...
+Dialogue: 0,0:06:19.88,0:06:21.31,rival,,0,0,0,,Tôi vẫn còn cơ hội chứ?
+Dialogue: 0,0:06:21.66,0:06:22.64,main,,0,0,0,,Khoan. Cậu vừa nói gì?
+Dialogue: 0,0:06:22.99,0:06:24.99,rival,,0,0,0,,Tôi nói tôi muốn hẹn hò với cậu.
+Dialogue: 0,0:06:26.84,0:06:28.29,rival,,0,0,0,,Sao? Cậu không nghe rõ à?
+Dialogue: 0,0:06:28.64,0:06:32.48,main,,0,0,0,,Không. Tôi nghe rõ. Tôi chỉ đang kiểm tra xem mình có bị sốt không.
+Dialogue: 0,0:06:32.83,0:06:33.78,crush,,0,0,0,,Cậu đang đùa đấy à?
+Dialogue: 0,0:06:34.13,0:06:35.34,rival,,0,0,0,,Không. Tôi nghiêm túc.
+Dialogue: 0,0:06:35.69,0:06:40.87,main,,0,0,0,,Một phút trước mình còn là bạn trai giả. Bây giờ mình có hai người muốn hẹn hò? Đây là phần thưởng hay hình phạt vậy?!
+Dialogue: 0,0:06:41.22,0:06:43.33,gamer,,0,0,0,,Tôi đã ghi lại toàn bộ rồi nhé.
+Dialogue: 0,0:06:43.68,0:06:44.33,main,,0,0,0,,Xóa ngay!
+Dialogue: 0,0:06:44.68,0:06:47.11,gamer,,0,0,0,,Không. Tôi sẽ đăng lên nhóm chat.
+Dialogue: 0,0:06:47.46,0:06:47.77,main,,0,0,0,,Đừng!
+Dialogue: 0,0:06:50.12,0:06:54.88,main,,0,0,0,,Nếu là bạn, bạn sẽ chọn ai? Crush, Rival... hay chọn cách sống độc thân để bảo toàn tính mạng?
+Dialogue: 0,0:06:55.23,0:06:57.03,main,,0,0,0,,Thôi được rồi. Tôi chọn... chuyển nhà!
+Dialogue: 0,0:06:57.58,0:07:01.08,title,,0,0,0,,WHO WOULD YOU DATE?\NSUBSCRIBE FOR MORE WHAT IF STORIES!

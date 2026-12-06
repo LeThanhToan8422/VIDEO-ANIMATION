@@ -1,0 +1,219 @@
+# id|vai|lời (vai: main, crush, bestie, side, gamer, rival, dan). Tập 8: bước nhầm phòng Crush. Lời đọc: số viết thành chữ. Bỏ các câu '...' (im lặng).
+s1_01|dan|Bạn đã bao giờ đi nhầm phòng chưa?
+s1_02|dan|Đi nhầm phòng vệ sinh thì còn có thể chữa cháy.
+s1_03|dan|Nhưng nếu bạn mở mắt ra và phát hiện mình vừa bước vào phòng của Crush lúc một giờ sáng…
+s1_04|dan|Thì xin chia buồn.
+s1_05|dan|Cuộc đời bạn sắp chuyển sang thể loại hài lãng mạn kinh dị.
+s1_06|main|Ugh… khát nước quá…
+s1_07|main|Cuối cùng cũng tới phòng mình…
+s1_08|crush|Main?
+s1_09|main|Tôi…
+s1_10|crush|Cậu…
+s1_11|main|Tôi có thể giải thích!
+s1_12|crush|Vậy giải thích đi. Sao cậu lại đứng trong phòng tôi lúc một giờ sáng?
+s1_13|main|Bởi vì… tôi đang kiểm tra an ninh!
+s1_14|crush|Trong phòng ngủ của tôi?
+s1_15|main|An ninh rất quan trọng!
+s1_16|crush|Cậu đang đi nhầm phòng phải không?
+s1_17|main|Không! Tôi đang đi đúng phòng… chỉ là phòng này nằm sai vị trí!
+s1_18|dan|Đó là lời biện hộ tệ nhất mà một con người từng tạo ra.
+s1_19|dan|Và Main biết điều đó.
+s2_01|main|Xin lỗi! Tôi đi ngay đây!
+s2_02|crush|Khoan đã!
+s2_03|main|Gì nữa?!
+s2_04|crush|Cậu vừa giẫm lên dép của tôi.
+s2_05|main|Tôi sẽ bồi thường.
+s2_06|crush|Bằng cách mua cho tôi một đôi dép mới à?
+s2_07|main|Bằng cách… trả lại chiếc dép này.
+s2_08|crush|Ha ha ha ha!
+s2_09|main|Đừng cười! Đây là một tai nạn lao động!
+s2_10|crush|Cậu làm nghề gì mà có tai nạn lao động trong phòng tôi?
+s2_11|main|Nghề… đi ngủ!
+s2_12|dan|Main đã thoát khỏi hiện trường.
+s2_13|dan|Nhưng cậu không biết rằng… Có một nhân chứng đã nhìn thấy tất cả.
+s2_14|bestie|Ồ…
+s2_15|bestie|Một giờ sáng…
+s2_16|bestie|Phòng Crush…
+s2_17|bestie|Tôi có chuyện để kể rồi!
+s3_01|main|Hôm nay yên bình thật…
+s3_02|bestie|Này, Romeo!
+s3_03|main|Đừng gọi tôi như vậy.
+s3_04|bestie|Tối qua ngủ ngon không?
+s3_05|main|Bình thường.
+s3_06|bestie|Có mơ thấy ai không?
+s3_07|main|Không.
+s3_08|bestie|Có ghé thăm phòng ai không?
+s3_09|main|Khụ! Khụ!
+s3_10|bestie|Ồ! Phản ứng thú vị đấy!
+s3_11|side|Mọi người đang nói chuyện gì vậy?
+s3_12|bestie|Main tối qua lẻn vào phòng Crush.
+s3_13|main|Tôi không lẻn!
+s3_14|side|Vậy là cậu ấy được mời vào?
+s3_15|main|Cũng không!
+s3_16|side|Vậy… cậu ấy đột nhập?
+s3_17|main|Sao câu nào cũng nghe tôi giống tội phạm vậy?!
+s3_18|gamer|Tôi có thể đặt tên vụ này là “Vụ án phòng ngủ lúc một giờ sáng”.
+s3_19|rival|Thật không thể tin nổi. Có người chỉ cần đi ngủ cũng tạo ra scandal.
+s3_20|main|Tôi chỉ đi nhầm phòng!
+s3_21|bestie|Ừ, nhầm phòng. Nhầm đúng phòng của cô gái cậu thích.
+s3_22|main|Ai nói tôi thích cô ấy?!
+s3_23|crush|Có chuyện gì mà vui thế?
+s3_24|bestie|Chúng tôi đang nói về người yêu tương lai của cậu!
+s3_25|crush|Ồ? Là ai vậy?
+s3_26|bestie|Cậu nhìn sang bên trái đi.
+s3_27|crush|À… hiểu rồi.
+s3_28|crush|Chào buổi sáng, người đã đến thăm phòng tôi tối qua.
+s3_29|main|Tôi xin nghỉ ăn sáng!
+s4_01|crush|Này Main.
+s4_02|main|Gì?
+s4_03|crush|Tối qua cậu có nhìn thấy gì kỳ lạ trong phòng tôi không?
+s4_04|main|Không! Tôi không nhìn thấy gì cả!
+s4_05|crush|Tôi còn chưa nói là có gì kỳ lạ mà.
+s4_06|main|Cậu đang gài tôi đúng không?
+s4_07|crush|Có lẽ.
+s4_08|crush|Thế cậu có nhớ trong phòng tôi có gì không?
+s4_09|main|Một cái giường.
+s4_10|crush|Còn gì nữa?
+s4_11|main|Một cái bàn.
+s4_12|crush|Còn gì nữa?
+s4_13|main|Một… cô gái đang nhìn tôi như muốn lấy mạng tôi.
+s4_14|crush|Ha ha ha!
+s4_15|crush|Đồ ngốc!
+s4_16|main|Tôi chỉ cố gắng sống sót thôi!
+s4_17|crush|Vậy lần sau muốn vào phòng tôi thì cứ gõ cửa.
+s4_18|main|Tôi không có lần sau!
+s4_19|crush|Tiếc thật.
+s4_20|main|Hả?
+s4_21|crush|Không có gì.
+s4_22|dan|Main không biết rằng… Câu nói vừa rồi của Crush đã khiến bộ não cậu khởi động lại ba lần.
+s5_01|crush|Cậu có thể giúp tôi một việc không?
+s5_02|main|Hả? Cô ấy nhắn cho mình?
+s5_03|main|Bình tĩnh. Chỉ là một tin nhắn thôi.
+s5_04|crush|Tôi cần lấy một chiếc hộp trên nóc tủ. Cậu cao hơn tôi.
+s5_05|main|Ồ… chỉ vậy thôi à?
+s5_06|main|Tôi cứ tưởng cô ấy định hỏi tôi có muốn làm bạn trai cô ấy không.
+s5_07|main|Mà nếu hỏi thật thì… mình trả lời sao nhỉ?
+s5_08|crush|Main… tôi thích cậu.
+s5_09|main|Tôi cũng…
+s5_10|crush|Cậu còn sống không? Sao chưa trả lời?
+s5_11|main|Tôi đang đi!
+s5_12|main|Lần này phải cư xử như một quý ông.
+s5_13|main|Tôi vào được không?
+s5_14|crush|Vào đi!
+s5_15|main|Chiếc hộp ở đâu?
+s5_16|crush|Trên nóc tủ.
+s5_17|main|Đây.
+s5_18|crush|Cảm ơn cậu.
+s5_19|main|Ồ, ảnh gì vậy?
+s5_20|main|Khoan… đó là ảnh tôi à?
+s5_21|crush|Không phải!
+s5_22|main|Nhưng rõ ràng là tôi!
+s5_23|crush|Đó là… ảnh chụp chung của mọi người!
+s5_24|main|Vậy sao chỉ có mặt tôi?
+s5_25|crush|Cậu hỏi nhiều quá đấy!
+s6_01|main|Tôi nghĩ Crush đang giấu chuyện gì đó.
+s6_02|bestie|Cậu ấy có người yêu bí mật à?
+s6_03|main|Không biết.
+s6_04|side|Có thể cô ấy đang chuẩn bị một bữa tiệc bất ngờ.
+s6_05|gamer|Hoặc đang giấu một căn phòng bí mật.
+s6_06|rival|Các người có thể ngừng suy diễn được không?
+s6_07|bestie|Vậy cô nghĩ là gì?
+s6_08|rival|Tôi không biết. Nhưng nhìn Main thì có vẻ cậu ta sắp tự tưởng tượng ra cả một bộ phim truyền hình.
+s6_09|main|Tôi chỉ muốn biết tại sao cô ấy lại giữ ảnh của tôi!
+s6_10|bestie|Đơn giản thôi.
+s6_11|bestie|Có thể Crush thích cậu.
+s6_12|main|Không thể nào.
+s6_13|bestie|Vậy tại sao cậu đỏ mặt?
+s6_14|main|Vì trời nóng!
+s6_15|gamer|Nhiệt độ phòng là hai mươi ba độ.
+s6_16|main|Cậu tắt cái điều hòa đi!
+s6_17|dan|Và thế là Main quyết định điều tra. Không phải vì tò mò. Mà vì cậu muốn biết liệu mình có cơ hội hay không.
+s6_18|dan|Dù cậu sẽ không bao giờ thừa nhận điều đó.
+s7_01|crush|Không… không được!
+s7_02|crush|Nếu mình nói ra, cậu ấy sẽ cười mất…
+s7_03|main|Cô ấy đang nói về ai vậy?
+s7_04|crush|Mình chỉ muốn nói rằng…
+s7_05|crush|Mình thích cậu ấy…
+s7_06|main|Khoan đã.
+s7_07|main|Cậu ấy… thích ai?
+s7_08|crush|Nhưng nếu cậu ấy biết mình đã viết những thứ đó…
+s7_09|main|Viết những thứ gì?!
+s7_10|crush|Ai ngoài cửa đấy?!
+s7_11|main|Là… nhân viên kiểm tra tiếng ồn!
+s7_12|crush|Main?!
+s8_01|crush|Main.
+s8_02|main|Ừ?
+s8_03|crush|Tối qua cậu đứng ngoài cửa phòng tôi đúng không?
+s8_04|main|Không.
+s8_05|crush|Tôi nghe thấy tiếng điện thoại của cậu.
+s8_06|main|Điện thoại của tôi có nhiều người dùng.
+s8_07|crush|Vậy sao nó có hình nền là mặt cậu?
+s8_08|main|Tôi xin đầu hàng.
+s8_09|crush|Cậu nghe được gì rồi?
+s8_10|main|Tôi nghe cậu nói… cậu thích một người.
+s8_11|crush|Cậu nghe đến đó thôi à?
+s8_12|main|Và cậu nói đã viết những thứ gì đó.
+s8_13|crush|Thật ra… tôi đang viết một câu chuyện.
+s8_14|main|Một câu chuyện?
+s8_15|crush|Ừ. Một câu chuyện tình cảm.
+s8_16|main|Vậy tại sao cậu phải giấu?
+s8_17|crush|Bởi vì nhân vật nam chính được lấy cảm hứng từ một người tôi quen.
+s8_18|main|Ai vậy?
+s8_19|crush|Cậu.
+s8_20|main|Tôi?!
+s8_21|crush|Ừ.
+s8_22|main|Vậy trong câu chuyện… tôi là nam chính?
+s8_23|crush|Đúng.
+s8_24|main|Có phải tôi đẹp trai, thông minh, mạnh mẽ và cực kỳ cuốn hút không?
+s8_25|crush|Không.
+s8_26|crush|Cậu là một tên ngốc hay đỏ mặt, nói dối rất tệ và thường xuyên đi nhầm phòng.
+s8_27|main|Tại sao cậu lại viết về tôi như vậy?!
+s8_28|crush|Bởi vì đó là sự thật!
+s8_29|crush|Nhưng… tôi thích cậu.
+s8_30|main|Cậu vừa nói gì?
+s8_31|crush|Tôi nói tôi thích cậu.
+s8_32|main|Tôi… cũng thích cậu.
+s8_33|crush|Vậy lần sau, nếu muốn vào phòng tôi…
+s8_34|main|Tôi sẽ gõ cửa!
+s8_35|crush|Không. Ý tôi là… cậu có thể vào khi tôi mời.
+s8_36|main|Tôi cần một ly nước.
+s9_01|main|Vậy câu chuyện của cậu có kết thúc có hậu không?
+s9_02|crush|Tôi chưa viết xong.
+s9_03|main|Vậy cậu định viết gì tiếp?
+s9_04|crush|Tôi nghĩ sẽ viết cảnh nam chính cuối cùng cũng tỏ tình với nữ chính.
+s9_05|main|Nghe hay đấy.
+s9_06|bestie|Ồ! Vậy hai người đã nói chuyện xong chưa?
+s9_07|main|Cậu nghe lén từ lúc nào?!
+s9_08|bestie|Từ đoạn “tôi thích cậu”.
+s9_09|main|Cậu đang đùa tôi đấy à?!
+s9_10|bestie|À, mà có một chuyện tôi chưa kể.
+s9_11|crush|Bestie… đừng!
+s9_12|bestie|Tôi là người đã giúp Crush viết câu chuyện đó!
+s9_13|main|Hả?!
+s9_14|bestie|Và tôi là người đặt tên cho chương mới nhất.
+s9_15|main|Tên gì?
+s9_16|bestie|“Đêm Định Mệnh Trong Phòng Crush”.
+s9_17|main|Cái gì?!
+s9_18|crush|Bestie!!!
+s9_19|bestie|Tôi còn có bản nháp chương tiếp theo nữa!
+s9_20|bestie|Tên chương là…
+s9_21|bestie|“Lần Này, Anh Ấy Gõ Cửa Trước Khi Vào”.
+s9_22|main|Tôi cần chuyển nhà.
+s9_23|rival|Nhớ tìm căn nhà có khóa cửa tốt hơn.
+s9_24|gamer|Tôi đã tạo một nhóm chat mới rồi.
+s9_25|main|Tên nhóm là gì?
+s9_26|gamer|“Những Người Đã Từng Bước Nhầm Vào Phòng Crush”.
+s9_27|main|Tôi không muốn tham gia!
+s9_28|crush|Nhưng tôi vui vì tối đó cậu đã bước vào.
+s9_29|main|Tôi cũng vậy.
+s9_30|bestie|Ồ, câu này phải đưa vào chương cuối!
+s9_31|main|Xóa ngay!!!
+o_01|dan|Và đó là câu chuyện về việc Main vô tình bước nhầm vào phòng Crush…
+o_02|dan|Một sai lầm nhỏ. Một đống hiểu lầm. Và một mối tình bắt đầu theo cách không ai ngờ tới.
+o_03|dan|Còn bạn thì sao? Nếu vô tình bước nhầm vào phòng Crush, bạn sẽ làm gì?
+o_04|dan|A. Xin lỗi rồi chạy ngay lập tức.
+o_05|dan|B. Đứng hình như máy tính bị treo.
+o_06|dan|C. Giả vờ mình đang kiểm tra an ninh.
+o_07|dan|D. Hay… hy vọng cô ấy sẽ mời mình ở lại nói chuyện?
+o_08|dan|Hãy để lại lựa chọn của bạn bên dưới nhé! Và đừng quên đăng ký Stories I Tell để khám phá những tình huống What If điên rồ tiếp theo.
+o_09|main|Và làm ơn… nhớ gõ cửa trước khi vào phòng người khác!

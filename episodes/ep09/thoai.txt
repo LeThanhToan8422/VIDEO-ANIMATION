@@ -1,0 +1,227 @@
+# id|vai|lời (vai: main, crush, bestie, side, gamer, rival, me=Mẹ Main, bo=Bố Main, mecrush=Mẹ Crush, tn-main=độc thoại). Tập 9: bố mẹ sắp xếp hôn nhân. Lời đọc: số viết thành chữ. Bỏ các câu '...' (im lặng).
+s1_01|main|Ahhh… Cuộc sống độc thân đúng là tuyệt vời!
+s1_02|main|Không phải nhắn tin báo cáo mình đang ở đâu. Không phải nhớ ngày kỷ niệm. Không phải giải thích tại sao mình thả tim ảnh của một cô gái…
+s1_03|main|Và quan trọng nhất… không phải chia sẻ đồ ăn với bất kỳ ai!
+s1_04|me|Con trai!
+s1_05|main|Á! Mẹ! Mẹ vừa cướp đi tài sản quý giá nhất của con đấy!
+s1_06|me|Mẹ có chuyện quan trọng muốn thông báo.
+s1_07|main|Nếu là tiền điện thì con không liên quan. Con chỉ dùng điện thoại thôi.
+s1_08|me|Không. Chuyện này còn quan trọng hơn.
+s1_09|bo|Con trai. Đã đến lúc con phải trưởng thành rồi.
+s1_10|main|Bố… con mới hai mươi mấy tuổi mà.
+s1_11|bo|Bố biết. Nhưng bố mẹ đã tìm được người phù hợp để con kết hôn.
+s1_12|main|Hả?
+s1_13|me|Chúng ta đã bàn bạc với gia đình bên kia rồi. Hai nhà đều rất hài lòng.
+s1_14|main|Khoan! Kết hôn?! Ai kết hôn?!
+s1_15|bo|Con.
+s1_16|main|Con biết là con rồi! Nhưng tại sao lại là con?!
+s1_17|me|Vì con là con trai mẹ.
+s1_18|main|Lý do thuyết phục thật đấy!
+s1_19|main|Bố mẹ không thể tự nhiên quyết định chuyện lớn như vậy được! Ít nhất cũng phải hỏi ý kiến con chứ!
+s1_20|bo|Bố mẹ chỉ muốn hai đứa gặp nhau và tìm hiểu. Không ai ép con phải cưới ngay ngày mai.
+s1_21|main|Vậy bao giờ?
+s1_22|me|Cuối tháng này, nếu hai đứa đồng ý thì sẽ bắt đầu chuẩn bị.
+s1_23|main|Cuối tháng?!
+s1_24|tn-main|Mình còn chưa chuẩn bị tinh thần để có bạn gái, vậy mà đã chuẩn bị lên chức chồng rồi sao?!
+s1_25|bo|À, còn một chuyện nữa.
+s1_26|main|Còn nữa?!
+s1_27|bo|Chiều nay gia đình bên kia sẽ đến ăn tối. Con nhớ ăn mặc cho đàng hoàng.
+s1_28|main|Con có quyền từ chối không?
+s1_29|me|Có chứ.
+s1_30|me|Nhưng trước tiên, con phải gặp cô gái đó đã.
+s1_31|main|Con cảm thấy mình vừa bị lừa một cách rất lịch sự.
+s1_32|main|Được rồi. Bình tĩnh. Có thể cô gái đó là người xa lạ. Chỉ cần gặp mặt, nói chuyện bình thường, rồi từ chối khéo léo là xong.
+s1_33|main|Kế hoạch hoàn hảo!
+s1_34|bestie|Nghe nói cậu sắp lấy vợ rồi hả? Chúc mừng nha, chồng quốc dân!
+s1_35|main|Ai đã nói cho cô ấy?!
+s2_01|me|Ôi, lâu quá mới gặp! Mời anh chị vào nhà!
+s2_02|bo|Mời mọi người ngồi!
+s2_03|tn-main|Được rồi. Chỉ cần lịch sự. Không được nói linh tinh. Không được làm mất mặt bố mẹ.
+s2_04|mecrush|Đây là con gái tôi.
+s2_05|tn-main|Không! Không thể nào!
+s2_06|crush|Main?
+s2_07|main|Crush?!
+s2_08|main|Sao lại là cô?!
+s2_09|me|Hai đứa quen nhau rồi à?
+s2_10|crush|Dạ… bọn con là bạn.
+s2_11|main|Vâng! Bạn! Bạn bình thường! Cực kỳ bình thường!
+s2_12|bo|Thế thì tốt quá. Đỡ phải làm quen từ đầu.
+s2_13|tn-main|Không tốt chút nào! Đây là người mình thích! Sao bố mẹ lại biến chuyện tình cảm của mình thành một cuộc họp gia đình vậy?!
+s2_14|mecrush|Cháu thấy con gái cô thế nào?
+s2_15|main|Dạ… cô ấy rất tốt ạ.
+s2_16|me|Còn chuyện kết hôn, cháu có thấy phù hợp không?
+s2_17|main|Dạ… cháu…
+s2_18|crush|Anh định trả lời thế nào?
+s2_19|main|Tôi còn đang cố sống sót đây!
+s2_20|crush|Vậy anh không muốn cưới em à?
+s2_21|main|Không! Ý tôi là… không phải… tôi…
+s2_22|me|Hai đứa đang bàn chuyện gì mà thân mật thế?
+s2_23|main|Dạ! Bọn con đang bàn về… thời tiết!
+s2_24|crush|Vâng. Thời tiết hôm nay rất… thích hợp để kết hôn.
+s2_25|main|Crush?!
+s3_01|bestie|Để tớ hiểu nhé. Bố mẹ cậu sắp xếp cho cậu kết hôn với Crush?
+s3_02|main|Đúng.
+s3_03|bestie|Và cậu không phản đối?
+s3_04|main|Tớ có phản đối!
+s3_05|bestie|Vậy sao mặt cậu lại giống người vừa trúng xổ số?
+s3_06|main|Đây là vẻ mặt đau khổ!
+s3_07|bestie|Ừ. Đau khổ vì sắp có vợ xinh đẹp.
+s3_08|main|Cậu có thể nghiêm túc một lần được không?
+s3_09|bestie|Được thôi. Với tư cách là chuyên gia tình yêu, tớ có ba lời khuyên.
+s3_10|bestie|Thứ nhất: Đừng bao giờ để vợ tương lai đói.
+s3_11|main|Chưa cưới mà đã phải lo ăn uống rồi sao?
+s3_12|bestie|Thứ hai: Luôn khen cô ấy xinh đẹp.
+s3_13|main|Cái đó thì không khó.
+s3_14|bestie|Ồ?
+s3_15|main|Ý tớ là… khen người khác cũng là phép lịch sự!
+s3_16|bestie|Thứ ba: Tuyệt đối không được nhìn cô gái khác quá ba giây.
+s3_17|main|Cậu đang tư vấn hôn nhân hay đang huấn luyện tù nhân vậy?
+s3_18|bestie|Còn một điều quan trọng nữa.
+s3_19|bestie|Đêm tân hôn…
+s3_20|main|Này! Đừng nói to!
+s3_21|bestie|…nhớ đặt báo thức. Sáng hôm sau còn phải đi làm.
+s3_22|main|Tớ vừa bị cậu lừa à?
+s3_23|bestie|Tớ chỉ đang giúp cậu chuẩn bị cho cuộc sống trưởng thành thôi!
+s3_24|bestie|Mà nói thật nhé… cậu thích Crush lâu như vậy rồi. Giờ cơ hội đến tận cửa, sao không thử xem?
+s3_25|main|Tớ thích cô ấy, nhưng tớ không muốn cô ấy bị ép phải đồng ý chỉ vì bố mẹ hai bên.
+s3_26|bestie|Ồ. Cuối cùng cũng nói được một câu trưởng thành.
+s3_27|main|Tớ vẫn là người trưởng thành mà.
+s3_28|bestie|Ừ. Người trưởng thành vừa ăn vụng snack vừa khóc trong phòng khách.
+s3_29|main|Đó là chuyện riêng tư!
+s4_01|me|Chiều nay con đưa Crush đi chơi nhé. Hai đứa nên dành thời gian tìm hiểu nhau.
+s4_02|main|Mẹ đang điều hành cuộc đời con bằng tin nhắn à?!
+s4_03|crush|Anh đang nói chuyện với ai vậy?
+s4_04|main|À… không có gì.
+s4_05|crush|Đi thôi. Em muốn ăn kem.
+s4_06|main|Vậy… cô có thường đi công viên không?
+s4_07|crush|Có chứ. Nhưng hôm nay em đi với người sắp trở thành chồng mình.
+s4_08|main|Đừng nói như thể chuyện đó đã được quyết định rồi!
+s4_09|crush|Sao? Anh sợ à?
+s4_10|main|Không! Tôi chỉ… chưa chuẩn bị tinh thần.
+s4_11|crush|Vậy anh có muốn kết hôn với em không?
+s4_12|main|Tôi…
+s4_13|crush|Em đùa thôi. Anh căng thẳng quá rồi đấy.
+s4_14|main|Cô đùa kiểu đó sẽ khiến tim người khác ngừng đập đấy!
+s4_15|crush|Thật ra em cũng bất ngờ khi biết người được chọn là anh.
+s4_16|main|Vậy cô có muốn từ chối không?
+s4_17|crush|Anh muốn em từ chối à?
+s4_18|main|Không! Ý tôi là… cô có quyền quyết định mà.
+s4_19|crush|Em biết. Nhưng em muốn tự mình tìm hiểu xem chúng ta có hợp nhau không.
+s4_20|main|Vậy… chúng ta cứ xem đây là một buổi hẹn hò bình thường nhé?
+s4_21|crush|Được thôi. Nhưng có một quy tắc.
+s4_22|main|Quy tắc gì?
+s4_23|crush|Hôm nay anh phải chiều em.
+s4_24|main|Tôi biết ngay mà…
+s4_25|main|Tôi tưởng đây là buổi hẹn hò tìm hiểu nhau, không phải buổi kiểm tra sức bền!
+s4_26|crush|Anh muốn làm chồng em thì phải tập luyện từ bây giờ chứ.
+s4_27|main|Tôi có thể xin đổi môn không?!
+s4_28|crush|Hôm nay vui thật.
+s4_29|main|Ừ. Tôi cũng thấy vậy.
+s4_30|crush|Vậy nếu sau này chúng ta thật sự kết hôn…
+s4_31|main|Hả?
+s4_32|crush|Anh có nghĩ mình sẽ hạnh phúc không?
+s4_33|main|Nếu người đó là cô… có lẽ tôi sẽ muốn thử.
+s4_34|crush|Đồ ngốc…
+s5_01|main|Nếu lại là người đến chúc mừng đám cưới thì tôi sẽ chuyển nhà!
+s5_02|rival|Tôi nghe nói cậu sắp kết hôn.
+s5_03|main|Tin tức lan nhanh thật…
+s5_04|rival|Với Crush?
+s5_05|main|Ừ. Nhưng chưa có gì chắc chắn cả.
+s5_06|rival|Vậy cậu định đồng ý?
+s5_07|main|Tôi vẫn đang suy nghĩ.
+s5_08|rival|Cậu đúng là một tên ngốc.
+s5_09|main|Cảm ơn vì lời động viên.
+s5_10|rival|Cậu có biết chuyện này ảnh hưởng đến người khác thế nào không?
+s5_11|main|Ý cậu là sao?
+s5_12|rival|Không có gì. Tôi chỉ nghĩ cậu nên cân nhắc kỹ trước khi quyết định.
+s5_13|bestie|Ôi chao! Ai đây? Người đến phá đám cưới à?
+s5_14|rival|Câm miệng.
+s5_15|bestie|Sao thế? Cậu ghen à?
+s5_16|rival|Tôi không ghen!
+s5_17|bestie|Tớ còn chưa nói cậu ghen với ai mà!
+s5_18|rival|Tôi về đây!
+s5_19|bestie|Thấy chưa? Cô ấy ghen rồi!
+s5_20|main|Đừng có tự biên tự diễn!
+s5_21|bestie|Vậy sao cậu không thử hỏi cô ấy có thích cậu không?
+s5_22|main|Tớ không muốn làm mọi chuyện phức tạp hơn.
+s5_23|bestie|Cậu đang chuẩn bị kết hôn rồi. Cuộc đời cậu đã phức tạp từ lâu!
+s6_01|bo|Hai đứa đã gặp nhau vài lần rồi. Cảm thấy thế nào?
+s6_02|main|Dạ… cũng tốt ạ.
+s6_03|mecrush|Crush, con thấy Main thế nào?
+s6_04|crush|Anh ấy khá tốt bụng. Hơi ngốc một chút, nhưng đáng tin cậy.
+s6_05|main|Này!
+s6_06|crush|Em đang khen anh mà.
+s6_07|me|Thế thì tốt quá. Nếu hai đứa đồng ý, chúng ta có thể bắt đầu chuẩn bị.
+s6_08|bo|Nhưng trước khi quyết định, bố mẹ muốn nghe ý kiến thật lòng của hai đứa.
+s6_09|mecrush|Chúng ta không muốn các con kết hôn chỉ vì mong muốn của người lớn.
+s6_10|main|Vậy… nếu chúng con không đồng ý thì sao ạ?
+s6_11|bo|Thì chúng ta sẽ tôn trọng quyết định của các con.
+s6_12|me|Bố mẹ chỉ muốn tạo cơ hội để hai đứa tìm hiểu nhau. Hạnh phúc là chuyện của các con, không phải của bố mẹ.
+s6_13|main|Vậy con muốn hỏi Crush một chuyện.
+s6_14|crush|Chuyện gì?
+s6_15|main|Nếu không có chuyện bố mẹ sắp xếp, nếu chúng ta chỉ là hai người bình thường gặp nhau… em có muốn hẹn hò với anh không?
+s6_16|crush|Anh đang hỏi em thật đấy à?
+s6_17|main|Ừ. Anh muốn biết câu trả lời của em, không phải câu trả lời của bố mẹ.
+s6_18|crush|Có.
+s6_19|crush|Em muốn thử hẹn hò với anh. Nhưng em muốn chúng ta bắt đầu từ tình cảm thật sự, chứ không phải một cuộc hôn nhân được quyết định sẵn.
+s6_20|main|Vậy… chúng ta hẹn hò nhé?
+s6_21|crush|Được thôi.
+s6_22|bestie|Aaaa! Cuối cùng cũng thành đôi!
+s6_23|main|Sao cậu lại ở đây?!
+s6_24|gamer|Chúng tôi đang theo dõi diễn biến của nhiệm vụ tình yêu.
+s6_25|side|Tớ còn ghi chép lại nữa…
+s6_26|main|Mọi người đang coi đây là chương trình truyền hình à?!
+s7_01|bo|Vậy là hai đứa đồng ý tìm hiểu nhau rồi nhỉ?
+s7_02|main|Dạ, nhưng bọn con muốn hẹn hò trước. Chuyện kết hôn thì để sau ạ.
+s7_03|mecrush|Tất nhiên rồi. Không cần vội vàng.
+s7_04|crush|Anh này.
+s7_05|main|Sao?
+s7_06|crush|Nếu một ngày em thật sự trở thành vợ anh, anh sẽ làm gì đầu tiên?
+s7_07|main|Chắc là… học cách nấu ăn?
+s7_08|crush|Tại sao?
+s7_09|main|Vì anh không muốn em phải làm tất cả mọi thứ. Với lại nếu anh nấu ăn dở, ít nhất anh cũng có thể tự chịu trách nhiệm với món ăn của mình.
+s7_10|crush|Nghe cũng được đấy.
+s7_11|main|Còn em? Nếu trở thành vợ anh, em sẽ làm gì đầu tiên?
+s7_12|crush|Em sẽ…
+s7_13|crush|Bắt anh cầu hôn em một lần nữa. Đàng hoàng, lãng mạn và có nhẫn.
+s7_14|main|Khoan đã! Vậy bữa tối hôm nay chưa tính là cầu hôn à?!
+s7_15|crush|Dĩ nhiên là không. Anh còn chưa quỳ xuống nữa mà.
+s7_16|main|Tôi tưởng hôm nay chỉ là buổi gặp mặt gia đình!
+s7_17|crush|Vậy anh muốn em phải chờ bao lâu?
+s7_18|main|Nếu là em… anh nghĩ mình không muốn chờ quá lâu đâu.
+s7_19|crush|Đồ ngốc!
+s8_01|tn-main|Hôm nay đúng là một ngày điên rồ.
+s8_02|tn-main|Sáng thì bị thông báo sắp kết hôn. Tối thì biết mình có thể hẹn hò với Crush.
+s8_03|tn-main|Mình đã nghĩ bố mẹ đang phá hỏng cuộc đời độc thân của mình…
+s8_04|tn-main|Nhưng có lẽ… mọi chuyện cũng không tệ như mình tưởng.
+s8_05|crush|Ngủ ngon nhé, chồng tương lai.
+s8_06|main|Chồng tương lai?!
+s8_07|main|Cô ấy vừa gọi mình là chồng tương lai! Mình phải trả lời sao đây?!
+s8_08|main|Ngủ ngon, vợ tương lai.
+s8_09|crush|Ai cho anh gọi em như vậy?
+s8_10|main|Ơ?!
+s8_11|main|Mình chết rồi. Nhưng lần này… mình chết trong hạnh phúc.
+s8_12|bestie|Thông báo! Tớ đã lập nhóm chuẩn bị đám cưới!
+s8_13|gamer|Tớ phụ trách nhạc và hiệu ứng.
+s8_14|side|Tớ có thể làm bánh cưới!
+s8_15|rival|Tôi không tham gia đâu.
+s8_16|rival|Gửi địa điểm cho tôi.
+s8_17|main|Khoan đã! Sao mọi người đã chuẩn bị đám cưới rồi?!
+s8_18|bestie|Tớ sẽ làm phù dâu!
+s8_19|gamer|Tớ đã tìm được mười hai mẫu váy cưới.
+s8_20|side|Tớ đặt thử bánh rồi nhé!
+s8_21|rival|Nếu cậu làm Crush buồn, tôi sẽ không tha cho cậu.
+s8_22|main|Mình chỉ mới đồng ý hẹn hò thôi mà!!!
+s8_23|main|Tôi muốn quay lại cuộc sống độc thân!
+s8_24|crush|Anh ngủ chưa? Mai mình đi chọn nhẫn nhé?
+s8_25|main|Thôi được. Độc thân cũng không vui đến thế.
+s8_26|main|Nhưng ai sẽ trả tiền cho đám cưới đây?!
+o_01|main|Vậy nếu bố mẹ bất ngờ sắp xếp cho bạn một cuộc hôn nhân với chính Crush của mình, bạn sẽ phản ứng thế nào?
+o_02|main|Bạn sẽ đồng ý tìm hiểu, phản đối ngay lập tức, hay tìm cách bỏ trốn như tôi?
+o_03|main|Và nếu được chọn, bạn muốn ai trở thành cô dâu của mình?
+o_04|main|Hãy để lại bình luận bên dưới nhé!
+o_05|main|Đừng quên like, subscribe và bật chuông thông báo để không bỏ lỡ những câu chuyện What If tiếp theo của Stories I Tell!
+o_06|main|Còn bây giờ…
+o_07|main|Tôi đi ngủ đây. Ngày mai còn phải đi chọn nhẫn…
+o_08|bestie|Nhớ chọn nhẫn đôi nha, chú rể!
+o_09|main|Bestie! Đừng có quyết định thay tôi!!!

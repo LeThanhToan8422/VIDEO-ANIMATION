@@ -32,3 +32,17 @@ Không xem được video chuyển động (chỉ xem ảnh chụp khung) và kh
 
 ## 6. Kiểm ảnh: 5 lỗi hay gặp (người dùng chốt 5/12) — soi TỪNG ảnh, không chỉ bảng thu nhỏ
 1) mắt thiếu/lỗi/dư (một mắt không có nét vẽ); 2) tay thiếu/dư/sai chỗ/sai ngón; 3) chân giống tay; 4) double nhân vật; 5) nhân vật khác xuất hiện ngoài prompt. Prompt luôn ghi: hai mắt có đồng tử, đúng 2 tay 5 ngón, đúng 2 chân, đúng N người và không ai khác.
+
+**Bổ sung các lỗi đã lọt qua kiểm (người dùng yêu cầu 6/12: mỗi lần lọt lỗi nào thì thêm vào đây, lần sau soi đúng lỗi đó):**
+6) Tay chụm/áp sát miệng hoặc mặt (cười che miệng, vuốt tóc, chống cằm, khoanh tay có tay lên cằm) hay dính ngón/sai ngón → soi PHÓNG TO từng bàn tay; ưu tiên đổi tư thế (tay buông, tay sau lưng) thay vì cố vẽ tư thế khó. KHÔNG chọn ảnh "ít lỗi nhất" cho qua: nếu cả mẻ đều lỗi thì vẽ lại bằng tư thế đơn giản hơn, nhiều seed hơn.
+7) Găng đen của Main rò sang tay nhân vật khác (Crush/Bestie…) → kiểm màu tay của MỌI nhân vật nữ, tay họ phải là da trần.
+8) Nhân vật mặc/đeo đồ của nhân vật khác (Crush mặc áo khoác vàng của Bestie; Crush đeo băng đô thay nơ hồng; giày hồng rò) → đối chiếu bộ đồ + phụ kiện từng nhân vật với ảnh chuẩn, prompt ghi rõ "chỉ X mặc/đeo Y".
+9) Mắt Main: thiếu đồng tử / mắt lệch / một mắt trống ở cảnh mặt to → phóng to mắt từng ảnh Main, cả hai mắt phải có đồng tử rõ.
+10) Nhân vật bị nhân đôi khi chỉ có một người (hai Main nằm cạnh nhau) → đếm đầu người từng ảnh; hai đầu tròn đen = lỗi.
+11) Vật cầm bị nhân đôi (cầm hai điện thoại khi chỉ cần một) → đếm vật trong tay.
+12) Soi từng ảnh ở độ phân giải lớn rồi mới báo xong; bảng thu nhỏ chỉ là cổng đầu. Người dùng xem video thật và bắt được các lỗi trên → chất lượng chọn ảnh phải ngang mức đó.
+13) (ep09, 6/12) Tay chỉ ngón/chỉ tay hai bên, tay nắm tay nắm cửa, tay chống cằm cận mặt, chân khi nhảy (giày thừa/thiếu) → cũng phải soi phóng to; đổi tư thế đơn giản: chỉ MỘT tay, tay kia buông; cận mặt thì giấu tay ngoài khung; nhảy thì ghi rõ "đúng hai chân, hai giày".
+14) (ep10, 6/12) Cảnh Crush cười/che miệng bằng hai tay (s2d) và nằm gối đầu lên tay (s5b) cũng lỗi tay → các tư thế "tay áp miệng", "tay gối đầu", "tay chạm tóc" đều là vùng nguy cơ cao: mặc định vẽ tay ra sau lưng / giấu dưới gối / buông; chỉ cho tay lộ khi cần thiết và phải phóng to kiểm từng ngón.
+15) (ep11, 6/12, người dùng xem video) Main có ngực/khe ngực do hoodie mở (s1d) → prompt Main luôn ghi "hoodie zipped flat, flat chest, no cleavage"; tay Main chụm/đan vào nhau trên bàn (nhiều ngón thừa) → để tay dưới bàn hoặc buông, không vẽ hai tay chụm.
+16) Nhân vật nữ ngồi bắt chéo chân (Rival s1g, s10e) → lỗi chân/đùi dính nhau: prompt ghi "both feet flat on the floor, legs not crossed". Áo cầm trên tay cùng màu áo nhân vật (Crush giữ áo hồng) → trộn áo, đổi màu áo cầm sang màu khác hẳn.
+17) Cảnh 3 người cầm tay: Crush nắm tay Rival thay vì Main → ghi rõ vị trí trái/phải, "[B] holds only [A]'s hand", "[C]'s arms crossed", "[B] and [C] do not touch". Nằm úp mặt vào gối / chui chăn (s7c, s10l) hay lỗi tay/thân → giấu tay hoàn toàn, chỉ lộ đầu.
