@@ -45,7 +45,7 @@ else:                # d: nghiên cứu của Ngân hàng Anh; hai loại tiền
     K.panel(); n = A.Actor("ngan", (-1.9, -.5), emos=("smile", "joy")); m = A.Actor("minh", (1.9, -.5), emos=("smile", "wonder", "think"))
     t17, t18, t19, t20 = [L(k) for k in SHOTS["d"]]
     tag("KHÔNG PHẢI GIẢ THUYẾT", (0, 2.2, 8.2), 3.6, t17 + .1, K.RED, .21, until=t18)
-    bk = E.blk("book", (2.4, .1, 1.5), (0, 2.1, 6.2), (.95, .90, .75), ol=.025); E.pop(bk, t17 + .8, FPS, .45)
+    bk = E.blk("book", (2.4, .1, 1.5), (0, 2.1, 6.2), (.95, .90, .75), ol=.025); E.pop(bk, t17 + .8, FPS, .45); E.show(bk, 0, t19 - .1, FPS)   # sách biến mất trước khi các bảng t19/t20 hiện (trước đây che chữ)
     tag("NGÂN HÀNG TRUNG ƯƠNG ANH · 2014", (0, 2.0, 6.7), 2.3, t17 + 1.0, K.BLUE, .12, h=.4); tag("MONEY CREATION IN THE MODERN ECONOMY", (0, 2.0, 6.15), 2.3, t17 + 2.4, K.TEAL, .11, h=.5)
     tag("PHẦN LỚN TIỀN ĐƯỢC TẠO RA", (0, 2.2, 4.8), 4.2, t18 + .2, K.GREEN, .21); tag("QUA HOẠT ĐỘNG CHO VAY CỦA NGÂN HÀNG THƯƠNG MẠI", (0, 2.2, 4.0), 4.5, t18 + 1.8, K.GREEN, .15, h=.7)
     tag("TẠO TIỀN GỬI NGÂN HÀNG", (-1.2, 2.2, 6.9), 2.2, t19 + .3, K.GREEN, .15, h=.8, until=t20); tag("KHÔNG IN THÊM TIỀN GIẤY", (1.2, 2.2, 6.9), 2.2, t19 + 2.2, K.RED, .15, h=.8, until=t20)

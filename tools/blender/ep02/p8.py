@@ -30,7 +30,7 @@ else:                # c: kêu gọi like/đăng ký + câu chốt + slogan
     t7, t8, t9, t10 = [L(k) for k in SHOTS["c"]]
     for a in (m, n, t_): a.emo(0, "smile"); a.head(.5, 1.3, "nod")
     tag("NẾU VIDEO GIÚP BẠN HIỂU THÊM", (0, 2.4, 8.6), 4.2, t7 + .2, K.BLUE, .17, h=.7, until=t8); tag("LIKE  ·  ĐĂNG KÝ KÊNH  ·  BẬT THÔNG BÁO", (0, 2.4, 7.6), 4.6, t7 + 1.8, K.RED, .17, h=.7, until=t8)
-    for i, c in enumerate([E.coin("cf", (-1.8 + i * .4, -.4, 6.0), .13) for i in range(8)]): st = t7 + 2.0 + (i % 4) * .5; E.drift(c, st, st + 3.0, (c.location.x, -.4, 8.0), (c.location.x + (i % 3 - 1) * .3, -.4, .2), FPS); E.show(c, st, st + 3.0, FPS, NF)
+    for i, c in enumerate([E.coin("cf", (-1.8 + i * .4, -.4, 6.0), .13) for i in range(8)]): st = t7 + 2.0 + (i % 4) * .5; E.drift(c, st, st + 3.0, (c.location.x, -.4, 5.6), (c.location.x + (i % 3 - 1) * .3, -.4, .2), FPS); E.show(c, st, st + 3.0, FPS, NF)
     tag("TIỀN BẠC KHÔNG CHỈ LÀ", (0, 2.4, 8.6), 3.8, t8 + .2, K.TEAL, .2, until=t9); tag("NHỮNG CON SỐ TRONG TÀI KHOẢN", (0, 2.4, 7.7), 4.2, t8 + 1.2, K.TEAL, .17, until=t9)
     tag("ĐẰNG SAU MỖI ĐỒNG TIỀN", (0, 2.4, 8.6), 3.8, t9 + .2, K.BLUE, .2, until=t10)
     for i, s in enumerate(("LỰA CHỌN", "ÁP LỰC", "SAI LẦM", "HY VỌNG", "CÂU CHUYỆN MỖI CON NGƯỜI")): tag(s, (0, 2.4, 7.7 - i * .75), 3.2 if i < 4 else 4.2, t9 + 1.2 + i * 1.4, K.GREEN if i % 2 else K.ORANGE, .16, h=.55, until=t10)
