@@ -13,6 +13,8 @@ Cách làm bắt buộc mỗi lần đưa job lên Kaggle (FLUX, giọng):
 4. Chỉ sau khi RUNNING mới dựng Monitor chờ `COMPLETE`/`ERROR`, rồi `TRANH_SLUG=<slug> python tools/tranh-kaggle.py pull <thư mục>`.
 5. Tối đa 2 phiên GPU cùng lúc: dùng slug khác nhau (`toon-tranh-cb`, `toon-tranh-ref`, …) cho job chạy song song. Nếu cả hai slot bận, vẫn đẩy lại như trên.
 
+6. **Render cả tập theo lô (`tools/tc/kaggle-ep.py`):** mỗi lô kéo về phải KIỂM TRA trước khi đẩy lô mới: `KET-QUA.txt` mọi shot OK, xem vài khung mỗi shot (bảng chữ chồng/che/cắt, chân bị cắt, mặt hỏng). Shot lỗi: đổi tên `frames-<shot>` thành `frames-<shot>-loi`, sửa mã cảnh nếu cần, rồi đưa vào lô mới (`plan` tự thêm shot chưa có). Dùng `KE_SKIP` cho shot đang chạy ở phiên kia.
+
 Chi tiết và lý do: `QUY-TRINH-LAM-TAP.md` mục 1b.
 
 ## 2. DỰ ÁN HIỆN TẠI: WEIRD TOWN (Thị trấn kỳ quái) — nhân vật 3D Blender có xương
