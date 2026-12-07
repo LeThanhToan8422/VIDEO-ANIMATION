@@ -24,10 +24,10 @@ elif SHOT == "b":    # 1. khả năng trả nợ
     t5, t6, t7, t8, t9 = [L(k) for k in SHOTS["b"]]
     lim(1, "KHẢ NĂNG TRẢ NỢ CỦA NGƯỜI VAY", t5 + .1, K.BLUE)
     tag("NGƯỜI VAY CÓ HOÀN TRẢ ĐƯỢC KHÔNG?", (0, 2.2, 5.9), 4.2, t6 + .2, K.TEAL, .17, h=.7, until=t7)
-    tag("PHƯƠNG ÁN KINH DOANH TỐT", (-1.2, 2.2, 6.0), 2.2, t7 + .2, K.GREEN, .13, h=.6); tag("DÒNG TIỀN ỔN ĐỊNH", (-1.2, 2.2, 5.3), 2.2, t7 + 1.4, K.GREEN, .14, h=.5); tag("HẤP DẪN HƠN", (-1.2, 2.2, 4.6), 2.2, t7 + 2.6, K.GREEN, .18, h=.5)
-    tag("ĐANG THUA LỖ", (1.2, 2.2, 6.0), 2.2, t7 + 3.6, K.RED, .15, h=.6); tag("KHÔNG CÓ NGUỒN THU", (1.2, 2.2, 5.3), 2.2, t7 + 4.8, K.RED, .14, h=.5); tag("VAY ĐỂ ĐẢO NỢ", (1.2, 2.2, 4.6), 2.2, t7 + 6.0, K.RED, .15, h=.5)
+    tag("PHƯƠNG ÁN KINH DOANH TỐT", (-1.2, 2.2, 7.0), 2.2, t7 + .2, K.GREEN, .13, h=.6); tag("DÒNG TIỀN ỔN ĐỊNH", (-1.2, 2.2, 6.3), 2.2, t7 + 1.4, K.GREEN, .14, h=.5); tag("HẤP DẪN HƠN", (-1.2, 2.2, 5.6), 2.2, t7 + 2.6, K.GREEN, .18, h=.5)
+    tag("ĐANG THUA LỖ", (1.2, 2.2, 7.0), 2.2, t7 + 3.6, K.RED, .15, h=.6); tag("KHÔNG CÓ NGUỒN THU", (1.2, 2.2, 6.3), 2.2, t7 + 4.8, K.RED, .14, h=.5); tag("VAY ĐỂ ĐẢO NỢ", (1.2, 2.2, 5.6), 2.2, t7 + 6.0, K.RED, .15, h=.5)
     tag("NỢ XẤU", (0, 2.2, 3.4), 2.6, t8 + .3, K.RED, .3, h=.8); tag("CHO VAY BỪA → KHOẢN VAY MỚI THÀNH NỢ XẤU", (0, 2.2, 2.6), 4.5, t8 + 1.2, K.RED, .13, h=.6)
-    st = K.stamp_txt("TỔN THẤT", (0, 2.0, 4.0), .8, (.85, .15, .15), t9 + .3, rot=-.18); tag("DÙNG VỐN CỦA MÌNH ĐỂ BÙ", (0, 2.2, 2.6), 3.6, t9 + 1.2, K.ORANGE, .17, h=.6)
+    st = K.stamp_txt("TỔN THẤT", (0, 2.0, 4.55), .8, (.85, .15, .15), t9 + .3, rot=-.18); tag("DÙNG VỐN CỦA MÌNH ĐỂ BÙ", (0, 2.2, 2.6), 3.6, t9 + 1.2, K.ORANGE, .17, h=.6)
     n.arm_do("r", t5, t5 + 3, "present"); n.emo(t6, "worry"); t_.emo(t7, "joy"); t_.arm_do("l", t7, t7 + 3, "cheer"); t_.emo(t7 + 3.6, "sad"); n.emo(t8, "worry"); n.head(t8, t8 + 1.2, "shake"); t_.emo(t8, "sad"); n.arm_do("b", t9, t9 + 3, "cross")
     A.install(FPS); std_cam(3.9, 4.1, 5.2, 4.9, 11.5)
 elif SHOT == "c":    # 2. vốn tự có = lớp đệm
