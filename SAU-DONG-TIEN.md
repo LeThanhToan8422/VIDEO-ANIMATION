@@ -7,7 +7,7 @@ Kênh tài chính "Hiểu câu chuyện phía sau mỗi đồng tiền". Nhân v
 ```
 episodes/tai-chinh/
   kenh/brand/            lời + giọng intro/outro, tiếng xu (dùng chung mọi tập)
-  ep01/                  loi.json, loi-p2-7.json, kich-ban-p2-7.md  (lời + kịch bản của tập)
+  ep01/                  kich-ban.md (kịch bản gốc nguyên văn), loi*.json (lời tách câu), shorts.json (video ngắn)
   ep02/ …                tập sau: cùng cấu trúc, chạy với TC_EP=ep02
 
 tools/tc/                công cụ dựng của kênh (render-all.sh, encode.py, brand.py, shorts.py, …)
@@ -36,6 +36,7 @@ publish/ep01/            THÀNH PHẨM để đăng (chỉ file .md vào git; vi
 
 ## Quy trình một tập (lệnh chạy từ gốc dự án; `TC_EP` mặc định `ep01`)
 
+0. **Kịch bản:** lưu NGUYÊN VĂN kịch bản người dùng vào `episodes/tai-chinh/<tập>/kich-ban.md` (đủ mọi phần kể cả CTA), tách câu ra `loi*.json`, rồi `python tools/tc/kiem-kich-ban.py <tập>` phải báo OK trước khi sinh giọng/render.
 1. **Giọng:** `python tools/tc/giong-kaggle.py push <loi.json>` → `bash tools/kaggle-xep-hang.sh …` (CLAUDE.md mục 1) → `pull`.
 2. **Ảnh thử:** `bash tools/tc/stills.sh [p1…p7]` (dọc); ngang: `TC_RES=960x540 TC_TAG=-ngang TC_STILL="25%,75%" bash tools/tc/stills.sh`; bảng xem: `python tools/tc/sheet.py p3`.
 3. **Render:** dọc `bash tools/tc/render-all.sh`; ngang `TC_ORI=ngang bash tools/tc/render-all.sh 2`. Chạy bằng `run_in_background`, KHÔNG dùng `&`. Cần `<tập>/expected.json` (số khung từng shot) — chạy lại được, shot nào đủ khung thì bỏ qua.

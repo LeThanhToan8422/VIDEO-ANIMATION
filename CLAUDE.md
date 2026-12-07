@@ -51,6 +51,7 @@ Mọi lệnh cần Node (node, npm, npx, công cụ JS) phải chạy với **No
 
 ## 5c. KÊNH HIỆN TẠI: SAU ĐỒNG TIỀN (người dùng chốt 7/12/2026)
 Nhánh master làm video cho kênh tài chính **SAU ĐỒNG TIỀN** (tập EP01 xong). Bản đồ thư mục, quy trình và thành phẩm đăng (YouTube ngang, Facebook dọc, video ngắn TikTok/Shorts/Reels): `SAU-DONG-TIEN.md`. Công cụ ở `tools/tc/`, thành phẩm ở `publish/`. Mọi video dọc KHÔNG phụ đề; giọng Hải Đăng cho mọi lời, kể cả intro/outro.
+**KỊCH BẢN (bài học 7/12: ep01 thiếu PHẦN 8 – CTA mà không ai biết tới khi xem lại):** (1) người dùng đưa kịch bản → lưu NGUYÊN VĂN, đủ mọi phần (mở, thân, kết, CTA), vào `episodes/tai-chinh/<tập>/kich-ban.md` TRƯỚC KHI tách câu; (2) tách lời đọc từ file đó, KHÔNG tách từ trí nhớ hay bản tóm tắt; (3) trước khi sinh giọng và trước khi render chạy `python tools/tc/kiem-kich-ban.py <tập>` — phải báo OK (mọi phần đều có trong lời đọc); (4) giao video: báo rõ video gồm những phần nào so với kịch bản gốc.
 
 ## 6. SỔ KINH NGHIỆM — GHI SAU MỖI PHẦN HOÀN THIỆN (người dùng yêu cầu 30/11)
 Đọc `KINH-NGHIEM-LAM-VIDEO.md` trước khi làm phần mới. Mỗi khi xong một phần (nhân vật, mặt, rig, hoạt ảnh, giọng, render…), THÊM ngay vào sổ: lỗi → nguyên nhân → cách làm đúng (mục E nhật ký) và cập nhật mục F (việc còn tồn). Không đợi cuối dự án.
