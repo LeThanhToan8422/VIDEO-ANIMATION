@@ -41,7 +41,7 @@ elif SHOT == "c":    # 2. vốn tự có = lớp đệm
     for i in range(3): c = E.coin("ls", (-.6 + i * .6, 2.0, 7.6), .16); E.drift(c, t13 + 2.0 + i * .5, t13 + 3.0 + i * .5, (-.6 + i * .6, 2.0, 7.6), (-.6 + i * .6, 2.0, 3.9), FPS); E.show(c, t13 + 2.0 + i * .5, t13 + 3.0 + i * .5 + .05, FPS, NF)
     tag("HẤP THỤ TỔN THẤT KHI TÀI SẢN GIẢM GIÁ", (0, 2.2, 2.7), 4.4, t13 + 3.2, K.GREEN, .14, h=.6)
     tag("CHO VAY QUÁ NHIỀU VÀO LĨNH VỰC RỦI RO CAO", (0, 2.2, 7.4), 4.5, t14 + .2, K.RED, .14, h=.7, until=t15); tag("→ KHẢ NĂNG TỔN THẤT TĂNG", (0, 2.2, 6.5), 3.8, t14 + 2.0, K.RED, .17, h=.6, until=t15)
-    tag("TỶ LỆ AN TOÀN VỐN", (0, 2.2, 7.5), 3.4, t15 + .2, K.BLUE, .22); tag("PHÙ HỢP QUY MÔ VÀ MỨC RỦI RO", (0, 2.2, 6.7), 4.0, t15 + 1.2, K.TEAL, .16, h=.6); tag("KHÔNG MỞ RỘNG TÍN DỤNG KHÔNG GIỚI HẠN", (0, 2.2, 5.9), 4.5, t15 + 3.0, K.RED, .14, h=.7)
+    tag("TỶ LỆ AN TOÀN VỐN", (0, 2.2, 8.0), 3.4, t15 + .2, K.BLUE, .22); tag("PHÙ HỢP QUY MÔ VÀ MỨC RỦI RO", (0, 2.2, 7.25), 4.0, t15 + 1.2, K.TEAL, .16, h=.6); tag("KHÔNG MỞ RỘNG TÍN DỤNG KHÔNG GIỚI HẠN", (0, 2.2, 6.5), 4.5, t15 + 3.0, K.RED, .14, h=.7)
     n.arm_do("r", t10, t10 + 3, "present"); n.emo(t11, "smile"); m.emo(t11, "wonder"); n.arm_do("l", t13, t13 + 3, "point_up"); n.emo(t14, "worry"); m.emo(t14, "wonder"); n.emo(t15, "joy"); n.head(t15, t15 + 1, "nod")
     A.install(FPS); std_cam(3.9, 4.1, 5.2, 4.9, 11.5)
 elif SHOT == "d":    # 3. thanh khoản
@@ -53,7 +53,7 @@ elif SHOT == "d":    # 3. thanh khoản
     tag("MUA HÀNG · TRẢ LƯƠNG · THANH TOÁN", (0, 2.2, 3.4), 4.4, t18 + .8, K.TEAL, .15, h=.6, until=t19)
     tag("PHẢI THANH TOÁN CHO NGÂN HÀNG NHẬN TIỀN", (0, 2.2, 3.4), 4.4, t19 + .2, K.ORANGE, .15, h=.7, until=t20)
     tag("TIỀN CHUYỂN ĐI QUÁ LỚN", (0, 2.2, 3.4), 3.6, t20 + .2, K.RED, .2, h=.6); st = K.stamp_txt("ÁP LỰC THANH KHOẢN", (0, 2.0, 2.5), .45, K.RED, t20 + 2.0, rot=-.1)
-    for i, s in enumerate(("HUY ĐỘNG THÊM TIỀN GỬI", "VAY LIÊN NGÂN HÀNG", "BÁN TÀI SẢN DỄ BÁN", "TÌM NGUỒN TÀI TRỢ")): tag(s, (0, 2.2, 8.4 - i * .75), 3.6, t21 + .3 + i * 1.5, K.TEAL, .15, h=.55, until=t22)
+    for i, s in enumerate(("HUY ĐỘNG THÊM TIỀN GỬI", "VAY LIÊN NGÂN HÀNG", "BÁN TÀI SẢN DỄ BÁN", "TÌM NGUỒN TÀI TRỢ")): tag(s, (0, 2.2, 8.5 - i * .6), 3.6, t21 + .3 + i * 1.5, K.TEAL, .15, h=.55, until=t22)
     tag("KHÔNG PHẢI LÚC NÀO CŨNG SẴN CÓ", (0, 2.2, 8.2), 4.0, t22 + .2, K.RED, .18, h=.6); tag("VỚI CHI PHÍ THẤP", (0, 2.2, 7.4), 3.2, t22 + 1.4, K.RED, .22)
     n.arm_do("r", t16, t16 + 3, "present"); n.emo(t17, "joy"); m.emo(t18, "wonder"); n.emo(t19, "wonder"); n.emo(t20, "worry"); m.emo(t20, "worry"); m.head(t20, t20 + 1.2, "shake"); n.arm_do("b", t21, t21 + 3, "present"); n.emo(t22, "worry")
     A.install(FPS); std_cam(3.9, 4.1, 5.2, 4.9, 11.5)
