@@ -1,5 +1,5 @@
 """TÀI CHÍNH EP01 (v2, dọc 9:16, 720x1280, EEVEE, 24 fps) — Phần 1. Dựng một shot:
-  TC_SHOT=1..8 [TC_STILL=<giây>] blender -b -P tools/blender/tc_p1.py -- D:/.../output/tc/ep01v2
+  TC_SHOT=1..8 [TC_STILL=<giây>] blender -b -P tools/blender/tc_p1.py -- D:/.../output/tai-chinh/ep01/doc/p1
 Thời lượng lấy từ <ra>/dur.json (độ dài giọng từng câu P01..P12) + GAP; mọi thời gian trong shot là giây TƯƠNG ĐỐI đầu shot."""
 import os, sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from tc_core import *

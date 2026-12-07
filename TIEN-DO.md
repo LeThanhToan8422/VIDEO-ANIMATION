@@ -12,7 +12,6 @@
 2. Phông thị trấn (phố chính, đồn cảnh sát, tiệm Grumpy, hang Shadow, chỗ Beep rơi xuống).
 3. Kịch bản tập thử (`CACH-VIET-HAI.md`, `QUY-TRINH-SOAT-NOI-DUNG.md`) + giọng bằng `tools/wt-giong.py`.
 4. Dựng cảnh hoàn chỉnh: nhân vật + phông + thoại + khẩu hình + phụ đề.
-5. Gom dữ liệu giọng Gemini thật hằng ngày → huấn luyện lại LoRA ở ~15/30 phút (`QUY-TRINH-LAM-TAP.md` mục 3).
 
 ## Quy tắc đã chốt
 Xem `CLAUDE.md` và `QUY-TRINH-LAM-TAP.md` mục 1.

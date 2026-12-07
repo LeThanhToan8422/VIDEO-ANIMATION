@@ -12,7 +12,7 @@ OUT = Path(sys.argv[sys.argv.index("--") + 1]); DUR = json.loads((OUT / "dur.jso
 SHOT = os.environ.get("TC_SHOT", "1"); IDS = None; LEN = 0; NF = 0
 TXT = {}
 for _f in ("loi.json", "loi-p2-7.json"):
-    _p = ROOT / "episodes/tai-chinh/ep01-v2" / _f
+    _p = ROOT / "episodes/tai-chinh" / os.environ.get("TC_EP", "ep01") / _f
     if _p.exists():
         for _l in json.loads(_p.read_text(encoding="utf-8")): TXT[_l["id"]] = _l["text"]
 def setup(shots):

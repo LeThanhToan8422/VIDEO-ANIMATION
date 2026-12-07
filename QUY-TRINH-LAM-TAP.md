@@ -5,7 +5,7 @@ Dự án đã dọn (1/12/2026): hiện làm **WEIRD TOWN** (4 nhân vật 3D Bl
 ## 1. Quyết định đã chốt (đừng hỏi lại)
 1. Lời thoại hài, được thô tục ("mày/tao"…), không chửi nặng, không kỳ thị. Đọc `CACH-VIET-HAI.md` (mục G + checklist G5) trước khi viết.
 2. **Hình khớp lời**: hành động kể phải THẤY được ngay lúc đó.
-3. **Một giọng duy nhất** (giọng kênh LoRA); các vai khác nhau bằng lên/xuống tông và tốc độ. **Không bao giờ dùng Edge TTS**; mỗi video chỉ một engine giọng.
+3. **Một giọng duy nhất** (giọng kênh: preset Hải Đăng của VieNeu trên Kaggle); các vai khác nhau bằng lên/xuống tông và tốc độ. **Không bao giờ dùng Edge TTS**; mỗi video chỉ một engine giọng.
 4. Mỗi tập thật 8–15 phút (5–8 màn, kết cảm động có một câu đùa cài giữa).
 5. **Nội dung trước, hình sau**: viết nháp → soát độc lập → viết lại (≥ 2 vòng) theo `QUY-TRINH-SOAT-NOI-DUNG.md`; chạy `tools/kiem-kich-ban.mjs`, `tools/ban-doc-kich-ban.mjs`.
 6. Thước đo thật: 1 đơn vị ≈ 1 mét; thú cưng/đồ vật/xe đúng tỉ lệ cạnh người.
@@ -16,17 +16,16 @@ Job đang QUEUED thì HUỶ và ĐẨY LẠI ngay, lặp tới khi RUNNING — k
 
 ## 2. Các bước
 ```
-kịch bản ──► giọng (LoRA trên Kaggle) ──► cat-lang ──► tong-cau
+kịch bản ──► giọng (VieNeu preset trên Kaggle) ──► cat-lang ──► tong-cau
    └─► hình: nhân vật + phông 3D Blender (`tools/blender/`) ──► render ──► hậu kỳ ──► xuất
 ```
 - **Hình**: 3D Blender theo `HUONG-3D-BLENDER.md` (nhân vật có xương `wt_chars.py` + `wt_rig.py`, hoạt ảnh `wt_run/walk/idle.py`, khẩu hình `wt_lipsync.py`); FLUX chỉ còn làm tham khảo ý tưởng/texture, KHÔNG làm nhân vật toàn thân (không rig được). Tạo ảnh trên Kaggle bằng FLUX.2-klein-4B (`tools/tranh-kaggle.py push|retry|status|pull <thư mục có prompts.json>`; item có `ref` = sửa ảnh theo tham chiếu).
-- **Giọng**: `python tools/lora-tts-kaggle.py push <tập…>` → `pull` → `tools/cat-lang.py <tập>` → `tools/tong-cau.py <tập>` (chỉnh tông/tốc độ từng câu; chạy lại thoải mái). `tools/tang-toc.py` là bản cũ. Giọng thoại thử của WEIRD TOWN: `tools/wt-giong.py` (Gemini Fenrir bản 3, cao độ riêng từng vai).
+- **Giọng** (kênh SAU ĐỒNG TIỀN): `python tools/tc/giong-kaggle.py push <loi.json>` → xếp hàng Kaggle → `pull` (preset "Hải Đăng" của VieNeu v3 Turbo, KHÔNG huấn luyện LoRA). Tập kiểu cũ: `tools/cat-lang.py <tập>` → `tools/tong-cau.py <tập>` (chỉnh tông/tốc độ từng câu; chạy lại thoải mái). `tools/tang-toc.py` là bản cũ. Giọng thoại thử của WEIRD TOWN: `tools/wt-giong.py` (Gemini Fenrir bản 3, cao độ riêng từng vai).
 - **Dựng/xuất**: video nói chuyện có khẩu hình: `tools/wt-giong.py` (giọng) → `tools/wt-lipsync-chu.py <wav> "<lời>"` (viseme khớp chữ) → `blender -b -P tools/blender/wt_lipsync.py -- <ra> <wav> <json> <nv>` (mp4 có tiếng). Các công cụ xuất cũ `tools/xuat.sh`, `tools/xuat-doan.sh`, `tools/chup-soat.sh` thuộc bộ máy web `src/` cũ.
 - **SFX**: thư viện CC0 ở `assets/sfx` (xem `assets/sfx/NGUON.md`), dùng dày trong mọi video.
 
 ## 3. Giọng (chi tiết)
-- Giọng chính = LoRA VieNeu v3 Turbo học từ giọng Gemini. Adapter hiện chỉ nằm trên Kaggle (kernel `lora-kaggle`); huấn luyện lại bằng `tools/lora-kaggle.py push|status|pull` (~1,5 phút).
-- Dữ liệu huấn luyện: CHỈ giọng Gemini THẬT kèm lời (`output/lora-data/`, xem README ở đó); không dùng câu do LoRA/VieNeu tạo. Clip 3–15 giây, một người nói, cùng một mô hình Gemini. Đa cảm xúc + nhấn khác nhau: `tools/tao-du-lieu-cam-xuc.py`. Thu gom: `tools/kho-lora.py`, `tools/gom-giong-ngay.ps1`. Mốc huấn luyện lại: ~15 phút (v2), ~30 phút (v3).
+- Giọng chính = preset "Hải Đăng" của VieNeu v3 Turbo chạy trên Kaggle (`tools/tc/giong-kaggle.py`). Đã bỏ hướng LoRA tự huấn luyện (1/12–7/12/2026): dữ liệu ít → vấp, lơ lớ, sai thanh; preset gốc ổn định hơn.
 - Gemini TTS: `tools/tao-giong.py` (một engine cả tập; hết lượt thì DỪNG, VieNeu clone là phương án dự phòng đã tích hợp). Lưu ý: câu ghi chú tiếng Anh dài sẽ bị đọc to — mỗi yêu cầu một câu, ghi chú ngắn; cờ "hết hạn mức" có thể sai, thử trực tiếp từng key.
 - ElevenLabs: khoá miễn phí trong `.elevenlabs/key`, chỉ giọng premade (`tools/tao-giong-eleven.py`), không dùng làm giọng kênh.
 

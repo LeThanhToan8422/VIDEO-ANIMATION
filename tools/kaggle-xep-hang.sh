@@ -2,8 +2,7 @@
 # Kaggle hay xếp hàng rất lâu → xoá notebook rồi đẩy lại liên tục cho tới khi RUNNING (đã chứng minh hiệu quả: thường vào chạy sau 3–6 lần).
 # Dùng: tools/kaggle-xep-hang.sh <slug notebook> <thư mục kernel đã tạo bởi tools/*-kaggle.py>
 #   vd: tools/kaggle-xep-hang.sh toon-tranh-sdxl output/kaggle-tranh/kernel      (tranh)
-#       tools/kaggle-xep-hang.sh toon-lora-poc output/kaggle-lora/kernel          (huấn luyện LoRA)
-#       tools/kaggle-xep-hang.sh toon-lora-tts output/kaggle-lora-tts/kernel      (đọc tập bằng LoRA)
+#       tools/kaggle-xep-hang.sh tc-giong-haidang output/kaggle-tc-giong/kernel   (giọng Hải Đăng, kênh SAU ĐỒNG TIỀN)
 # Sau khi RUNNING: theo dõi bằng  kaggle kernels status minchill/<slug>  (COMPLETE/ERROR); xem lỗi:  kaggle kernels logs minchill/<slug>
 SLUG=$1; DIR=$2; cd "$(dirname "$0")/.."
 for n in $(seq 1 80); do

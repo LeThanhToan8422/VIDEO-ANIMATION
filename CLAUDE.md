@@ -3,7 +3,7 @@
 ## 1. KAGGLE: job QUEUED thì HUỶ và ĐẨY LẠI ngay — không chờ hàng đợi
 Người dùng đã nhắc nhiều lần (30/11). Không được để job xếp hàng chờ.
 
-Cách làm bắt buộc mỗi lần đưa job lên Kaggle (FLUX, giọng, LoRA):
+Cách làm bắt buộc mỗi lần đưa job lên Kaggle (FLUX, giọng):
 1. Đẩy job: `TRANH_SLUG=<slug> python tools/tranh-kaggle.py push <thư mục có prompts.json>`.
 2. **Ngay sau đó** chạy script xếp hàng bằng Bash `run_in_background: true`:
    `bash tools/kaggle-xep-hang.sh <slug> output/kaggle-<slug>/kernel`
@@ -38,7 +38,7 @@ Chưa xem được video chuyển động (chỉ xem ảnh chụp khung) và ch�
 7a. **CHUẨN RENDER CHO MỌI VIDEO (người dùng chốt 2/12 — áp dụng cho tất cả video sau):** (1) độ phân giải TỐT NHẤT = 1920×1080, 24 mẫu trở lên, CRF ≈ 18, không bao giờ render nháp thấp; (2) camera MƯỢT: nội suy Bézier (`ease()`), shot có máy chạy render đủ 24 fps, không nhân đôi khung; (3) giọng TIẾNG VIỆT (người xem chính là người Việt; lấy từ cột phụ đề VI của dialogue sheet); (4) mục tiêu: mỗi đoạn chỉ render MỘT lần — kiểm giọng (bản chép), khẩu hình, camera, cử chỉ trên vài khung mẫu TRƯỚC khi render đầy đủ; (5) job Kaggle phải có giới hạn giờ (kernel tự dừng sau 90 phút) và đo thời gian khung trước, vì từng có job kẹt 12 giờ ăn hết hạn mức 30 giờ/tuần.
 7a-bis. **DUNG LƯỢNG Ổ ĐĨA KHI RENDER (người dùng yêu cầu ghi lại 6/12):** TRƯỚC khi render hàng loạt: (1) `df -h /d` và ước dung lượng = số khung × cỡ khung; (2) KHÔNG ghi chuỗi PNG cho video dài — PNG 1080×1920 ≈ 1,9 MB/khung, tập 12 phút (≈ 16.800 khung) ≈ 32 GB, đã làm đầy ổ D: giữa chừng (shot hỏng, mất ~25 phút). Cách đúng: Blender ghi THẲNG H.264 (`image_settings.file_format="FFMPEG"`, `ffmpeg.codec="H264"`, `constant_rate_factor="PERC_LOSSLESS"`; mã mẫu `video_render()` trong `tools/blender/tc_core.py`) → mỗi shot vài–chục MB; (3) PNG chỉ cho ảnh thử vài khung; (4) chạy theo shot, mỗi shot xong thì kiểm tra kích thước/số khung, shot nào đã ĐỦ thì giữ, dọn khung dở; (5) log bị "No space left on device" nghĩa là shot đó hỏng dù script báo "xong" — phải đếm khung so với kỳ vọng.
 7b. **KHUNG DỌC 9:16 CHO TIKTOK/SHORTS (người dùng chốt 2/12):** nội dung và thời lượng tập GIỮ NGUYÊN, chỉ đổi khung hình sang 1080×1920 (`WT_RES=1080x1920`). Vẫn áp dụng đủ 7a (24 mẫu, CRF ≈ 18, camera Bézier 24 fps, giọng Việt, render một lần); 1080×1920 có cùng số điểm ảnh với 1920×1080 nên thời gian mỗi khung tương đương. `sbl.camera` tự giữ góc nhìn DỌC như khung ngang khi khung dọc (nhân vật cùng cỡ, hai bên bị cắt) — mỗi shot phải xem lại bố cục ở khung dọc (nền thừa, nhân vật nhỏ, phụ đề không đè mặt).
-7-pre. **KHÔNG PHỤ ĐỀ (người dùng chốt 6/12, áp dụng mọi video khung dọc về sau):** màn hình điện thoại đã nhỏ, phụ đề che nhân vật và chữ trong cảnh. Không đốt phụ đề vào video (`tools/tc-encode.py` chỉ thêm khi gọi `--subs`); thông tin cần đọc phải nằm trong cảnh (bảng/chữ trên nền, vùng chữ phía trên nhân vật). Điều khoản "phụ đề đủ lớn" ở mục 7 chỉ áp dụng khi người dùng yêu cầu phụ đề.
+7-pre. **KHÔNG PHỤ ĐỀ (người dùng chốt 6/12, áp dụng mọi video khung dọc về sau):** màn hình điện thoại đã nhỏ, phụ đề che nhân vật và chữ trong cảnh. Không đốt phụ đề vào video (`tools/tc/encode.py` chỉ thêm khi gọi `--subs`); thông tin cần đọc phải nằm trong cảnh (bảng/chữ trên nền, vùng chữ phía trên nhân vật). Điều khoản "phụ đề đủ lớn" ở mục 7 chỉ áp dụng khi người dùng yêu cầu phụ đề.
 7. **Hoàn thiện**: phụ đề đủ lớn (≈ 47 px trên khung 540 rộng, ≈ 69% chiều cao); xuất 1080×1920 CRF ≈ 21; so sánh với mẫu trước khi báo "xong"; ước lượng % phải dựa trên bảng so sánh và nêu rõ chỗ còn thiếu.
 8. **Nhân vật PHẢI bám mẫu của người dùng (bài học 30/11 và 1/12):** (a) ĐO mẫu trước khi dựng: phóng to crop nhân vật, kẻ lưới đỏ, đọc toạ độ từng bộ phận (đầu D, thân, chân, tay, mắt/mày/miệng, phụ kiện) rồi đổi ra mét (`Ch`/`Rig` trong `wt_chars.py`); (b) ghép bảng so sánh cạnh nhau (`wt_compare.py`, `wt_turn_cmp.py`) và sửa tới khi khớp; (c) mặt trong mẫu thường LỆCH khỏi tâm đầu ở tư thế "hero" — bắt chước, không đối xứng hoá; tư thế đứng chuẩn dùng mặt cân giữa; (d) nhân vật cân đối với bối cảnh.
 
@@ -48,6 +48,9 @@ Giọng: một giọng kênh "bản 3" (Gemini Fenrir hyper-dynamic, ×1.12, +2 
 
 ## 5b. NODE: dự án này dùng Node 24.15.0 (người dùng nhắc 2/12)
 Mọi lệnh cần Node (node, npm, npx, công cụ JS) phải chạy với **Node 24.15.0**: chạy `nvm use 24.15.0` trước, kiểm `node -v` ra `v24.15.0` (chưa có thì `nvm install 24.15.0`). Người dùng hay đổi phiên bản Node bằng nvm cho dự án khác nên không được tin vào Node đang active.
+
+## 5c. KÊNH HIỆN TẠI: SAU ĐỒNG TIỀN (người dùng chốt 7/12/2026)
+Nhánh master làm video cho kênh tài chính **SAU ĐỒNG TIỀN** (tập EP01 xong). Bản đồ thư mục, quy trình và thành phẩm đăng (YouTube ngang, Facebook dọc, video ngắn TikTok/Shorts/Reels): `SAU-DONG-TIEN.md`. Công cụ ở `tools/tc/`, thành phẩm ở `publish/`. Mọi video dọc KHÔNG phụ đề; giọng Hải Đăng cho mọi lời, kể cả intro/outro.
 
 ## 6. SỔ KINH NGHIỆM — GHI SAU MỖI PHẦN HOÀN THIỆN (người dùng yêu cầu 30/11)
 Đọc `KINH-NGHIEM-LAM-VIDEO.md` trước khi làm phần mới. Mỗi khi xong một phần (nhân vật, mặt, rig, hoạt ảnh, giọng, render…), THÊM ngay vào sổ: lỗi → nguyên nhân → cách làm đúng (mục E nhật ký) và cập nhật mục F (việc còn tồn). Không đợi cuối dự án.

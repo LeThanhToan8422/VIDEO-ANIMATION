@@ -1,6 +1,6 @@
 # EP01 — THE WORST POLICEMAN: gói tài liệu sản xuất (bước 1)
 
-Nguồn: `episodes/EPISODE 01 THE WORST POLICEMAN.md` (kịch bản đã duyệt). Các file này **chỉ sắp xếp lại** kịch bản thành tài liệu sản xuất: không đổi lời thoại, thứ tự, kết thúc hay tính cách. Chỗ nào kịch bản không nêu (ví dụ góc máy một số shot) được ghi rõ là **ĐỀ XUẤT** để người duyệt chấp thuận hoặc sửa.
+Nguồn: `episodes/weird-town/ep01/00-kich-ban-goc.md` (kịch bản đã duyệt). Các file này **chỉ sắp xếp lại** kịch bản thành tài liệu sản xuất: không đổi lời thoại, thứ tự, kết thúc hay tính cách. Chỗ nào kịch bản không nêu (ví dụ góc máy một số shot) được ghi rõ là **ĐỀ XUẤT** để người duyệt chấp thuận hoặc sửa.
 
 | File | Nội dung | Tương ứng Phần VII của kịch bản |
 |---|---|---|
