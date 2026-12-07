@@ -14,7 +14,7 @@ GL = True
 for _p in sorted({j[0] for j in JOBS}): os.makedirs(f"{P}/out/{_p}", exist_ok=True); sh(f"cp {P}/dur/{_p}/dur.json {P}/out/{_p}/dur.json")
 if GL:   # thử dùng GPU để vẽ OpenGL: tải đúng bản driver NVIDIA, lấy thư viện đồ họa + Xorg ảo (chỉ thử 1 lần, thất bại thì rơi về CPU và in lỗi)
     V = out("nvidia-smi --query-gpu=driver_version --format=csv,noheader | head -1"); print("DRIVER", V, flush=True)
-    ok = sh(f"cd /kaggle/working && (wget -q https://download.nvidia.com/XFree86/Linux-x86_64/{V}/NVIDIA-Linux-x86_64-{V}.run || wget -q https://us.download.nvidia.com/tesla/{V}/NVIDIA-Linux-x86_64-{V}.run) && ls -la NVIDIA-Linux-x86_64-{V}.run") == 0
+    ok = sh(f"cd /kaggle/working && (timeout 240 wget -q -T 30 -t 2 https://download.nvidia.com/XFree86/Linux-x86_64/{V}/NVIDIA-Linux-x86_64-{V}.run || timeout 240 wget -q -T 30 -t 2 https://us.download.nvidia.com/tesla/{V}/NVIDIA-Linux-x86_64-{V}.run) && ls -la NVIDIA-Linux-x86_64-{V}.run") == 0
     print("TAI_DRIVER", "OK" if ok else "KHONG TAI DUOC (phiên bản không có trên máy chủ NVIDIA)", flush=True)
     if ok:
         sh(f"cd /kaggle/working && sh NVIDIA-Linux-x86_64-{V}.run -x > /dev/null 2>&1; ls NVIDIA-Linux-x86_64-{V} | grep -E 'GLX|EGL|glcore|eglcore|glsi|nvidia_drv|glxserver|10_nvidia' | head -20")
@@ -28,6 +28,7 @@ if GL:   # thử dùng GPU để vẽ OpenGL: tải đúng bản driver NVIDIA, 
         r = out("DISPLAY=:1 glxinfo -B 2>&1 | grep -i 'OpenGL renderer'")
         if "NVIDIA" in r or "Tesla" in r: DISP = ":1"
         print("GL_RESULT", r or "không có renderer", "=> DISPLAY", DISP, flush=True)
+if not DISP: print("KHONG BAT DUOC GPU OpenGL -> DUNG (khong render bang CPU)", flush=True); sys.exit(1)   # tải driver NVIDIA có lần mất 74 phút (7/12): giờ có timeout 240 s mỗi nguồn, hỏng thì dừng ngay
 mon = subprocess.Popen("for i in $(seq 1 1500); do date +%T; nvidia-smi --query-gpu=utilization.gpu,memory.used --format=csv,noheader; sleep 30; done > /kaggle/working/diag.log 2>&1", shell=True, executable="/bin/bash")
 B = "/kaggle/working/blender-4.2.3-linux-x64/blender"; pre = f"DISPLAY={DISP} __GLX_VENDOR_LIBRARY_NAME=nvidia" if DISP else "xvfb-run -a -s '-screen 0 1280x1024x24'"
 print("BO VE:", "NVIDIA GPU" if DISP else "Mesa CPU (KHONG DUNG GPU!)", flush=True)
