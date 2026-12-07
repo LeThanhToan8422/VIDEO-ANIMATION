@@ -59,6 +59,7 @@ def cam(keys):
     o = bpy.data.objects.new("cam", cd); bpy.context.collection.objects.link(o); sc.camera = o
     ys = [a.root.location.y for a in A.ACTORS if abs(a.root.location.y) < 30]; ymin = min(ys) if ys else 0.0
     for t, pos, tgt, W in keys:
+        W *= float(os.environ.get('TC_WSCALE', '2' if sc.render.resolution_x > sc.render.resolution_y else '1'))   # W = bề ngang nhìn thấy, thiết kế cho khung DỌC; khung NGANG tự nhân 2 (mặc định) để không bị zoom gần (sai 7/12). TC_WSCALE ghi đè.
         pos = Vector(pos); tgt = Vector(tgt); dist = (tgt - pos).length
         half = .5 * W * sc.render.resolution_y / sc.render.resolution_x * (dist + ymin) / dist    # nửa chiều cao khung tại mặt phẳng nhân vật gần máy nhất
         if pos.z - half > -.10: dz = (half - .10) - pos.z; pos.z += dz; tgt.z += dz                 # luôn thấy trọn bàn chân

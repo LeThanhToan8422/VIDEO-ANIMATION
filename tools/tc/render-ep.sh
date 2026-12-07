@@ -7,6 +7,7 @@
 # Chạy lại được: shot nào đã đủ khung (so với <tập>/expected.json) thì bỏ qua.
 cd "$(dirname "$0")/../.."; R=$(pwd -W 2>/dev/null || pwd); EP=${TC_EP:-ep02}; ORI=${TC_ORI:-doc}
 case $ORI in ngang) RES=1920x1080;; *) RES=1080x1920;; esac
+export TC_WSCALE=${TC_WSCALE:-$([ "$ORI" = ngang ] && echo 2 || echo 1)}
 export WT_ROOT=$R TC_EP=$EP TC_RES=${TC_RES:-$RES} TC_SAMPLES=${TC_SAMPLES:-12}
 D=output/tai-chinh/$EP; B=$D/$ORI; mkdir -p $D/logs
 job() { s=$1; sh=$2; o=$3; exp=$(python tools/tc/expected.py $o $sh); have=$(ls $B/$o/frames-$sh/f_*.mp4 2>/dev/null | head -1); have=${have##*-}; have=${have%.mp4}; have=$((10#${have:-0})); [ "$have" = 0 ] && have=""
