@@ -14,7 +14,7 @@ if SHOT == "a":      # câu hỏi đáng sợ hơn: ai cũng muốn rút tiền
     tag("HÀNG TRIỆU NGƯỜI CÙNG LÚC RÚT TIỀN?", (0, 2.4, 8.5), 4.4, t2 + 5.0, K.RED, .17, h=.7, until=t3)
     tag("NGÂN HÀNG CÓ ĐỦ TIỀN ĐÁP ỨNG TẤT CẢ?", (0, 2.4, 8.5), 4.4, t3 + .2, K.RED, .17, h=.7)
     tag("NGÂN HÀNG VẪN HOẠT ĐỘNG BÌNH THƯỜNG", (0, 2.4, 8.5), 4.4, t4 + .2, K.TEAL, .16, h=.7, until=t4 + 4); tag("NHƯNG NIỀM TIN BIẾN MẤT ĐỘT NGỘT", (0, 2.4, 7.6), 4.4, t4 + 4.2, K.RED, .17, h=.7)
-    for i in range(3): o = txt("?", (-1.0 + i * 1.0, -.6, 6.0 + (i % 2) * .4), .9, (1, .85, .2)); E.pop(o, t3 + .5 + i * .3, FPS, .4)
+    for i in range(3): o = txt("?", (-1.0 + i * 1.0, -.6, 5.0 + (i % 2) * .35), .8, (1, .85, .2)); E.pop(o, t3 + .5 + i * .3, FPS, .4)
     for i, a in enumerate(crowd): a.head(t3 + i * .2, t3 + 1.6 + i * .2, "shake"); a.emo(t3 + .3, "shock"); a.emo(t4 + 4, "sad")
     A.install(FPS); cam([(0, (0, -11.5, 3.0), (0, 0, 3.6), 5.0), (LEN, (0, -9.5, 3.0), (0, 0, 3.8), 4.4)])
 elif SHOT == "b":    # video tiếp theo

@@ -21,10 +21,10 @@ elif SHOT == "b":    # nhìn lại người vay: có tiền nhưng cũng có n�
     pans = P.balance(0, 1.9, 5.9, 1.4, angles=[(0, .0), (t5 + 1.0, .0), (t6 + 1.0, .0), (t7 + 2.0, .0), (LEN, .0)])
     cash = E.money("cash", (0, 0, 0), 4, 1.0); cash.parent = pans["L"]; E.pop(cash, t5 + .6, FPS, .45); debt = E.blk("debt", (.8, .06, .9), (0, 0, 0), (.95, .75, .72), ol=.02); debt.parent = pans["R"]; E.pop(debt, t5 + 2.6, FPS, .45)
     tag("+ 1 TỶ TRONG TÀI KHOẢN", (-1.3, 2.2, 8.2), 2.4, t5 + .3, K.GREEN, .15, h=.6); tag("+ 1 TỶ NỢ", (1.3, 2.2, 8.2), 2.2, t5 + 2.4, K.RED, .17, h=.6)
-    tag("TÀI SẢN TÀI CHÍNH TĂNG, NỢ CŨNG TĂNG", (0, 2.2, 3.6), 4.4, t6 + .2, K.TEAL, .16, h=.7, until=t7)
-    tag("KHÔNG TỰ CÓ THÊM 1 TỶ TÀI SẢN RÒNG", (0, 2.2, 3.6), 4.4, t7 + .2, K.RED, .17, h=.7, until=t8)
+    tag("TÀI SẢN TÀI CHÍNH TĂNG, NỢ CŨNG TĂNG", (0, 1.4, 3.6), 4.4, t6 + .2, K.TEAL, .16, h=.7, until=t7)
+    tag("KHÔNG TỰ CÓ THÊM 1 TỶ TÀI SẢN RÒNG", (0, 1.4, 3.6), 4.4, t7 + .2, K.RED, .17, h=.7, until=t8)
     hs = E.blk("hs", (1.1, .5, .8), (-1.4, 2.0, 3.9), (.95, .88, .6), ol=.02); hr = E.blk("hr", (1.3, .6, .22), (-1.4, 2.0, 4.4), (.78, .3, .26), ol=.02); E.pop(hs, t8 + .2, FPS, .45); E.pop(hr, t8 + .3, FPS, .4)
-    tag("MUA NHÀ: TÀI SẢN CÓ GIÁ TRỊ", (-1.0, 2.2, 3.0), 2.6, t8 + .5, K.GREEN, .13, h=.6); tag("NHƯNG GÁNH KHOẢN NỢ TƯƠNG ỨNG", (1.2, 2.2, 3.9), 2.5, t8 + 2.2, K.RED, .12, h=.6); tag("GIÁ NHÀ CÓ THỂ TĂNG HOẶC GIẢM", (0, 2.2, 2.6), 4.2, t8 + 4.0, K.ORANGE, .15, h=.6)
+    tag("MUA NHÀ: TÀI SẢN CÓ GIÁ TRỊ", (-1.0, 1.4, 3.0), 2.6, t8 + .5, K.GREEN, .13, h=.6); tag("NHƯNG GÁNH KHOẢN NỢ TƯƠNG ỨNG", (1.2, 1.4, 3.9), 2.5, t8 + 2.2, K.RED, .12, h=.6); tag("GIÁ NHÀ CÓ THỂ TĂNG HOẶC GIẢM", (0, 1.4, 2.6), 4.2, t8 + 4.0, K.ORANGE, .15, h=.6)
     m.emo(t5, "smile"); m.arm_do("r", t5, t5 + 2.5, "present"); m.emo(t6, "think"); m.head(t6, t6 + 1, "tilt"); m.emo(t7, "wonder"); m.arm_do("b", t7 + .5, t7 + 3, "shrug"); n.arm_do("r", t8, t8 + 3, "point_side"); n.emo(t8, "joy")
     A.install(FPS); std_cam(3.9, 4.1, 5.2, 4.9, 11.5)
 elif SHOT == "c":    # tạo ra tiền ≠ tạo ra của cải

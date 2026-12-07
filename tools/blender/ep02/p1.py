@@ -22,8 +22,8 @@ elif SHOT == "b":    # ghi có vào tài khoản
     a1 = txt("TÀI KHOẢN CỦA BẠN", (0, -.4, 5.4), .3, (1, 1, 1), t=t3 + .4, until=t4); v1 = txt("+ 1.000.000.000 đ", (0, -.4, 4.7), .46, (.10, .55, .20), t=t3 + 1.6)
     for i in range(6): c = E.coin("c", (-1.2 + i * .45, -.3, 3.2), .16); E.pop(c, t3 + 1.8 + i * .12, FPS, .35)
     m.emo(t4, "joy"); m.arm_do("b", t4 + .2, t4 + 2.5, "cheer"); m.emo(t5, "smile"); m.arm_do("r", t5, LEN - .1, "hip")
-    tag("THANH TOÁN · CHUYỂN KHOẢN · GIAO DỊCH", (0, 2.4, 7.4), 4.6, t4 + 1.0, K.TEAL, .17, h=.7, until=t5)
-    tag("MỌI CHUYỆN CÓ VẺ RẤT BÌNH THƯỜNG", (0, 2.4, 7.4), 4.6, t5 + .2, K.BLUE, .17, h=.7)
+    tag("THANH TOÁN · CHUYỂN KHOẢN · GIAO DỊCH", (0, 2.4, 3.95), 4.6, t4 + 1.0, K.TEAL, .17, h=.7, until=t5)
+    tag("MỌI CHUYỆN CÓ VẺ RẤT BÌNH THƯỜNG", (0, 2.4, 3.95), 4.6, t5 + .2, K.BLUE, .17, h=.7)
     A.install(FPS); cam([(0, (.3, -10, 2.8), (.2, 0, 2.8), 4.6), (LEN, (.2, -8.8, 2.9), (.1, 0, 2.9), 4.0)])
 elif SHOT == "c":    # có ai gửi 1 tỷ tiền mặt trước chưa?
     E.vault(); E.safe(1.0, 2.4); m = A.Actor("minh", (-1.1, .2), emos=("think", "wonder", "worry"))
