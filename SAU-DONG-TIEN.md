@@ -41,7 +41,7 @@ publish/ep01/            THÀNH PHẨM để đăng (chỉ file .md vào git; vi
 3. **Render:** dọc `bash tools/tc/render-all.sh`; ngang `TC_ORI=ngang bash tools/tc/render-all.sh 2`. Chạy bằng `run_in_background`, KHÔNG dùng `&`. Cần `<tập>/expected.json` (số khung từng shot) — chạy lại được, shot nào đủ khung thì bỏ qua.
 4. **Ghép phần:** `python tools/tc/encode.py 1 2 3 4 5 6 7` rồi `python tools/tc/encode.py full` (dọc → `final/ep01-full-raw.mp4`). Ngang: thêm `--ngang` vào cả hai lệnh (→ `final/ep01-ngang-raw.mp4`).
 5. **Intro/outro:** `python tools/tc/brand.py build` (+ `--land` cho ngang), rồi `python tools/tc/brand.py attach <raw.mp4> <ra.mp4> [--land]`, đặt ra `publish/ep01/facebook-doc/` hoặc `publish/ep01/youtube-ngang/`.
-6. **Video ngắn:** `python tools/tc/brand.py short` rồi `python tools/tc/shorts.py` (ra `publish/<tập>/shorts/`).
+6. **Video ngắn:** soạn `episodes/tai-chinh/<tập>/shorts.json` (tiêu đề, câu mở, câu chốt, điểm cắt) → `loi-shorts.json` (id H01…, C01…) → giọng Kaggle `giong-kaggle.py push` … `pull output/tai-chinh/<tập>/giong/shorts` → `python tools/tc/brand.py cards` (thẻ mở/kết từng short) → `python tools/tc/shorts.py` (ra `publish/<tập>/shorts/`). Mỗi short = thẻ mở (câu hỏi + "PHẦN n/7") + đoạn cắt + thẻ kết (câu chốt + "Xem tiếp: …").
 
 ## Quy tắc đã chốt
 

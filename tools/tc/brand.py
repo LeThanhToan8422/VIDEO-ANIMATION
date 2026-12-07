@@ -6,10 +6,11 @@ Giọng = Hải Đăng (cùng giọng video; sinh bằng tools/tc/giong-kaggle.p
   python tools/tc/brand.py build [--land]                      → output/tai-chinh/brand/intro.mp4, outro.mp4  (--land: *_h.mp4, 1920x1080)
   python tools/tc/brand.py attach <vào.mp4> <ra.mp4> [--at GIÂY] [--land]
         intro chèn ở giây GIÂY (mặc định 0 = đầu video), outro nối cuối.
+  python tools/tc/brand.py cards [số short …]                 → <tập>/shorts-cards/open-NN.mp4, end-NN.mp4 (thẻ mở/kết riêng từng short; cần giọng giong/shorts/voice/{H,C}NN.wav)
   python tools/tc/brand.py short                               → output/tai-chinh/brand/end-short.mp4 (thẻ kết 3 s, khung dọc, cho video ngắn)
   python tools/tc/brand.py still [--land]                      → vài khung mẫu output/tai-chinh/brand/still-*.png để xem trước khi dựng
 Khung đẩy thẳng vào ffmpeg qua pipe (không ghi PNG)."""
-import math, subprocess, sys
+import json, math, os, subprocess, sys
 from functools import lru_cache
 from pathlib import Path
 import numpy as np, soundfile as sf
@@ -285,8 +286,68 @@ def attach(src, dst, at):
     lst.write_text("".join(f"file '{Path(p).as_posix()}'\n" for p in items))
     r = subprocess.run([FF, "-y", "-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy", str(dst)], capture_output=True, text=True, encoding="utf-8", errors="replace")
     print(r.stderr[-400:] if r.returncode else f"OK {dst}")
+
+# ───────────── thẻ mở / thẻ kết riêng cho từng video ngắn (khung dọc) ─────────────
+EP = os.environ.get("TC_EP", "ep01"); E = ROOT / "output/tai-chinh" / EP
+def wrap(txt, fnt, maxw):
+    lines, cur = [], ""
+    for w in txt.split():
+        t = (cur + " " + w).strip()
+        if cur and fnt.getlength(t) > maxw: lines.append(cur); cur = w
+        else: cur = t
+    return lines + ([cur] if cur else [])
+def dots(im, cx, y, n, cur, a=1.0):
+    ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ov); gap = 56; x0 = cx - gap * (n - 1) / 2
+    for i in range(n):
+        r = 16 if i + 1 == cur else 9; col = GOLD + (int(255 * a),) if i + 1 == cur else (255, 255, 255, int(90 * a)); d.ellipse((x0 + i * gap - r, y - r, x0 + i * gap + r, y + r), fill=col)
+    comp(im, ov, 0, 0)
+LABEL = font(FB, 40); BADGE = font(FB, 60); HOOK = font(FB, 84); NEXT = font(FB, 76); SMALL = font(FR, 42)
+def open_frame_fn(part, total, hook, series):
+    def fn(f):
+        im = BG.copy(); cx = W / 2; a = spring(f, 16, 90); t = lerp(f, 8, 22, 0, 1)
+        rays(im, cx, 560, f, strength=.7); dust(im, f)
+        paste_coin(im, cx, 400 - (1 - a) * 60, 190 * (.6 + .4 * a), f / FPS * .35, glow=.4, glint=((f % 60) / 60) * 2.2 - .5)
+        text_c(im, series, cx, 590, LABEL, GOLD, alpha=a, spacing=3, shadow=False)
+        bw, bh = 400, 96; pill = Image.new("RGBA", (bw + 20, bh + 20), (0, 0, 0, 0)); ImageDraw.Draw(pill).rounded_rectangle((10, 10, bw + 10, bh + 10), bh / 2, fill=GOLD + (255,))
+        pill.putalpha(pill.getchannel("A").point(lambda v: int(v * a))); comp(im, pill, cx - bw / 2 - 10, 700 - bh / 2 - 10 + (1 - a) * 20)
+        text_c(im, f"PHẦN {part}/{total}", cx, 700, BADGE, NAVY, alpha=a, shadow=False)
+        lines = wrap(hook, HOOK, 900)
+        for i, ln in enumerate(lines): text_c(im, ln, cx, 940 + i * 110 + (1 - t) * 30, HOOK, PAPER, alpha=t)
+        dots(im, cx, 1560, total, part, a)
+        return im.convert("RGB")
+    return fn
+def end_frame_fn(part, total, nxt, series):
+    def fn(f):
+        im = BG.copy(); cx = W / 2; a = spring(f, 16, 90); t = lerp(f, 6, 20, 0, 1); u = lerp(f, 16, 30, 0, 1)
+        rays(im, cx, 520, f + 30, strength=.7); dust(im, f + 50)
+        paste_coin(im, cx, 360, 190 * (.6 + .4 * a), f / FPS * .35 + .3, glow=.4, glint=((f % 60) / 60) * 2.2 - .5)
+        text_c(im, "XEM TIẾP" if part < total else "SẮP TỚI", cx, 640, LABEL, GOLD, alpha=t, spacing=6, shadow=False)
+        for i, ln in enumerate(wrap(nxt, NEXT, 900)): text_c(im, ln, cx, 760 + i * 96 + (1 - t) * 24, NEXT, PAPER, alpha=t)
+        dots(im, cx, 1130, total, part + (1 if part < total else 0), t)
+        tw = sum(TO.getlength(c) + 5 for c in CHANNEL) - 5
+        gold_text(im, CHANNEL, cx, 1400, TO, 5, lambda i: (f - (14 + i * 1.2)) / 10, sx=cx - tw / 2 - 200 + lerp(f, 24, 70, 0, tw + 400))
+        text_c(im, "Theo dõi để không bỏ lỡ", cx, 1520, SMALL, (207, 216, 230), alpha=u, shadow=False)
+        return im.convert("RGB")
+    return fn
+def cards(only=()):
+    """Dựng thẻ mở + thẻ kết cho từng short từ episodes/tai-chinh/<tập>/shorts.json và giọng giong/shorts/voice/{H,C}NN.wav."""
+    global OUT
+    meta = json.loads((ROOT / "episodes/tai-chinh" / EP / "shorts.json").read_text(encoding="utf-8")); series = meta["series"].upper(); total = len(meta["clips"])
+    vd = E / "giong/shorts/voice"; OUT = E / "shorts-cards"; OUT.mkdir(parents=True, exist_ok=True)
+    def dur(w):
+        info = sf.info(w); return info.frames / info.samplerate
+    for c in meta["clips"]:
+        n, part = c["n"], c["part"]
+        if only and n not in only: continue
+        if c["hook"]:
+            w = vd / f"H{n:02d}.wav"; secs = max(3.0, dur(w) + .9)
+            build_one(f"open-{n:02d}", open_frame_fn(part, total, c["hook"], series), secs, [(w, .3, 1.0)])
+        w = vd / f"C{n:02d}.wav"; secs = max(5.0, dur(w) + 1.6)
+        build_one(f"end-{n:02d}", end_frame_fn(part, total, c["next"], series), secs, [(w, .5, 1.0), (BR / "coin.wav", .1, .25)])
+
 if __name__ == "__main__":
     if sys.argv[1] == "build": build()
     elif sys.argv[1] == "still": still()
+    elif sys.argv[1] == "cards": cards({int(x) for x in sys.argv[2:] if x.isdigit()})
     elif sys.argv[1] == "short": build_one("end-short", short_end_frame, 3, [(BR / "coin.wav", .5, .35)])
     elif sys.argv[1] == "attach": attach(sys.argv[2], sys.argv[3], float(sys.argv[sys.argv.index("--at") + 1]) if "--at" in sys.argv else 0.0)

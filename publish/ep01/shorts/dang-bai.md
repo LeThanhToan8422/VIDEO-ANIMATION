@@ -1,36 +1,45 @@
-# Nội dung đăng bài (TikTok / Reels / Shorts)
+# Nội dung đăng bài (TikTok / Reels / Shorts) — SAU ĐỒNG TIỀN · Tập 1
 
-## 1. 100-trieu-gui-ngan-hang  (78 s)
-- Câu mở/tiêu đề: Bạn gửi 100 triệu vào ngân hàng. Vậy ngân hàng làm gì với số tiền đó?
-- Mô tả: Bạn gửi 100 triệu vào ngân hàng. Vậy ngân hàng làm gì với số tiền đó? Xem bản đầy đủ trên kênh SAU ĐỒNG TIỀN.
+Quy ước: cùng tiêu đề kiểu [Tập n – Phần k/7]; ghim comment link bản đầy đủ + short kế tiếp.
+
+## 1. [Tập 1 – Phần 1/7] 100 triệu gửi ngân hàng đi đâu?
+- Câu mở: Bạn gửi một trăm triệu vào ngân hàng. Số tiền đó đi đâu?
+- Câu chốt: Bắt đầu từ điều ít ai ngờ: với ngân hàng, tiền bạn gửi là một khoản nợ. Xem phần hai.
+- Mô tả: 100 triệu gửi ngân hàng đi đâu?. Xem bản đầy đủ trên kênh SAU ĐỒNG TIỀN.
 - Hashtag: #SauĐồngTiền #NgânHàng #TàiChính #LãiSuất #TiếtKiệm
 
-## 2. tien-gui-la-khoan-no  (44 s)
-- Câu mở/tiêu đề: Tiền bạn gửi lại là KHOẢN NỢ của ngân hàng?
-- Mô tả: Tiền bạn gửi lại là KHOẢN NỢ của ngân hàng? Xem bản đầy đủ trên kênh SAU ĐỒNG TIỀN.
+## 2. [Tập 1 – Phần 2/7] Tiền gửi là khoản nợ của ngân hàng
+- Câu mở: Tiền bạn gửi, với ngân hàng lại là một khoản nợ. Nghe vô lý đúng không?
+- Câu chốt: Vậy ngân hàng nhận khoản nợ đó để làm gì? Xem phần ba.
+- Mô tả: Tiền gửi là khoản nợ của ngân hàng. Xem bản đầy đủ trên kênh SAU ĐỒNG TIỀN.
 - Hashtag: #SauĐồngTiền #NgânHàng #TàiChính #LãiSuất #TiếtKiệm
 
-## 3. chenh-lech-lai-suat  (55 s)
-- Câu mở/tiêu đề: Lãi huy động 4%, cho vay 9%: ngân hàng lời bao nhiêu?
-- Mô tả: Lãi huy động 4%, cho vay 9%: ngân hàng lời bao nhiêu? Xem bản đầy đủ trên kênh SAU ĐỒNG TIỀN.
+## 3. [Tập 1 – Phần 3/7] Lãi huy động 4%, cho vay 9%
+- Câu mở: Trả bạn bốn phần trăm, cho vay chín phần trăm. Ngân hàng lời bao nhiêu?
+- Câu chốt: Nhưng lãi cho vay chưa phải nguồn thu duy nhất. Xem phần bốn.
+- Mô tả: Lãi huy động 4%, cho vay 9%. Xem bản đầy đủ trên kênh SAU ĐỒNG TIỀN.
 - Hashtag: #SauĐồngTiền #NgânHàng #TàiChính #LãiSuất #TiếtKiệm
 
-## 4. nguon-thu-ngoai-lai  (64 s)
-- Câu mở/tiêu đề: Ngân hàng không chỉ kiếm tiền từ lãi cho vay
-- Mô tả: Ngân hàng không chỉ kiếm tiền từ lãi cho vay Xem bản đầy đủ trên kênh SAU ĐỒNG TIỀN.
+## 4. [Tập 1 – Phần 4/7] Ngân hàng còn kiếm tiền từ đâu?
+- Câu mở: Ngân hàng không chỉ sống nhờ lãi cho vay.
+- Câu chốt: Đó mới là hai trong bốn nguồn thu. Hai nguồn còn lại có trong video đầy đủ. Xem tiếp phần năm.
+- Mô tả: Ngân hàng còn kiếm tiền từ đâu?. Xem bản đầy đủ trên kênh SAU ĐỒNG TIỀN.
 - Hashtag: #SauĐồngTiền #NgânHàng #TàiChính #LãiSuất #TiếtKiệm
 
-## 5. ngan-hang-tao-ra-tien  (56 s)
-- Câu mở/tiêu đề: Ngân hàng cho vay bằng tiền của ai?
-- Mô tả: Ngân hàng cho vay bằng tiền của ai? Xem bản đầy đủ trên kênh SAU ĐỒNG TIỀN.
+## 5. [Tập 1 – Phần 5/7] Ngân hàng cho vay bằng tiền của ai?
+- Câu mở: Ngân hàng cho vay bằng tiền của người gửi? Chưa hẳn đâu.
+- Câu chốt: Nhưng ngân hàng không thể cho vay vô hạn. Vậy vì sao họ vẫn có thể phá sản? Xem phần sáu.
+- Mô tả: Ngân hàng cho vay bằng tiền của ai?. Xem bản đầy đủ trên kênh SAU ĐỒNG TIỀN.
 - Hashtag: #SauĐồngTiền #NgânHàng #TàiChính #LãiSuất #TiếtKiệm
 
-## 6. vi-sao-ngan-hang-pha-san  (68 s)
-- Câu mở/tiêu đề: Vì sao ngân hàng kiếm nhiều tiền vẫn có thể phá sản?
-- Mô tả: Vì sao ngân hàng kiếm nhiều tiền vẫn có thể phá sản? Xem bản đầy đủ trên kênh SAU ĐỒNG TIỀN.
+## 6. [Tập 1 – Phần 6/7] Kiếm nhiều tiền vẫn có thể phá sản
+- Câu mở: Kiếm tiền từ mọi hướng, vậy mà ngân hàng vẫn có thể sụp đổ.
+- Câu chốt: Vậy tiền gửi của bạn giúp ngân hàng kiếm tiền như thế nào? Xem phần bảy.
+- Mô tả: Kiếm nhiều tiền vẫn có thể phá sản. Xem bản đầy đủ trên kênh SAU ĐỒNG TIỀN.
 - Hashtag: #SauĐồngTiền #NgânHàng #TàiChính #LãiSuất #TiếtKiệm
 
-## 7. tong-ket  (63 s)
-- Câu mở/tiêu đề: Ngân hàng thực sự kiếm tiền từ tiền gửi của bạn thế nào?
-- Mô tả: Ngân hàng thực sự kiếm tiền từ tiền gửi của bạn thế nào? Xem bản đầy đủ trên kênh SAU ĐỒNG TIỀN.
+## 7. [Tập 1 – Phần 7/7] Ngân hàng kiếm tiền từ tiền gửi của bạn thế nào?
+- Câu mở: Gom lại tất cả: ngân hàng kiếm tiền từ tiền gửi của bạn ra sao?
+- Câu chốt: Đây là tập một của Sau Đồng Tiền. Theo dõi để xem tập tiếp theo.
+- Mô tả: Ngân hàng kiếm tiền từ tiền gửi của bạn thế nào?. Xem bản đầy đủ trên kênh SAU ĐỒNG TIỀN.
 - Hashtag: #SauĐồngTiền #NgânHàng #TàiChính #LãiSuất #TiếtKiệm

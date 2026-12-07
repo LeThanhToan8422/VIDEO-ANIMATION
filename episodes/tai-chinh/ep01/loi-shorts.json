@@ -1,0 +1,54 @@
+[
+ {
+  "id": "H01",
+  "text": "Bạn gửi một trăm triệu vào ngân hàng. Số tiền đó đi đâu?"
+ },
+ {
+  "id": "C01",
+  "text": "Bắt đầu từ điều ít ai ngờ: với ngân hàng, tiền bạn gửi là một khoản nợ. Xem phần hai."
+ },
+ {
+  "id": "H02",
+  "text": "Tiền bạn gửi, với ngân hàng lại là một khoản nợ. Nghe vô lý đúng không?"
+ },
+ {
+  "id": "C02",
+  "text": "Vậy ngân hàng nhận khoản nợ đó để làm gì? Xem phần ba."
+ },
+ {
+  "id": "H03",
+  "text": "Trả bạn bốn phần trăm, cho vay chín phần trăm. Ngân hàng lời bao nhiêu?"
+ },
+ {
+  "id": "C03",
+  "text": "Nhưng lãi cho vay chưa phải nguồn thu duy nhất. Xem phần bốn."
+ },
+ {
+  "id": "H04",
+  "text": "Ngân hàng không chỉ sống nhờ lãi cho vay."
+ },
+ {
+  "id": "C04",
+  "text": "Đó mới là hai trong bốn nguồn thu. Hai nguồn còn lại có trong video đầy đủ. Xem tiếp phần năm."
+ },
+ {
+  "id": "H05",
+  "text": "Ngân hàng cho vay bằng tiền của người gửi? Chưa hẳn đâu."
+ },
+ {
+  "id": "C05",
+  "text": "Nhưng ngân hàng không thể cho vay vô hạn. Vậy vì sao họ vẫn có thể phá sản? Xem phần sáu."
+ },
+ {
+  "id": "H06",
+  "text": "Kiếm tiền từ mọi hướng, vậy mà ngân hàng vẫn có thể sụp đổ."
+ },
+ {
+  "id": "C06",
+  "text": "Vậy tiền gửi của bạn giúp ngân hàng kiếm tiền như thế nào? Xem phần bảy."
+ },
+ {
+  "id": "C07",
+  "text": "Đây là tập một của Sau Đồng Tiền. Theo dõi để xem tập tiếp theo."
+ }
+]

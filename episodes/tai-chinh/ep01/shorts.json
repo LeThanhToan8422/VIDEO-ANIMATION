@@ -1,0 +1,83 @@
+{
+  "_ghi_chu": "BẢN NHÁP chờ duyệt. hook = câu mở đọc trên thẻ mở 3-4 s (giọng Hải Đăng); closer = câu chốt đọc trên thẻ kết 5 s; next = dòng 'Xem tiếp' trên thẻ kết. from/to = câu đầu/câu cuối cắt từ video dài. Sau khi duyệt: sinh giọng bằng tools/tc/giong-kaggle.py từ loi-shorts.json.",
+  "series": "SAU ĐỒNG TIỀN · Tập 1",
+  "clips": [
+    {
+      "n": 1,
+      "slug": "100-trieu-gui-ngan-hang",
+      "part": 1,
+      "from": "P01",
+      "to": "P12",
+      "title": "100 triệu gửi ngân hàng đi đâu?",
+      "hook": "Bạn gửi một trăm triệu vào ngân hàng. Số tiền đó đi đâu?",
+      "closer": "Bắt đầu từ điều ít ai ngờ: với ngân hàng, tiền bạn gửi là một khoản nợ. Xem phần hai.",
+      "next": "Phần 2: Tiền gửi là khoản nợ"
+    },
+    {
+      "n": 2,
+      "slug": "tien-gui-la-khoan-no",
+      "part": 2,
+      "from": "Q202",
+      "to": "Q208",
+      "title": "Tiền gửi là khoản nợ của ngân hàng",
+      "hook": "Tiền bạn gửi, với ngân hàng lại là một khoản nợ. Nghe vô lý đúng không?",
+      "closer": "Vậy ngân hàng nhận khoản nợ đó để làm gì? Xem phần ba.",
+      "next": "Phần 3: Chênh lệch lãi suất"
+    },
+    {
+      "n": 3,
+      "slug": "chenh-lech-lai-suat",
+      "part": 3,
+      "from": "Q303",
+      "to": "Q311",
+      "title": "Lãi huy động 4%, cho vay 9%",
+      "hook": "Trả bạn bốn phần trăm, cho vay chín phần trăm. Ngân hàng lời bao nhiêu?",
+      "closer": "Nhưng lãi cho vay chưa phải nguồn thu duy nhất. Xem phần bốn.",
+      "next": "Phần 4: Các nguồn thu ngoài lãi"
+    },
+    {
+      "n": 4,
+      "slug": "nguon-thu-ngoai-lai",
+      "part": 4,
+      "from": "Q401",
+      "to": "Q410",
+      "title": "Ngân hàng còn kiếm tiền từ đâu?",
+      "hook": "Ngân hàng không chỉ sống nhờ lãi cho vay.",
+      "closer": "Đó mới là hai trong bốn nguồn thu. Hai nguồn còn lại có trong video đầy đủ. Xem tiếp phần năm.",
+      "next": "Phần 5: Ngân hàng tạo ra tiền"
+    },
+    {
+      "n": 5,
+      "slug": "ngan-hang-tao-ra-tien",
+      "part": 5,
+      "from": "Q502",
+      "to": "Q510",
+      "title": "Ngân hàng cho vay bằng tiền của ai?",
+      "hook": "Ngân hàng cho vay bằng tiền của người gửi? Chưa hẳn đâu.",
+      "closer": "Nhưng ngân hàng không thể cho vay vô hạn. Vậy vì sao họ vẫn có thể phá sản? Xem phần sáu.",
+      "next": "Phần 6: Vì sao ngân hàng phá sản"
+    },
+    {
+      "n": 6,
+      "slug": "vi-sao-ngan-hang-pha-san",
+      "part": 6,
+      "from": "Q603",
+      "to": "Q615",
+      "title": "Kiếm nhiều tiền vẫn có thể phá sản",
+      "hook": "Kiếm tiền từ mọi hướng, vậy mà ngân hàng vẫn có thể sụp đổ.",
+      "closer": "Vậy tiền gửi của bạn giúp ngân hàng kiếm tiền như thế nào? Xem phần bảy.",
+      "next": "Phần 7: Tổng kết"
+    },
+    {
+      "n": 7,
+      "slug": "tong-ket",
+      "part": 7,
+      "from": "Q702",
+      "to": "Q709",
+      "title": "Ngân hàng kiếm tiền từ tiền gửi của bạn thế nào?",
+      "hook": "Gom lại tất cả: ngân hàng kiếm tiền từ tiền gửi của bạn ra sao?",
+      "closer": "Đây là tập một của Sau Đồng Tiền. Theo dõi để xem tập tiếp theo.",
+      "next": "Theo dõi để xem Tập 2"
+    }
+  ]
+}
