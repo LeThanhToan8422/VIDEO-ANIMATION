@@ -13,7 +13,7 @@ if SHOT == "a":      # cách hình dung quen thuộc: gửi → giữ một ph�
     tag("GIỮ LẠI MỘT PHẦN", (0, 2.2, 7.2), 3.0, ts[2] + .3, K.ORANGE, .2, until=ts[3]); K.coins_flow((.5, 5.4), (1.8, 4.2), ts[2] + 1.5, 4, .4, 1.2)
     tag("CHO NGƯỜI KHÁC VAY", (1.7, 2.2, 3.6), 2.2, ts[2] + 1.8, K.BLUE, .19)
     tag("MUA NHÀ · KINH DOANH · TIÊU DÙNG", (0, 2.2, 7.2), 4.4, ts[3] + .3, K.TEAL, .16, until=ts[4]); K.coins_flow((1.8, 4.0), (.5, 5.2), ts[3] + 2.0, 3, .4, 1.2)
-    tag("MÔ HÌNH DỰ TRỮ MỘT PHẦN", (0, 2.2, 7.6), 3.8, ts[4] + .2, K.BLUE, .22); tag("GIẢI THÍCH PHỔ BIẾN", (0, 2.2, 6.7), 3.0, ts[4] + 1.4, K.TEAL, .2)
+    tag("MÔ HÌNH DỰ TRỮ MỘT PHẦN", (0, 2.2, 7.6), 3.8, ts[4] + .2, K.BLUE, .22); tag("GIẢI THÍCH PHỔ BIẾN", (0, 2.2, 8.55), 3.0, ts[4] + 1.4, K.TEAL, .2)
     tag("BỎ QUA MỘT ĐIỂM RẤT QUAN TRỌNG", (0, 2.2, 7.6), 4.4, ts[5] + .3, K.RED, .17, h=.8)
     m.arm_do("r", ts[1], ts[1] + 3, "present"); t_.arm_do("l", ts[3], ts[3] + 3, "present"); m.emo(ts[5], "think"); m.head(ts[5], ts[5] + 1, "tilt"); t_.emo(ts[5], "wonder")
     A.install(FPS); std_cam(3.9, 4.1, 5.2, 4.9, 11.5)

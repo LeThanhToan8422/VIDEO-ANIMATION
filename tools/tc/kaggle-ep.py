@@ -2,6 +2,8 @@
   python tools/tc/kaggle-ep.py plan <tập> <doc|ngang>        in các lô
   python tools/tc/kaggle-ep.py push <tập> <doc|ngang> <lô>    tạo kernel (slug tc-<tập>-<doc|ngang>) → rồi: bash tools/kaggle-xep-hang.sh <slug> output/tai-chinh/<tập>/kaggle/<ori>/kernel
   python tools/tc/kaggle-ep.py pull <tập> <doc|ngang>         tải KET-QUA.txt + mp4 về output/tai-chinh/<tập>/<ori>/pN/frames-<shot>/ (+ dur.json)
+Phiên thứ 2 song song (tối đa 2 GPU): đặt KE_SFX=b (slug tc-<tập>-<ori>b, thư mục kaggle/<ori>b) cho push/pull.
+KE_SKIP="p5/d,p5/c" bỏ các shot đang chạy ở phiên khác khỏi kế hoạch.
 Cần: source tools/kaggle-key.sh moi; export KAGGLE_OWNER=minhaydoi."""
 import base64, io, json, os, re, shutil, subprocess, sys, zipfile
 from pathlib import Path
@@ -12,6 +14,7 @@ def kg(*a):
 def batches(ep, ori=None):
     e = json.load(open(ROOT / f"output/tai-chinh/{ep}/expected.json")); jobs = sorted(((k.split("|")[0], k.split("|")[1], n) for k, n in e.items()), key=lambda j: -j[2]); bins = []
     for j in jobs:
+        if f"{j[0]}/{j[1]}" in os.environ.get("KE_SKIP", "").split(","): continue   # shot đang chạy ở phiên khác
         if ori and list((ROOT / f"output/tai-chinh/{ep}/{ori}/{j[0]}/frames-{j[1]}").glob(f"f_0001-{j[2]:04d}.mp4")): continue   # đã có (chỉ pull mới chép shot OK)
         c = WARM + j[2] * PER
         for b in bins:
@@ -19,7 +22,7 @@ def batches(ep, ori=None):
         else: bins.append({"jobs": [list(j)], "t": c})
     return bins
 if __name__ == "__main__":
-    cmd, ep, ori = sys.argv[1:4]; slug = f"tc-{ep}-{ori}"; res = "1920x1080" if ori == "ngang" else "1080x1920"; K = ROOT / f"output/tai-chinh/{ep}/kaggle/{ori}"; bs = batches(ep, ori)
+    cmd, ep, ori = sys.argv[1:4]; SFX = os.environ.get("KE_SFX", ""); slug = f"tc-{ep}-{ori}{SFX}"; res = "1920x1080" if ori == "ngang" else "1080x1920"; K = ROOT / f"output/tai-chinh/{ep}/kaggle/{ori}{SFX}"; bs = batches(ep, ori)
     if cmd == "plan":
         for i, b in enumerate(bs, 1): print(f"lô {i}: {len(b['jobs'])} shot, ~{round(b['t'] / 60)} phút: " + " ".join(f"{p}/{s}({n})" for p, s, n in b["jobs"]))
         print("tổng ~%d giờ GPU (chưa tính nạp kernel ~3 phút/lô)" % round(sum(b["t"] for b in bs) / 3600, 1))
