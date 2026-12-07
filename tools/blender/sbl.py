@@ -42,6 +42,9 @@ def mat_pbr(name, color, rough=.7, metal=0.0, emit=None, emit_k=0.0):
     return m
 
 
+CLAY = False   # True: bề mặt đất sét — gợn li ti làm lệch ranh sáng/tối + loang màu nhẹ (dự án TÀI CHÍNH bật; WEIRD TOWN giữ nguyên)
+
+
 def mat_toon(name, color, shadow=None, mid=None, steps=(0.30, 0.62), tex=None, uvscale=.5, stripes=None, rim=None, half=None, tex_shade=False, shine=None, smooth=False, gloss=None, ramp_pos=(.34, .78)):
     """Bóng toon 3 bậc theo hướng đèn: tối / vừa / sáng. tex = đường dẫn ảnh RGBA (mặt) dán phẳng lên mặt trước (-Y) của vật có tâm tại gốc cục bộ."""
     m = bpy.data.materials.new(name); m.use_nodes = True; nt = m.node_tree; nt.nodes.clear(); N = nt.nodes
@@ -96,6 +99,13 @@ def mat_toon(name, color, shadow=None, mid=None, steps=(0.30, 0.62), tex=None, u
         rsep = N.new("ShaderNodeRGBToBW"); nt.links.new(rr.outputs["Color"], rsep.inputs["Color"])
         fac = N.new("ShaderNodeMath"); fac.operation = "MULTIPLY"; nt.links.new(rsep.outputs["Val"], fac.inputs[0]); nt.links.new(lit.outputs[0], fac.inputs[1])
         mr = N.new("ShaderNodeMix"); mr.data_type = "RGBA"; mr.blend_type = "MIX"; nt.links.new(fac.outputs[0], mr.inputs["Factor"]); nt.links.new(base, mr.inputs["A"]); mr.inputs["B"].default_value = (*rim, 1); base = mr.outputs["Result"]
+    if CLAY:
+        tc_ = N.new("ShaderNodeTexCoord"); nz = N.new("ShaderNodeTexNoise"); nz.inputs["Scale"].default_value = 16.0; nz.inputs["Detail"].default_value = 5.0; nz.inputs["Roughness"].default_value = .55
+        nt.links.new(tc_.outputs["Object"], nz.inputs["Vector"]); bm = N.new("ShaderNodeBump"); bm.inputs["Strength"].default_value = .55; bm.inputs["Distance"].default_value = .03
+        nt.links.new(nz.outputs["Fac"], bm.inputs["Height"]); nt.links.new(bm.outputs["Normal"], dif.inputs["Normal"])
+        n2 = N.new("ShaderNodeTexNoise"); n2.inputs["Scale"].default_value = 3.2; n2.inputs["Detail"].default_value = 6.0; nt.links.new(tc_.outputs["Object"], n2.inputs["Vector"])
+        mr2 = N.new("ShaderNodeMapRange"); mr2.inputs["To Min"].default_value = .82; mr2.inputs["To Max"].default_value = 1.04; nt.links.new(n2.outputs["Fac"], mr2.inputs["Value"])
+        cm = N.new("ShaderNodeMix"); cm.data_type = "RGBA"; cm.blend_type = "MULTIPLY"; cm.inputs["Factor"].default_value = 1.0; nt.links.new(base, cm.inputs["A"]); nt.links.new(mr2.outputs["Result"], cm.inputs["B"]); base = cm.outputs["Result"]
     nt.links.new(base, out.inputs["Surface"]); return m
 
 
@@ -175,16 +185,16 @@ class Character:
         self.torso = pill(name + "_torso", tw / 2, tl, tuple(self.torso_center)); self.torso.data.materials.append(self.mat_body); outline(self.torso, D * .03)
         self.parts = [self.head, self.torso]; self.tw, self.tl, self.leg, self.R = tw, tl, leg, R; self.arm_len = D * arm_heads
         for o in (self.head, self.torso): o.parent = None
-    def limbs(self, pose=None):
+    def limbs(self, pose=None, lw_k=.026, hand_k=.045):
         """pose: dict(arm_l=[pts rel], arm_r=[...], leg_l=[...], leg_r=[...]) điểm tương đối so với neo; mặc định đứng nghỉ."""
         D, tw = self.D, self.tw; sy = self.torso_center.z + self.tl * .28; cx, cy = self.root.x, self.root.y
         anch = dict(arm_l=Vector((cx - tw / 2 * .98, cy, sy)), arm_r=Vector((cx + tw / 2 * .98, cy, sy)), leg_l=Vector((cx - tw * .22, cy, self.torso_bottom + tw * .22)), leg_r=Vector((cx + tw * .22, cy, self.torso_bottom + tw * .22)))
         L = self.arm_len; rest = dict(arm_l=[(-.05 * D, 0, -.3 * L), (-.22 * D, 0, -.75 * L), (-.3 * D, 0, -L)], arm_r=[(.05 * D, 0, -.3 * L), (.22 * D, 0, -.75 * L), (.3 * D, 0, -L)],
                                       leg_l=[(0, 0, -self.leg * .35), (-.02 * D, 0, -self.leg * .7), (-.05 * D, 0, -self.leg + tw * .22)], leg_r=[(0, 0, -self.leg * .35), (.02 * D, 0, -self.leg * .7), (.05 * D, 0, -self.leg + tw * .22)])
-        pose = {**rest, **(pose or {})}; lw = D * .026
+        pose = {**rest, **(pose or {})}; lw = D * lw_k
         for k, rel in pose.items():
             pts = [tuple(anch[k])] + [tuple(anch[k] + Vector(p)) for p in rel]; o = curve_line(f"{self.name}_{k}", pts, lw); self.parts.append(o)
-            if k.startswith("arm"): h = sphere(f"{self.name}_{k}_hand", D * .045, pts[-1]); h.data.materials.append(o.data.materials[0]); self.parts.append(h)
+            if k.startswith("arm"): h = sphere(f"{self.name}_{k}_hand", D * hand_k, pts[-1]); h.data.materials.append(o.data.materials[0]); self.parts.append(h)
         self.anch = anch; return self
     def add_cap(self, color=(.07, .10, .20), badge=(.95, .78, .2)):
         R = self.R; hc = self.head_c; M_ = mat_toon(self.name + "_capm", color, steps=(.22, .55))

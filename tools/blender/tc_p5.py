@@ -1,0 +1,50 @@
+"""TÀI CHÍNH EP01 — PHẦN 5: ngân hàng có thể lấy tiền gửi cho vay không? (ghi sổ khoản vay tạo tiền gửi). TC_SHOT=a..d"""
+import os, sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from tc_core import *
+SHOTS = {"a": ["Q501", "Q502", "Q503"], "b": ["Q504", "Q505", "Q506", "Q507", "Q508", "Q509"], "c": ["Q510", "Q511", "Q512", "Q513"], "d": ["Q514", "Q515", "Q516"]}
+setup(SHOTS); from tc_core import *   # lấy lại LEN/NF/sc/FONT (import * chỉ chép giá trị lúc import)
+ts = [L(k) for k in SHOTS[SHOT]]
+if SHOT == "a":
+    E.home(); n = A.Actor("ngan", (0, -1.1), emos=("smile", "worry", "joy")); m = A.Actor("minh", (-1.75, -.1), emos=("smile", "wonder")); h = A.Actor("hoa", (1.75, -.1), emos=("smile", "wonder"))
+    E.jar(0, 1.5, 1.6, 1.0, 2.0); txt("QUỸ CHUNG", (0, .4, 2.3), .26, (.14, .26, .52), t=ts[1] + .2, until=ts[2])
+    c1 = E.money("c1", (0, 0, 0), 3, 1.0); c2 = E.money("c2", (0, 0, 0), 3, 1.0); E.drift(c1, ts[1], ts[1] + 2.5, (-1.8, 1.5, 3.2), (-.2, 1.5, 4.2)); E.drift(c2, ts[1] + 1.0, ts[1] + 3.5, (1.8, 1.5, 3.2), (.2, 1.5, 4.2)); E.show(c1, ts[1], ts[1] + 2.6); E.show(c2, ts[1] + 1.0, ts[1] + 3.6)
+    c3 = E.money("c3", (0, 0, 0), 3, 1.0); E.drift(c3, ts[1] + 3.6, ts[1] + 6.0, (0, 1.5, 4.0), (2.4, 1.5, 3.2)); E.show(c3, ts[1] + 3.6, ts[1] + 6.1)
+    tag("NGƯỜI GỬI TIẾT KIỆM", (-1.1, 1.8, 6.6), 2.4, ts[0] + .5, (.14, .45, .25), .2); tag("NGƯỜI ĐI VAY", (1.3, 1.8, 6.6), 2.2, ts[1] + 3.5, (.8, .45, .2), .2)
+    stamp("CHƯA PHẢN ÁNH ĐẦY ĐỦ", (0, 1.0, 7.8), .3, (.85, .2, .2), ts[2] + .5, .0); n.emo(ts[0], "joy"); n.arm_do("r", ts[1], ts[1] + 3, "point_side"); n.emo(ts[2], "worry"); n.arm_do("b", ts[2] + .3, LEN - .3, "shrug")
+    m.arm_do("r", ts[1], ts[1] + 3, "reach"); h.arm_do("l", ts[1] + 1, ts[1] + 3.5, "reach")
+    A.install(FPS); std_cam(3.9, 4.1, 5.0, 4.7, 11.5)
+elif SHOT == "b":
+    E.board_room(); m = A.Actor("minh", (-1.9, -.5), emos=("wonder", "smile", "joy")); n = A.Actor("ngan", (1.9, -.5), emos=("smile", "joy"))
+    hs = E.blk("hs", (1.2, 1.0, .8), (-1.4, 1.8, 8.0), (.95, .88, .6), ol=.02); E.blk("hr", (1.5, 1.2, .2), (-1.4, 1.8, 8.5), (.78, .3, .26), ol=.02); E.pop(hs, ts[1] + .3, FPS, .4)
+    tag("VAY 500 TRIỆU MUA NHÀ", (0, 1.0, 7.0), 3.9, ts[1] + .5, (.14, .26, .52), .24)
+    stamp("ĐÃ PHÊ DUYỆT", (0, 1.0, 6.0), .4, (.14, .55, .25), ts[2] + 1.2, .15); n.emo(ts[2], "joy"); n.arm_do("r", ts[2] + 1.0, ts[2] + 4, "present")
+    E.blk("tl", (.06, .05, 3.2), (0, 1.8, 3.9), (.9, .9, .9)); E.blk("tt", (4.4, .05, .06), (0, 1.8, 5.4), (.9, .9, .9))
+    txt("TÀI SẢN", (-1.1, 1.0, 5.0), .3, (.14, .45, .25), t=ts[3] - .5); txt("NGHĨA VỤ", (1.1, 1.0, 5.0), .3, (.55, .2, .2), t=ts[4] - .5)
+    tag("KHOẢN CHO VAY + 500 triệu", (-1.1, 1.0, 4.2), 2.1, ts[3] + .3, (.14, .45, .25), .16, h=.8); tag("TIỀN GỬI CỦA NGƯỜI VAY + 500 triệu", (1.1, 1.0, 4.2), 2.1, ts[4] + .3, (.55, .2, .2), .14, h=.8)
+    for i in range(6): c = E.coin("c", (1.0 + (i % 3) * .3, 1.0, 3.2 + (i // 3) * .3), .14); E.pop(c, ts[4] + .6 + i * .2, FPS, .3)
+    tag("MỘT CƠ CHẾ TẠO RA TIỀN GỬI", (0, 1.0, 2.7), 4.2, ts[5] + .4, (.14, .26, .52), .22)
+    m.emo(ts[1], "smile"); m.arm_do("b", ts[2] + 1.5, ts[2] + 3.5, "cheer"); m.emo(ts[2] + 1.5, "joy"); n.arm_do("b", ts[4], ts[5], "point_up"); m.head(ts[4], ts[4] + .8, "nod")
+    A.install(FPS); std_cam(4.5, 4.6, 5.2, 4.9, 12)
+elif SHOT == "c":
+    E.board_room(); n = A.Actor("ngan", (-1.9, -.5), emos=("smile", "worry", "joy")); t_ = A.Actor("tam", (1.9, -.5), emos=("smile", "wonder", "worry"))
+    cl = []
+    for i, s in enumerate(["KHẢ NĂNG TRẢ NỢ", "NGUỒN VỐN", "THANH KHOẢN", "YÊU CẦU VỐN", "GIỚI HẠN AN TOÀN"]): cl += tag(s, (0, 1.6, 8.0 - i * .95), 3.8, ts[1] + .4 + i * 1.6 if i else ts[0] + .8, (.14, .26, .52), .24)
+    tag("KHÔNG TẠO TIỀN VÔ HẠN", (0, 1.6, 8.7), 4.0, ts[0] + .2, (.85, .3, .2), .22, until=ts[1])
+    for o in cl: E.show(o, 0, ts[2] - .2)
+    b1 = E.blk("bkA", (1.6, 1.2, 1.4), (-1.5, 2.0, 6.5), (.96, .93, .86), ol=.025); r1 = E.blk("bkAr", (1.9, 1.4, .25), (-1.5, 2.0, 7.3), (.62, .44, .3), ol=.02); b2 = E.blk("bkB", (1.6, 1.2, 1.4), (1.5, 2.0, 6.5), (.86, .9, .96), ol=.025); r2 = E.blk("bkBr", (1.9, 1.4, .25), (1.5, 2.0, 7.3), (.3, .4, .6), ol=.02)
+    for o in (b1, b2, r1, r2): E.show(o, ts[2], None)
+    txt("NGÂN HÀNG CẤP VAY", (-1.5, 1.2, 5.5), .18, (.14, .26, .52), t=ts[2] + .3); txt("NGÂN HÀNG KHÁC", (1.5, 1.2, 5.5), .18, (.14, .26, .52), t=ts[2] + .6)
+    mm = E.money("pay", (0, 0, 0), 4, 1.0); E.drift(mm, ts[2] + 1.0, ts[2] + 4.0, (-1.2, 1.2, 6.5), (1.2, 1.2, 6.5)); E.show(mm, ts[2] + 1.0, ts[2] + 4.2)
+    tag("THANH TOÁN LIÊN NGÂN HÀNG", (0, 1.2, 4.6), 4.2, ts[2] + 1.5, (.2, .45, .62), .22); tag("PHẢI ĐỦ KHẢ NĂNG THANH TOÁN", (0, 1.2, 3.8), 4.4, ts[3] + .6, (.8, .35, .2), .2)
+    n.arm_do("r", ts[1] + .5, ts[1] + 6, "point_side"); n.head(ts[1], ts[1] + .8, "nod"); t_.arm_do("b", ts[2] + 1, ts[2] + 3, "present"); t_.emo(ts[3], "worry"); n.emo(ts[3], "smile")
+    A.install(FPS); std_cam(5.3, 5.5, 5.2, 4.9, 12.5)
+else:
+    E.bank_inside(); E.counter(); n = A.Actor("ngan", (1.1, 2.55), emos=("smile", "joy")); m = A.Actor("minh", (-1.0, .9), emos=("smile", "joy", "think"))
+    for i, s in enumerate(["NGUỒN VỐN", "NỀN TẢNG THANH TOÁN", "HOẠT ĐỘNG ỔN ĐỊNH"]): tag(s, (0, 1.3, 7.0 - i * .9), 3.8, ts[0] + .4 + i * 1.8, (.14, .26, .52), .24, until=ts[1])
+    t2 = txt("TIỀN GỬI ≠ LẤY CỦA NGƯỜI NÀY", (0, 1.3, 7.0), .23, (.14, .26, .52), t=ts[1] + .4); t3 = txt("ĐƯA CHO NGƯỜI KHÁC", (0, 1.3, 6.6), .23, (.14, .26, .52), t=ts[1] + 1.4)
+    stamp("PHỨC TẠP HƠN", (0, 1.3, 5.6), .5, (.85, .2, .2), ts[1] + 3.5, 0)
+    for o in (t2, t3): E.show(o, 0, ts[2])
+    tag("TẬP 02", (0, 1.3, 7.6), 1.8, ts[2] + .3, (.85, .3, .2), .3); tag("CƠ CHẾ TẠO TIỀN", (0, 1.3, 6.7), 3.8, ts[2] + .9, (.14, .26, .52), .3)
+    n.arm_do("r", ts[0], ts[1], "present"); m.head(ts[0], ts[0] + .8, "nod"); n.emo(ts[1], "smile"); m.emo(ts[1], "think"); m.arm_do("l", ts[1], ts[1] + 4, "think"); n.arm_do("b", ts[2], LEN - .2, "wave"); m.arm_do("b", ts[2], LEN - .2, "wave"); m.emo(ts[2], "joy"); n.emo(ts[2], "joy")
+    A.install(FPS); std_cam(3.5, 3.7, 5.0, 4.7, 11)
+finish()

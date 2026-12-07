@@ -1,0 +1,620 @@
+[
+ {
+  "id": "Q201",
+  "part": 2,
+  "text": "Trước tiên, chúng ta cần hiểu một điều có thể khiến nhiều người bất ngờ.",
+  "say": "Trước tiên, chúng ta cần hiểu một điều có thể khiến nhiều người bất ngờ."
+ },
+ {
+  "id": "Q202",
+  "part": 2,
+  "text": "Khi bạn gửi 100 triệu đồng vào ngân hàng, về mặt kế toán, khoản tiền này không đơn giản là một tài sản mà ngân hàng đang giữ hộ bạn.",
+  "say": "Khi bạn gửi một trăm triệu đồng vào ngân hàng, về mặt kế toán, khoản tiền này không đơn giản là một tài sản mà ngân hàng đang giữ hộ bạn."
+ },
+ {
+  "id": "Q203",
+  "part": 2,
+  "text": "Đối với ngân hàng, đó là một khoản nợ.",
+  "say": "Đối với ngân hàng, đó là một khoản nợ."
+ },
+ {
+  "id": "Q204",
+  "part": 2,
+  "text": "Nghe có vẻ khó hiểu, bởi trong suy nghĩ thông thường, gửi tiền vào ngân hàng có nghĩa là bạn đang đưa tài sản cho ngân hàng giữ. Nhưng hãy nhìn từ hai phía.",
+  "say": "Nghe có vẻ khó hiểu, bởi trong suy nghĩ thông thường, gửi tiền vào ngân hàng có nghĩa là bạn đang đưa tài sản cho ngân hàng giữ. Nhưng hãy nhìn từ hai phía."
+ },
+ {
+  "id": "Q205",
+  "part": 2,
+  "text": "Đối với bạn, 100 triệu đồng trong tài khoản là tài sản. Bạn có quyền sử dụng số dư đó để chuyển khoản, thanh toán hoặc rút tiền theo điều kiện của sản phẩm tiền gửi.",
+  "say": "Đối với bạn, một trăm triệu đồng trong tài khoản là tài sản. Bạn có quyền sử dụng số dư đó để chuyển khoản, thanh toán hoặc rút tiền theo điều kiện của sản phẩm tiền gửi."
+ },
+ {
+  "id": "Q206",
+  "part": 2,
+  "text": "Nhưng đối với ngân hàng, 100 triệu đồng ấy là nghĩa vụ phải hoàn trả cho bạn theo thỏa thuận.",
+  "say": "Nhưng đối với ngân hàng, một trăm triệu đồng ấy là nghĩa vụ phải hoàn trả cho bạn theo thỏa thuận."
+ },
+ {
+  "id": "Q207",
+  "part": 2,
+  "text": "Nói cách khác, ngân hàng đang nợ bạn 100 triệu đồng.",
+  "say": "Nói cách khác, ngân hàng đang nợ bạn một trăm triệu đồng."
+ },
+ {
+  "id": "Q208",
+  "part": 2,
+  "text": "Đây chính là điểm quan trọng đầu tiên để hiểu cách ngân hàng hoạt động.",
+  "say": "Đây chính là điểm quan trọng đầu tiên để hiểu cách ngân hàng hoạt động."
+ },
+ {
+  "id": "Q209",
+  "part": 2,
+  "text": "Hãy tưởng tượng bảng cân đối kế toán của ngân hàng giống như một chiếc cân có hai bên.",
+  "say": "Hãy tưởng tượng bảng cân đối kế toán của ngân hàng giống như một chiếc cân có hai bên."
+ },
+ {
+  "id": "Q210",
+  "part": 2,
+  "text": "Một bên là tài sản: tiền mặt, tiền gửi tại ngân hàng trung ương, các khoản cho vay, trái phiếu và những tài sản tài chính khác.",
+  "say": "Một bên là tài sản: tiền mặt, tiền gửi tại ngân hàng trung ương, các khoản cho vay, trái phiếu và những tài sản tài chính khác."
+ },
+ {
+  "id": "Q211",
+  "part": 2,
+  "text": "Bên còn lại là nguồn vốn và nghĩa vụ: tiền gửi của khách hàng, các khoản vay từ tổ chức khác và vốn chủ sở hữu của ngân hàng.",
+  "say": "Bên còn lại là nguồn vốn và nghĩa vụ: tiền gửi của khách hàng, các khoản vay từ tổ chức khác và vốn chủ sở hữu của ngân hàng."
+ },
+ {
+  "id": "Q212",
+  "part": 2,
+  "text": "Khi bạn gửi thêm 100 triệu đồng, số dư tiền gửi của khách hàng tăng lên. Đồng thời, ngân hàng ghi nhận một khoản tiền hoặc tài sản thanh toán tương ứng ở phía tài sản, tùy theo cách khoản tiền được chuyển đến.",
+  "say": "Khi bạn gửi thêm một trăm triệu đồng, số dư tiền gửi của khách hàng tăng lên. Đồng thời, ngân hàng ghi nhận một khoản tiền hoặc tài sản thanh toán tương ứng ở phía tài sản, tùy theo cách khoản tiền được chuyển đến."
+ },
+ {
+  "id": "Q213",
+  "part": 2,
+  "text": "Điều này có nghĩa là ngân hàng vừa nhận thêm nguồn vốn, vừa phát sinh nghĩa vụ phải trả cho người gửi tiền.",
+  "say": "Điều này có nghĩa là ngân hàng vừa nhận thêm nguồn vốn, vừa phát sinh nghĩa vụ phải trả cho người gửi tiền."
+ },
+ {
+  "id": "Q214",
+  "part": 2,
+  "text": "Vậy tại sao ngân hàng lại muốn nhận tiền gửi nếu đó là một khoản nợ?",
+  "say": "Vậy tại sao ngân hàng lại muốn nhận tiền gửi nếu đó là một khoản nợ?"
+ },
+ {
+  "id": "Q215",
+  "part": 2,
+  "text": "Bởi vì không phải mọi khoản nợ đều giống nhau.",
+  "say": "Bởi vì không phải mọi khoản nợ đều giống nhau."
+ },
+ {
+  "id": "Q216",
+  "part": 2,
+  "text": "Tiền gửi từ khách hàng có thể trở thành một nguồn vốn quan trọng để ngân hàng tài trợ cho hoạt động kinh doanh. Ngân hàng có thể sử dụng cơ cấu nguồn vốn đó để xây dựng danh mục tài sản sinh lời, trong đó có các khoản cho vay.",
+  "say": "Tiền gửi từ khách hàng có thể trở thành một nguồn vốn quan trọng để ngân hàng tài trợ cho hoạt động kinh doanh. Ngân hàng có thể sử dụng cơ cấu nguồn vốn đó để xây dựng danh mục tài sản sinh lời, trong đó có các khoản cho vay."
+ },
+ {
+  "id": "Q217",
+  "part": 2,
+  "text": "Và đây chính là nơi mô hình kinh doanh ngân hàng bắt đầu tạo ra lợi nhuận.",
+  "say": "Và đây chính là nơi mô hình kinh doanh ngân hàng bắt đầu tạo ra lợi nhuận."
+ },
+ {
+  "id": "Q301",
+  "part": 3,
+  "text": "Một trong những hoạt động cốt lõi của ngân hàng thương mại là nhận tiền gửi và cấp tín dụng.",
+  "say": "Một trong những hoạt động cốt lõi của ngân hàng thương mại là nhận tiền gửi và cấp tín dụng."
+ },
+ {
+  "id": "Q302",
+  "part": 3,
+  "text": "Ngân hàng trả lãi cho người gửi tiền, sau đó sử dụng nguồn vốn của mình để tài trợ cho những tài sản có khả năng sinh lời, chẳng hạn như khoản vay mua nhà, vay kinh doanh hoặc cho vay tiêu dùng.",
+  "say": "Ngân hàng trả lãi cho người gửi tiền, sau đó sử dụng nguồn vốn của mình để tài trợ cho những tài sản có khả năng sinh lời, chẳng hạn như khoản vay mua nhà, vay kinh doanh hoặc cho vay tiêu dùng."
+ },
+ {
+  "id": "Q303",
+  "part": 3,
+  "text": "Thông thường, lãi suất mà ngân hàng thu được từ các khoản cho vay sẽ cao hơn chi phí lãi suất mà ngân hàng phải trả cho nguồn vốn huy động.",
+  "say": "Thông thường, lãi suất mà ngân hàng thu được từ các khoản cho vay sẽ cao hơn chi phí lãi suất mà ngân hàng phải trả cho nguồn vốn huy động."
+ },
+ {
+  "id": "Q304",
+  "part": 3,
+  "text": "Khoảng chênh lệch này là một thành phần quan trọng tạo nên thu nhập lãi thuần của ngân hàng.",
+  "say": "Khoảng chênh lệch này là một thành phần quan trọng tạo nên thu nhập lãi thuần của ngân hàng."
+ },
+ {
+  "id": "Q305",
+  "part": 3,
+  "text": "Hãy xem một ví dụ đơn giản.",
+  "say": "Hãy xem một ví dụ đơn giản."
+ },
+ {
+  "id": "Q306",
+  "part": 3,
+  "text": "Giả sử một ngân hàng huy động được một nguồn tiền gửi ổn định có giá trị 100 tỷ đồng. Để dễ hình dung, ta giả định chi phí lãi suất bình quân của nguồn vốn này là 4% mỗi năm.",
+  "say": "Giả sử một ngân hàng huy động được một nguồn tiền gửi ổn định có giá trị một trăm tỷ đồng. Để dễ hình dung, ta giả định chi phí lãi suất bình quân của nguồn vốn này là bốn phần trăm mỗi năm."
+ },
+ {
+  "id": "Q307",
+  "part": 3,
+  "text": "Như vậy, chi phí lãi phải trả tương ứng trong một năm là: 100 tỷ đồng nhân với 4%, bằng 4 tỷ đồng.",
+  "say": "Như vậy, chi phí lãi phải trả tương ứng trong một năm là: một trăm tỷ đồng nhân với bốn phần trăm, bằng bốn tỷ đồng."
+ },
+ {
+  "id": "Q308",
+  "part": 3,
+  "text": "Bây giờ, giả sử ngân hàng sử dụng một lượng tài sản sinh lời tương ứng để tài trợ cho các khoản vay với mức lợi suất bình quân 9% mỗi năm.",
+  "say": "Bây giờ, giả sử ngân hàng sử dụng một lượng tài sản sinh lời tương ứng để tài trợ cho các khoản vay với mức lợi suất bình quân chín phần trăm mỗi năm."
+ },
+ {
+  "id": "Q309",
+  "part": 3,
+  "text": "Thu nhập lãi giả định từ phần tài sản đó là: 100 tỷ đồng nhân với 9%, bằng 9 tỷ đồng.",
+  "say": "Thu nhập lãi giả định từ phần tài sản đó là: một trăm tỷ đồng nhân với chín phần trăm, bằng chín tỷ đồng."
+ },
+ {
+  "id": "Q310",
+  "part": 3,
+  "text": "Lấy 9 tỷ đồng thu nhập lãi trừ đi 4 tỷ đồng chi phí lãi, chúng ta có 5 tỷ đồng chênh lệch.",
+  "say": "Lấy chín tỷ đồng thu nhập lãi trừ đi bốn tỷ đồng chi phí lãi, chúng ta có năm tỷ đồng chênh lệch."
+ },
+ {
+  "id": "Q311",
+  "part": 3,
+  "text": "Đó là một cách đơn giản để hình dung sức hấp dẫn của hoạt động kinh doanh dựa trên chênh lệch lãi suất.",
+  "say": "Đó là một cách đơn giản để hình dung sức hấp dẫn của hoạt động kinh doanh dựa trên chênh lệch lãi suất."
+ },
+ {
+  "id": "Q312",
+  "part": 3,
+  "text": "Nhưng cần nhấn mạnh: đây là ví dụ minh họa, không có nghĩa ngân hàng có thể lấy đúng 100 tỷ đồng tiền gửi này, tách riêng ra và cho vay toàn bộ với lãi suất 9%.",
+  "say": "Nhưng cần nhấn mạnh: đây là ví dụ minh họa, không có nghĩa ngân hàng có thể lấy đúng một trăm tỷ đồng tiền gửi này, tách riêng ra và cho vay toàn bộ với lãi suất chín phần trăm."
+ },
+ {
+  "id": "Q313",
+  "part": 3,
+  "text": "Trên thực tế, ngân hàng quản lý một bảng cân đối kế toán tổng thể. Tiền gửi, vốn chủ sở hữu, các khoản vay từ tổ chức khác và nhiều nguồn vốn khác được kết hợp để tài trợ cho danh mục tài sản của ngân hàng.",
+  "say": "Trên thực tế, ngân hàng quản lý một bảng cân đối kế toán tổng thể. Tiền gửi, vốn chủ sở hữu, các khoản vay từ tổ chức khác và nhiều nguồn vốn khác được kết hợp để tài trợ cho danh mục tài sản của ngân hàng."
+ },
+ {
+  "id": "Q314",
+  "part": 3,
+  "text": "Ngoài ra, ngân hàng còn phải quản lý thanh khoản, đáp ứng các yêu cầu an toàn vốn và duy trì khả năng thanh toán.",
+  "say": "Ngoài ra, ngân hàng còn phải quản lý thanh khoản, đáp ứng các yêu cầu an toàn vốn và duy trì khả năng thanh toán."
+ },
+ {
+  "id": "Q315",
+  "part": 3,
+  "text": "Vì vậy, 5 tỷ đồng trong ví dụ trên cũng chưa phải lợi nhuận cuối cùng.",
+  "say": "Vì vậy, năm tỷ đồng trong ví dụ trên cũng chưa phải lợi nhuận cuối cùng."
+ },
+ {
+  "id": "Q316",
+  "part": 3,
+  "text": "Ngân hàng vẫn phải trả chi phí nhân sự, vận hành hệ thống, công nghệ, chi nhánh, quản lý rủi ro và đặc biệt là chi phí dự phòng cho những khoản vay có nguy cơ không thu hồi được.",
+  "say": "Ngân hàng vẫn phải trả chi phí nhân sự, vận hành hệ thống, công nghệ, chi nhánh, quản lý rủi ro và đặc biệt là chi phí dự phòng cho những khoản vay có nguy cơ không thu hồi được."
+ },
+ {
+  "id": "Q317",
+  "part": 3,
+  "text": "Đây là lý do tại sao chênh lệch giữa lãi suất cho vay và lãi suất tiền gửi không thể được xem là toàn bộ lợi nhuận của ngân hàng.",
+  "say": "Đây là lý do tại sao chênh lệch giữa lãi suất cho vay và lãi suất tiền gửi không thể được xem là toàn bộ lợi nhuận của ngân hàng."
+ },
+ {
+  "id": "Q318",
+  "part": 3,
+  "text": "Trong ngành ngân hàng, người ta thường quan tâm đến một chỉ số gọi là biên lãi ròng, hay Net Interest Margin, viết tắt là NIM.",
+  "say": "Trong ngành ngân hàng, người ta thường quan tâm đến một chỉ số gọi là biên lãi ròng, hay Net Interest Margin, viết tắt là N.I.M."
+ },
+ {
+  "id": "Q319",
+  "part": 3,
+  "text": "Chỉ số này phản ánh phần thu nhập lãi thuần so với tài sản sinh lời bình quân.",
+  "say": "Chỉ số này phản ánh phần thu nhập lãi thuần so với tài sản sinh lời bình quân."
+ },
+ {
+  "id": "Q320",
+  "part": 3,
+  "text": "Nói đơn giản, NIM giúp chúng ta hình dung ngân hàng tạo ra bao nhiêu thu nhập lãi thuần từ quy mô tài sản có khả năng sinh lời của mình.",
+  "say": "Nói đơn giản, N.I.M giúp chúng ta hình dung ngân hàng tạo ra bao nhiêu thu nhập lãi thuần từ quy mô tài sản có khả năng sinh lời của mình."
+ },
+ {
+  "id": "Q321",
+  "part": 3,
+  "text": "Một ngân hàng có NIM cao chưa chắc đã là ngân hàng tốt nhất. Bởi mức lợi suất cao đôi khi đi kèm với rủi ro tín dụng lớn hơn.",
+  "say": "Một ngân hàng có N.I.M cao chưa chắc đã là ngân hàng tốt nhất. Bởi mức lợi suất cao đôi khi đi kèm với rủi ro tín dụng lớn hơn."
+ },
+ {
+  "id": "Q322",
+  "part": 3,
+  "text": "Và đây là một trong những nghịch lý thú vị của ngành ngân hàng: kiếm được nhiều tiền từ cho vay không chỉ phụ thuộc vào việc thu lãi cao, mà còn phụ thuộc vào khả năng thu hồi được khoản tiền đã cho vay.",
+  "say": "Và đây là một trong những nghịch lý thú vị của ngành ngân hàng: kiếm được nhiều tiền từ cho vay không chỉ phụ thuộc vào việc thu lãi cao, mà còn phụ thuộc vào khả năng thu hồi được khoản tiền đã cho vay."
+ },
+ {
+  "id": "Q401",
+  "part": 4,
+  "text": "Nếu bạn nghĩ ngân hàng chỉ kiếm tiền bằng cách nhận tiền gửi lãi suất thấp rồi cho vay lãi suất cao, bạn mới chỉ nhìn thấy một phần của bức tranh.",
+  "say": "Nếu bạn nghĩ ngân hàng chỉ kiếm tiền bằng cách nhận tiền gửi lãi suất thấp rồi cho vay lãi suất cao, bạn mới chỉ nhìn thấy một phần của bức tranh."
+ },
+ {
+  "id": "Q402",
+  "part": 4,
+  "text": "Trên thực tế, ngân hàng còn có nhiều nguồn thu khác.",
+  "say": "Trên thực tế, ngân hàng còn có nhiều nguồn thu khác."
+ },
+ {
+  "id": "Q403",
+  "part": 4,
+  "text": "Nguồn thu thứ nhất là phí dịch vụ.",
+  "say": "Nguồn thu thứ nhất là phí dịch vụ."
+ },
+ {
+  "id": "Q404",
+  "part": 4,
+  "text": "Mỗi ngày, hàng triệu người sử dụng ngân hàng để chuyển tiền, thanh toán hóa đơn, quản lý tài khoản, sử dụng thẻ và thực hiện các giao dịch khác.",
+  "say": "Mỗi ngày, hàng triệu người sử dụng ngân hàng để chuyển tiền, thanh toán hóa đơn, quản lý tài khoản, sử dụng thẻ và thực hiện các giao dịch khác."
+ },
+ {
+  "id": "Q405",
+  "part": 4,
+  "text": "Tùy từng loại dịch vụ và biểu phí, ngân hàng có thể thu phí từ khách hàng hoặc đối tác liên quan.",
+  "say": "Tùy từng loại dịch vụ và biểu phí, ngân hàng có thể thu phí từ khách hàng hoặc đối tác liên quan."
+ },
+ {
+  "id": "Q406",
+  "part": 4,
+  "text": "Một khoản phí nhỏ có thể không đáng kể đối với từng cá nhân. Nhưng khi nhân lên hàng triệu giao dịch, doanh thu từ dịch vụ có thể trở thành một nguồn thu quan trọng.",
+  "say": "Một khoản phí nhỏ có thể không đáng kể đối với từng cá nhân. Nhưng khi nhân lên hàng triệu giao dịch, doanh thu từ dịch vụ có thể trở thành một nguồn thu quan trọng."
+ },
+ {
+  "id": "Q407",
+  "part": 4,
+  "text": "Nguồn thu thứ hai đến từ hoạt động thẻ và thanh toán.",
+  "say": "Nguồn thu thứ hai đến từ hoạt động thẻ và thanh toán."
+ },
+ {
+  "id": "Q408",
+  "part": 4,
+  "text": "Khi bạn thanh toán bằng thẻ tại một cửa hàng, giao dịch có thể liên quan đến ngân hàng phát hành thẻ, ngân hàng thanh toán, tổ chức thẻ và đơn vị chấp nhận thanh toán.",
+  "say": "Khi bạn thanh toán bằng thẻ tại một cửa hàng, giao dịch có thể liên quan đến ngân hàng phát hành thẻ, ngân hàng thanh toán, tổ chức thẻ và đơn vị chấp nhận thanh toán."
+ },
+ {
+  "id": "Q409",
+  "part": 4,
+  "text": "Trong hệ thống đó, có thể phát sinh các khoản phí được phân chia giữa những bên tham gia theo thỏa thuận.",
+  "say": "Trong hệ thống đó, có thể phát sinh các khoản phí được phân chia giữa những bên tham gia theo thỏa thuận."
+ },
+ {
+  "id": "Q410",
+  "part": 4,
+  "text": "Điều đáng chú ý là người sử dụng thẻ không phải lúc nào cũng trực tiếp trả toàn bộ khoản phí này. Một số chi phí được tính cho đơn vị chấp nhận thanh toán hoặc được phân bổ theo cơ chế của mạng lưới thanh toán.",
+  "say": "Điều đáng chú ý là người sử dụng thẻ không phải lúc nào cũng trực tiếp trả toàn bộ khoản phí này. Một số chi phí được tính cho đơn vị chấp nhận thanh toán hoặc được phân bổ theo cơ chế của mạng lưới thanh toán."
+ },
+ {
+  "id": "Q411",
+  "part": 4,
+  "text": "Nguồn thu thứ ba là hoạt động kinh doanh ngoại hối.",
+  "say": "Nguồn thu thứ ba là hoạt động kinh doanh ngoại hối."
+ },
+ {
+  "id": "Q412",
+  "part": 4,
+  "text": "Hãy tưởng tượng một doanh nghiệp Việt Nam cần thanh toán cho nhà cung cấp ở nước ngoài bằng đô la Mỹ.",
+  "say": "Hãy tưởng tượng một doanh nghiệp Việt Nam cần thanh toán cho nhà cung cấp ở nước ngoài bằng đô la Mỹ."
+ },
+ {
+  "id": "Q413",
+  "part": 4,
+  "text": "Doanh nghiệp có thể cần mua ngoại tệ thông qua ngân hàng. Trong quá trình cung cấp dịch vụ, ngân hàng có thể thu phí hoặc có doanh thu từ chênh lệch tỷ giá mua và bán.",
+  "say": "Doanh nghiệp có thể cần mua ngoại tệ thông qua ngân hàng. Trong quá trình cung cấp dịch vụ, ngân hàng có thể thu phí hoặc có doanh thu từ chênh lệch tỷ giá mua và bán."
+ },
+ {
+  "id": "Q414",
+  "part": 4,
+  "text": "Tuy nhiên, hoạt động ngoại hối cũng đi kèm rủi ro biến động tỷ giá. Ngân hàng phải quản lý trạng thái ngoại tệ và tuân thủ các quy định liên quan.",
+  "say": "Tuy nhiên, hoạt động ngoại hối cũng đi kèm rủi ro biến động tỷ giá. Ngân hàng phải quản lý trạng thái ngoại tệ và tuân thủ các quy định liên quan."
+ },
+ {
+  "id": "Q415",
+  "part": 4,
+  "text": "Nguồn thu thứ tư là hoạt động đầu tư và kinh doanh tài sản tài chính.",
+  "say": "Nguồn thu thứ tư là hoạt động đầu tư và kinh doanh tài sản tài chính."
+ },
+ {
+  "id": "Q416",
+  "part": 4,
+  "text": "Ngân hàng có thể nắm giữ trái phiếu, giấy tờ có giá và các tài sản tài chính khác phù hợp với quy định và chiến lược quản lý tài sản, nguồn vốn.",
+  "say": "Ngân hàng có thể nắm giữ trái phiếu, giấy tờ có giá và các tài sản tài chính khác phù hợp với quy định và chiến lược quản lý tài sản, nguồn vốn."
+ },
+ {
+  "id": "Q417",
+  "part": 4,
+  "text": "Những tài sản này có thể tạo ra thu nhập lãi, cổ tức hoặc lợi nhuận từ hoạt động mua bán, nhưng cũng có thể phát sinh thua lỗ khi giá trị tài sản biến động.",
+  "say": "Những tài sản này có thể tạo ra thu nhập lãi, cổ tức hoặc lợi nhuận từ hoạt động mua bán, nhưng cũng có thể phát sinh thua lỗ khi giá trị tài sản biến động."
+ },
+ {
+  "id": "Q418",
+  "part": 4,
+  "text": "Như vậy, ngân hàng không chỉ là nơi nhận tiền gửi và cho vay.",
+  "say": "Như vậy, ngân hàng không chỉ là nơi nhận tiền gửi và cho vay."
+ },
+ {
+  "id": "Q419",
+  "part": 4,
+  "text": "Đó còn là một tổ chức cung cấp dịch vụ thanh toán, trung gian tài chính và quản lý tài sản, hoạt động trong một hệ thống có sự liên kết chặt chẽ với toàn bộ nền kinh tế.",
+  "say": "Đó còn là một tổ chức cung cấp dịch vụ thanh toán, trung gian tài chính và quản lý tài sản, hoạt động trong một hệ thống có sự liên kết chặt chẽ với toàn bộ nền kinh tế."
+ },
+ {
+  "id": "Q501",
+  "part": 5,
+  "text": "Đây là phần dễ gây hiểu lầm nhất.",
+  "say": "Đây là phần dễ gây hiểu lầm nhất."
+ },
+ {
+  "id": "Q502",
+  "part": 5,
+  "text": "Trong suy nghĩ phổ biến, ngân hàng nhận tiền từ người gửi tiết kiệm, gom lại thành một quỹ, rồi lấy tiền trong quỹ đó cho người khác vay.",
+  "say": "Trong suy nghĩ phổ biến, ngân hàng nhận tiền từ người gửi tiết kiệm, gom lại thành một quỹ, rồi lấy tiền trong quỹ đó cho người khác vay."
+ },
+ {
+  "id": "Q503",
+  "part": 5,
+  "text": "Cách mô tả này giúp người mới hình dung hoạt động ngân hàng, nhưng chưa phản ánh đầy đủ cơ chế tiền tệ hiện đại.",
+  "say": "Cách mô tả này giúp người mới hình dung hoạt động ngân hàng, nhưng chưa phản ánh đầy đủ cơ chế tiền tệ hiện đại."
+ },
+ {
+  "id": "Q504",
+  "part": 5,
+  "text": "Khi một ngân hàng cấp một khoản vay mới, thông thường ngân hàng đồng thời ghi nhận một khoản cho vay ở phía tài sản và ghi có một khoản tiền gửi tương ứng vào tài khoản người vay ở phía nghĩa vụ.",
+  "say": "Khi một ngân hàng cấp một khoản vay mới, thông thường ngân hàng đồng thời ghi nhận một khoản cho vay ở phía tài sản và ghi có một khoản tiền gửi tương ứng vào tài khoản người vay ở phía nghĩa vụ."
+ },
+ {
+  "id": "Q505",
+  "part": 5,
+  "text": "Ví dụ, bạn vay ngân hàng 500 triệu đồng để mua nhà.",
+  "say": "Ví dụ, bạn vay ngân hàng năm trăm triệu đồng để mua nhà."
+ },
+ {
+  "id": "Q506",
+  "part": 5,
+  "text": "Ngân hàng phê duyệt khoản vay và ghi có 500 triệu đồng vào tài khoản của bạn, hoặc thực hiện thanh toán cho bên bán theo thỏa thuận.",
+  "say": "Ngân hàng phê duyệt khoản vay và ghi có năm trăm triệu đồng vào tài khoản của bạn, hoặc thực hiện thanh toán cho bên bán theo thỏa thuận."
+ },
+ {
+  "id": "Q507",
+  "part": 5,
+  "text": "Ở phía ngân hàng, khoản cho vay 500 triệu đồng trở thành một tài sản: người vay có nghĩa vụ hoàn trả gốc và lãi.",
+  "say": "Ở phía ngân hàng, khoản cho vay năm trăm triệu đồng trở thành một tài sản: người vay có nghĩa vụ hoàn trả gốc và lãi."
+ },
+ {
+  "id": "Q508",
+  "part": 5,
+  "text": "Đồng thời, số dư tiền gửi được tạo ra trong hệ thống ngân hàng tăng lên tương ứng tại thời điểm ghi nhận khoản vay, tùy theo cách thức giải ngân và thanh toán.",
+  "say": "Đồng thời, số dư tiền gửi được tạo ra trong hệ thống ngân hàng tăng lên tương ứng tại thời điểm ghi nhận khoản vay, tùy theo cách thức giải ngân và thanh toán."
+ },
+ {
+  "id": "Q509",
+  "part": 5,
+  "text": "Đó là một trong những cơ chế tạo ra tiền gửi trong nền kinh tế hiện đại.",
+  "say": "Đó là một trong những cơ chế tạo ra tiền gửi trong nền kinh tế hiện đại."
+ },
+ {
+  "id": "Q510",
+  "part": 5,
+  "text": "Điều này không có nghĩa ngân hàng có thể tạo ra tiền vô hạn hoặc muốn cho ai vay bao nhiêu cũng được.",
+  "say": "Điều này không có nghĩa ngân hàng có thể tạo ra tiền vô hạn hoặc muốn cho ai vay bao nhiêu cũng được."
+ },
+ {
+  "id": "Q511",
+  "part": 5,
+  "text": "Ngân hàng phải đánh giá khả năng trả nợ của khách hàng, cân đối nguồn vốn, quản lý thanh khoản, đáp ứng yêu cầu vốn và tuân thủ các giới hạn an toàn.",
+  "say": "Ngân hàng phải đánh giá khả năng trả nợ của khách hàng, cân đối nguồn vốn, quản lý thanh khoản, đáp ứng yêu cầu vốn và tuân thủ các giới hạn an toàn."
+ },
+ {
+  "id": "Q512",
+  "part": 5,
+  "text": "Hơn nữa, khi người vay sử dụng số tiền đó để thanh toán cho một người có tài khoản tại ngân hàng khác, ngân hàng cấp tín dụng còn phải thực hiện thanh toán giữa các ngân hàng.",
+  "say": "Hơn nữa, khi người vay sử dụng số tiền đó để thanh toán cho một người có tài khoản tại ngân hàng khác, ngân hàng cấp tín dụng còn phải thực hiện thanh toán giữa các ngân hàng."
+ },
+ {
+  "id": "Q513",
+  "part": 5,
+  "text": "Nếu dòng tiền rời khỏi ngân hàng, ngân hàng đó phải có khả năng đáp ứng nghĩa vụ thanh toán tương ứng.",
+  "say": "Nếu dòng tiền rời khỏi ngân hàng, ngân hàng đó phải có khả năng đáp ứng nghĩa vụ thanh toán tương ứng."
+ },
+ {
+  "id": "Q514",
+  "part": 5,
+  "text": "Vì vậy, tiền gửi của khách hàng vẫn rất quan trọng: nó là một nguồn vốn, một phần nền tảng thanh toán và một yếu tố giúp ngân hàng duy trì hoạt động ổn định.",
+  "say": "Vì vậy, tiền gửi của khách hàng vẫn rất quan trọng: nó là một nguồn vốn, một phần nền tảng thanh toán và một yếu tố giúp ngân hàng duy trì hoạt động ổn định."
+ },
+ {
+  "id": "Q515",
+  "part": 5,
+  "text": "Điểm cần nhớ là mối quan hệ giữa tiền gửi và cho vay phức tạp hơn câu chuyện ngân hàng chỉ lấy tiền của người này đưa cho người khác.",
+  "say": "Điểm cần nhớ là mối quan hệ giữa tiền gửi và cho vay phức tạp hơn câu chuyện ngân hàng chỉ lấy tiền của người này đưa cho người khác."
+ },
+ {
+  "id": "Q516",
+  "part": 5,
+  "text": "Chúng ta sẽ tiếp tục đào sâu cơ chế tạo tiền này trong tập tiếp theo của series.",
+  "say": "Chúng ta sẽ tiếp tục đào sâu cơ chế tạo tiền này trong tập tiếp theo của series."
+ },
+ {
+  "id": "Q601",
+  "part": 6,
+  "text": "Đến đây, có thể bạn sẽ nghĩ rằng kinh doanh ngân hàng là một mô hình quá hấp dẫn.",
+  "say": "Đến đây, có thể bạn sẽ nghĩ rằng kinh doanh ngân hàng là một mô hình quá hấp dẫn."
+ },
+ {
+  "id": "Q602",
+  "part": 6,
+  "text": "Ngân hàng trả lãi thấp, thu lãi cao, thu thêm phí dịch vụ và còn có thể kiếm tiền từ đầu tư.",
+  "say": "Ngân hàng trả lãi thấp, thu lãi cao, thu thêm phí dịch vụ và còn có thể kiếm tiền từ đầu tư."
+ },
+ {
+  "id": "Q603",
+  "part": 6,
+  "text": "Nhưng tại sao ngân hàng vẫn có thể thua lỗ, thậm chí phá sản?",
+  "say": "Nhưng tại sao ngân hàng vẫn có thể thua lỗ, thậm chí phá sản?"
+ },
+ {
+  "id": "Q604",
+  "part": 6,
+  "text": "Câu trả lời nằm ở rủi ro.",
+  "say": "Câu trả lời nằm ở rủi ro."
+ },
+ {
+  "id": "Q605",
+  "part": 6,
+  "text": "Hãy tưởng tượng ngân hàng cho một doanh nghiệp vay 100 tỷ đồng để mở rộng sản xuất.",
+  "say": "Hãy tưởng tượng ngân hàng cho một doanh nghiệp vay một trăm tỷ đồng để mở rộng sản xuất."
+ },
+ {
+  "id": "Q606",
+  "part": 6,
+  "text": "Ban đầu, doanh nghiệp hoạt động tốt. Ngân hàng thu lãi đúng hạn và khoản vay được xem là một tài sản sinh lời.",
+  "say": "Ban đầu, doanh nghiệp hoạt động tốt. Ngân hàng thu lãi đúng hạn và khoản vay được xem là một tài sản sinh lời."
+ },
+ {
+  "id": "Q607",
+  "part": 6,
+  "text": "Nhưng sau đó, thị trường suy thoái. Đơn hàng giảm mạnh, doanh thu của doanh nghiệp sụt giảm, dòng tiền không đủ để trả nợ.",
+  "say": "Nhưng sau đó, thị trường suy thoái. Đơn hàng giảm mạnh, doanh thu của doanh nghiệp sụt giảm, dòng tiền không đủ để trả nợ."
+ },
+ {
+  "id": "Q608",
+  "part": 6,
+  "text": "Doanh nghiệp bắt đầu chậm trả lãi, rồi không thể hoàn trả khoản vay.",
+  "say": "Doanh nghiệp bắt đầu chậm trả lãi, rồi không thể hoàn trả khoản vay."
+ },
+ {
+  "id": "Q609",
+  "part": 6,
+  "text": "Lúc này, khoản tài sản mà ngân hàng từng kỳ vọng tạo ra thu nhập lại có nguy cơ trở thành tổn thất.",
+  "say": "Lúc này, khoản tài sản mà ngân hàng từng kỳ vọng tạo ra thu nhập lại có nguy cơ trở thành tổn thất."
+ },
+ {
+  "id": "Q610",
+  "part": 6,
+  "text": "Ngân hàng phải đánh giá chất lượng khoản vay, trích lập dự phòng theo quy định và có thể phải ghi nhận chi phí tổn thất tín dụng.",
+  "say": "Ngân hàng phải đánh giá chất lượng khoản vay, trích lập dự phòng theo quy định và có thể phải ghi nhận chi phí tổn thất tín dụng."
+ },
+ {
+  "id": "Q611",
+  "part": 6,
+  "text": "Nếu những khoản vay xấu tăng lên quá nhiều, lợi nhuận có thể bị bào mòn rất nhanh.",
+  "say": "Nếu những khoản vay xấu tăng lên quá nhiều, lợi nhuận có thể bị bào mòn rất nhanh."
+ },
+ {
+  "id": "Q612",
+  "part": 6,
+  "text": "Không chỉ có rủi ro tín dụng, ngân hàng còn đối mặt với rủi ro thanh khoản.",
+  "say": "Không chỉ có rủi ro tín dụng, ngân hàng còn đối mặt với rủi ro thanh khoản."
+ },
+ {
+  "id": "Q613",
+  "part": 6,
+  "text": "Giả sử nhiều khách hàng cùng lúc muốn rút tiền hoặc chuyển tiền ra khỏi ngân hàng, trong khi một phần lớn tài sản của ngân hàng đang nằm trong các khoản cho vay dài hạn.",
+  "say": "Giả sử nhiều khách hàng cùng lúc muốn rút tiền hoặc chuyển tiền ra khỏi ngân hàng, trong khi một phần lớn tài sản của ngân hàng đang nằm trong các khoản cho vay dài hạn."
+ },
+ {
+  "id": "Q614",
+  "part": 6,
+  "text": "Ngân hàng không thể ngay lập tức thu hồi tất cả các khoản vay đó để đáp ứng nhu cầu thanh toán.",
+  "say": "Ngân hàng không thể ngay lập tức thu hồi tất cả các khoản vay đó để đáp ứng nhu cầu thanh toán."
+ },
+ {
+  "id": "Q615",
+  "part": 6,
+  "text": "Đây là lý do ngân hàng phải quản lý chặt chẽ kỳ hạn tài sản và nguồn vốn, đồng thời duy trì những tài sản có tính thanh khoản phù hợp.",
+  "say": "Đây là lý do ngân hàng phải quản lý chặt chẽ kỳ hạn tài sản và nguồn vốn, đồng thời duy trì những tài sản có tính thanh khoản phù hợp."
+ },
+ {
+  "id": "Q616",
+  "part": 6,
+  "text": "Ngoài ra còn có rủi ro lãi suất.",
+  "say": "Ngoài ra còn có rủi ro lãi suất."
+ },
+ {
+  "id": "Q617",
+  "part": 6,
+  "text": "Nếu chi phí huy động vốn tăng nhanh trong khi lãi suất thu được từ các khoản cho vay chưa thể điều chỉnh tương ứng, biên lợi nhuận của ngân hàng có thể bị thu hẹp.",
+  "say": "Nếu chi phí huy động vốn tăng nhanh trong khi lãi suất thu được từ các khoản cho vay chưa thể điều chỉnh tương ứng, biên lợi nhuận của ngân hàng có thể bị thu hẹp."
+ },
+ {
+  "id": "Q618",
+  "part": 6,
+  "text": "Và khi giá trị tài sản tài chính biến động, ngân hàng còn có thể chịu thêm tổn thất từ danh mục đầu tư.",
+  "say": "Và khi giá trị tài sản tài chính biến động, ngân hàng còn có thể chịu thêm tổn thất từ danh mục đầu tư."
+ },
+ {
+  "id": "Q619",
+  "part": 6,
+  "text": "Nói cách khác, ngân hàng kiếm tiền bằng cách chấp nhận và quản lý rủi ro tài chính.",
+  "say": "Nói cách khác, ngân hàng kiếm tiền bằng cách chấp nhận và quản lý rủi ro tài chính."
+ },
+ {
+  "id": "Q620",
+  "part": 6,
+  "text": "Một ngân hàng tốt không đơn thuần là ngân hàng cho vay nhiều nhất hay thu lãi cao nhất. Đó phải là ngân hàng biết lựa chọn khách hàng, định giá rủi ro, quản lý thanh khoản và duy trì khả năng thanh toán trong cả những giai đoạn khó khăn.",
+  "say": "Một ngân hàng tốt không đơn thuần là ngân hàng cho vay nhiều nhất hay thu lãi cao nhất. Đó phải là ngân hàng biết lựa chọn khách hàng, định giá rủi ro, quản lý thanh khoản và duy trì khả năng thanh toán trong cả những giai đoạn khó khăn."
+ },
+ {
+  "id": "Q701",
+  "part": 7,
+  "text": "Vậy ngân hàng thực sự kiếm tiền bằng cách nào từ tiền gửi của bạn?",
+  "say": "Vậy ngân hàng thực sự kiếm tiền bằng cách nào từ tiền gửi của bạn?"
+ },
+ {
+  "id": "Q702",
+  "part": 7,
+  "text": "Câu trả lời không chỉ nằm ở khoản chênh lệch giữa lãi suất tiền gửi và lãi suất cho vay.",
+  "say": "Câu trả lời không chỉ nằm ở khoản chênh lệch giữa lãi suất tiền gửi và lãi suất cho vay."
+ },
+ {
+  "id": "Q703",
+  "part": 7,
+  "text": "Tiền gửi giúp ngân hàng xây dựng nguồn vốn và duy trì hoạt động thanh toán. Ngân hàng sử dụng bảng cân đối kế toán để phân bổ nguồn lực vào các tài sản sinh lời, trong đó có những khoản tín dụng dành cho cá nhân và doanh nghiệp.",
+  "say": "Tiền gửi giúp ngân hàng xây dựng nguồn vốn và duy trì hoạt động thanh toán. Ngân hàng sử dụng bảng cân đối kế toán để phân bổ nguồn lực vào các tài sản sinh lời, trong đó có những khoản tín dụng dành cho cá nhân và doanh nghiệp."
+ },
+ {
+  "id": "Q704",
+  "part": 7,
+  "text": "Từ hoạt động đó, ngân hàng tạo ra thu nhập lãi. Bên cạnh đó là phí dịch vụ, thanh toán, ngoại hối và các hoạt động tài chính khác.",
+  "say": "Từ hoạt động đó, ngân hàng tạo ra thu nhập lãi. Bên cạnh đó là phí dịch vụ, thanh toán, ngoại hối và các hoạt động tài chính khác."
+ },
+ {
+  "id": "Q705",
+  "part": 7,
+  "text": "Nhưng để biến doanh thu thành lợi nhuận, ngân hàng phải trừ đi chi phí huy động vốn, chi phí vận hành, tổn thất tín dụng và nhiều khoản chi phí khác.",
+  "say": "Nhưng để biến doanh thu thành lợi nhuận, ngân hàng phải trừ đi chi phí huy động vốn, chi phí vận hành, tổn thất tín dụng và nhiều khoản chi phí khác."
+ },
+ {
+  "id": "Q706",
+  "part": 7,
+  "text": "Vì vậy, mỗi khi bạn gửi tiền vào ngân hàng, bạn không chỉ đơn giản cất giữ tiền ở một nơi an toàn.",
+  "say": "Vì vậy, mỗi khi bạn gửi tiền vào ngân hàng, bạn không chỉ đơn giản cất giữ tiền ở một nơi an toàn."
+ },
+ {
+  "id": "Q707",
+  "part": 7,
+  "text": "Bạn đang tham gia vào một hệ thống tài chính kết nối người tiết kiệm, người đi vay, doanh nghiệp và toàn bộ nền kinh tế.",
+  "say": "Bạn đang tham gia vào một hệ thống tài chính kết nối người tiết kiệm, người đi vay, doanh nghiệp và toàn bộ nền kinh tế."
+ },
+ {
+  "id": "Q708",
+  "part": 7,
+  "text": "Và có lẽ điều thú vị nhất là: một khoản tiền gửi nhỏ của một cá nhân, khi nằm trong hệ thống ngân hàng, có thể góp phần hỗ trợ cho những hoạt động kinh tế lớn hơn rất nhiều.",
+  "say": "Và có lẽ điều thú vị nhất là: một khoản tiền gửi nhỏ của một cá nhân, khi nằm trong hệ thống ngân hàng, có thể góp phần hỗ trợ cho những hoạt động kinh tế lớn hơn rất nhiều."
+ },
+ {
+  "id": "Q709",
+  "part": 7,
+  "text": "Hiểu được cách ngân hàng kiếm tiền cũng là bước đầu tiên để hiểu cách tiền vận hành trong nền kinh tế hiện đại.",
+  "say": "Hiểu được cách ngân hàng kiếm tiền cũng là bước đầu tiên để hiểu cách tiền vận hành trong nền kinh tế hiện đại."
+ }
+]
